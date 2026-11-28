@@ -670,7 +670,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (23:30 11-28: Deadeye Uber stage now 1,350 s (11-19: 827 s), same dps 686,942 as the sweep; best_triggers 72 -> 296 s, craft_gear 103 -> 269 s,
+59. [ ] (23:35 11-28 A/B so far, Uber stage, 2 cores beside the sweep: Deadeye new 686,942 dps (= old), best_triggers 296 -> 140 s; Lich old 8,030,549 /
+    new 4,725,584 dps (best_triggers 512 -> 196 s, stage 1,432 -> 985 s), but tonight's sweep Lich on the old engine had 4,679,448, so a repeat of both
+    runs (t59-*-lich2) checks whether that is luck or the fix; Smith new 7,046,098 (old still running). Trigger estimates are not part of dps.) (23:30 11-28: Deadeye Uber stage now 1,350 s (11-19: 827 s), same dps 686,942 as the sweep; best_triggers 72 -> 296 s, craft_gear 103 -> 269 s,
     kit_out 303 -> 251 s. FOUND A BUG on the way: all 12 finished sweep builds wear Fire Spell on Melee Hit (Smith of Kitava's Heat of the Forge gem; staff
     spells and bows too) and Pathfinder Thundergod's Wrath without Mjolner. Fix on branch `trigfix` (pushed, not merged): triggers.meta_available needs
     the source + a melee attack; spells filtered to the gem's element; 1 new test (test_triggers 9 passed). A/B running: 5 profile containers t59-*
