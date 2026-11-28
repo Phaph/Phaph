@@ -177,7 +177,7 @@ def run_one(text: str, expect: dict, game: dict) -> dict:
         result = generate(req, workers=int(os.environ.get("WORKERS", "3")), log=lambda *a: None)
         spec = plan_build(result)["spec"]
         r.update(relaxed=result.get("relaxed") or [], skill=spec["skill"], ascendancy=spec["ascendancy"],
-                 weapon=spec["weapon_type"])
+                 weapon=spec["weapon_type"], search_seconds=round(time.time() - t0))   # search vs stages (task 59)
         guides = build_guide(spec, STAGES, log=lambda *a: None)
     except AssertionError as e:
         return {**r, "fails": [f"ILLEGAL ITEM: {e}"], "seconds": round(time.time() - t0)}
