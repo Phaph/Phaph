@@ -670,7 +670,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (00:42 11-29: trigger fix LIVE as engine 2026-11-29.1 (258 passed, merged, pushed; container checked). Running: t59-gear, craft_gear split by inner step on Deadeye, ~/t59/t59-gear.log) (00:40 11-29: EXPLAINED, not fake damage: the dumps (~/t59/dump/*.json, .xml) have the same tree and no spirit buffs; removing the meta group
+59. [ ] (01:20 11-29: craft_gear split (Deadeye Uber, 2 cores, server loaded, stage 1,106 s this run: totals swing 1,106-1,416 s with load, so compare
+    shares, not seconds): _fill 103 s, best_variants 75 s (34 try_items at 2.1 s: Mageblood-style choices for every candidate unique), _revisit_uniques
+    49 s, _consider_uniques 25 s, _cap_resistances 11 s. No single step dominates; best_variants is at most ~7% of the stage. Timing the skill search
+    itself now (t59-search, "Deadeye build", 2 workers, ~/t59/t59-search.log), to see whether wall time is search or stages.) (00:42 11-29: trigger fix LIVE as engine 2026-11-29.1 (258 passed, merged, pushed; container checked). Running: t59-gear, craft_gear split by inner step on Deadeye, ~/t59/t59-gear.log) (00:40 11-29: EXPLAINED, not fake damage: the dumps (~/t59/dump/*.json, .xml) have the same tree and no spirit buffs; removing the meta group
     from the old Smith build changes nothing (it reserves 0 spirit, 0 dps). Only the gear differs (one rare's rolls, resists swapped between slots,
     Mageblood legacies), i.e. the fake trigger's +5% estimate sent the gear search down another path: task 42's path luck. So the old higher numbers
     were reachable builds, the new ones are just as legal, and only the gem listing was wrong. Lich -41% / Smith -16% are luck of the path, not
