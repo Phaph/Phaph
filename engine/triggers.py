@@ -29,6 +29,9 @@ METAS = {"Cast on Critical": "cast_on_crit", "Cast on Elemental Ailment": "cast_
          "Thundergod's Wrath": "thundergods_wrath", "Fire Spell on Melee Hit": "fire_spell_on_melee_hit"}
 # Metas that gain energy on every melee hit (scaled by the hit's share of the ailment threshold), not only on crits.
 HIT_METAS = {"Thundergod's Wrath", "Fire Spell on Melee Hit"}
+# Where each of those comes from: the build must have it (2026-11-28: every sweep build got Fire Spell on Melee Hit).
+GRANTED_BY = {"Thundergod's Wrath": ("item", "Mjölner"),          # unique Torment Club
+              "Fire Spell on Melee Hit": ("node", 22541)}         # Smith of Kitava's Heat of the Forge (0_4 and 0_5 trees)
 SPELL_FIELDS = ["TotalDPS", "Speed", "AverageDamage", "TotalDotDPS"]
 
 
@@ -178,6 +181,11 @@ def best_cast_on_crit(pob: PoB, attack_group: int, catalog: list[dict], mode: st
         return None
     info = pob.send("gem_info", names=spells)["gems"]
     spells = [s for s in spells if s in info and info[s]["cast_time"] > 0]
+    element = load_rules()[METAS[gem]].get("element")   # Thundergod's Wrath: Lightning spells only; Fire Spell on Hit: Fire
+    if element:
+        spells = [s for s in spells if element in info[s]["types"]]
+        if not spells:
+            return None
     group = pob.add_skill([spells[0]], main=False)["group"]
 
     def estimate(gems: list[str]) -> dict:
@@ -242,12 +250,33 @@ def best_cast_on_crit(pob: PoB, attack_group: int, catalog: list[dict], mode: st
         return None
 
 
+def meta_available(pob: PoB, gem: str, attack_group: int) -> bool:
+    """Can this build run the meta gem? Cast on Critical / Elemental Ailment are plain gems. Thundergod's Wrath and
+    Fire Spell on Melee Hit need their source (Mjölner worn / Heat of the Forge allocated) and a melee attack to fill."""
+    if gem not in HIT_METAS:
+        return True
+    kind, source = GRANTED_BY[gem]
+    if kind == "item":
+        worn = {s.get("name", "").split(",")[0].strip() for s in pob.send("equipped")["slots"].values()}
+        if source not in worn:
+            return False
+    elif source not in pob.send("allocated")["nodes"]:
+        return False
+    groups = {g["group"]: g for g in pob.send("groups")["groups"]}
+    names = groups.get(attack_group, {}).get("gems") or []
+    info = pob.send("gem_info", names=names)["gems"] if names else {}
+    return any("Melee" in info[n]["types"] for n in names if n in info and not info[n]["support"])
+
+
 def best_triggers(pob: PoB, attack_group: int, catalog: list[dict], mode: str = "mapping", slots: int = 5,
                   log=lambda *a: None) -> list[dict]:
     """Every Cast on X meta gem worth running beside the attack: Cast on Critical, then Cast on Elemental Ailment.
     Each fills its own energy from the same hits, so both can run at once (spirit permitting)."""
     out = []
     for gem in METAS:
+        if not meta_available(pob, gem, attack_group):
+            log(f"{gem}: the build doesn't have it or can't fill it (needs {GRANTED_BY[gem][1]} and a melee attack)")
+            continue
         t = best_cast_on_crit(pob, attack_group, catalog, mode=mode, slots=slots, log=log, gem=gem)
         if t:
             out.append(t)

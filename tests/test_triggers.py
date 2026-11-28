@@ -145,3 +145,23 @@ def test_hit_metas_gain_energy_on_every_hit(pob):
     assert abs(r["attack"]["crits_per_sec"] - r["attack"]["hits_per_sec"]) < 1e-9     # every hit counts
     assert [s["spell"] for s in r["spells"]] == ["Arc"]
     assert r["energy"]["per_crit"] == 3.0                                             # 3 per power, normal monster
+
+
+def test_hit_metas_need_their_source_and_a_melee_attack(pob):
+    """Thundergod's Wrath needs Mjölner worn, Fire Spell on Melee Hit needs Smith of Kitava's Heat of the Forge, and
+    both a melee attack (2026-11-28: all 12 sweep builds, staff spells and bows too, got Fire Spell on Melee Hit)."""
+    from triggers import meta_available
+    pob.new()
+    pob.set_class("Warrior", None)
+    pob.set_level(60)
+    pob.add_item("Rarity: NORMAL\nWooden Club\nWooden Club")
+    a = pob.add_skill(["Boneshatter"])["group"]
+    assert meta_available(pob, "Cast on Critical", a)
+    assert not meta_available(pob, "Thundergod's Wrath", a)          # no Mjölner
+    assert not meta_available(pob, "Fire Spell on Melee Hit", a)     # no Heat of the Forge
+    pob.set_class("Warrior", "Smith of Kitava")
+    pob.alloc_nodes(["Heat of the Forge"])
+    assert 22541 in pob.send("allocated")["nodes"]
+    assert meta_available(pob, "Fire Spell on Melee Hit", a)
+    s = pob.add_skill(["Fireball"])["group"]                         # a spell can't fill melee-hit energy
+    assert not meta_available(pob, "Fire Spell on Melee Hit", s)
