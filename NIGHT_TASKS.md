@@ -670,6 +670,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
+59. [ ] (added 2026-11-28 22:40, from the Saturday sweep: all 11 finished builds fail "slow", 53-71 min on the server) Build speed, again.
+    11-19 profile (Deadeye Uber stage, 2 cores): 827 s, kit_out 303 s. Re-profile the same stage on today's engine (profile-end container, 2 cores,
+    low priority beside the sweep; log in the session scratchpad profile_end.log), find what grew, then split a full build's wall time into the
+    skill search vs the 7 stages (stages run in parallel, so the slowest stage sets the wall time). Cut the biggest step only if DPS stays the same on 3 builds.
 
 ## Waiting for Kyle
 - **Mageblood / Megalomaniac rolls (task 57, 2026-11-27):** guides wear the best Legacies for the build. On 18 saved Uber builds (16 already wearing
