@@ -670,7 +670,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (added 2026-11-28 22:40, from the Saturday sweep: all 11 finished builds fail "slow", 53-71 min on the server) Build speed, again.
+59. [ ] (23:30 11-28: Deadeye Uber stage now 1,350 s (11-19: 827 s), same dps 686,942 as the sweep; best_triggers 72 -> 296 s, craft_gear 103 -> 269 s,
+    kit_out 303 -> 251 s. FOUND A BUG on the way: all 12 finished sweep builds wear Fire Spell on Melee Hit (Smith of Kitava's Heat of the Forge gem; staff
+    spells and bows too) and Pathfinder Thundergod's Wrath without Mjolner. Fix on branch `trigfix` (pushed, not merged): triggers.meta_available needs
+    the source + a melee attack; spells filtered to the gem's element; 1 new test (test_triggers 9 passed). A/B running: 5 profile containers t59-*
+    (Deadeye new, Lich old/new, Smith of Kitava old/new; 2 cores each beside the sweep; logs ~/t59/*.log; old worktree ~/phaph_t59old). Then the full
+    suite on trigfix, merge, deploy. Not checked: whether PoB itself already adds Heat of the Forge's skill as its own group (a duplicate on Smith).) (added 2026-11-28 22:40, from the Saturday sweep: all 11 finished builds fail "slow", 53-71 min on the server) Build speed, again.
     11-19 profile (Deadeye Uber stage, 2 cores): 827 s, kit_out 303 s. Re-profile the same stage on today's engine (profile-end container, 2 cores,
     low priority beside the sweep; log in the session scratchpad profile_end.log), find what grew, then split a full build's wall time into the
     skill search vs the 7 stages (stages run in parallel, so the slowest stage sets the wall time). Cut the biggest step only if DPS stays the same on 3 builds.
