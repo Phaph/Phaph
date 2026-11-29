@@ -311,8 +311,14 @@ FIELDS = ["TotalDPS", "TotalDotDPS", "MinionDPS", "MinionDotDPS", "FullDPS", "Fu
           "AreaOfEffectMod", "ProjectileCount", "TotalEHP", "Speed", *FOCUS_FIELDS]
 
 
-def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool) -> Candidate:
-    """Build one candidate quickly and score it."""
+# Round 1's support search (task 59): None = the full one (beam 3, top 10, each option screened on its own). A dict is
+# passed straight to optimise_supports, e.g. {"beam": 1, "top_k": 5, "shortlist": {}}: a shared shortlist dict lets a
+# skill's 2nd / 3rd weapon re-check only its first weapon's best supports instead of screening all of them again.
+ROUND1_SUPPORTS: dict | None = None
+
+
+def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None = None) -> Candidate:
+    """Build one candidate quickly and score it. `supports`: optimise_supports settings (round 1's lighter search)."""
     p = _pob()
     quiet = lambda *a: None
     try:
@@ -338,7 +344,7 @@ def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool) -> Candidate:
             stand_in = proxy_jewel(p, stage, Scorer(def_weight=0.25, mode=mode, metric=metric))
             p.optimise_tree(def_weight=0.25, metric=metric, refine=False, jewel=stand_in)
         p.auto_config(mode)
-        best = optimise_supports(p, group, c.skill, slots=5, top_k=10, metric=metric, log=quiet)[0]
+        best = optimise_supports(p, group, c.skill, slots=5, metric=metric, log=quiet, **({"top_k": 10} | (supports or {})))[0]
         if c.is_minion:
             # Count every minion the skill keeps (gem count = its limit). Without this every minion skill was ranked
             # with one minion (Wolf Pack: 1 wolf of 7), found by the blind test 2026-11-21.
