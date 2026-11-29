@@ -670,7 +670,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (04:10 11-29: light round 1 REJECTED (engine/tools/round1_ab.py, ~/t59/r1/full.json, light.json): only -5% time (5,192 vs 5,463 s) and it
+59. [ ] (05:00 11-29: PREFILTER LOOKS GOOD on 1 prompt ("Deadeye build"): no-support round 1 = 2,132 s (39% of full's 5,463 s); the full top 8 skills
+    are inside the base top 20 options, top 12 inside top 68 (Snap 68, Rapid Shot 43). Plan if it holds: base score for all, full support search
+    for the base top ~60 (estimate -37% of round 1, -46% if the crafted gear is reused). Checking 2 more prompts (rule: 3 builds): r1-infernalist-
+    full/base, r1-titan-full/base (~/t59/r1/), then pick the cut with margin.) (04:10 11-29: light round 1 REJECTED (engine/tools/round1_ab.py, ~/t59/r1/full.json, light.json): only -5% time (5,192 vs 5,463 s) and it
     changes the ranking: top 4 skills 3 of 4, top 8 7 of 8; Bonestorm 516,989 -> 213,712 (rank 1 -> 3). The cost is the per-option support screen, not
     the beam. Now testing a prefilter: every option with no supports (r1-base, ~/t59/r1/base.json); `round1_ab.py prefilter` shows how deep the base
     ranking must go to keep the full top 8 skills. If it's well under 247, round 1 = base score for all + full support search for that many.) (02:45 11-29: MEASURED: "Deadeye build" search 5,242 s on 2 workers (loaded server): round 1 4,393 s (84%), round 2 400 s, round 3 434 s.
