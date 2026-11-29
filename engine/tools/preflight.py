@@ -41,6 +41,7 @@ def load_game(p: PoB) -> dict:
         "classes": {c["name"]: set(c["ascendancies"]) for c in p.list_classes()},
         "bases": {b["name"]: b for b in p.send("bases")["bases"]},
         "uniques": {u["name"].split(",")[0] for u in p.list_uniques()},   # PoB names are "Name, Base"
+        "keystones": {k["name"] for k in p.list_keystones()},
     }
 
 
@@ -128,6 +129,8 @@ def check(game: dict) -> tuple[list[str], list[str]]:
             sample = ", ".join(missing[:8]) + (" ..." if len(missing) > 8 else "")
             warns.append(f"{what}: {len(missing)} names PoB doesn't have ({sample}). {fix}")
 
+    warns += tree_and_class_warnings(game, json.loads((DATA / "class_weapons.json").read_text(encoding="utf-8")))
+
     prices = json.loads((DATA / "unique_prices.json").read_text(encoding="utf-8"))
     stale("unique prices", prices, game["uniques"], "Run tools/fetch_prices.py.")
     icons = json.loads((DATA / "icons.json").read_text(encoding="utf-8"))
@@ -140,6 +143,34 @@ def check(game: dict) -> tuple[list[str], list[str]]:
     print(f"data files: trade check {avail.get('league')} {avail.get('checked')}, "
           f"prices {meta.get('league')} {meta.get('fetched')} (refresh both for a new league)")
     return errors, warns
+
+
+def tree_and_class_warnings(game: dict, class_weapons: dict) -> list[str]:
+    """Names that quietly stop working when PoB renames them (1.0 brings a new tree and the Shadow and Duelist):
+    keystones the prompt reads (prompt.KEYSTONE_ALIASES / KEYSTONE_GOALS are skipped when PoB lacks them), and
+    data/class_weapons.json, whose missing classes get no weapon rule at all in Whetstone."""
+    warns = []
+    keystones = game.get("keystones") or set()
+    named = set(prompt.KEYSTONE_ALIASES.values()) | set(prompt.KEYSTONE_GOALS)
+    gone = sorted(named - keystones)
+    if gone:
+        warns.append(f"keystones in prompt.KEYSTONE_ALIASES / KEYSTONE_GOALS that PoB doesn't have: {', '.join(gone)} "
+                     "(prompts naming them are no longer read)")
+    classes = game.get("classes") or {}
+    rules = class_weapons.get("classes") or {}
+    if gone := sorted(set(rules) - set(classes)):
+        warns.append(f"data/class_weapons.json: classes PoB doesn't have: {', '.join(gone)}")
+    if new := sorted(set(classes) - set(rules)):
+        warns.append(f"data/class_weapons.json: no weapon rule for {', '.join(new)} (Whetstone lets them use any weapon)")
+    ascs = {a for v in classes.values() for a in v}
+    if gone := sorted(set(class_weapons.get("ascendancies") or {}) - ascs):
+        warns.append(f"data/class_weapons.json: ascendancies PoB doesn't have: {', '.join(gone)}")
+    types = {b["type"] for b in (game.get("bases") or {}).values()} | {"Quarterstaff"}   # generate.weapon_key
+    named_w = {w for c in rules.values() for k in ("intended", "close") for w in c.get(k) or []}
+    named_w |= {w for a in (class_weapons.get("ascendancies") or {}).values() for w in a.get("extra") or []}
+    if gone := sorted(named_w - types):
+        warns.append(f"data/class_weapons.json: weapon types PoB doesn't have: {', '.join(gone)}")
+    return warns
 
 
 def main() -> int:
