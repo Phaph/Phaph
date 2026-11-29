@@ -27,7 +27,7 @@ def run(prompt: str, mode: str, out: str) -> None:
         cls = base_class or DEFAULT_CLASS.get("Minion" if "Minion" in s["types"] else "Spell" if "Spell" in s["types"] else "", "Mercenary")
         for wtype, wsub, off in weapon_options(s, req):
             cands.append(Candidate(s["name"], wtype, wsub, off, cls, is_minion="Minion" in s["types"], totem=s.get("totem")))
-    sup = None if mode == "full" else {**LIGHT, "shortlist": {}}
+    sup = None if mode == "full" else {"candidates": ["__none__"]} if mode == "base" else {**LIGHT, "shortlist": {}}
     mine, t0 = [], time.time()
     try:
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", "2")), initializer=_bind, initargs=(mine,)) as pool:
@@ -63,8 +63,30 @@ def compare(a_path: str, b_path: str) -> None:
     print(f"score ratio light/full: min {ratios[0]:.2f}, median {ratios[len(ratios) // 2]:.2f}, max {ratios[-1]:.2f} ({len(ratios)} options)")
 
 
+def prefilter(full_path: str, base_path: str) -> None:
+    """Could round 1 search supports only for the best options by their unsupported score? Where each of the full
+    search's top 12 skills (its best option) ranks among all options by the base score."""
+    a, b = json.load(open(full_path)), json.load(open(base_path))
+    key = lambda r: (r["skill"], r["weapon"], r["sub"])
+    A = {key(r): r["score"] for r in a["rows"] if not r["error"] and r["score"] > 0}
+    B = {key(r): r["score"] for r in b["rows"] if not r["error"] and r["score"] > 0}
+    border = {k: i + 1 for i, k in enumerate(sorted(B, key=lambda k: -B[k]))}
+    best = {}
+    for k, v in A.items():
+        if k[0] not in best or v > A[best[k[0]]]:
+            best[k[0]] = k
+    top = sorted(best.values(), key=lambda k: -A[k])[:12]
+    print(f"time: base {b['seconds']} s vs full {a['seconds']} s; {len(B)} options scored")
+    for i, k in enumerate(top, 1):
+        print(f"  {i:2} {k[0]:<26} {k[1]:<14} base rank {border.get(k)} of {len(B)}")
+    worst = max(border.get(k, 999) for k in top[:8])
+    print(f"keeping the base top {worst} options keeps the full top 8 skills")
+
+
 if __name__ == "__main__":
-    if sys.argv[1] == "compare":
+    if sys.argv[1] == "prefilter":
+        prefilter(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "compare":
         compare(sys.argv[2], sys.argv[3])
     else:
         run(sys.argv[1], sys.argv[2], sys.argv[3])
