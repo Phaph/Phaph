@@ -27,7 +27,11 @@ def run(prompt: str, mode: str, out: str) -> None:
         cls = base_class or DEFAULT_CLASS.get("Minion" if "Minion" in s["types"] else "Spell" if "Spell" in s["types"] else "", "Mercenary")
         for wtype, wsub, off in weapon_options(s, req):
             cands.append(Candidate(s["name"], wtype, wsub, off, cls, is_minion="Minion" in s["types"], totem=s.get("totem")))
-    sup = None if mode == "full" else {"candidates": ["__none__"]} if mode == "base" else {**LIGHT, "shortlist": {}}
+    # base: no supports, except the theme's ailment support (Bleed I-V): without it a bleed skill scores 0 (task 59,
+    # "bleed build": 100 of 102 options off theme with no supports at all).
+    ail = (req.get("ailment") or "").capitalize()
+    base = [f"{ail} {t}" for t in ("I", "II", "III", "IV", "V")] if ail else ["__none__"]
+    sup = None if mode == "full" else {"candidates": base} if mode == "base" else {**LIGHT, "shortlist": {}}
     mine, t0 = [], time.time()
     try:
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", "2")), initializer=_bind, initargs=(mine,)) as pool:
