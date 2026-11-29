@@ -670,7 +670,11 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (01:20 11-29: craft_gear split (Deadeye Uber, 2 cores, server loaded, stage 1,106 s this run: totals swing 1,106-1,416 s with load, so compare
+59. [ ] (02:15 11-29: the skill search is the likely bulk (t59-search on 2 workers still in round 1 after 70 min). Round 1 = 247 options (166 skills,
+    81 options are a 2nd / 3rd weapon of a skill), each a full no-uniques craft_gear + optimise_supports top_k=10 + apply_all: one option 36-40 s on
+    1 core (Rain of Arrows: supports 18.8 s / 317 calls, gear _fill 11.2 s; Bonestorm 21.9 s / 8.8 s), so ~26 min of round 1 on the sweep's 6 workers
+    (estimate). Ideas, none measured: share the support screen across a skill's weapons (shortlist dict; saves ~13% of round 1, estimate); a cheaper
+    round-1 support search if it ranks the same top 8 (needs an A/B on all 247 scores). Wait for t59-search's round split first.) (01:20 11-29: craft_gear split (Deadeye Uber, 2 cores, server loaded, stage 1,106 s this run: totals swing 1,106-1,416 s with load, so compare
     shares, not seconds): _fill 103 s, best_variants 75 s (34 try_items at 2.1 s: Mageblood-style choices for every candidate unique), _revisit_uniques
     49 s, _consider_uniques 25 s, _cap_resistances 11 s. No single step dominates; best_variants is at most ~7% of the stage. Timing the skill search
     itself now (t59-search, "Deadeye build", 2 workers, ~/t59/t59-search.log), to see whether wall time is search or stages.) (00:42 11-29: trigger fix LIVE as engine 2026-11-29.1 (258 passed, merged, pushed; container checked). Running: t59-gear, craft_gear split by inner step on Deadeye, ~/t59/t59-gear.log) (00:40 11-29: EXPLAINED, not fake damage: the dumps (~/t59/dump/*.json, .xml) have the same tree and no spirit buffs; removing the meta group
