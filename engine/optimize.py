@@ -152,6 +152,13 @@ def seed_ailment(pob: PoB, group: int, active: str, ailment: str | None, keep_ma
     if best and best[0] > 0:
         pob.try_skill(group, [active, best[2]], ["TotalDPS"], keep_main=keep_main)
         return best[2]
+    # No tier shows any chance: an attack before its weapon is equipped (seeded before gear) reads 0 on all of them.
+    # Seed tier I then, so gear and passives are still chosen for the ailment (2026-11-29: unseeded "poison build"
+    # bows crafted gear for a score of 0, Poisonburst Arrow ~150 hit dps on mid-game gear).
+    first = next((n for _, r, n in sorted(tried, key=lambda t: t[1]) if r == 1), None)
+    if first:
+        pob.try_skill(group, [active, first], ["TotalDPS"], keep_main=keep_main)
+        return first
     pob.try_skill(group, [active], ["TotalDPS"], keep_main=keep_main)
     return None
 
