@@ -393,3 +393,50 @@ def test_supports_fill_every_socket(pob, monk):
     assert len(best.supports) == 5
     held = next(g for g in pob.send("groups")["groups"] if g["group"] == monk)["gems"]
     assert sorted(held[1:]) == sorted(best.supports)
+
+
+def test_finalists_on_other_weapons_get_their_own_ascendancies(monkeypatch):
+    """No class named: round 2a finds the top skill's best ascendancies. A finalist whose weapon those classes can't
+    use (class weapons) is scouted on its own ascendancies instead of being dropped (2026-11-29: 'bleed build' never
+    built Rake Spear, round 1's #2, because the top skill's 3 ascendancies were Witch ones)."""
+    import generate as g
+
+    skills = [{"name": "WandSkill", "types": ["Spell"], "weapons": []},
+              {"name": "SpearSkill", "types": ["Attack"], "weapons": []}]
+    classes = [{"name": "Witch", "ascendancies": ["A1", "A2", "A3", "A4"]},
+               {"name": "Huntress", "ascendancies": ["H1", "H2", "H3", "H4"]}]
+
+    class FakePoB:
+        def __init__(self, *a, **k): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def send(self, cmd, **k): return {"skills": skills}
+        def list_classes(self): return classes
+        def close(self): pass
+
+    def fake_eval(c, stage, req, tree, supports=None):
+        c.score = (200 if c.weapon_type == "Wand" else 150) * (10 if tree else 1)
+        if c.ascendancy == "H2":
+            c.score *= 2   # the spear skill on its best ascendancy beats the wand build
+        return c
+
+    scouted = []
+
+    def fake_scout(f, ascs, stage, req, keep=3):
+        scouted.append((f.skill, sorted(a for _, a in ascs)))
+        return [("Huntress", "H2"), ("Huntress", "H1"), ("Huntress", "H3")]
+
+    weapon = {"WandSkill": "Wand", "SpearSkill": "Spear"}
+    monkeypatch.setattr(g, "PoB", FakePoB)
+    monkeypatch.setattr(g, "evaluate", fake_eval)
+    monkeypatch.setattr(g, "scout_ascendancies", fake_scout)
+    monkeypatch.setattr(g, "main_skills", lambda cat, req: skills)
+    monkeypatch.setattr(g, "weapon_options", lambda s, req: [(weapon[s["name"]], None, None)])
+    monkeypatch.setattr(g, "weapon_ok", lambda req, cls, asc, wtype, wsub=None, **k:
+                        (cls == "Witch") == (wtype == "Wand"))
+
+    out = g.generate({}, workers=2, log=lambda *a: None)
+    assert scouted == [("SpearSkill", ["H1", "H2", "H3", "H4"])]
+    built = {(r["skill"], r["ascendancy"]) for r in out["ranked"]}
+    assert ("SpearSkill", "H2") in built
+    assert out["ranked"][0]["skill"] == "SpearSkill"
