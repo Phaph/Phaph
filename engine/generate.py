@@ -317,6 +317,38 @@ FIELDS = ["TotalDPS", "TotalDotDPS", "MinionDPS", "MinionDotDPS", "FullDPS", "Fu
 ROUND1_SUPPORTS: dict | None = None
 
 
+# Round 1 prefilter (task 59, measured 2026-11-29 on "Deadeye build", "cold spell build", "bleed build"): every option is
+# first scored with no supports (an ailment theme keeps its ailment support, else a bleed skill scores 0), which costs
+# 39-47% of the full support search; only the best PREFILTER_MIN or a PREFILTER_SHARE of the options (whichever is more),
+# plus the best PREFILTER_ROLE by boss damage and by clear (round 3's specialists), get the full search. The full top 8
+# skills sat at base rank 20 of 222, 15 of 20 and 11 of 53, so the cut keeps a wide margin. A prompt with no more than
+# PREFILTER_MIN options gets the full search directly.
+PREFILTER_MIN, PREFILTER_SHARE, PREFILTER_ROLE = 40, 0.25, 8
+
+
+def base_supports(req: dict) -> dict:
+    ail = (req.get("ailment") or "").capitalize()
+    return {"candidates": [f"{ail} {t}" for t in ("I", "II", "III", "IV", "V")] if ail else ["__none__"]}
+
+
+def _round1(req: dict, pool, stage: Stage, cands: list, scored, log) -> list:
+    full = lambda c: scored(evaluate(c, stage, req, tree=False, supports=ROUND1_SUPPORTS), 1)
+    keep_n = max(PREFILTER_MIN, round(len(cands) * PREFILTER_SHARE))
+    if len(cands) <= keep_n:
+        return list(pool.map(full, cands))
+    sup = base_supports(req)
+    base = list(pool.map(lambda c: evaluate(c, stage, req, tree=False, supports=sup), cands))
+    ok = [c for c in base if not c.error and c.score > 0]
+    keep = {id(c) for c in sorted(ok, key=lambda c: -c.score)[:keep_n]}
+    keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.boss or 0))[:PREFILTER_ROLE]}
+    keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.clear or 0))[:PREFILTER_ROLE]}
+    log(f"Round 1 prefilter: {len(keep)} of {len(cands)} options get the full support search")
+    again = [Candidate(c.skill, c.weapon_type, c.weapon_subtype, c.offhand_type, c.cls, is_minion=c.is_minion,
+                       totem=c.totem) for c in base if id(c) in keep]
+    # Options left out keep their no-support score: lower than a full one, so they rank below, never in place of, one.
+    return list(pool.map(full, again)) + [c for c in base if id(c) not in keep]
+
+
 def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None = None) -> Candidate:
     """Build one candidate quickly and score it. `supports`: optimise_supports settings (round 1's lighter search)."""
     p = _pob()
@@ -640,7 +672,7 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
             round1.append(Candidate(s["name"], wtype, wsub, off, cls, is_minion="Minion" in s["types"],
                                     totem=s.get("totem")))
     round_start(1, f"Round 1: {len(round1)} skill and weapon options", len(round1))
-    round1 = list(pool.map(lambda c: scored(evaluate(c, stage, req, tree=False), 1), round1))
+    round1 = _round1(req, pool, stage, round1, scored, log)
     ok1 = sorted((c for c in round1 if not c.error and c.score > 0), key=lambda c: -c.score)
     # Class weapons (data/class_weapons.json): without Off-meta each class keeps to its own weapons. Round 1 keeps
     # skills whose weapon suits at least one allowed ascendancy; the pairs below then match each skill with only the
