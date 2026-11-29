@@ -670,7 +670,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (02:45 11-29: MEASURED: "Deadeye build" search 5,242 s on 2 workers (loaded server): round 1 4,393 s (84%), round 2 400 s, round 3 434 s.
+59. [ ] (04:10 11-29: light round 1 REJECTED (engine/tools/round1_ab.py, ~/t59/r1/full.json, light.json): only -5% time (5,192 vs 5,463 s) and it
+    changes the ranking: top 4 skills 3 of 4, top 8 7 of 8; Bonestorm 516,989 -> 213,712 (rank 1 -> 3). The cost is the per-option support screen, not
+    the beam. Now testing a prefilter: every option with no supports (r1-base, ~/t59/r1/base.json); `round1_ab.py prefilter` shows how deep the base
+    ranking must go to keep the full top 8 skills. If it's well under 247, round 1 = base score for all + full support search for that many.) (02:45 11-29: MEASURED: "Deadeye build" search 5,242 s on 2 workers (loaded server): round 1 4,393 s (84%), round 2 400 s, round 3 434 s.
     So round 1 is the cut. A/B running: branch `r1speed` (~/phaph_r1, pushed, not merged): generate.evaluate takes a `supports` dict for
     optimise_supports; tools/round1_ab.py scores all 247 options full (top 10, beam 3) vs light (top 5, beam 1, one screen per skill shared across
     its weapons) and compares the top 4 / 8 / 12 skills (containers r1-full, r1-light, ~/t59/r1/). Bar: the top 8 skills the same (top 4 =
