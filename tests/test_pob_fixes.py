@@ -315,3 +315,14 @@ def test_gems_with_a_comma_paste(pob):
     assert gems[g][0] == "Navira, the Last Mirage"
     g2 = pob.add_skill(["Ruzhan, the Blazing Sword"])["group"]
     assert pob.send("groups")["groups"][g2 - 1]["gems"][0] == "Ruzhan, the Blazing Sword"
+
+
+def test_gems_with_a_comma_are_level_capped(pob):
+    """The djinn gems skipped the character-level cap: capGemLevels ran while the pasted gem (colon name) had no
+    gem data yet, so a level 72 Disciple kept Kelari at level 20, which needs level 90 (Saturday sweep 2026-11-28)."""
+    pob.new()
+    pob.set_class("Sorceress", None)
+    pob.set_level(72)
+    g = pob.add_skill(["Kelari, the Tainted Sands"])["group"]
+    for lv in pob.send("groups")["groups"][g - 1]["levels"]:
+        assert lv["req"] <= 72, lv
