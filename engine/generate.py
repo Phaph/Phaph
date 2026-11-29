@@ -311,8 +311,63 @@ FIELDS = ["TotalDPS", "TotalDotDPS", "MinionDPS", "MinionDotDPS", "FullDPS", "Fu
           "AreaOfEffectMod", "ProjectileCount", "TotalEHP", "Speed", *FOCUS_FIELDS]
 
 
-def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool) -> Candidate:
-    """Build one candidate quickly and score it."""
+# Round 1's support search (task 59): None = the full one (beam 3, top 10, each option screened on its own). A dict is
+# passed straight to optimise_supports, e.g. {"beam": 1, "top_k": 5, "shortlist": {}}: a shared shortlist dict lets a
+# skill's 2nd / 3rd weapon re-check only its first weapon's best supports instead of screening all of them again.
+ROUND1_SUPPORTS: dict | None = None
+
+
+# Round 1 prefilter (task 59, measured 2026-11-29 on "Deadeye build", "cold spell build", "bleed build"): every option is
+# first scored with no supports (an ailment theme keeps its ailment support, else a bleed skill scores 0), which costs
+# 39-47% of the full support search; only the best PREFILTER_MIN or a PREFILTER_SHARE of the options (whichever is more),
+# plus the best PREFILTER_ROLE by boss damage and by clear (round 3's specialists), get the full search. The full top 8
+# skills sat at base rank 20 of 222, 15 of 20 and 11 of 53, so the cut keeps a wide margin. A prompt with no more than
+# PREFILTER_MIN options gets the full search directly.
+PREFILTER_MIN, PREFILTER_SHARE, PREFILTER_ROLE = 40, 0.25, 8
+
+
+def base_supports(req: dict) -> dict:
+    ail = (req.get("ailment") or "").capitalize()
+    return {"candidates": [f"{ail} {t}" for t in ("I", "II", "III", "IV", "V")] if ail else ["__none__"]}
+
+
+def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=None) -> list:
+    """`allowed`: the class-weapon rule's test for an option (the cut also takes the best `keep_n` among them: on
+    "Deadeye build" the top 62 of all weapons held one bow, A/B 2026-11-29)."""
+    full = lambda c: scored(evaluate(c, stage, req, tree=False, supports=ROUND1_SUPPORTS), 1)
+    keep_n = max(PREFILTER_MIN, round(len(cands) * PREFILTER_SHARE))
+    if len(cands) <= keep_n:
+        return list(pool.map(full, cands))
+    sup = base_supports(req)
+    base = list(pool.map(lambda c: evaluate(c, stage, req, tree=False, supports=sup), cands))
+    ok = [c for c in base if not c.error and c.score > 0]
+    keep = {id(c) for c in sorted(ok, key=lambda c: -c.score)[:keep_n]}
+    if allowed:
+        keep |= {id(c) for c in sorted((c for c in ok if allowed(c)), key=lambda c: -c.score)[:keep_n]}
+    keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.boss or 0))[:PREFILTER_ROLE]}
+    keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.clear or 0))[:PREFILTER_ROLE]}
+    log(f"Round 1 prefilter: {len(keep)} of {len(cands)} options get the full support search")
+    again = [Candidate(c.skill, c.weapon_type, c.weapon_subtype, c.offhand_type, c.cls, is_minion=c.is_minion,
+                       totem=c.totem) for c in base if id(c) in keep]
+    # Options left out keep their no-support score: lower than a full one, so they rank below, never in place of, one.
+    return list(pool.map(full, again)) + [c for c in base if id(c) not in keep]
+
+
+def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None = None) -> Candidate:
+    """Build one candidate quickly and score it. `supports`: optimise_supports settings (round 1's lighter search).
+    A PoB process that crashes mid-build gets one retry on a fresh process: on 2026-11-29 a crash under load dropped
+    Frostbolt Blood Mage (814,570 in the same search without the crash) and so changed round 3's list."""
+    _evaluate_once(c, stage, req, tree, supports)
+    if c.error == CRASHED:
+        c.error = None
+        _evaluate_once(c, stage, req, tree, supports)
+    return c
+
+
+CRASHED = "PoB process exited"
+
+
+def _evaluate_once(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None) -> Candidate:
     p = _pob()
     quiet = lambda *a: None
     try:
@@ -338,7 +393,7 @@ def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool) -> Candidate:
             stand_in = proxy_jewel(p, stage, Scorer(def_weight=0.25, mode=mode, metric=metric))
             p.optimise_tree(def_weight=0.25, metric=metric, refine=False, jewel=stand_in)
         p.auto_config(mode)
-        best = optimise_supports(p, group, c.skill, slots=5, top_k=10, metric=metric, log=quiet)[0]
+        best = optimise_supports(p, group, c.skill, slots=5, metric=metric, log=quiet, **({"top_k": 10} | (supports or {})))[0]
         if c.is_minion:
             # Count every minion the skill keeps (gem count = its limit). Without this every minion skill was ranked
             # with one minion (Wolf Pack: 1 wolf of 7), found by the blind test 2026-11-21.
@@ -634,7 +689,10 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
             round1.append(Candidate(s["name"], wtype, wsub, off, cls, is_minion="Minion" in s["types"],
                                     totem=s.get("totem")))
     round_start(1, f"Round 1: {len(round1)} skill and weapon options", len(round1))
-    round1 = list(pool.map(lambda c: scored(evaluate(c, stage, req, tree=False), 1), round1))
+    lock_req = {**req, "_class_close": True}   # the close weapons too: round 1 falls back to them when nothing else fits
+    allowed = (lambda c: any(weapon_ok(lock_req, cl, a, c.weapon_type, c.weapon_subtype) for cl, a in ascs)) \
+        if class_locked(req) else None
+    round1 = _round1(req, pool, stage, round1, scored, log, allowed)
     ok1 = sorted((c for c in round1 if not c.error and c.score > 0), key=lambda c: -c.score)
     # Class weapons (data/class_weapons.json): without Off-meta each class keeps to its own weapons. Round 1 keeps
     # skills whose weapon suits at least one allowed ascendancy; the pairs below then match each skill with only the
