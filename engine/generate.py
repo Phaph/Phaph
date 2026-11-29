@@ -744,7 +744,7 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
                  for f, (cls, asc) in pairs]
         return list(pool.map(lambda c: scored(evaluate(c, stage, req, tree=True), 2), cands))
 
-    round2 = []
+    round2, scouted = [], {}   # scouted: id(finalist) -> its own best ascendancies (finalists on other weapons)
     if deep and len(ascs) > DEEP_ASCS:
         # Each skill gets its own best ascendancies, not the ones that suit the top skill.
         round_start(1.75, f"Round 2a: {len(finalists)} skills scouted on {len(ascs)} ascendancies",
@@ -765,12 +765,26 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
         scout = build_round([(finalists[0], a) for a in ascs])
         round2 += scout
         best_ascs = [(c.cls, c.ascendancy) for c in sorted((c for c in scout if not c.error), key=lambda c: -c.score)[:3]]
-        ascs = best_ascs
         finalists_rest = finalists[1:]
+        # A finalist whose weapon the top skill's ascendancies can't hold (class weapons) gets its own ascendancy
+        # scout. Before this, build_round dropped such pairs without a word: on "bleed build" (2026-11-29) Rake
+        # (Spear, round 1 #2) and the maces were never built because the top skill's 3 ascendancies were Witch ones.
+        own = {}
+        for f in finalists_rest:
+            if not all(weapon_ok(req, cl, a, f.weapon_type, f.weapon_subtype) for cl, a in best_ascs):
+                fits = [(cl, a) for cl, a in ascs if weapon_ok(req, cl, a, f.weapon_type, f.weapon_subtype)]
+                if fits:
+                    own[id(f)] = fits
+        if own:
+            round_start(2, f"Round 2a: {len(own)} skills on other weapons scouted on their own ascendancies",
+                        len(own))
+            scouted = dict(zip(own, pool.map(lambda f: scout_ascendancies(f, own[id(f)], stage, req),
+                                             [f for f in finalists_rest if id(f) in own])))
+        ascs = best_ascs
     else:
         finalists_rest = finalists
     if not deep or len(ascs) <= DEEP_ASCS:
-        pairs = [(f, a) for f in finalists_rest for a in ascs]
+        pairs = [(f, a) for f in finalists_rest for a in scouted.get(id(f), ascs)]
         round_start(2, f"Round 2: {len(pairs)} skill and ascendancy options", len(pairs))
         round2 += build_round(pairs)
     # Head starts: strong builds from earlier searches like this one (api/learn.py, this patch only). Any the
