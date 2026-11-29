@@ -154,9 +154,13 @@ local function pasteGroup(text)
 	end
 	build.skillsTab:PasteSocketGroup(disambiguate(fixed))
 	if #list > before then
+		local renamed = false
 		for _, gem in ipairs(list[#list].gemList) do
-			if COMMA_NAMES[gem.nameSpec] then gem.nameSpec = COMMA_NAMES[gem.nameSpec] end
+			if COMMA_NAMES[gem.nameSpec] then gem.nameSpec = COMMA_NAMES[gem.nameSpec]; renamed = true end
 		end
+		-- The colon name found no gem data, so resolve the real names now: capGemLevels needs it (without this a
+		-- level 72 Disciple kept Kelari at gem level 20, which needs character level 90; sweep 2026-11-28).
+		if renamed then build.skillsTab:ProcessSocketGroup(list[#list]) end
 	end
 end
 
