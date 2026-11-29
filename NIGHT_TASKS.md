@@ -670,7 +670,11 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Mid Endgame crossbow Str 79 < 89). Fix idea: after the final pass, any slot still short -> re-pick that slot's base among those the build can wear
     (or let balance_attributes run again), then re-check; unit test with a forced short base. Needs the full suite: after the sweep / finalists, or
     alongside them on 2 cores. Re-read the rest of the sweep for more cases first.
-59. [ ] (02:15 11-29: the skill search is the likely bulk (t59-search on 2 workers still in round 1 after 70 min). Round 1 = 247 options (166 skills,
+59. [ ] (02:45 11-29: MEASURED: "Deadeye build" search 5,242 s on 2 workers (loaded server): round 1 4,393 s (84%), round 2 400 s, round 3 434 s.
+    So round 1 is the cut. A/B running: branch `r1speed` (~/phaph_r1, pushed, not merged): generate.evaluate takes a `supports` dict for
+    optimise_supports; tools/round1_ab.py scores all 247 options full (top 10, beam 3) vs light (top 5, beam 1, one screen per skill shared across
+    its weapons) and compares the top 4 / 8 / 12 skills (containers r1-full, r1-light, ~/t59/r1/). Bar: the top 8 skills the same (top 4 =
+    finalists), else try a two-tier round 1 (light for all, full re-score of the best ~30).) (02:15 11-29: the skill search is the likely bulk (t59-search on 2 workers still in round 1 after 70 min). Round 1 = 247 options (166 skills,
     81 options are a 2nd / 3rd weapon of a skill), each a full no-uniques craft_gear + optimise_supports top_k=10 + apply_all: one option 36-40 s on
     1 core (Rain of Arrows: supports 18.8 s / 317 calls, gear _fill 11.2 s; Bonestorm 21.9 s / 8.8 s), so ~26 min of round 1 on the sweep's 6 workers
     (estimate). Ideas, none measured: share the support screen across a skill's weapons (shortlist dict; saves ~13% of round 1, estimate); a cheaper
