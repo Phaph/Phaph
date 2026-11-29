@@ -20,6 +20,29 @@ sys.path.insert(0, str(ENGINE / "tools"))
 OUT = ENGINE / "data" / "breaker" / "finalists.json"
 WEAPONS = ["Bow", "Crossbow", "Spear", "Quarterstaff", "Staff", "Wand", "Sceptre", "Talisman", "One Hand Mace",
            "Two Hand Mace", "Claw", "Dagger", "One Hand Sword", "Two Hand Sword", "One Hand Axe", "Two Hand Axe", "Flail"]
+ANY_WEAPON = 6   # a skill PoB allows on more weapon types than this is an any-weapon attack (Fragments Of The Past: 14)
+
+
+def skill_weapons() -> dict[str, list[str]]:
+    """Each skill's weapon types, from the catalog snapshot (tools/catalog_diff.py); empty when there is none."""
+    try:
+        snap = json.loads((ENGINE / "data" / "catalog_snapshot.json").read_text(encoding="utf-8"))
+        return {k: v.get("weapons") or [] for k, v in snap.get("skills", {}).items()}
+    except (OSError, ValueError):
+        return {}
+
+
+def built_on(skill: str, weapon: str, weapons_done: dict, sk_weapons: dict) -> str | None:
+    """The earlier weapon type an any-weapon attack is already a finalist on, or None. Weapon types with no skills of
+    their own (0.x swords, axes, daggers) all shortlist the same any-weapon attacks: finalists51 queued Fragments Of The
+    Past and Voltaic Barrier on 5 weapons, 10 full builds for 2 skills. One build each (on the first weapon) answers
+    "how strong is it"; skills tied to a few weapons (Bonestorm: Staff 13.6M vs Wand 7.5M) keep one per weapon."""
+    if len(sk_weapons.get(skill) or []) <= ANY_WEAPON:
+        return None
+    for w in WEAPONS[:WEAPONS.index(weapon)] if weapon in WEAPONS else []:
+        if any(f["skill"] == skill for f in (weapons_done.get(w) or {}).get("search") or []):
+            return w
+    return None
 
 
 def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 3, orders: int = 3) -> None:
@@ -47,6 +70,7 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
         print(f"  {w}: {key}: {res.get('boss_dps') or res.get('error')} ({res.get('seconds', 0)}s)", flush=True)
 
     pool = ThreadPoolExecutor(max_workers=builds)
+    sk_weapons = skill_weapons()
     for w in WEAPONS:
         if only and w not in only:
             continue
@@ -90,6 +114,14 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
             key = f"{f['skill']} | {f['ascendancy']}"
             if key in rec["finalists"]:
                 continue
+            with lock:
+                first = built_on(f["skill"], w, done["weapons"], sk_weapons)
+                if first:
+                    rec.setdefault("same_as", {})[key] = first
+                    save()
+            if first:
+                print(f"  {w}: {key}: any-weapon attack, already a finalist on {first}: not built again", flush=True)
+                continue
             pool.submit(build, w, rec, key, f["spec"])
     pool.shutdown(wait=True)
     print(report(done), flush=True)
@@ -115,6 +147,10 @@ def report(d: dict) -> str:
     out = ["Cross-class ranking: each weapon type's best search finalists as full Uber Endgame builds (boss DPS, map DPS):"]
     for i, (b, m, w, luck, key) in enumerate(rows, 1):
         out.append(f"  {i:>2}. {key:<44} {w:<15} boss {b:>12,}  map {m:>12,}{luck}")
+    same = [(w, k, first) for w, rec in d["weapons"].items() for k, first in (rec.get("same_as") or {}).items()]
+    if same:
+        out.append("Not built again (any-weapon attacks, one build on the first weapon): "
+                   + "; ".join(f"{k} on {w} (see {first})" for w, k, first in same))
     return "\n".join(out)
 
 
