@@ -43,3 +43,15 @@ def test_big_prompt_full_search_for_the_best_and_role_picks(monkeypatch):
 def test_ailment_theme_keeps_its_support():
     assert generate.base_supports({"ailment": "bleed"})["candidates"][2] == "Bleed III"
     assert generate.base_supports({})["candidates"] == ["__none__"]
+
+
+def test_class_weapons_get_their_own_cut(monkeypatch):
+    """The class-weapon rule keeps only some weapons after round 1: their best options get the full search too, even
+    when other weapons fill the overall top (A/B 2026-11-29: "Deadeye build" had one bow in the top 62)."""
+    calls = []
+    monkeypatch.setattr(generate, "evaluate", _fake(calls))
+    cands = [Candidate(f"s{i}", "Bow" if i < 60 else "Staff", None, None, "Ranger") for i in range(200)]
+    with ThreadPoolExecutor(2) as pool:
+        generate._round1({}, pool, None, cands, lambda c, r: c, lambda *a: None, allowed=lambda c: c.weapon_type == "Bow")
+    full = {k for k, s in calls if s is None}
+    assert {f"s{i}" for i in range(10, 60)} <= full     # the best 50 bows

@@ -331,7 +331,9 @@ def base_supports(req: dict) -> dict:
     return {"candidates": [f"{ail} {t}" for t in ("I", "II", "III", "IV", "V")] if ail else ["__none__"]}
 
 
-def _round1(req: dict, pool, stage: Stage, cands: list, scored, log) -> list:
+def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=None) -> list:
+    """`allowed`: the class-weapon rule's test for an option (the cut also takes the best `keep_n` among them: on
+    "Deadeye build" the top 62 of all weapons held one bow, A/B 2026-11-29)."""
     full = lambda c: scored(evaluate(c, stage, req, tree=False, supports=ROUND1_SUPPORTS), 1)
     keep_n = max(PREFILTER_MIN, round(len(cands) * PREFILTER_SHARE))
     if len(cands) <= keep_n:
@@ -340,6 +342,8 @@ def _round1(req: dict, pool, stage: Stage, cands: list, scored, log) -> list:
     base = list(pool.map(lambda c: evaluate(c, stage, req, tree=False, supports=sup), cands))
     ok = [c for c in base if not c.error and c.score > 0]
     keep = {id(c) for c in sorted(ok, key=lambda c: -c.score)[:keep_n]}
+    if allowed:
+        keep |= {id(c) for c in sorted((c for c in ok if allowed(c)), key=lambda c: -c.score)[:keep_n]}
     keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.boss or 0))[:PREFILTER_ROLE]}
     keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.clear or 0))[:PREFILTER_ROLE]}
     log(f"Round 1 prefilter: {len(keep)} of {len(cands)} options get the full support search")
@@ -672,7 +676,10 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
             round1.append(Candidate(s["name"], wtype, wsub, off, cls, is_minion="Minion" in s["types"],
                                     totem=s.get("totem")))
     round_start(1, f"Round 1: {len(round1)} skill and weapon options", len(round1))
-    round1 = _round1(req, pool, stage, round1, scored, log)
+    lock_req = {**req, "_class_close": True}   # the close weapons too: round 1 falls back to them when nothing else fits
+    allowed = (lambda c: any(weapon_ok(lock_req, cl, a, c.weapon_type, c.weapon_subtype) for cl, a in ascs)) \
+        if class_locked(req) else None
+    round1 = _round1(req, pool, stage, round1, scored, log, allowed)
     ok1 = sorted((c for c in round1 if not c.error and c.score > 0), key=lambda c: -c.score)
     # Class weapons (data/class_weapons.json): without Off-meta each class keeps to its own weapons. Round 1 keeps
     # skills whose weapon suits at least one allowed ascendancy; the pairs below then match each skill with only the
