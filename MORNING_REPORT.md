@@ -1,43 +1,31 @@
-# Morning report, Sat 2026-11-28 (08:00 Mazatlan)
-
-Note: this check-in could not run `git pull` (it needed an approval nobody was there to give), so it read the
-repo as it was locally. The newest commit seen was 2520c92 (task 58).
+# Morning report, Sunday 2026-11-29 (08:00 Mazatlan)
 
 ## What the server session did
-- **Task 48 closed (10:20 Berlin):** the blind re-run without class rules is done. Bonestorm came out #1 for all
-  23 ascendancies. It found 0 of the 69 ladder top-3 builds (the 11-23 run found 5). This is not a find:
-  earlier checks showed the search over-rates Bonestorm about 1.8x against its full build.
-- **Task 58 added:** a new bug the sweep found (see below).
-- **Queued:** task 38's finalists re-run (all 17 weapons, best of 3 orders). It starts by itself when the sweep ends.
-- **Waiting for you:** task 57, Mageblood / Megalomaniac rolls. Guides currently pick the best roll for the
-  build. With a typical roll, boss damage moves -30% / +12% / -37% / -50% on the 4 builds tested, and the engine
-  swaps Mageblood out for a rare belt in 9 of 12 rows. Should guides use a typical roll and list the best rolls
-  as "hunt for"? Saying yes also means changing one line of page text.
-- Messages held overnight: none (the pending list was empty).
+- **Finished since yesterday:** task 59 (faster skill search: about 7% less search time on big prompts, same results), task 60 (Disciple djinn gems now level-capped), task 61 (prompts that name no class no longer throw away strong skills on other classes' weapons: "bleed build" now finds Amazon Rake Spear at 382k, up from Detonate Dead at 216k, +77%). The live engine is 2026-11-29.4, with 265 tests passing.
+- **Working on now:** task 62, which checks how much task 61 changed real prompts. 1 of 3 test prompts has finished ("lightning minion build"); I haven't read its result yet. The other two are "physical melee build" and "poison totem build".
+- **Also running:** Lodestone's weapon finalists re-run (task 38). It has searched 6 of 17 weapon types and finished 3 full builds so far: Rapid Shot Deadeye 8.97M, Ice Shot Deadeye 2.87M, Rain of Arrows Titan 2.16M. It will take many more hours (estimate).
 
-## Saturday A-to-Z sweep (all 23 ascendancies)
-- Started 10:10 Berlin. **6 of 23 builds finished so far**, the 7th (Titan) is running.
-- **Passed every check: 0 of 6.** Every one was flagged "slow": 53 to 63 minutes each.
-- **Timed out (hung): none** (the limit is 2 hours per build).
-- Other failure: 1 of 6 (Deadeye, Rain of Arrows). Its Interludes body armour needs 46 Strength and the
-  build has 37. That is task 58.
-- Builds so far, boss damage: Bonestorm Infernalist 8.84M, Lich 4.68M, Abyssal Lich 4.57M, Blood Mage 3.49M;
-  Rain of Arrows Pathfinder 0.97M, Deadeye 0.69M.
-- At about 57 minutes a build, the last 17 builds need roughly 16 more hours. My estimate is that it ends
-  around Sunday 08:00 Berlin. The plan in the notes said 17 hours in total, which looks too short.
-- Breaker queue: it held the sweep back from 05:00 until the blind re-run freed the server at 10:10. No errors.
+## Last night's sweep
+- **There was no new sweep last night.** The server was busy with the finalists run, so the nightly job skipped. The last sweep (Saturday's, on the older engine) finished at 03:37 Mazatlan: **23 of 23 builds finished, 0 passed every check.**
+- Most common failure: **"slow" on all 23** (47 to 101 minutes per build). Task 59 cut only about 7% of that.
+- Other failures, all already fixed on the live engine but not yet confirmed by a new sweep: 2 attribute shortfalls at Interludes (Deadeye, Ritualist), the Disciple's djinn gem level, and Shaman's extra fake skill.
+- **Timeouts (hung builds): none.** The queue reported 0 failed.
 
-## Bugs and leads
-- **Bug (task 58):** the last gear pass only puts a soft penalty on a slot that is short of attributes. So an
-  armour piece the character can't actually wear can stay in the guide. This is the second time it has shown up
-  (the first was 11-19).
-- **Every build is "slow":** builds take about an hour each on 6 cores. This is known (task 4), but nothing
-  passes the sweep while the slow check stays as it is.
-- **No new Lodestone lead.** Bonestorm topping all 23 is most likely our search over-rating it (see above).
+## Bugs or Lodestone leads
+- No new bugs and no new Lodestone leads. Bonestorm is still #1 for every caster class, and the notes already treat that as a possible flaw in how we model Bonestorm, not a find.
+
+## Messages held overnight
+- 11:37 Berlin: the Breaker queue finished its sweep with 0 failed.
+- 14:12 Berlin: engine 2026-11-29.4 went live (the bleed / Rake change above).
+
+## Waiting for you
+1. Mageblood / Megalomaniac: should guides assume a typical roll instead of a hand-picked one? With a typical roll the engine drops Mageblood in 9 of 12 test builds.
+2. Should Whetstone guides try several gear slot orders? This gains 0-39% boss damage but makes the last stage about 3x slower. My recommendation is no, not by default.
+3. Class-weapon rule for Whetstone (open question, comes later).
 
 ## 3 most useful next steps
-1. Answer task 57 (typical or best roll for Mageblood / Megalomaniac). It is the only thing waiting on you.
-2. Fix task 58: once the last gear pass is done, any slot still short of attributes gets a base the
-   character can wear.
-3. Decide what "slow" should mean, either a higher limit or faster builds. Right now it fails every build,
-   so the sweep's pass count tells us nothing.
+1. Let finalists and task 62 finish, then write up which winners changed.
+2. Get the next sweep running on the new engine, to confirm the attribute, djinn and Shaman fixes. It needs a free server, so it comes after the finalists run.
+3. Build speed is still the biggest problem: every build takes about an hour. The stage builds, not the search, are now the main cost.
+
+Not checked: I couldn't run git pull (it needed approval), so this report uses the server's local copy.
