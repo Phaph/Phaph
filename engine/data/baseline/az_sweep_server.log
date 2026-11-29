@@ -1,54 +1,177 @@
-2026-11-27T04:40:16Z sweep lane 1 of 5: 23 builds in all, 7200s limit each, 6 cpus, -> engine/data/baseline/az_sweep_server.json
-#2 Blood Mage build ...
-   Bonestorm Blood Mage Staff  3,490,189 dps  4274s  5 issues
-     - early made-up gem: Fire Spell on Melee Hit
-     - mid made-up gem: Fire Spell on Melee Hit
-     - end readable: Jewel 32763 Megalomaniac, Diamond: Path of Building reads no mods
-     - end made-up gem: Fire Spell on Melee Hit
-     - slow: 71 minutes
+2026-11-28T09:10:40Z sweep lane 0 of 1: 23 builds in all, 7200s limit each, 6 cpus, -> engine/data/baseline/az_sweep_server.json
+#1 Infernalist build ...
+   Bonestorm Infernalist Staff  8,835,987 dps  3493s  1 issues
+     - slow: 58 minutes
 
 0 of 1 prompts pass every check (PoB 0.23.1)
-    3  made-up gem
-    1  readable
     1  slow
-#7 Titan build ...
-   Earthquake Titan One Hand Mace  10,878,418 dps  4269s  3 issues
-     - mid made-up gem: Fire Spell on Melee Hit
-     - end made-up gem: Fire Spell on Melee Hit
-     - slow: 71 minutes
-
-0 of 2 prompts pass every check (PoB 0.23.1)
-    5  made-up gem
-    2  slow
-    1  readable
-#12 Disciple of Varashta build ...
-   Bonestorm Disciple of Varashta Staff  0 dps  4735s  1 issues
-     - build failed: PoBError: try_skill: /app/engine/runner.lua:779: no gems recognised in: Kelari, the Tainted Sands 20/0  1
-
-0 of 3 prompts pass every check (PoB 0.23.1)
-    5  made-up gem
-    2  slow
-    1  readable
-    1  build failed
-#17 Witchhunter build ...
-   Rapid Shot Witchhunter Crossbow  5,248,950 dps  3770s  1 issues
+#2 Blood Mage build ...
+   Bonestorm Blood Mage Staff  3,490,189 dps  3801s  1 issues
      - slow: 63 minutes
 
-0 of 4 prompts pass every check (PoB 0.23.1)
-    5  made-up gem
-    3  slow
-    1  readable
-    1  build failed
-#22 Oracle build ...
-   Flame Breath Oracle Talisman  3,142,379 dps  3202s  4 issues
-     - early made-up gem: Fire Spell on Melee Hit
-     - mid made-up gem: Fire Spell on Melee Hit
-     - end made-up gem: Fire Spell on Melee Hit
+0 of 2 prompts pass every check (PoB 0.23.1)
+    2  slow
+#3 Lich build ...
+   Bonestorm Lich Staff  4,679,448 dps  3201s  1 issues
      - slow: 53 minutes
 
-0 of 5 prompts pass every check (PoB 0.23.1)
-    8  made-up gem
+0 of 3 prompts pass every check (PoB 0.23.1)
+    3  slow
+#4 Abyssal Lich build ...
+   Bonestorm Abyssal Lich Staff  4,572,599 dps  3437s  1 issues
+     - slow: 57 minutes
+
+0 of 4 prompts pass every check (PoB 0.23.1)
     4  slow
-    1  readable
-    1  build failed
-2026-11-27T10:18:47Z sweep lane 1 finished
+#5 Deadeye build ...
+   Rain of Arrows Deadeye Bow  686,942 dps  3453s  2 issues
+     - interludes attributes: Str 37 < 46 needed (Body Armour Interludes Body Armour, Gilded Vestments)
+     - slow: 58 minutes
+
+0 of 5 prompts pass every check (PoB 0.23.1)
+    5  slow
+    1  attributes
+#6 Pathfinder build ...
+   Rain of Arrows Pathfinder Bow  973,359 dps  3436s  1 issues
+     - slow: 57 minutes
+
+0 of 6 prompts pass every check (PoB 0.23.1)
+    6  slow
+    1  attributes
+#7 Titan build ...
+   Earthquake Titan One Hand Mace  10,878,418 dps  3886s  1 issues
+     - slow: 65 minutes
+
+0 of 7 prompts pass every check (PoB 0.23.1)
+    7  slow
+    1  attributes
+#8 Warbringer build ...
+   Earthquake Warbringer One Hand Mace  8,171,799 dps  4259s  1 issues
+     - slow: 71 minutes
+
+0 of 8 prompts pass every check (PoB 0.23.1)
+    8  slow
+    1  attributes
+#9 Smith of Kitava build ...
+   Earthquake Smith of Kitava One Hand Mace  8,405,112 dps  3518s  1 issues
+     - slow: 59 minutes
+
+0 of 9 prompts pass every check (PoB 0.23.1)
+    9  slow
+    1  attributes
+#10 Stormweaver build ...
+   Bonestorm Stormweaver Staff  4,215,656 dps  3257s  1 issues
+     - slow: 54 minutes
+
+0 of 10 prompts pass every check (PoB 0.23.1)
+   10  slow
+    1  attributes
+#11 Chronomancer build ...
+   Bonestorm Chronomancer Staff  3,531,106 dps  3389s  1 issues
+     - slow: 56 minutes
+
+0 of 11 prompts pass every check (PoB 0.23.1)
+   11  slow
+    1  attributes
+#12 Disciple of Varashta build ...
+   Bonestorm Disciple of Varashta Staff  3,248,190 dps  6065s  3 issues
+     - early gems: 1 gems need a higher character level than 72, e.g. Kelari, the Tainted Sands level 20 (needs 90)
+     - mid gems: 1 gems need a higher character level than 86, e.g. Kelari, the Tainted Sands level 20 (needs 90)
+     - slow: 101 minutes
+
+0 of 12 prompts pass every check (PoB 0.23.1)
+   12  slow
+    2  gems
+    1  attributes
+#13 Amazon build ...
+   Wind Serpent's Fury Amazon Spear  1,460,753 dps  4965s  1 issues
+     - slow: 83 minutes
+
+0 of 13 prompts pass every check (PoB 0.23.1)
+   13  slow
+    2  gems
+    1  attributes
+#14 Spirit Walker build ...
+   Wind Serpent's Fury Spirit Walker Spear  2,193,384 dps  4688s  1 issues
+     - slow: 78 minutes
+
+0 of 14 prompts pass every check (PoB 0.23.1)
+   14  slow
+    2  gems
+    1  attributes
+#15 Ritualist build ...
+   Wind Serpent's Fury Ritualist Spear  2,051,845 dps  4275s  2 issues
+     - interludes attributes: Dex 77 < 83 needed (Helmet Interludes Helmet, Deerstalker Hood)
+     - slow: 71 minutes
+
+0 of 15 prompts pass every check (PoB 0.23.1)
+   15  slow
+    2  attributes
+    2  gems
+#16 Tactician build ...
+   Rapid Shot Tactician Crossbow  2,671,130 dps  5002s  1 issues
+     - slow: 83 minutes
+
+0 of 16 prompts pass every check (PoB 0.23.1)
+   16  slow
+    2  attributes
+    2  gems
+#17 Witchhunter build ...
+   Rapid Shot Witchhunter Crossbow  3,790,908 dps  4128s  1 issues
+     - slow: 69 minutes
+
+0 of 17 prompts pass every check (PoB 0.23.1)
+   17  slow
+    2  attributes
+    2  gems
+#18 Gemling Legionnaire build ...
+   Earthquake Gemling Legionnaire One Hand Mace  5,960,449 dps  4587s  1 issues
+     - slow: 76 minutes
+
+0 of 18 prompts pass every check (PoB 0.23.1)
+   18  slow
+    2  attributes
+    2  gems
+#19 Martial Artist build ...
+   Flicker Strike Martial Artist Staff  1,930,234 dps  3818s  1 issues
+     - slow: 64 minutes
+
+0 of 19 prompts pass every check (PoB 0.23.1)
+   19  slow
+    2  attributes
+    2  gems
+#20 Invoker build ...
+   Flicker Strike Invoker Staff  2,518,949 dps  4373s  1 issues
+     - slow: 73 minutes
+
+0 of 20 prompts pass every check (PoB 0.23.1)
+   20  slow
+    2  attributes
+    2  gems
+#21 Acolyte of Chayula build ...
+   Flicker Strike Acolyte of Chayula Staff  2,056,075 dps  4383s  1 issues
+     - slow: 73 minutes
+
+0 of 21 prompts pass every check (PoB 0.23.1)
+   21  slow
+    2  attributes
+    2  gems
+#22 Oracle build ...
+   Flame Breath Oracle Talisman  3,142,379 dps  3113s  1 issues
+     - slow: 52 minutes
+
+0 of 22 prompts pass every check (PoB 0.23.1)
+   22  slow
+    2  attributes
+    2  gems
+#23 Shaman build ...
+   Flame Breath Shaman Talisman  2,253,115 dps  2826s  2 issues
+     - only 5 skills at endgame
+     - slow: 47 minutes
+
+0 of 23 prompts pass every check (PoB 0.23.1)
+   23  slow
+    2  attributes
+    2  gems
+    1  only 5 skills at endgame
+2026-11-29T10:37:55Z sweep lane 0 finished
