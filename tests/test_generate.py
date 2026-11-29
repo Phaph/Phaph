@@ -216,7 +216,7 @@ def test_deep_search_scouts_each_skills_own_ascendancies(monkeypatch):
         def list_classes(self): return classes
         def close(self): pass
 
-    def fake_eval(c, stage, req, tree):
+    def fake_eval(c, stage, req, tree, supports=None):
         n = int(c.skill[5:])
         # Without passives the low numbers look best; with passives Skill20-23 (still inside the deep pool) win.
         c.score = (1000 + n * 100 if n >= 20 else 500) if tree else 100 - n

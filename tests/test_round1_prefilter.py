@@ -55,3 +55,22 @@ def test_class_weapons_get_their_own_cut(monkeypatch):
         generate._round1({}, pool, None, cands, lambda c, r: c, lambda *a: None, allowed=lambda c: c.weapon_type == "Bow")
     full = {k for k, s in calls if s is None}
     assert {f"s{i}" for i in range(10, 60)} <= full     # the best 50 bows
+
+
+def test_crashed_pob_gets_one_retry(monkeypatch):
+    """A PoB crash mid-build is retried once on a fresh process (2026-11-29: a crash under load dropped an option);
+    a second crash keeps the error, so a build that always crashes costs only one extra try."""
+    tries = []
+
+    def once(c, stage, req, tree, supports):
+        tries.append(c.skill)
+        if c.skill == "always" or len(tries) == 1:
+            c.error = generate.CRASHED
+        else:
+            c.score = 5.0
+        return c
+    monkeypatch.setattr(generate, "_evaluate_once", once)
+    c = generate.evaluate(Candidate("flaky", "Staff", None, None, "Witch"), None, {}, False)
+    assert c.error is None and c.score == 5.0 and tries == ["flaky", "flaky"]
+    c = generate.evaluate(Candidate("always", "Staff", None, None, "Witch"), None, {}, False)
+    assert c.error == generate.CRASHED and tries.count("always") == 2

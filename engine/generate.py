@@ -354,7 +354,20 @@ def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=Non
 
 
 def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None = None) -> Candidate:
-    """Build one candidate quickly and score it. `supports`: optimise_supports settings (round 1's lighter search)."""
+    """Build one candidate quickly and score it. `supports`: optimise_supports settings (round 1's lighter search).
+    A PoB process that crashes mid-build gets one retry on a fresh process: on 2026-11-29 a crash under load dropped
+    Frostbolt Blood Mage (814,570 in the same search without the crash) and so changed round 3's list."""
+    _evaluate_once(c, stage, req, tree, supports)
+    if c.error == CRASHED:
+        c.error = None
+        _evaluate_once(c, stage, req, tree, supports)
+    return c
+
+
+CRASHED = "PoB process exited"
+
+
+def _evaluate_once(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None) -> Candidate:
     p = _pob()
     quiet = lambda *a: None
     try:
