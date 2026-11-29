@@ -576,7 +576,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Lodestone has none; the 11-20 runs skipped skills outside each class's weapons). Queue `conditions_asc matrix_asc`
     after the unlocked blind run.
 
-38. [ ] (2026-11-26: the plan is built (tools/weapon_finalists.py, best of 3 orders); left: re-run all weapons on the engine after 47/49/50 (49 changes ranged vs melee across weapons, unmeasured), after 48's scan frees the server) (2026-11-23: the error is per skill (x0.41 Rapid Shot to x1.83 Bonestorm), no single factor; plan: Lodestone
+38. [ ] (12:41 11-29: finalists51 STARTED on c987793 (engine 2026-11-29.3), 6 cores, ~/finalists51.log -> data/breaker/finalists_51.json / .txt, commits itself. It waited ~1 h after the sweep: its pgrep busy check matched its own orphaned launch shell (pid 550508, killed). Run time for 17 weapons x 3 orders not measured (many hours, estimate).) (2026-11-26: the plan is built (tools/weapon_finalists.py, best of 3 orders); left: re-run all weapons on the engine after 47/49/50 (49 changes ranged vs melee across weapons, unmeasured), after 48's scan frees the server) (2026-11-23: the error is per skill (x0.41 Rapid Shot to x1.83 Bonestorm), no single factor; plan: Lodestone
     shortlists ~2 skills per weapon type by search score, ranks finalists by full Uber builds (tools/rank_check.py
     style), weekly) The search's scores across weapon kinds (from the unlocked blind test, 2026-11-23): staff spells score ~10x
     attacks in the search while full Uber builds have them level (Bonestorm 6.0M, Supercharged Slam 5.7M, Rapid Shot
