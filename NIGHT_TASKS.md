@@ -4,6 +4,8 @@
   week 2's 'leads become full builds' exists (tools/lead_builds.py). Build speed (the check every sweep build fails): 68 + 69 live
   (2026-11-30.3); tonight's sweep gives the new times. Next speed steps are design work (tree ~200 s, craft_gear ~260 s, main-skill
   searches ~1,300-1,700 calls per stage; stages already run in parallel). A keepalive with nothing to do: check the sweep, stop.
+  (12:30 Mazatlan 11-30: the 07:26 UTC sweep ran on the engine before 2026-11-30.3; the first sweep on it starts 04:00 UTC 12-01
+  (21:00 Mazatlan 11-30), so keepalives before ~09:00 UTC 12-01 have nothing to check: stop at once.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
 - **Running (2026-11-24 03:30 Berlin):** engine 2026-11-24.2 live (224 tests), finalists restarted at 03:29 with 3 builds at once. How: ~/after_fulldps.sh: full suite -> if green deploy engine 2026-11-24.2 (extra
