@@ -95,7 +95,7 @@ def patched_nodes(pob) -> dict[str, list[str]]:
 def collect(pob) -> list[dict]:
     """Every text line worth reading: gem stat lines (with PoB's 'not supported' flag), unique mods, passive stats."""
     lines: list[dict] = []
-    tips = pob.send("gem_tooltips")["gems"]
+    tips = pob.send("gem_tooltips", merge=True)["gems"]   # every gem sharing a name, in full
     for name, tl in tips.items():
         kind = "support" if len(tl) > 1 and tl[1].get("t") == "Support" else "gem"
         for ln in tl:
