@@ -102,3 +102,41 @@ def test_extra_part_does_not_count_minions_again(pob):
     out = pob.calc(F)
     scaled, _ = apply_extra_sets(pob, "Fireball", g, out, F)
     assert total_dps(scaled) - total_dps(out) <= own * 1.05
+
+
+def test_earthquake_limit_from_gem_level(pob):
+    """Task 67: set_part reports Earthquake's patch limit at the gem's level (2 at level 1, 4 at level 20)."""
+    pob.new()
+    pob.set_class("Warrior", None)
+    pob.set_level(90)
+    pob.add_item("Rarity: NORMAL\nWooden Club\nWooden Club")
+    g20 = pob.add_skill(["Earthquake"], level=20)["group"]
+    assert pob.send("set_part", group=g20, part=1)["limit"] == 4
+    g1 = pob.add_skill(["Earthquake"], level=1, main=False)["group"]
+    assert pob.send("set_part", group=g1, part=1)["limit"] == 2
+    assert pob.send("set_part", group=g20, part=1).get("limit") == 4
+    fb = pob.add_skill(["Boneshatter"], main=False)["group"]
+    assert pob.send("set_part", group=fb, part=1).get("limit") is None
+
+
+class _StubPoB:
+    """Earthquake at 2.6 slams/s, Jagged Ground 4 s, limit 4: impact 1, Aftershock 10 DPS."""
+    def __init__(self):
+        self.part = 1
+
+    def calc(self, fields):
+        return {"TotalDPS": 1.0 if self.part == 1 else 10.0, "TotalDotDPS": 0, "Speed": 2.6, "Duration": 4.0}
+
+    def send(self, cmd, group=None, part=None, **kw):
+        self.part = part or 1
+        return {"part": self.part, "parts": ["Impact", "Aftershock"], "no_hit": [False, False], "limit": 4}
+
+
+def test_aftershock_capped_by_patch_limit(monkeypatch):
+    """Task 67: an Aftershock counts at most limit / duration times per second, not once per slam."""
+    import partners
+    monkeypatch.setattr(partners, "_dps", lambda out: out["TotalDPS"])
+    out, note = partners.apply_extra_sets(_StubPoB(), "Earthquake", 1, {"TotalDPS": 1.0}, ["TotalDPS"])
+    # 1 + 10 x (4 / 4) / 2.6 = 4.846, not 11
+    assert abs(note["factor"] - (1 + 10 / 2.6)) < 0.01
+    assert note["capped"]["per_second"] == 1.0 and "at most 4" in note["why"]

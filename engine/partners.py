@@ -180,15 +180,24 @@ def apply_extra_sets(p, skill: str, group: int, out: dict, fields: list[str]) ->
     # (2026-11-24). A part marked "no hit" (Poisonburst Arrow's burst, Gas Grenade's cloud) adds its damage over time
     # only: PoB repeats the skill's hit for it, which read as x2.03 instead of x1.03. Ailments both parts share are one.
     own = ["TotalDPS", "TotalDotDPS"]
-    extra, labels = 0.0, []
-    first = p.calc(own)
+    extra, labels, capped = 0.0, [], None
+    first = p.calc(own + ["Speed", "Duration"])
     try:
         for k in sets:
             r = p.send("set_part", group=group, part=k)
             o = p.calc(own)
             no_hit = (r.get("no_hit") or [])[k - 1:k] == [True]
-            extra += (0 if no_hit else o.get("TotalDPS") or 0)
-            extra += max((o.get("TotalDotDPS") or 0) - (first.get("TotalDotDPS") or 0), 0)
+            add = (0 if no_hit else o.get("TotalDPS") or 0)
+            add += max((o.get("TotalDotDPS") or 0) - (first.get("TotalDotDPS") or 0), 0)
+            # Task 67 (2026-11-30): Earthquake's Aftershock needs its own Jagged Ground patch, at most `limit` at once,
+            # each erupting after Duration; PoB counts one per slam. Cap at limit / Duration per second (an upper
+            # bound: on one boss the patches also can't overlap). Titan Earthquake read 13.0M boss, ~5.5M capped.
+            lim, dur, speed = r.get("limit"), first.get("Duration") or 0, first.get("Speed") or 0
+            if lim and dur > 0 and speed > 0 and lim / dur < speed:
+                capped = {"limit": lim, "duration": round(dur, 2), "per_second": round(lim / dur, 2),
+                          "uses_per_second": round(speed, 2)}
+                add *= (lim / dur) / speed
+            extra += add
             labels.append(r["parts"][k - 1] if k - 1 < len(r["parts"]) else str(k))
     finally:
         p.send("set_part", group=group, part=1)
@@ -196,8 +205,15 @@ def apply_extra_sets(p, skill: str, group: int, out: dict, fields: list[str]) ->
         return out, None
     f = (base + extra) / base
     scaled = {k: (v * f if k in DPS_FIELDS and isinstance(v, (int, float)) else v) for k, v in out.items()}
-    return scaled, {"extra_sets": labels, "factor": round(f, 3),
-                    "why": f"{skill}'s {', '.join(labels)} also lands on every use: x{f:.2f} DPS"}
+    if capped:
+        why = (f"{skill}'s {', '.join(labels)} lands at most {capped['limit']} times per {capped['duration']} s "
+               f"({capped['per_second']}/s of {capped['uses_per_second']} uses/s): x{f:.2f} DPS")
+    else:
+        why = f"{skill}'s {', '.join(labels)} also lands on every use: x{f:.2f} DPS"
+    note = {"extra_sets": labels, "factor": round(f, 3), "why": why}
+    if capped:
+        note["capped"] = capped
+    return scaled, note
 
 
 # Exposure setups (task 27, 2026-11-21). Frost Bomb, the ladder's most played "main skill" (16.8%), inflicts
