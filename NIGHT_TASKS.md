@@ -721,6 +721,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Uber Endgame): Ritualist WSF mid / act34 on engine 2026-11-30.2 (~/prof69.sh -> ~/prof69/*.txt) vs ~/prof68 (pre-68: mid 1,809 s
     dps 480,353 boss 266,119; act34 508 s dps 8,890). Bar: same dps / boss. (b) Next hotspot from the profiles: main-skill
     optimise_supports (286 s end, 476 s mid) and craft_gear (257-272 s): find a cut with no quality loss, A/B on 3 builds.
+    (18:20 11-30: movement search A/B: branch movefast (~/phaph_move, pushed): beam 1 / top 8 for the movement skill only. No exact
+    cut found (its calls recalc the whole build with it as main). ~/moveab.sh, 3 builds x 2 sides at once (1.3 cores each, so
+    times are for calls, not wall clock) -> ~/moveab/*.json. Bar: same dps / boss and same movement supports + score.)
     (18:00 11-30: live as engine 2026-11-30.3 (275 passed): trigcache + the gem tooltip fix. Left in (b): the main skill's no-blocker
     search (guide.py:670, full screen, 366 calls on Ritualist end) and Lightning Warp's movement search (235 calls, 116 s); both
     need an A/B with the same bar.)
