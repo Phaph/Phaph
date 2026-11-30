@@ -32,7 +32,7 @@ from triggers import best_triggers, cast_on_crit, find_groups
 from generate import add_helpers, best_helper
 from partners import apply_all, notes_for
 from optimize import (CLEAR_FIELDS, MINION_AILMENT_FIELDS, MODE_CONFIG, clear_score, metric_for, optimise_supports,
-                      seed_ailment,
+                      seed_ailment, side_skill_counts, reaching_supports,
                       score_of, total_dps)
 from goals import GOAL_FIELDS, GOAL_LABELS, mobility_skills
 from pob import PoB, PoBError
@@ -697,8 +697,14 @@ def kit_out(pob: PoB, main_group: int, spirit: list[str], utility: list[dict], m
         if not gid:
             continue
         try:
+            # Task 68: a side skill whose own level PoB doesn't count can only score through supports whose effect
+            # reaches other skills (a buff, a debuff, exposure): screen just those, not all ~100.
+            only = None if side_skill_counts(pob, gid, name, metric) else reaching_supports(pob)
+            if only is not None:
+                log(f"{name}: its level adds nothing to the main skill, trying only the {len(only)} supports that reach other skills")
             res = optimise_supports(pob, gid, name, slots=slots, metric=metric, keep_main=True, log=log,
-                                    beam=KIT_BEAM, top_k=KIT_TOP_K, keep_ehp=KIT_EHP)
+                                    beam=KIT_BEAM, top_k=KIT_TOP_K, keep_ehp=KIT_EHP, candidates=only) \
+                if only is None or only else []
             chosen = res[0].supports if res else []
         except (PoBError, ValueError):
             chosen = []
