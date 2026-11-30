@@ -2533,11 +2533,30 @@ local function tooltipLines(gem)
 end
 
 function handlers.gem_tooltips(cmd)
-	local out, failed = {}, 0
-	for _, gem in pairs(data.gems) do
-		if gem.name and gem.grantedEffect and not out[gem.name] then
+	-- Several gems can share a name (two Mace Strikes). Gems are read in id order, so the pick is stable (pairs order
+	-- picked one at random before: text_scan test flake, 2026-11-30). With cmd.merge (the text scan) every gem of the
+	-- name is read and each line kept once; without it (the page's hover cards) the first gem by id is shown.
+	local out, seen, failed, ids = {}, {}, 0, {}
+	for id in pairs(data.gems) do table.insert(ids, id) end
+	table.sort(ids)
+	for _, id in ipairs(ids) do
+		local gem = data.gems[id]
+		if gem.name and gem.grantedEffect then
 			local ok, lines = pcall(tooltipLines, gem)
-			if ok then out[gem.name] = lines else failed = failed + 1 end
+			if not ok then
+				failed = failed + 1
+			elseif not out[gem.name] then
+				out[gem.name], seen[gem.name] = lines, {}
+				for _, ln in ipairs(lines) do seen[gem.name][(ln.k or "") .. "|" .. (ln.t or "")] = true end
+			elseif cmd.merge then
+				for _, ln in ipairs(lines) do
+					local key = (ln.k or "") .. "|" .. (ln.t or "")
+					if not seen[gem.name][key] then
+						seen[gem.name][key] = true
+						table.insert(out[gem.name], ln)
+					end
+				end
+			end
 		end
 	end
 	return { gems = out, failed = failed }
