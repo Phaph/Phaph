@@ -1,4 +1,9 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **2026-11-30 19:40: no keepalive-sized task left.** Open tasks: 29 (no game data), 34 / 53 (PC, ladder), 56 / 57 (Kyle), 66 (big-patch
+  notes practice: roadmap week 3, starts 12-02; heavy usage, needs a session with spare usage). Checked PC_TODO.md and the roadmap:
+  week 2's 'leads become full builds' exists (tools/lead_builds.py). Build speed (the check every sweep build fails): 68 + 69 live
+  (2026-11-30.3); tonight's sweep gives the new times. Next speed steps are design work (tree ~200 s, craft_gear ~260 s, main-skill
+  searches ~1,300-1,700 calls per stage; stages already run in parallel). A keepalive with nothing to do: check the sweep, stop.
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
 - **Running (2026-11-24 03:30 Berlin):** engine 2026-11-24.2 live (224 tests), finalists restarted at 03:29 with 3 builds at once. How: ~/after_fulldps.sh: full suite -> if green deploy engine 2026-11-24.2 (extra
