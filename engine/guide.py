@@ -32,7 +32,7 @@ from triggers import best_triggers, cast_on_crit, find_groups
 from generate import add_helpers, best_helper
 from partners import apply_all, notes_for
 from optimize import (CLEAR_FIELDS, MINION_AILMENT_FIELDS, MODE_CONFIG, clear_score, metric_for, optimise_supports,
-                      seed_ailment,
+                      seed_ailment, side_skill_counts,
                       score_of, total_dps)
 from goals import GOAL_FIELDS, GOAL_LABELS, mobility_skills
 from pob import PoB, PoBError
@@ -697,9 +697,13 @@ def kit_out(pob: PoB, main_group: int, spirit: list[str], utility: list[dict], m
         if not gid:
             continue
         try:
-            res = optimise_supports(pob, gid, name, slots=slots, metric=metric, keep_main=True, log=log,
-                                    beam=KIT_BEAM, top_k=KIT_TOP_K, keep_ehp=KIT_EHP)
-            chosen = res[0].supports if res else []
+            if side_skill_counts(pob, gid, name, metric):
+                res = optimise_supports(pob, gid, name, slots=slots, metric=metric, keep_main=True, log=log,
+                                        beam=KIT_BEAM, top_k=KIT_TOP_K, keep_ehp=KIT_EHP)
+                chosen = res[0].supports if res else []
+            else:
+                log(f"{name}: adds nothing PoB counts to the main skill, sockets get fitting supports")
+                chosen = []
         except (PoBError, ValueError):
             chosen = []
         # A support on a spirit skill raises what it reserves: drop supports (last chosen first) until spirit fits,

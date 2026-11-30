@@ -208,6 +208,28 @@ class Result:
     output: dict = field(default_factory=dict)
 
 
+def _score_fields(field_name: str) -> list[str]:
+    from goals import FOCUS_FIELDS
+    return [*DPS_FIELDS, "CombinedDPS", "Life", "TotalEHP", "SpiritUnreserved", *CLEAR_FIELDS, *FOCUS_FIELDS] \
+        + (["Speed", "ManaCost", "LifeCost", "ESCost"] if field_name == "movement" else ["Speed"] if field_name == "per_cast" else
+           [] if field_name in ("total", "mapping") or "+" in field_name or field_name in AILMENT_FIELD else [field_name])
+
+
+SIDE_LEVELS = (1, 20)
+
+
+def side_skill_counts(pob: PoB, group: int, active: str, metric: str) -> bool:
+    """Task 68 (2026-11-30): does a side skill's power reach the main skill's score at all? Scored with the skill at
+    gem level 1 and 20 (main skill kept main). If both read the same, PoB counts nothing from it (a movement skill, a
+    mark or remnant the calc ignores), so no support on it can score either: kit_out skips the ~100-call support
+    screen and lets fit_supports fill the sockets. Leaves the group holding the bare skill at level 20."""
+    field_name = METRICS.get(metric, metric)
+    fields = _score_fields(field_name)
+    lo, hi = (score_of(pob.try_skill(group, [active], fields, level=lv, keep_main=True)["output"], field_name)
+              for lv in SIDE_LEVELS)
+    return abs(hi - lo) > 1e-9 * max(abs(hi), abs(lo), 1.0)
+
+
 def optimise_supports(
     pob: PoB,
     group: int,
@@ -246,10 +268,7 @@ def optimise_supports(
     if required:
         slots -= len(required)
         exclude = set(exclude or ()) | set(required)
-    from goals import FOCUS_FIELDS
-    fields = [*DPS_FIELDS, "CombinedDPS", "Life", "TotalEHP", "SpiritUnreserved", *CLEAR_FIELDS, *FOCUS_FIELDS] \
-        + (["Speed", "ManaCost", "LifeCost", "ESCost"] if field_name == "movement" else ["Speed"] if field_name == "per_cast" else
-           [] if field_name in ("total", "mapping") or "+" in field_name or field_name in AILMENT_FIELD else [field_name])
+    fields = _score_fields(field_name)
     gems = pob.list_gems("support")
     family = {g["name"]: g.get("family") or g["name"] for g in gems}
     skip = set(exclude or ())
