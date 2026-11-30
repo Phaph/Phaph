@@ -157,7 +157,7 @@ def spell_candidates(catalog: list[dict]) -> list[str]:
 
 def best_cast_on_crit(pob: PoB, attack_group: int, catalog: list[dict], mode: str = "mapping", slots: int = 5,
                       gem_level: int = 20, min_gain: float = 0.03, shortlist: int = 3, log=lambda *a: None,
-                      gem: str = "Cast on Critical", extra_spells: int = 2) -> dict | None:
+                      gem: str = "Cast on Critical", extra_spells: int = 2, search_cache: dict | None = None) -> dict | None:
     """Try a Cast on X meta gem (Cast on Critical by default) with the spell that does the most damage per point of
     energy, with its best supports; then try a 2nd and 3rd spell in place of a support (a spell takes a socket), kept
     only when the estimate rises. A second spell helps when the first is held back by its cooldown.
@@ -205,7 +205,15 @@ def best_cast_on_crit(pob: PoB, attack_group: int, catalog: list[dict], mode: st
         best = None
         for _, s in ranked[:shortlist]:
             # The spell itself takes one of the meta gem's sockets: the rest are for supports.
-            res = optimise_supports(pob, group, s, slots=max(1, slots - 1), metric="per_cast", log=lambda *a: None)
+            # Task 69: the search doesn't involve the meta gem, so Cast on Critical and Cast on Elemental Ailment
+            # share it (best_triggers passes one cache): it ran twice per spell before, ~10% of an end stage's calls.
+            key = (s, max(1, slots - 1))
+            if search_cache is not None and key in search_cache:
+                res = search_cache[key]
+            else:
+                res = optimise_supports(pob, group, s, slots=max(1, slots - 1), metric="per_cast", log=lambda *a: None)
+                if search_cache is not None:
+                    search_cache[key] = res
             if not res:
                 continue
             value = res[0].score / info[s]["cast_time"]
@@ -272,12 +280,12 @@ def best_triggers(pob: PoB, attack_group: int, catalog: list[dict], mode: str = 
                   log=lambda *a: None) -> list[dict]:
     """Every Cast on X meta gem worth running beside the attack: Cast on Critical, then Cast on Elemental Ailment.
     Each fills its own energy from the same hits, so both can run at once (spirit permitting)."""
-    out = []
+    out, cache = [], {}
     for gem in METAS:
         if not meta_available(pob, gem, attack_group):
             log(f"{gem}: the build doesn't have it or can't fill it (needs {GRANTED_BY[gem][1]} and a melee attack)")
             continue
-        t = best_cast_on_crit(pob, attack_group, catalog, mode=mode, slots=slots, log=log, gem=gem)
+        t = best_cast_on_crit(pob, attack_group, catalog, mode=mode, slots=slots, log=log, gem=gem, search_cache=cache)
         if t:
             out.append(t)
     return out
