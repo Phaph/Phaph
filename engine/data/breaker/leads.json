@@ -351,7 +351,7 @@
    "found": "2026-11-28",
    "detector": "blind test (top 3, under 1% of the ladder; blind_unlocked_51)",
    "what": "Task 38's #1 finalist (Wand, 15,911,359 boss, best of 3 orders, worst 6,067,260; own hits 13%, ailments 84%), 0.40% of the ladder; Comet (14.6%) is what the ladder plays.",
-   "check": "What deals the 84% ailment share (ignite from Skyfall?), and whether that holds on a boss.",
+   "check": "Read 2026-11-30 from the finalist's PoB (PoB's own numbers): the 84% is Skyfall's own ignite (the only FullDPS group). Why it is big: Infernalist's Bringer of Flame (all damage contributes to ignite, Skyfall's phys/cold/lightning too), ignite magnitude x7.37 (tree ~10 ignite/ailment notables, 6 jewels with 14% ailment + 19% crit-ailment magnitude, Grip of Kulemak's Amanamu ignite roll, Eternal Flame + Scouring Flame), crit multiplier 8.37 (Grinning Immolation: 50% more crit bonus, ignites yourself), 57% crit, 0.57 casts/s, ignite 5.87 s: PoB keeps the strongest (crit) ignite up 94% of the time, which fits 3.3 casts per ignite. No PoB bug seen. Not checked: the Grip roll and jewels are hand-picked best rolls (task 57), survival with self-ignite, whether players run crit-ignite Infernalist (poe.ninja, from the PC).",
    "build": {
     "spec": {
      "name": "Skyfall Infernalist",
