@@ -721,6 +721,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Uber Endgame): Ritualist WSF mid / act34 on engine 2026-11-30.2 (~/prof69.sh -> ~/prof69/*.txt) vs ~/prof68 (pre-68: mid 1,809 s
     dps 480,353 boss 266,119; act34 508 s dps 8,890). Bar: same dps / boss. (b) Next hotspot from the profiles: main-skill
     optimise_supports (286 s end, 476 s mid) and craft_gear (257-272 s): find a cut with no quality loss, A/B on 3 builds.
+    (17:55 11-30: suite on trigcache: 1 failed, 274 passed: test_patched_passive_and_unique_show_in_the_text_scan, fails on main too
+    (not the trigger change): two gems named Mace Strike, gem_tooltips kept a random one per PoB start. Fixed on trigcache:
+    gems read in id order; gem_tooltips merge=True (text scan only) reads all of a name; hover cards keep the first by id.
+    4 fresh scans now equal (11,874 lines). Suite re-running ~/trig_tests.log.)
     (17:10 11-30: trigcache A/B: dps / boss identical on all 3; best_triggers calls 1,646 -> 875 (Ritualist), 1,837 -> 1,106
     (Stormweaver), 1,099 same (Deadeye); totals 1,489 -> 1,378 s, 959 -> 998 (noise), 783 -> 754. Suite running ~/trig_tests.log;
     green -> merge, deploy 2026-11-30.3.)
