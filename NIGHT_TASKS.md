@@ -721,6 +721,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Uber Endgame): Ritualist WSF mid / act34 on engine 2026-11-30.2 (~/prof69.sh -> ~/prof69/*.txt) vs ~/prof68 (pre-68: mid 1,809 s
     dps 480,353 boss 266,119; act34 508 s dps 8,890). Bar: same dps / boss. (b) Next hotspot from the profiles: main-skill
     optimise_supports (286 s end, 476 s mid) and craft_gear (257-272 s): find a cut with no quality loss, A/B on 3 builds.
+    (16:40 11-30: (a) DONE: 68's cut holds on mid / act34: Ritualist mid dps 480,353 boss 266,119 identical, 1,809 -> 1,536 s (-15%);
+    act34 dps 8,890 identical, 508 -> 385 s (-24%). (b) os_end.txt (Ritualist end, 5,189 PoB calls): best_triggers ran the same
+    per-cast support search twice per spell (Cast on Critical, then Cast on Elemental Ailment: Detonate Dead 120, Snap 326,
+    Comet 325 calls each time, ~80 s repeated). Branch trigcache (~/phaph_trig, pushed): one shared cache per best_triggers.
+    A/B ~/trigab.sh -> ~/trigab/trig_*.txt vs ~/kitab/kit2_*.txt; bar: identical dps / boss. Other big callers: main skill
+    screens 374 + 385 + 178 + 366 calls (the 670 no-blocker search has no shortlist), Lightning Warp movement 235 calls / 116 s.)
     (16:05 11-30: running: ~/prof69.sh (mid, act34) and container os69: ~/prof69/os_calls.py logs every optimise_supports call
     (caller line, skill, metric, PoB calls, s) on Ritualist end -> ~/prof69/os_end.txt.)
 
