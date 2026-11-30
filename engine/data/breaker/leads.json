@@ -381,7 +381,7 @@
    "status": "unconfirmed",
    "found": "2026-11-28",
    "detector": "blind test (top 3, under 1% of the ladder; blind_unlocked_51)",
-   "what": "Task 38's #3 finalist (13,012,339 boss, best of 3 orders, worst 12,951,108), 0.16% of the ladder; mace main skills are all rare on the ladder: Earthshatter (1.13%) is the most played one, so it is the baseline.",
+   "what": "Task 38's #3 finalist (13,012,339 boss, best of 3 orders, worst 12,951,108), 0.16% of the ladder; mace main skills are all rare on the ladder: Earthshatter (1.13%) is the most played one, so it is the baseline. Baseline changed 2026-11-30 to Supercharged Slam Titan (Two Hand Mace, 0.26%): Earthshatter (spike shatter) and Boneshatter (Shockwave needs a Heavy Stun) both lean on payoffs the engine doesn't count; Supercharged Slam's Aftershocks are counted per slam and have no patch limit. Not a popular skill: no popular mace skill is fully counted.",
    "check": "Aftershock timing on a moving boss.",
    "build": {
     "spec": {
@@ -393,11 +393,11 @@
      "support_slots": 5
     },
     "vs_spec": {
-     "name": "Earthshatter Titan",
+     "name": "Supercharged Slam Titan",
      "class": "Warrior",
      "ascendancy": "Titan",
-     "skill": "Earthshatter",
-     "weapon_type": "One Hand Mace",
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
      "support_slots": 5
     },
     "stages": [
