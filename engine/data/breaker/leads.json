@@ -403,7 +403,8 @@
     "stages": [
      "end"
     ]
-   }
+   },
+   "full_build": "2026-11-30, 3 orders per side, engine 2026-11-29.5: Earthquake 13,012,339 vs Earthshatter Titan 930,318 boss (x14) - NOT a valid result either way. (1) 13.0M is too high: the engine counted the Aftershock (x6.66 base multiplier, PoB's stat set 2) on every slam (2.61/s), but the gem allows only a few Jagged Ground patches at once (7 at this build's gem level), each erupting after 4.03 s: at most 1.74/s. Fixed as task 67 (engine 2026-11-30.1): x14.08 -> x9.70, so about 9.0M boss (estimate from the ratio, not rebuilt), still an upper bound (patches can't overlap; on one boss fewer fit). (2) Earthshatter's 0.93M leaves out its payoff (warcries near the spike shatter it), which the engine doesn't model. Next: rebuild both on 2026-11-30.1, and a baseline whose damage is fully counted (Supercharged Slam, Boneshatter)."
   }
  ]
 }
