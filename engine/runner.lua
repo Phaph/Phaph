@@ -1151,7 +1151,28 @@ function handlers.set_part(cmd)
 		-- The game's own mark: this part deals no hit (PoB shows the skill's hit for it anyway).
 		for _, st in ipairs(set.stats or {}) do if st == "display_statset_no_hit_damage" then noHit[i] = true end end
 	end
-	return { part = (ge and gem.statSet and gem.statSet[ge.id]) or 1, parts = labels, no_hit = noHit }
+	-- Limits a part's rate (task 67): Earthquake's "base_number_of_earthquakes_allowed" (Jagged Ground patches at
+	-- once). PoB doesn't model it, so its Aftershock reads as landing on every slam. Read at the gem's effective level
+	-- (+levels included) from its stat set, plus its quality stat.
+	local limit
+	local active = g.displaySkillList and g.displaySkillList[g.mainActiveSkill or 1]
+	local lvl = active and active.activeEffect and active.activeEffect.level or gem.level or 1
+	for _, set in ipairs(ge and ge.statSets or {}) do
+		for idx, st in ipairs(set.stats or {}) do
+			if st == "base_number_of_earthquakes_allowed" and set.levels then
+				local row = set.levels[math.min(lvl, #set.levels)]
+				if row and row[idx] then limit = row[idx] end
+			end
+		end
+		if limit then break end
+	end
+	if limit and ge.qualityStats then
+		for _, q in ipairs(ge.qualityStats) do
+			if q[1] == "base_number_of_earthquakes_allowed" then limit = limit + math.floor((gem.quality or 0) * q[2]) end
+		end
+	end
+	return { part = (ge and gem.statSet and gem.statSet[ge.id]) or 1, parts = labels, no_hit = noHit,
+		limit = limit, level = lvl }
 end
 
 -- Patch-notes mode (task 31): change a gem's numbers in PoB's loaded data, as a patch would. cmd.skill = gem name
