@@ -721,6 +721,8 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Uber Endgame): Ritualist WSF mid / act34 on engine 2026-11-30.2 (~/prof69.sh -> ~/prof69/*.txt) vs ~/prof68 (pre-68: mid 1,809 s
     dps 480,353 boss 266,119; act34 508 s dps 8,890). Bar: same dps / boss. (b) Next hotspot from the profiles: main-skill
     optimise_supports (286 s end, 476 s mid) and craft_gear (257-272 s): find a cut with no quality loss, A/B on 3 builds.
+    (16:05 11-30: running: ~/prof69.sh (mid, act34) and container os69: ~/prof69/os_calls.py logs every optimise_supports call
+    (caller line, skill, metric, PoB calls, s) on Ritualist end -> ~/prof69/os_end.txt.)
 
 ## Waiting for Kyle
 - **Mageblood / Megalomaniac rolls (task 57, 2026-11-27):** guides wear the best Legacies for the build. On 18 saved Uber builds (16 already wearing
