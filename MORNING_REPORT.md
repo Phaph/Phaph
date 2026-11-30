@@ -1,31 +1,32 @@
-# Morning report, Sunday 2026-11-29 (08:00 Mazatlan)
+# Morning report, Monday 2026-11-30
+
+## Last night's build check (weekday share: 4 of the 5 slices)
+- **4 builds finished, 0 passed every check.** All 4 failed only one check: too slow.
+  - Deadeye (Rain of Arrows, bow): 52 minutes
+  - Stormweaver (Bonestorm, staff): 50 minutes
+  - Ritualist (Wind Serpent's Fury, spear): 62 minutes
+  - Invoker (Flicker Strike, staff): 42 minutes
+- **No builds hung or timed out**, and no errors in the log. The overnight queue finished at 08:26 with 0 failed.
+- Uber Endgame damage: Stormweaver 4,215,656; Invoker 2,518,949; Ritualist 2,051,845; Deadeye 686,942.
+- Note: this sweep ran on the code from before today's speed fix (live this afternoon as engine 2026-11-30.2). That fix measured 9-17% faster on
+  the final stage with the same damage, so it would not have brought these builds under the time limit on its own (estimate, not measured on these 4).
 
 ## What the server session did
-- **Finished since yesterday:** task 59 (faster skill search: about 7% less search time on big prompts, same results), task 60 (Disciple djinn gems now level-capped), task 61 (prompts that name no class no longer throw away strong skills on other classes' weapons: "bleed build" now finds Amazon Rake Spear at 382k, up from Detonate Dead at 216k, +77%). The live engine is 2026-11-29.4, with 265 tests passing.
-- **Working on now:** task 62, which checks how much task 61 changed real prompts. 1 of 3 test prompts has finished ("lightning minion build"); I haven't read its result yet. The other two are "physical melee build" and "poison totem build".
-- **Also running:** Lodestone's weapon finalists re-run (task 38). It has searched 6 of 17 weapon types and finished 3 full builds so far: Rapid Shot Deadeye 8.97M, Ice Shot Deadeye 2.87M, Rain of Arrows Titan 2.16M. It will take many more hours (estimate).
+- Finished today: task 67 (mace damage numbers re-checked with the slam-rate cap) and task 68 (build speed cut, live, all 275 tests pass).
+- Working on now: task 69, build speed part 2: checking today's cut on the Mid Endgame and Acts 3-4 stages, then the next slowest steps.
+- Still open: 66 (practice turning a big patch's notes into changes), 29 (freeze rules, blocked on game data), 53 (needs your PC with the game installed).
 
-## Last night's sweep
-- **There was no new sweep last night.** The server was busy with the finalists run, so the nightly job skipped. The last sweep (Saturday's, on the older engine) finished at 03:37 Mazatlan: **23 of 23 builds finished, 0 passed every check.**
-- Most common failure: **"slow" on all 23** (47 to 101 minutes per build). Task 59 cut only about 7% of that.
-- Other failures, all already fixed on the live engine but not yet confirmed by a new sweep: 2 attribute shortfalls at Interludes (Deadeye, Ritualist), the Disciple's djinn gem level, and Shaman's extra fake skill.
-- **Timeouts (hung builds): none.** The queue reported 0 failed.
+## Waiting for you (nothing is blocked)
+- Mageblood rolls: should guides use a typical roll instead of a hand-picked one? A typical roll changes boss damage by -50% to +12% and the engine drops Mageblood in 9 of 12 tests.
+- Several gear orders per guide: Claude suggests no by default (0-39% more boss damage at about 3x the time).
+- Class-weapon rule: whether Whetstone's default should change once its cost is shown.
 
-## Bugs or Lodestone leads
-- No new bugs and no new Lodestone leads. Bonestorm is still #1 for every caster class, and the notes already treat that as a possible flaw in how we model Bonestorm, not a find.
-
-## Messages held overnight
-- 11:37 Berlin: the Breaker queue finished its sweep with 0 failed.
-- 14:12 Berlin: engine 2026-11-29.4 went live (the bleed / Rake change above).
-
-## Waiting for you
-1. Mageblood / Megalomaniac: should guides assume a typical roll instead of a hand-picked one? With a typical roll the engine drops Mageblood in 9 of 12 test builds.
-2. Should Whetstone guides try several gear slot orders? This gains 0-39% boss damage but makes the last stage about 3x slower. My recommendation is no, not by default.
-3. Class-weapon rule for Whetstone (open question, comes later).
+## Possible bug or lead
+- No new Lodestone leads last night. The only problem is the same one as every night: builds take 42-62 minutes.
 
 ## 3 most useful next steps
-1. Let finalists and task 62 finish, then write up which winners changed.
-2. Get the next sweep running on the new engine, to confirm the attribute, djinn and Shaman fixes. It needs a free server, so it comes after the finalists run.
-3. Build speed is still the biggest problem: every build takes about an hour. The stage builds, not the search, are now the main cost.
+1. Keep going on build speed (task 69): it is the one check every build fails.
+2. Answer the Mageblood roll question when you have a minute; it decides how honest the endgame gear is.
+3. Run task 66 (big-patch practice) so we know how long the day-one patch work really takes.
 
-Not checked: I couldn't run git pull (it needed approval), so this report uses the server's local copy.
+Not checked this morning: `git pull` was not allowed in this session, so this report uses the server copy as it was at about 16:00 Berlin.
