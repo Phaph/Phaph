@@ -72,6 +72,41 @@ local function isConditional(gem)
 	return d:find("requirement") ~= nil or d:find("can only be used") ~= nil
 end
 
+-- Task 68 (2026-11-30): can this support's effect reach other skills (a buff on you, a debuff or exposure on the enemy)?
+-- Supports that only scale the supported skill score nothing on a side skill whose own level PoB doesn't count;
+-- these can (Blazing Critical on a granted Bow Shot gives every attack fire damage), so kit_out still tries them.
+local REACH_WORDS = { "exposure", "buff", "debuff", "aura", "curse", "mark", "you gain", "grants you", "allies", "nearby",
+	"for a duration", "recently", "consume", "infuse", "charge" }
+local function reachesOthers(gem)
+	local ge = gem.grantedEffect
+	if not ge then return false end
+	local d = (ge.description or ""):lower()
+	for _, w in ipairs(REACH_WORDS) do
+		if d:find(w, 1, true) then return true end
+	end
+	local function modReaches(m)
+		if type(m) ~= "table" then return false end
+		if type(m.name) == "string" and (m.name:find("Enemy") or m.name:find("Exposure")) then return true end
+		for _, tag in ipairs(m) do
+			if type(tag) == "table" and (tag.type == "GlobalEffect" or tag.actor == "enemy") then return true end
+		end
+		return false
+	end
+	for _, set in pairs(ge.statSets or {}) do
+		for _, entry in pairs(set.statMap or {}) do
+			if type(entry) == "table" then
+				for _, m in ipairs(entry) do
+					if modReaches(m) then return true end
+				end
+			end
+		end
+		for _, m in ipairs(set.baseMods or {}) do
+			if modReaches(m) then return true end
+		end
+	end
+	return false
+end
+
 local function warnings()
 	local w = {}
 	local env = build.calcsTab.mainEnv
@@ -2520,7 +2555,8 @@ function handlers.list_gems(cmd)
 		end
 		if ok then
 			table.insert(gems, { name = gem.name, base = gem.baseTypeName, tags = gem.tagString, family = gem.gemFamily, tier = gem.Tier,
-				lineage = gem.tags and gem.tags.lineage or false, conditional = isSupport and isConditional(gem) or false })
+				lineage = gem.tags and gem.tags.lineage or false, conditional = isSupport and isConditional(gem) or false,
+				reaches = isSupport and reachesOthers(gem) or false })
 		end
 	end
 	table.sort(gems, function(a, b) return a.name < b.name end)

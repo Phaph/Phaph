@@ -218,6 +218,19 @@ def _score_fields(field_name: str) -> list[str]:
 SIDE_LEVELS = (1, 20)
 
 
+def reaching_supports(pob: PoB) -> list[str]:
+    """Supports whose effect can reach skills besides the one they support (runner.lua reachesOthers): a buff, a
+    debuff or exposure on the enemy. Cached on the PoB instance."""
+    cached = getattr(pob, "_reaching", None)
+    if cached is None:
+        cached = [g["name"] for g in pob.list_gems("support") if g.get("reaches")]
+        try:
+            pob._reaching = cached
+        except AttributeError:
+            pass
+    return cached
+
+
 def side_skill_counts(pob: PoB, group: int, active: str, metric: str) -> bool:
     """Task 68 (2026-11-30): does a side skill's power reach the main skill's score at all? Scored with the skill at
     gem level 1 and 20 (main skill kept main). If both read the same, PoB counts nothing from it (a movement skill, a
