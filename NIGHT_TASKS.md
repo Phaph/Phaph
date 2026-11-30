@@ -721,6 +721,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     Uber Endgame): Ritualist WSF mid / act34 on engine 2026-11-30.2 (~/prof69.sh -> ~/prof69/*.txt) vs ~/prof68 (pre-68: mid 1,809 s
     dps 480,353 boss 266,119; act34 508 s dps 8,890). Bar: same dps / boss. (b) Next hotspot from the profiles: main-skill
     optimise_supports (286 s end, 476 s mid) and craft_gear (257-272 s): find a cut with no quality loss, A/B on 3 builds.
+    (17:10 11-30: trigcache A/B: dps / boss identical on all 3; best_triggers calls 1,646 -> 875 (Ritualist), 1,837 -> 1,106
+    (Stormweaver), 1,099 same (Deadeye); totals 1,489 -> 1,378 s, 959 -> 998 (noise), 783 -> 754. Suite running ~/trig_tests.log;
+    green -> merge, deploy 2026-11-30.3.)
     (16:40 11-30: (a) DONE: 68's cut holds on mid / act34: Ritualist mid dps 480,353 boss 266,119 identical, 1,809 -> 1,536 s (-15%);
     act34 dps 8,890 identical, 508 -> 385 s (-24%). (b) os_end.txt (Ritualist end, 5,189 PoB calls): best_triggers ran the same
     per-cast support search twice per spell (Cast on Critical, then Cast on Elemental Ailment: Detonate Dead 120, Snap 326,
