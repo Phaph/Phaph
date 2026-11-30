@@ -382,7 +382,7 @@
    "found": "2026-11-28",
    "detector": "blind test (top 3, under 1% of the ladder; blind_unlocked_51)",
    "what": "Task 38's #3 finalist (13,012,339 boss, best of 3 orders, worst 12,951,108), 0.16% of the ladder; mace main skills are all rare on the ladder: Earthshatter (1.13%) is the most played one, so it is the baseline. Baseline changed 2026-11-30 to Supercharged Slam Titan (Two Hand Mace, 0.26%): Earthshatter (spike shatter) and Boneshatter (Shockwave needs a Heavy Stun) both lean on payoffs the engine doesn't count; Supercharged Slam's Aftershocks are counted per slam and have no patch limit. Not a popular skill: no popular mace skill is fully counted.",
-   "check": "Aftershock timing on a moving boss.",
+   "check": "Aftershock timing on a moving boss; how many Jagged Ground patches fit around one boss (hitbox size, radii in the current patch).",
    "build": {
     "spec": {
      "name": "Earthquake Titan",
@@ -404,7 +404,7 @@
      "end"
     ]
    },
-   "full_build": "2026-11-30, 3 orders per side, engine 2026-11-29.5: Earthquake 13,012,339 vs Earthshatter Titan 930,318 boss (x14) - NOT a valid result either way. (1) 13.0M is too high: the engine counted the Aftershock (x6.66 base multiplier, PoB's stat set 2) on every slam (2.61/s), but the gem allows only a few Jagged Ground patches at once (7 at this build's gem level), each erupting after 4.03 s: at most 1.74/s. Fixed as task 67 (engine 2026-11-30.1): x14.08 -> x9.70, so about 9.0M boss (estimate from the ratio, not rebuilt), still an upper bound (patches can't overlap; on one boss fewer fit). (2) Earthshatter's 0.93M leaves out its payoff (warcries near the spike shatter it), which the engine doesn't model. Next: rebuild both on 2026-11-30.1, and a baseline whose damage is fully counted (Supercharged Slam, Boneshatter)."
+   "full_build": "2026-11-30 07:02, engine 2026-11-30.1 code (patch cap), 3 orders per side, data/breaker/lead_builds_67: Earthquake Titan 9,179,171 boss (orders 9,179,171 / 8,960,265 / 8,947,758; mapping 7,712,596) vs Supercharged Slam Titan (Two Hand Mace) 6,796,667 (orders 5,941,421 / 6,796,667 / 6,581,696; mapping 3,587,637): +35% best vs best, +51% worst vs worst, mapping +115%. Aftershock counted at 7 patches per 4.03 s (1.74/s of 2.53 slams/s), x10.08. NOT a clear win: the patches can't overlap, and on one boss fewer than 7 may fit (estimate from web radii, unverified: ~4 with no boss hitbox, ~5-7 with a 1-2 m one). At 4 patches the factor would be ~x6.2 and the boss number ~5.6M, below Slam (arithmetic on the same build, not rebuilt). So the lead stands or falls on boss hitbox size. Earlier run (2026-11-30, engine 2026-11-29.5, no cap): 13,012,339 vs Earthshatter 930,318, invalid both ways."
   }
  ]
 }
