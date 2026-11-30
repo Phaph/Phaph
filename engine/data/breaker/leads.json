@@ -344,6 +344,65 @@
    "check": "The finalists run (engine 2026-11-23.4) per weapon; then the same elemental crit skill as a full build on Invoker vs its usual ascendancy; evidence: does the resistance bypass apply to pinnacle bosses in game (guides, patch notes).",
    "evidence": "2026-11-23: Maxroll Invoker guides confirm crits ignore elemental resistances ('does not need Penetration or Exposure'); players already run it cross-class: Mobalytics crossbow Invoker builds (bigdaddy-xbow-monk, imexile-lightning-crossbow-invoker), Lightning Arrow Invoker. Lodestone rediscovered a known cross-class build blind (no class rule, no poe.ninja input): validation, not a new break.",
    "nerf_risk": "medium: one ascendancy node ahead on many skills (no bug)"
+  },
+  {
+   "name": "Skyfall (Infernalist, Wand)",
+   "status": "unconfirmed",
+   "found": "2026-11-28",
+   "detector": "blind test (top 3, under 1% of the ladder; blind_unlocked_51)",
+   "what": "Task 38's #1 finalist (Wand, 15,911,359 boss, best of 3 orders, worst 6,067,260; own hits 13%, ailments 84%), 0.40% of the ladder; Comet (14.6%) is what the ladder plays.",
+   "check": "What deals the 84% ailment share (ignite from Skyfall?), and whether that holds on a boss.",
+   "build": {
+    "spec": {
+     "name": "Skyfall Infernalist",
+     "class": "Witch",
+     "ascendancy": "Infernalist",
+     "skill": "Skyfall",
+     "weapon_type": "Wand",
+     "support_slots": 5
+    },
+    "vs_spec": {
+     "name": "Comet Infernalist",
+     "class": "Witch",
+     "ascendancy": "Infernalist",
+     "skill": "Comet",
+     "weapon_type": "Staff",
+     "weapon_subtype": "none",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   }
+  },
+  {
+   "name": "Earthquake (Titan, One Hand Mace)",
+   "status": "unconfirmed",
+   "found": "2026-11-28",
+   "detector": "blind test (top 3, under 1% of the ladder; blind_unlocked_51)",
+   "what": "Task 38's #3 finalist (13,012,339 boss, best of 3 orders, worst 12,951,108), 0.16% of the ladder; mace main skills are all rare on the ladder: Earthshatter (1.13%) is the most played one, so it is the baseline.",
+   "check": "Aftershock timing on a moving boss.",
+   "build": {
+    "spec": {
+     "name": "Earthquake Titan",
+     "class": "Warrior",
+     "ascendancy": "Titan",
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "support_slots": 5
+    },
+    "vs_spec": {
+     "name": "Earthshatter Titan",
+     "class": "Warrior",
+     "ascendancy": "Titan",
+     "skill": "Earthshatter",
+     "weapon_type": "One Hand Mace",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   }
   }
  ]
 }
