@@ -13,7 +13,7 @@
   before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
   is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
   (11:30 12-01: task 70 done, engine 2026-12-01.1 live: search -17% on Acolyte, ranking identical. Tonight's sweep gives times on 5 more builds.)
-  (14:50 12-01: task 71 A/B running (~/shareab.sh, ~25 min): prefilter shares gear crafts. See task 71 for the bar.)
+  (15:30 12-01: task 71 live as engine 2026-12-01.2: search 1,212 -> 936 s on Acolyte, ranking identical. 2nd-prompt check ~/bleed71.sh running; see task 71.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
 - **Running (2026-11-24 03:30 Berlin):** engine 2026-11-24.2 live (224 tests), finalists restarted at 03:29 with 3 builds at once. How: ~/after_fulldps.sh: full suite -> if green deploy engine 2026-11-24.2 (extra
@@ -768,7 +768,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    ~/phaph) on 'Acolyte of Chayula build' -> ~/profsearch/acolyte.txt (done.txt when finished). Then: pick the biggest round,
    try a cut, A/B the ranked list (rule: winner and top list unchanged), full suite before any deploy.
 
-71. [ ] (15:20 12-01: A/B PASSES: round 1 top 8, round 3 picks and the ranked list identical to the digit to main; search 1,212 -> 936 s (-23%; prefilter 656 -> 276 s; round 1 935 -> 657 s; single runs). Round 1 try_items 11,203 -> 5,619 calls, equip 16,053 -> 9,550. Prefilter kept 75 options, main 76 (which one dropped: not checked). Suite running ~/share_tests.log; green -> deploy.) (added 2026-12-01 14:50) Build speed, round 1's prefilter crafts gear 247 times (one per skill x weapon; try_items +
+71. [ ] (15:30 12-01: LIVE as engine 2026-12-01.2 (277 passed, gearshare merged, pushed, /health checked). Left: 2nd prompt. RUNNING ~/bleed71.sh: 'bleed build' on 2026-12-01.1 (worktree ~/phaph_old71 at 654b19e) then on .2, 6 cores each, one after the other -> ~/bleed71/old71.txt, new71.txt (done.txt; ~50 min estimate). Same bar; if it fails, revert generate.py's _prefilter call to the plain pool.map and redeploy.) (15:20 12-01: A/B PASSES: round 1 top 8, round 3 picks and the ranked list identical to the digit to main; search 1,212 -> 936 s (-23%; prefilter 656 -> 276 s; round 1 935 -> 657 s; single runs). Round 1 try_items 11,203 -> 5,619 calls, equip 16,053 -> 9,550. Prefilter kept 75 options, main 76 (which one dropped: not checked). Suite running ~/share_tests.log; green -> deploy.) (added 2026-12-01 14:50) Build speed, round 1's prefilter crafts gear 247 times (one per skill x weapon; try_items +
    equip ~3,150 s of round 1's 5,400 s PoB time on engine 2026-12-01.1). Branch `gearshare` (worktree ~/phaph_share, pushed, not
    merged): options with the same class, weapon, off-hand, skill kind (attack / spell / minion), totem and damage types share one
    craft in the prefilter (Acolyte prompt: 74 groups for 247 options); the full pass crafts again for options that borrowed gear,
