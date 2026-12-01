@@ -349,6 +349,8 @@ def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=Non
     log(f"Round 1 prefilter: {len(keep)} of {len(cands)} options get the full support search")
     again = [Candidate(c.skill, c.weapon_type, c.weapon_subtype, c.offhand_type, c.cls, is_minion=c.is_minion,
                        totem=c.totem) for c in base if id(c) in keep]
+    for a, c in zip(again, (c for c in base if id(c) in keep)):
+        a._gear = getattr(c, "_gear", None)
     # Options left out keep their no-support score: lower than a full one, so they rank below, never in place of, one.
     return list(pool.map(full, again)) + [c for c in base if id(c) not in keep]
 
@@ -384,8 +386,16 @@ def _evaluate_once(c: Candidate, stage: Stage, req: dict, tree: bool, supports: 
         mode = "mapping" if req.get("mode", "balanced") == "mapping" else "bossing"
         p.set_config(**MODE_CONFIG[mode])
         metric = metric_for(mode, req.get("ailment"), req.get("goals"))
-        craft_gear(p, stage, c.weapon_type, c.weapon_subtype, offhand_type=c.offhand_type, uniques=False,
-                   metric=metric, log=quiet)
+        if getattr(c, "_gear", None):
+            # Round 1's full pass (task 70): the prefilter crafted this option's gear with the same inputs (gear comes
+            # before supports), so it is equipped again instead of crafted again (~63% of round 1's PoB time).
+            for slot, raw in c._gear:
+                p.send("equip", slot=slot, raw=raw)
+        else:
+            plans = craft_gear(p, stage, c.weapon_type, c.weapon_subtype, offhand_type=c.offhand_type, uniques=False,
+                               metric=metric, log=quiet)
+            if not tree:
+                c._gear = [(pl.slot, pl.raw) for pl in plans]   # not a dataclass field: stays out of asdict()
         if tree:
             # Ranking only: the long reach stays (it changes which skills win), the slower swap phase runs
             # on the final build in guide.py.

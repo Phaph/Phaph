@@ -74,3 +74,25 @@ def test_crashed_pob_gets_one_retry(monkeypatch):
     assert c.error is None and c.score == 5.0 and tries == ["flaky", "flaky"]
     c = generate.evaluate(Candidate("always", "Staff", None, None, "Witch"), None, {}, False)
     assert c.error == generate.CRASHED and tries.count("always") == 2
+
+
+def test_full_pass_reuses_the_prefilter_gear(monkeypatch):
+    """Task 70: gear is crafted before supports with the same inputs in both passes, so the full pass equips the
+    prefilter's gear instead of crafting it again; options without saved gear still craft their own."""
+    seen = {}
+
+    def evaluate(c, stage, req, tree, supports=None):
+        n = int(c.skill[1:]) + 1
+        if supports is not None:
+            c._gear = [("Weapon 1", f"gear of {c.skill}")]
+            c.score = n
+        else:
+            seen[c.skill] = getattr(c, "_gear", None)
+            c.score = n * 10
+        return c
+    monkeypatch.setattr(generate, "evaluate", evaluate)
+    cands = [Candidate(f"s{i}", "Staff", None, None, "Witch") for i in range(200)]
+    with ThreadPoolExecutor(2) as pool:
+        generate._round1({}, pool, None, cands, lambda c, r: c, lambda *a: None)
+    assert seen and all(g == [("Weapon 1", f"gear of {k}")] for k, g in seen.items())
+    assert "_gear" not in generate.asdict(cands[0])
