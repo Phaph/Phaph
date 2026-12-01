@@ -13,6 +13,7 @@
   before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
   is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
   (11:30 12-01: task 70 done, engine 2026-12-01.1 live: search -17% on Acolyte, ranking identical. Tonight's sweep gives times on 5 more builds.)
+  (16:40 12-01: task 72 A/B running (~/share2ab.sh, ~35 min): full pass keeps shared gear; see task 72.)
   (16:30 12-01: task 71 done, live as engine 2026-12-01.2: search -23% on Acolyte, -13% on 'bleed build', both rankings identical. Tonight's sweep gives whole-build times.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
@@ -778,6 +779,14 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    764,297 ... Wave of Frost 131,559). Only the prefilter's no-support scores may move; if the ranked list changes, check the 76
    kept options first. Pass + suite green -> bump ENGINE_VERSION, merge, deploy, push. Then a 2nd prompt (an attack prompt with
    more weapons, e.g. 'bleed build') before calling it done.
+
+72. [ ] (added 2026-12-01 16:40) Build speed: round 1's full pass still crafts gear for the ~75 options that borrowed it in the
+   prefilter (task 71). Branch `gearshare2` (worktree ~/phaph_share2, pushed, not merged): the full pass equips the shared gear too.
+   Unlike 70 / 71 this CAN move full-pass scores (gear no longer made for that skill). Estimate (not measured): ~140 s off the
+   Acolyte search. (Lighter round-1 support search was rejected 11-29, task 59: only -5% and ranking moved.) RUNNING ~/share2ab.sh:
+   Acolyte then 'bleed build' -> ~/share2ab/acolyte.txt, bleed.txt (done.txt). Bar vs main 2026-12-01.2 (~/shareab/acolyte.txt,
+   ~/bleed71/new71.txt): round 1 top 8, round 3 picks and the ranked list identical to the digit. Any change -> drop the branch.
+   Pass -> full suite, deploy.
 
 ## Waiting for Kyle
 - **Mageblood / Megalomaniac rolls (task 57, 2026-11-27):** guides wear the best Legacies for the build. On 18 saved Uber builds (16 already wearing
