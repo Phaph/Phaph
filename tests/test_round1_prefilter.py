@@ -96,3 +96,31 @@ def test_full_pass_reuses_the_prefilter_gear(monkeypatch):
         generate._round1({}, pool, None, cands, lambda c, r: c, lambda *a: None)
     assert seen and all(g == [("Weapon 1", f"gear of {k}")] for k, g in seen.items())
     assert "_gear" not in generate.asdict(cands[0])
+
+
+def test_prefilter_shares_gear_by_key_and_full_pass_crafts_its_own(monkeypatch):
+    """Task 71: in the prefilter, options with the same gear_key equip their leader's gear instead of crafting; in the
+    full pass a borrower crafts its own, and a leader re-uses its own (task 70)."""
+    crafted, full_gear = [], {}
+
+    def evaluate(c, stage, req, tree, supports=None):
+        n = int(c.skill[1:]) + 1
+        if supports is not None:
+            if not getattr(c, "_gear", None):
+                crafted.append(c.skill)
+                c._gear = [("Weapon 1", f"gear of {c.skill}")]
+            c.score = n
+        else:
+            full_gear[c.skill] = getattr(c, "_gear", None)
+            c.score = n * 10
+        return c
+    monkeypatch.setattr(generate, "evaluate", evaluate)
+    cands = [Candidate(f"s{i}", "Staff", None, None, "Witch") for i in range(200)]
+    for i, c in enumerate(cands):
+        c._gkey = ("k", i % 10)          # 10 groups of 20; leaders are s0..s9
+    with ThreadPoolExecutor(2) as pool:
+        out = generate._round1({}, pool, None, cands, lambda c, r: c, lambda *a: None)
+    assert sorted(crafted) == sorted(f"s{i}" for i in range(10))
+    assert cands[150]._gear == [("Weapon 1", "gear of s0")]      # borrowed from its leader in the prefilter
+    assert full_gear["s150"] is None                            # so the full pass crafts its own
+    assert len(out) == 200

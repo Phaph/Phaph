@@ -339,7 +339,7 @@ def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=Non
     if len(cands) <= keep_n:
         return list(pool.map(full, cands))
     sup = base_supports(req)
-    base = list(pool.map(lambda c: evaluate(c, stage, req, tree=False, supports=sup), cands))
+    base = _prefilter(cands, pool, lambda c: evaluate(c, stage, req, tree=False, supports=sup))
     ok = [c for c in base if not c.error and c.score > 0]
     keep = {id(c) for c in sorted(ok, key=lambda c: -c.score)[:keep_n]}
     if allowed:
@@ -350,9 +350,38 @@ def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=Non
     again = [Candidate(c.skill, c.weapon_type, c.weapon_subtype, c.offhand_type, c.cls, is_minion=c.is_minion,
                        totem=c.totem) for c in base if id(c) in keep]
     for a, c in zip(again, (c for c in base if id(c) in keep)):
-        a._gear = getattr(c, "_gear", None)
+        a._gear = None if getattr(c, "_gear_shared", False) else getattr(c, "_gear", None)
     # Options left out keep their no-support score: lower than a full one, so they rank below, never in place of, one.
     return list(pool.map(full, again)) + [c for c in base if id(c) not in keep]
+
+
+def gear_key(s: dict, c: Candidate) -> tuple:
+    """Options with the same key share one gear craft in round 1's prefilter (task 71): class, weapon, off-hand, skill
+    kind and damage types decide which affixes the craft picks."""
+    t = set(s["types"])
+    kind = "Minion" if "Minion" in t else "Spell" if "Spell" in t else "Attack" if "Attack" in t else "Other"
+    return (c.cls, c.weapon_type, c.weapon_subtype, c.offhand_type, kind, bool(c.totem),
+            tuple(d for d in ("Fire", "Cold", "Lightning", "Physical", "Chaos") if d in t))
+
+
+def _prefilter(cands: list, pool, run) -> list:
+    """Round 1's no-support scores (task 71): the first option of each gear_key crafts its gear, the others equip it
+    (an option without a key, or whose leader failed, crafts its own). The full pass crafts again for options that
+    borrowed gear, so only the prefilter's cut sees shared gear. Returns the options in their given order."""
+    leaders, rest = {}, []
+    for c in cands:
+        k = getattr(c, "_gkey", None)
+        if k is None or k not in leaders:
+            leaders[k if k is not None else id(c)] = c
+        else:
+            rest.append(c)
+    list(pool.map(run, leaders.values()))
+    for c in rest:
+        g = getattr(leaders[c._gkey], "_gear", None)
+        if g:
+            c._gear, c._gear_shared = g, True
+    list(pool.map(run, rest))
+    return cands
 
 
 def evaluate(c: Candidate, stage: Stage, req: dict, tree: bool, supports: dict | None = None) -> Candidate:
@@ -698,6 +727,7 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
         for wtype, wsub, off in weapon_options(s, req):
             round1.append(Candidate(s["name"], wtype, wsub, off, cls, is_minion="Minion" in s["types"],
                                     totem=s.get("totem")))
+            round1[-1]._gkey = gear_key(s, round1[-1])
     round_start(1, f"Round 1: {len(round1)} skill and weapon options", len(round1))
     lock_req = {**req, "_class_close": True}   # the close weapons too: round 1 falls back to them when nothing else fits
     allowed = (lambda c: any(weapon_ok(lock_req, cl, a, c.weapon_type, c.weapon_subtype) for cl, a in ascs)) \
