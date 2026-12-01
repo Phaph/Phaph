@@ -13,6 +13,7 @@
   before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
   is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
   (11:30 12-01: task 70 done, engine 2026-12-01.1 live: search -17% on Acolyte, ranking identical. Tonight's sweep gives times on 5 more builds.)
+  (14:50 12-01: task 71 A/B running (~/shareab.sh, ~25 min): prefilter shares gear crafts. See task 71 for the bar.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
 - **Running (2026-11-24 03:30 Berlin):** engine 2026-11-24.2 live (224 tests), finalists restarted at 03:29 with 3 builds at once. How: ~/after_fulldps.sh: full suite -> if green deploy engine 2026-11-24.2 (extra
@@ -766,6 +767,17 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    PoB time per (round, command). Running: ~/profsearch.sh (container profsearch, 6 cores like the sweep, live engine code from
    ~/phaph) on 'Acolyte of Chayula build' -> ~/profsearch/acolyte.txt (done.txt when finished). Then: pick the biggest round,
    try a cut, A/B the ranked list (rule: winner and top list unchanged), full suite before any deploy.
+
+71. [ ] (added 2026-12-01 14:50) Build speed, round 1's prefilter crafts gear 247 times (one per skill x weapon; try_items +
+   equip ~3,150 s of round 1's 5,400 s PoB time on engine 2026-12-01.1). Branch `gearshare` (worktree ~/phaph_share, pushed, not
+   merged): options with the same class, weapon, off-hand, skill kind (attack / spell / minion), totem and damage types share one
+   craft in the prefilter (Acolyte prompt: 74 groups for 247 options); the full pass crafts again for options that borrowed gear,
+   leaders re-use their own (task 70). New unit test fails without it. Estimate (not measured): ~200 s off the search. RUNNING
+   ~/shareab.sh: 'Acolyte of Chayula build' on the branch -> ~/shareab/acolyte.txt (done.txt), then the full suite -> ~/share_tests.log.
+   Bar vs ~/gearab/acolyte.txt (main): round 1 top 8, round 3 picks and the ranked list identical to the digit (Flicker Strike
+   764,297 ... Wave of Frost 131,559). Only the prefilter's no-support scores may move; if the ranked list changes, check the 76
+   kept options first. Pass + suite green -> bump ENGINE_VERSION, merge, deploy, push. Then a 2nd prompt (an attack prompt with
+   more weapons, e.g. 'bleed build') before calling it done.
 
 ## Waiting for Kyle
 - **Mageblood / Megalomaniac rolls (task 57, 2026-11-27):** guides wear the best Legacies for the build. On 18 saved Uber builds (16 already wearing
