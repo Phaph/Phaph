@@ -6,6 +6,12 @@
   searches ~1,300-1,700 calls per stage; stages already run in parallel). A keepalive with nothing to do: check the sweep, stop.
   (12:30 Mazatlan 11-30: the 07:26 UTC sweep ran on the engine before 2026-11-30.3; the first sweep on it starts 04:00 UTC 12-01
   (21:00 Mazatlan 11-30), so keepalives before ~09:00 UTC 12-01 have nothing to check: stop at once.)
+  (08:40 UTC 12-01: first sweep on 2026-11-30.3 done (share 0 of 5, 08:02 UTC, 0 failed, commit 5149724): same 5 builds as the 11-29
+  full sweep, whole-build time 3493/3436/3389/5002/4383 s -> 2646/2739/2701/3820/2594 s (Infernalist, Pathfinder, Chronomancer,
+  Tactician, Acolyte; -24/-20/-20/-24/-41%), both runs one build at a time. Total and boss dps identical to the digit to 11-29 and
+  11-26. Still 43-64 min, all 5 fail the 20-min 'slow' check. Search alone 1409-1636 s (same range as 11-30's 1358-1716 s
+  before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
+  is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
 - **Running (2026-11-24 03:30 Berlin):** engine 2026-11-24.2 live (224 tests), finalists restarted at 03:29 with 3 builds at once. How: ~/after_fulldps.sh: full suite -> if green deploy engine 2026-11-24.2 (extra
