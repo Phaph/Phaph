@@ -13,7 +13,7 @@
   before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
   is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
   (11:30 12-01: task 70 done, engine 2026-12-01.1 live: search -17% on Acolyte, ranking identical. Tonight's sweep gives times on 5 more builds.)
-  (18:30 12-01: NOTHING TO DO until the 04:00 UTC 12-02 sweep finishes (~09:00 UTC): keepalives before then stop at once. After it: read the sweep's whole-build times on 2026-12-01.2; then task 66 (needs spare usage).)
+  (18:30 12-01: NOTHING TO DO until the 04:00 UTC 12-02 sweep finishes (~09:00 UTC): keepalives before then stop at once. 20:00: ~/routines/keepalive.quiet_until (new in keepalive.sh) holds nudges until 09:00 UTC 12-02; write an epoch there when idle until a known time. After it: read the sweep's whole-build times on 2026-12-01.2; then task 66 (needs spare usage).)
   (17:25 12-01: task 72 rejected (full pass on shared gear moves the ranking). Open speed pieces: try_skill in round 1 (light support search already rejected 11-29), optimise_tree in rounds 2-3: design work.)
   (16:30 12-01: task 71 done, live as engine 2026-12-01.2: search -23% on Acolyte, -13% on 'bleed build', both rankings identical. Tonight's sweep gives whole-build times.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
