@@ -12,6 +12,7 @@
   11-26. Still 43-64 min, all 5 fail the 20-min 'slow' check. Search alone 1409-1636 s (same range as 11-30's 1358-1716 s
   before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
   is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
+  (10:10 12-01: task 70 started: profiling the search, ~/profsearch/acolyte.txt; next keepalive reads it when done.txt exists.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
 - **Running (2026-11-24 03:30 Berlin):** engine 2026-11-24.2 live (224 tests), finalists restarted at 03:29 with 3 builds at once. How: ~/after_fulldps.sh: full suite -> if green deploy engine 2026-11-24.2 (extra
@@ -759,6 +760,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
     screens 374 + 385 + 178 + 366 calls (the 670 no-blocker search has no shortlist), Lightning Warp movement 235 calls / 116 s.)
     (16:05 11-30: running: ~/prof69.sh (mid, act34) and container os69: ~/prof69/os_calls.py logs every optimise_supports call
     (caller line, skill, metric, PoB calls, s) on Ritualist end -> ~/prof69/os_end.txt.)
+
+70. [ ] (added 2026-12-01 10:10) Build speed, the search: since 2026-11-30.3 the search (1,400-1,640 s on the 12-01 sweep) is the
+   biggest piece of a build (stages now ~1,000-2,200 s). Step 1 (measure): tools/profile_search.py times each round and sums
+   PoB time per (round, command). Running: ~/profsearch.sh (container profsearch, 6 cores like the sweep, live engine code from
+   ~/phaph) on 'Acolyte of Chayula build' -> ~/profsearch/acolyte.txt (done.txt when finished). Then: pick the biggest round,
+   try a cut, A/B the ranked list (rule: winner and top list unchanged), full suite before any deploy.
 
 ## Waiting for Kyle
 - **Mageblood / Megalomaniac rolls (task 57, 2026-11-27):** guides wear the best Legacies for the build. On 18 saved Uber builds (16 already wearing
