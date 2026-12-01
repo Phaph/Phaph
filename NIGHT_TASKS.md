@@ -13,7 +13,7 @@
   before .3), so .3 cut the stage part (now ~1,000-2,200 s), not the search: the search is now the biggest piece. Next speed step
   is design work on the search (not keepalive-sized). Nothing else to check until 66 (starts 12-02, needs spare usage).)
   (11:30 12-01: task 70 done, engine 2026-12-01.1 live: search -17% on Acolyte, ranking identical. Tonight's sweep gives times on 5 more builds.)
-  (16:40 12-01: task 72 A/B running (~/share2ab.sh, ~35 min): full pass keeps shared gear; see task 72.)
+  (17:25 12-01: task 72 rejected (full pass on shared gear moves the ranking). Open speed pieces: try_skill in round 1 (light support search already rejected 11-29), optimise_tree in rounds 2-3: design work.)
   (16:30 12-01: task 71 done, live as engine 2026-12-01.2: search -23% on Acolyte, -13% on 'bleed build', both rankings identical. Tonight's sweep gives whole-build times.)
 Fresh session? Read this block, then CLAUDE.md and BREAKER.md's last sections. Sessions are short now (Kyle,
 2026-11-20): one task or working block per session, write state back here before stopping.
@@ -780,7 +780,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    kept options first. Pass + suite green -> bump ENGINE_VERSION, merge, deploy, push. Then a 2nd prompt (an attack prompt with
    more weapons, e.g. 'bleed build') before calling it done.
 
-72. [ ] (added 2026-12-01 16:40) Build speed: round 1's full pass still crafts gear for the ~75 options that borrowed it in the
+72. [x] (REJECTED 17:25 12-01, branch deleted: the full pass on shared gear moves the ranking a lot. Acolyte: same winner (Flicker Strike), but Glacial Cascade (#2, 378,401) fell out of round 1's top 8, round 3 tried another set (Gathering Storm, Vaulting Impact in; Ice Strike, Killing Palm, Wave of Frost out), search 936 -> 824 s. Bleed: round 3 identical, but ranks 6-10 changed (Rake Amazon 382,468 out, Sunder Titan 548,170 in), search 856 -> 848 s. So per-skill gear matters in the full pass; shared gear is fine only for the prefilter's cut (task 71). Raw: ~/share2ab/.) (added 2026-12-01 16:40) Build speed: round 1's full pass still crafts gear for the ~75 options that borrowed it in the
    prefilter (task 71). Branch `gearshare2` (worktree ~/phaph_share2, pushed, not merged): the full pass equips the shared gear too.
    Unlike 70 / 71 this CAN move full-pass scores (gear no longer made for that skill). Estimate (not measured): ~140 s off the
    Acolyte search. (Lighter round-1 support search was rejected 11-29, task 59: only -5% and ranking moved.) RUNNING ~/share2ab.sh:
