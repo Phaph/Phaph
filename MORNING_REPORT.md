@@ -1,32 +1,32 @@
-# Morning report, Monday 2026-11-30
+# Morning report: Tuesday 2026-12-01 (08:00 Mazatlan)
 
-## Last night's build check (weekday share: 4 of the 5 slices)
-- **4 builds finished, 0 passed every check.** All 4 failed only one check: too slow.
-  - Deadeye (Rain of Arrows, bow): 52 minutes
-  - Stormweaver (Bonestorm, staff): 50 minutes
-  - Ritualist (Wind Serpent's Fury, spear): 62 minutes
-  - Invoker (Flicker Strike, staff): 42 minutes
-- **No builds hung or timed out**, and no errors in the log. The overnight queue finished at 08:26 with 0 failed.
-- Uber Endgame damage: Stormweaver 4,215,656; Invoker 2,518,949; Ritualist 2,051,845; Deadeye 686,942.
-- Note: this sweep ran on the code from before today's speed fix (live this afternoon as engine 2026-11-30.2). That fix measured 9-17% faster on
-  the final stage with the same damage, so it would not have brought these builds under the time limit on its own (estimate, not measured on these 4).
+## Nightly test run
+- Tonight was a share night: 5 of the 23 test builds (Infernalist, Pathfinder, Chronomancer, Tactician, Acolyte of Chayula). It ran 04:00 to 08:03 UTC.
+- **5 of 5 finished, 0 crashed, 0 hung (no timeouts). 0 of 5 passed every check.**
+- The only failure, on all 5: **too slow.** Each build took 43 to 64 minutes against a 20-minute limit.
+  - Infernalist (Bonestorm, staff): 44 min, 8,835,987 DPS
+  - Pathfinder (Rain of Arrows, bow): 46 min, 973,359 DPS
+  - Chronomancer (Bonestorm, staff): 45 min, 3,531,106 DPS
+  - Tactician (Rapid Shot, crossbow): 64 min, 2,671,130 DPS
+  - Acolyte of Chayula (Flicker Strike, staff): 43 min, 2,056,075 DPS
+- Good news: the same 5 builds are 20% to 41% faster than on 11-29, with damage numbers identical to the digit. So the speed-up changed nothing about the builds.
+- Note: this run used the engine from before today's two speed-ups (tasks 70 and 71), so it doesn't show their effect yet.
 
-## What the server session did
-- Finished today: task 67 (mace damage numbers re-checked with the slam-rate cap) and task 68 (build speed cut, live, all 275 tests pass).
-- Working on now: task 69, build speed part 2: checking today's cut on the Mid Endgame and Acts 3-4 stages, then the next slowest steps.
-- Still open: 66 (practice turning a big patch's notes into changes), 29 (freeze rules, blocked on game data), 53 (needs your PC with the game installed).
+## What the server session did today
+- **Task 70 done:** a faster engine (2026-12-01.1) is live. The build search got 17% faster with the same results.
+- **Task 71 nearly done:** the next speed-up (builds that look alike share one gear craft) passed its side-by-side test: same results to the digit, search 23% faster (1,212 s down to 936 s). The full test suite was still running when I checked; if it passes, it goes live.
+- Lodestone queue: finished the sweep with 0 failures. No new Lodestone leads or bugs came up tonight.
 
 ## Waiting for you (nothing is blocked)
-- Mageblood rolls: should guides use a typical roll instead of a hand-picked one? A typical roll changes boss damage by -50% to +12% and the engine drops Mageblood in 9 of 12 tests.
-- Several gear orders per guide: Claude suggests no by default (0-39% more boss damage at about 3x the time).
-- Class-weapon rule: whether Whetstone's default should change once its cost is shown.
-
-## Possible bug or lead
-- No new Lodestone leads last night. The only problem is the same one as every night: builds take 42-62 minutes.
+1. Mageblood / Megalomaniac: should guides assume a typical roll instead of a hand-picked one? With a typical roll the engine drops Mageblood for a rare belt in 9 of 12 tests.
+2. Should Whetstone guides try several gear orders? Up to 39% more boss damage, but about 3 times slower. Claude's recommendation: not by default.
+3. Class-weapon rule for Whetstone: later, once the data shows what the rule costs.
 
 ## 3 most useful next steps
-1. Keep going on build speed (task 69): it is the one check every build fails.
-2. Answer the Mageblood roll question when you have a minute; it decides how honest the endgame gear is.
-3. Run task 66 (big-patch practice) so we know how long the day-one patch work really takes.
+1. Finish task 71 (suite, go live), then check it on a second, attack-based prompt.
+2. Keep cutting build time: the search itself is now the biggest piece (about 23 to 27 minutes per build in this run). That needs design work, not small fixes.
+3. Tonight's sweep covers 5 different builds on the faster engine: compare their times to see how close we are to 20 minutes.
 
-Not checked this morning: `git pull` was not allowed in this session, so this report uses the server copy as it was at about 16:00 Berlin.
+## Not checked
+- I couldn't pull the latest repo changes this morning (permission not granted), so the server notes may be a little newer than what I read.
+- I didn't see the final result of task 71's test suite. It was still running.
