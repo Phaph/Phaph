@@ -84,15 +84,15 @@ ASCENDANCIES = ["Deadeye", "Pathfinder", "Amazon", "Spirit Walker", "Ritualist",
 
 def snapshot() -> tuple[str, str]:
     """(snapshot version, overview name) for the newest trade league's builds."""
-    state = get_json("data/index-state")
-    league = newest_trade_league()
-    snap = next(s for s in state["snapshotVersions"] if s["name"] == league)
-    return snap["version"], snap["snapshotName"]
+    import fetch_meta   # poe.ninja's 2026-12 addresses (task 73)
+    _, version, overview = fetch_meta.snapshot(newest_trade_league())
+    return version, overview
 
 
 def characters(version: str, overview: str, limit: int, **filters) -> list[tuple[str, str]]:
     """[(account, character)] from poe.ninja's builds list, with the same filters its page takes (e.g. level="40-65")."""
-    blob = _get(f"{BASE}/builds/{version}/search?" + urllib.parse.urlencode({"overview": overview, **filters}))
+    import fetch_meta
+    blob = fetch_meta.search(version, overview, **filters)
     return list(zip(_column(blob, "account"), _column(blob, "name")))[:limit]
 
 
@@ -153,7 +153,8 @@ def main(argv: list[str] | None = None) -> int:
     for n, (account, name) in enumerate(chars, 1):
         time.sleep(PAUSE)
         try:
-            data = get_json(f"builds/{version}/character", account=account, name=name, overview=overview, timeMachine="")
+            import fetch_meta
+            data = fetch_meta.character(version, overview, account, name)
         except Exception as e:  # noqa: BLE001 - a private or renamed character just gets skipped
             print(f"  skip {name}: {e}", file=sys.stderr)
             continue

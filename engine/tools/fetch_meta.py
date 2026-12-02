@@ -117,32 +117,67 @@ def parse_search(b: bytes, dictionary) -> dict:
     return out
 
 
+# poe.ninja's builds API moved (found 2026-12-02 from the live page, task 73): data/index-state lists buildLeagues
+# (name, url slug) but no versions; the version comes from data/snapshot-versions?league=<slug>; search and character
+# live under /api/protected/poe2/builds/<version>/..., dictionaries under /api/lookup/poe2/builds/dictionary/<hash>.
+# No headers or cookies needed; Cloudflare rate-limits fast bursts (429 after ~60 character calls at 250 ms).
+SITE = "https://poe.ninja"
+
+
+def _site(path: str, **params) -> bytes:
+    url = f"{SITE}/{path}" + (f"?{urllib.parse.urlencode(params)}" if params else "")
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read()
+
+
+def build_leagues() -> list[dict]:
+    return json.loads(_get("data/index-state"))["buildLeagues"]
+
+
+def snapshot(league: str | None = None) -> tuple[str, str, str]:
+    """(league name, snapshot version, overview) for `league` (name), or the first softcore, non-SSF, non-Standard
+    league poe.ninja lists that has a snapshot."""
+    for lg in build_leagues():
+        name = lg["name"]
+        if league and name != league:
+            continue
+        if not league and (lg.get("hardcore") or "SSF" in name or name == "Standard" or lg.get("isPrivate")):
+            continue
+        snaps = json.loads(_get("data/snapshot-versions", league=lg["url"]))
+        if snaps:
+            return name, snaps[0]["version"], snaps[0]["snapshotName"]
+    raise SystemExit(f"No build league {league or ''} found on poe.ninja")
+
+
+def search(version: str, overview: str, **filters) -> bytes:
+    return _site(f"api/protected/poe2/builds/{version}/search", **filters, overview=overview)
+
+
+def dictionary_raw(h: str) -> bytes:
+    return _site(f"api/lookup/poe2/builds/dictionary/{h}")
+
+
+def character(version: str, overview: str, account: str, name: str) -> dict:
+    """account as poe.ninja writes it in URLs: '#' -> '-' (LEVEY#3488 -> LEVEY-3488)."""
+    return json.loads(_site(f"api/protected/characters/poe2/builds/{version}/character", account=account.replace("#", "-"),
+                            name=name, overview=overview, timeMachine=""))
+
+
 def newest_build_league() -> tuple[str, str, str]:
-    """(name, snapshot version, overview) of the first softcore, non-SSF, non-Standard build league."""
-    state = json.loads(_get("data/index-state"))
-    for s in state["snapshotVersions"]:
-        name = s["name"]
-        if not name.startswith(("HC ", "SSF ")) and name != "Standard" and "SSF" not in name:
-            return name, s["version"], s["snapshotName"]
-    raise SystemExit("No build league found on poe.ninja")
+    return snapshot()
 
 
 def fetch(league: str | None = None) -> dict:
-    state = json.loads(_get("data/index-state"))
-    snaps = state["snapshotVersions"]
-    snap = next((s for s in snaps if s["name"] == league), None) if league else None
-    if snap is None:
-        name, version, overview = newest_build_league()
-    else:
-        name, version, overview = snap["name"], snap["version"], snap["snapshotName"]
+    name, version, overview = snapshot(league)
     cache: dict[str, list[str]] = {}
 
     def dictionary(h: str) -> list[str]:
         if h not in cache:
-            cache[h] = ndic(_get(f"builds/dictionary/{h}"))
+            cache[h] = ndic(dictionary_raw(h))
         return cache[h]
 
-    data = parse_search(_get(f"builds/{version}/search", overview=overview), dictionary)
+    data = parse_search(search(version, overview), dictionary)
     return {"league": name, "fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"), **data}
 
 
