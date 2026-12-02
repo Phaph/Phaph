@@ -36,3 +36,17 @@ Checked on the server 2026-11-26 from the PoB PoE 2 copy in our image (`src/Expo
 - Whether zao/ooz still has a current Windows release, and whether it reads the 0.5 / 1.0 bundle format.
 - Whether the export scripts in our PoB version run cleanly on the current client.
 - How long an export takes.
+
+## Result (2026-12-01, Kyle's PC)
+Works. Game 0.5.5h (Steam, D:\SteamLibrary\steamapps\common\Path of Exile 2), PoB dev 601768bd (POB_REF),
+zao/ooz v0.2.4 (Oct 2025, still reads the bundles). Times, warnings and diff: BREAKER_PLAYBOOK.md step 5, task 53.
+Gotchas for launch day:
+- Use PoB's newest **dev** commit, not the newest release tag. v0.23.1 (July) predates the 0.5.5 spec.lua and
+  mods.lua crashed on it with a 56-file junk diff; dev (spec updated Sep 8) gave a 3-line diff.
+- The git checkout has the exe as `runtime\Path{space}of{space}Building-PoE2.exe`: copy it to
+  `Path of Building-PoE2.exe` (same file as the release zip's).
+- Start Dat View with the working folder `src\Export` (the scripts write to `./ggpk/...`).
+- Extraction runs only when a source is (re)loaded: Edit Sources -> New -> Save, or double-click the source,
+  touch the path, Save. A plain Ctrl+F5 tap didn't trigger it (Ctrl must still be held while it restarts).
+- If `NoDefaultCurrentDirectoryInExePath` is set (a Claude Code shell sets it), cmd can't find
+  bun_extract_file.exe and nothing is extracted, with no error: start Dat View from a normal shell or clear it.

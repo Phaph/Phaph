@@ -52,6 +52,17 @@ publishing). Times assume the server (8 cores); heavy runs go through the Breake
 - Staging first (LAUNCH_1.0.md for Whetstone): new POB_REF, full suite, the data tools again.
 - Re-run step 2 on the real data without PATCH; compare with our patched predictions (`tools/patch_check.py`
   per gem) and re-check every lead through the full-build bar.
+- Before PoB ships 1.0: our own export (task 53, engine/EXPORT_DRYRUN.md). Dry run 2026-12-01 on Kyle's PC,
+  game 0.5.5h (Steam), PoB dev 601768bd (our POB_REF), zao/ooz v0.2.4: works. Extraction ~22 s, then
+  skills <5 s, bases <4 s, mods <8 s, passivetree ~15 s, minions <5 s, miscdata <4 s, statdesc <8 s
+  (~2 min of script time, ~10 min with setup). No errors, only warnings (mods "has no stats",
+  "Unknown description function: %s", "Ascendancy group Abyssal Lich not found", BloodClan minion OT path;
+  2 of 223 dat files missing: BlightCraftingTypes, EndGameMapLocation). Diff vs PoB's shipped data:
+  3 files, +3/-1, all real 0.5.5h changes PoB hadn't exported (one stat text, one spectre skill, one minion flag).
+  Must use PoB's newest dev, not the newest release: on v0.23.1 (July, pre-0.5.5) mods.lua crashed
+  (statdesc.lua:148 attempt to index a nil value) and the Mods table read as junk (bases got junk tags);
+  that diff was 56 files, +18156/-18634. On 1.0 day the export only works if PoB's spec.lua already
+  matches 1.0's table layout; if GGG changes the tables, it fails the same way until PoB updates spec.lua.
 
 ## 6. Launch day
 - Re-check every open lead on real 1.0 data (lead_builds.py).
