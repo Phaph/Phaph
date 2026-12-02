@@ -15,7 +15,7 @@ How it fits in a build stage:
 """
 from __future__ import annotations
 
-from gear import (SCORE_FIELDS, Scorer, SlotPlan, Stage, _affix_info, _fill, _tier_choices, _try, _unique_allowed,
+from gear import (HUNT, SCORE_FIELDS, Scorer, SlotPlan, Stage, _affix_info, _fill, _tier_choices, _try, _unique_allowed,
                   _Work, _enforce_rules, count_unique, unique_limit_ok, unique_lines)
 from pob import PoB
 
@@ -121,7 +121,7 @@ def craft_jewels(pob: PoB, stage: Stage, score: Scorer, uniques: bool = True, mi
             log(f"  {w.slot:<12} UNIQUE {w.unique}")
             mods, variants = unique_lines(pob, w.unique_raw)
             plans.append(SlotPlan(w.slot, w.unique.split(",")[-1].strip(), [], w.unique_raw, w.unique,
-                                  mods=mods, variants=variants))
+                                  mods=mods, variants=variants, hunt=list(HUNT.get(w.unique_raw, []))))
         else:
             log(f"  {w.slot:<12} {w.base:<10} " + "; ".join(w.picked))
             plans.append(SlotPlan(w.slot, w.base, w.picked, w.raw(), affix_info=_affix_info(w)))

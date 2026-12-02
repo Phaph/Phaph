@@ -582,7 +582,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   // Where the engine lives. On phaphofbuilding.com the page comes from Cloudflare Pages (always up) and the engine
   // from the home PC through the tunnel at api.phaphofbuilding.com. Anywhere else (local runs, tests) the page and
   // the engine share one host.
-  const PAGE_VERSION = "2026-11-22.1";   // shown in the console, so a report can say which page a tab was running
+  const PAGE_VERSION = "2026-12-02.1";   // shown in the console, so a report can say which page a tab was running
   console.info("Whetstone page", PAGE_VERSION);
   const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
     ? "https://api.phaphofbuilding.com" : "";
@@ -1732,7 +1732,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
         return `<div class="item unique"><div class="item-head"><div><span class="slot">${esc(g.slot)}</span><span class="${baseCls}"${baseStyle}>${esc(name)}</span>
           <span class="kind">Unique</span>${tradeLink(g)}</div>
           ${art(ICONS.uniques?.[name], g.slot)}</div>${(g.variants || []).length
-          ? `<p class="muted" style="margin:6px 0 0;font-size:14px">Choices for this build: ${g.variants.map(esc).join(", ")}</p>` : ""}${(g.mods || []).length
+          ? `<p class="muted" style="margin:6px 0 0;font-size:14px">${(g.hunt || []).length ? "Typical roll" : "Choices for this build"}: ${g.variants.map(esc).join(", ")}${(g.hunt || []).length ? `; hunt for: ${g.hunt.map(esc).join(", ")}` : ""}</p>` : ""}${(g.mods || []).length
           ? `<ul class="impl" style="border:0;text-align:left;color:#c9b38a">${g.mods.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>`;
       }
       const had = new Set(before && !baseChanged ? before.affixes : []);

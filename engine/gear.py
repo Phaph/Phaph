@@ -101,6 +101,7 @@ class SlotPlan:
     implicits: list[str] = field(default_factory=list)   # the base's own modifiers, shown above the affixes
     mods: list[str] = field(default_factory=list)        # a unique's own mods, its chosen variants applied
     variants: list[str] = field(default_factory=list)    # a unique's chosen variants (e.g. Mageblood's Legacy effects)
+    hunt: list[str] = field(default_factory=list)        # with TYPICAL_ROLLS: the variants worth hunting for (best first)
 
 
 def _value_at(text: str, roll: float) -> str:
@@ -554,22 +555,58 @@ def _set_variant(raw: str, key: str, value: int) -> str:
     return "\n".join(lines)
 
 
+# Uniques whose choices are rolled at random (Mageblood: 4 of 14 Legacies, Megalomaniac: 3 of 438 notables). Kyle
+# 2026-12-02: builds wear a typical roll, "average to the top 25% of rolls". So ROLL_SAMPLES random rolls (seeded by the
+# item, so a build always gets the same one) are scored for the build and it wears the one at ROLL_PERCENTILE (0.75:
+# better than 3 in 4 rolls, the top of Kyle's range; 0.5 = the average end). The best roll for the build goes in the
+# card's "hunt for" list. TYPICAL_ROLLS False = always the best roll (the old behaviour: a roll few players own; task 57:
+# on 18 saved Uber builds a median Mageblood beat the build's own belt on 1, the best roll on 14, engine/data/rolls).
+TYPICAL_ROLLS = True
+ROLL_PERCENTILE, ROLL_SAMPLES = 0.75, 40
+HUNT: dict[str, list[str]] = {}   # item text as worn -> the build's best variants (TYPICAL_ROLLS only)
+
+
 def best_variants(pob: PoB, raw: str, slot: str, score: "Scorer") -> str:
-    """For a unique whose mods you choose (Mageblood: four "Legacy of ..." effects), pick each choice in turn as the
-    one that helps this build most. Uniques with version variants ("Pre 0.2.0") keep their current version."""
-    import re
+    """For a unique whose mods are chosen (Mageblood: four "Legacy of ..." effects): the best roll for this build, each
+    choice in turn, or with TYPICAL_ROLLS a typical roll (see ROLL_PERCENTILE). Uniques with version variants
+    ("Pre 0.2.0") keep their current version."""
+    import math, random, re, zlib
     names = [ln[len("Variant: "):] for ln in raw.split("\n") if ln.startswith("Variant: ")]
     if len(names) < 2 or any(re.match(r"\(?Pre \d|Current", n) for n in names):
         return raw
     keys = ["Selected Variant"] + [k for k in VARIANT_KEYS[1:] if HAS_ALT[k] in raw]
     current = pob.calc(SCORE_FIELDS)
+    best, picked = raw, []
     for key in keys:
-        cands = [_set_variant(raw, key, i) for i in range(1, len(names) + 1)]
-        outs = _try(pob, slot, cands)
-        scored = [(score(o, current), i) for i, o in enumerate(outs) if o is not None]
+        cands = [_set_variant(best, key, i) for i in range(1, len(names) + 1)]
+        scored = [(score(o, current), i) for i, o in enumerate(_try(pob, slot, cands)) if o is not None]
         if scored:
-            raw = cands[max(scored)[1]]
-    return raw
+            i = max(scored)[1]
+            best = cands[i]
+            picked.append(names[i])
+    if not TYPICAL_ROLLS:
+        return best
+    k = min(len(keys), len(names))
+    rng = random.Random(zlib.crc32(raw.encode()))
+    combos: set[tuple[int, ...]] = set()
+    if math.comb(len(names), k) <= ROLL_SAMPLES:
+        import itertools
+        combos = set(itertools.combinations(range(1, len(names) + 1), k))
+    else:
+        while len(combos) < ROLL_SAMPLES:
+            combos.add(tuple(sorted(rng.sample(range(1, len(names) + 1), k))))
+    rolls = []
+    for combo in sorted(combos):
+        r = raw
+        for key, v in zip(keys, combo):
+            r = _set_variant(r, key, v)
+        rolls.append(r)
+    scored = sorted((score(o, current), i) for i, o in enumerate(_try(pob, slot, rolls)) if o is not None)
+    if not scored:
+        return best
+    chosen = rolls[scored[round(ROLL_PERCENTILE * (len(scored) - 1))][1]]
+    HUNT[chosen] = list(dict.fromkeys(picked))
+    return chosen
 
 
 def unique_lines(pob: PoB, raw: str) -> tuple[list[str], list[str]]:
@@ -954,7 +991,7 @@ def craft_gear(
             log(f"  {w.slot:<12} UNIQUE {w.unique}")
             mods, variants = unique_lines(pob, w.unique_raw)
             plans.append(SlotPlan(w.slot, w.unique.split(",")[-1].strip(), [], w.unique_raw, w.unique,
-                                  mods=mods, variants=variants))
+                                  mods=mods, variants=variants, hunt=list(HUNT.get(w.unique_raw, []))))
         else:
             log(f"  {w.slot:<12} {w.base:<28} " + "; ".join(w.picked))
             plans.append(SlotPlan(w.slot, w.base, w.picked, w.raw(), affix_info=_affix_info(w),
