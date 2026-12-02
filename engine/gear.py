@@ -555,40 +555,58 @@ def _set_variant(raw: str, key: str, value: int) -> str:
     return "\n".join(lines)
 
 
-# Uniques whose choices are rolled at random (Mageblood: 4 of 14 Legacies, Megalomaniac: 3 of 438 notables). False: each
-# choice is the best for the build (a roll few players own). True: each is the middle-scoring one (a typical roll, so the
-# guide's numbers are what a player is likely to have) and the best ones go in the card's "hunt for" list. Task 57: on 18
-# saved Uber builds a typical Mageblood beats the build's own belt on 1, the best roll on 14 (engine/data/rolls).
-TYPICAL_ROLLS = False
-HUNT: dict[str, list[str]] = {}   # item text as worn -> its best variants for the build (TYPICAL_ROLLS only)
+# Uniques whose choices are rolled at random (Mageblood: 4 of 14 Legacies, Megalomaniac: 3 of 438 notables). Kyle
+# 2026-12-02: builds wear a typical roll, "average to the top 25% of rolls". So ROLL_SAMPLES random rolls (seeded by the
+# item, so a build always gets the same one) are scored for the build and it wears the one at ROLL_PERCENTILE (0.75:
+# better than 3 in 4 rolls, the top of Kyle's range; 0.5 = the average end). The best roll for the build goes in the
+# card's "hunt for" list. TYPICAL_ROLLS False = always the best roll (the old behaviour: a roll few players own; task 57:
+# on 18 saved Uber builds a median Mageblood beat the build's own belt on 1, the best roll on 14, engine/data/rolls).
+TYPICAL_ROLLS = True
+ROLL_PERCENTILE, ROLL_SAMPLES = 0.75, 40
+HUNT: dict[str, list[str]] = {}   # item text as worn -> the build's best variants (TYPICAL_ROLLS only)
 
 
 def best_variants(pob: PoB, raw: str, slot: str, score: "Scorer") -> str:
-    """For a unique whose mods are chosen (Mageblood: four "Legacy of ..." effects), set each choice in turn: the one
-    that helps this build most, or with TYPICAL_ROLLS the middle-scoring one. Uniques with version variants
+    """For a unique whose mods are chosen (Mageblood: four "Legacy of ..." effects): the best roll for this build, each
+    choice in turn, or with TYPICAL_ROLLS a typical roll (see ROLL_PERCENTILE). Uniques with version variants
     ("Pre 0.2.0") keep their current version."""
-    import re
+    import math, random, re, zlib
     names = [ln[len("Variant: "):] for ln in raw.split("\n") if ln.startswith("Variant: ")]
     if len(names) < 2 or any(re.match(r"\(?Pre \d|Current", n) for n in names):
         return raw
     keys = ["Selected Variant"] + [k for k in VARIANT_KEYS[1:] if HAS_ALT[k] in raw]
     current = pob.calc(SCORE_FIELDS)
-    hunt: list[str] = []
-    for n, key in enumerate(keys):
-        cands = [_set_variant(raw, key, i) for i in range(1, len(names) + 1)]
-        outs = _try(pob, slot, cands)
-        scored = sorted((score(o, current), i) for i, o in enumerate(outs) if o is not None)
-        if not scored:
-            continue
-        if not TYPICAL_ROLLS:
-            raw = cands[scored[-1][1]]
-            continue
-        if n == 0:   # the best single choices, measured on the first slot: one per slot, best first
-            hunt = [names[i] for _, i in reversed(scored)][:len(keys)]
-        raw = cands[scored[(len(scored) - 1) // 2][1]]
-    if TYPICAL_ROLLS:
-        HUNT[raw] = hunt
-    return raw
+    best, picked = raw, []
+    for key in keys:
+        cands = [_set_variant(best, key, i) for i in range(1, len(names) + 1)]
+        scored = [(score(o, current), i) for i, o in enumerate(_try(pob, slot, cands)) if o is not None]
+        if scored:
+            i = max(scored)[1]
+            best = cands[i]
+            picked.append(names[i])
+    if not TYPICAL_ROLLS:
+        return best
+    k = min(len(keys), len(names))
+    rng = random.Random(zlib.crc32(raw.encode()))
+    combos: set[tuple[int, ...]] = set()
+    if math.comb(len(names), k) <= ROLL_SAMPLES:
+        import itertools
+        combos = set(itertools.combinations(range(1, len(names) + 1), k))
+    else:
+        while len(combos) < ROLL_SAMPLES:
+            combos.add(tuple(sorted(rng.sample(range(1, len(names) + 1), k))))
+    rolls = []
+    for combo in sorted(combos):
+        r = raw
+        for key, v in zip(keys, combo):
+            r = _set_variant(r, key, v)
+        rolls.append(r)
+    scored = sorted((score(o, current), i) for i, o in enumerate(_try(pob, slot, rolls)) if o is not None)
+    if not scored:
+        return best
+    chosen = rolls[scored[round(ROLL_PERCENTILE * (len(scored) - 1))][1]]
+    HUNT[chosen] = list(dict.fromkeys(picked))
+    return chosen
 
 
 def unique_lines(pob: PoB, raw: str) -> tuple[list[str], list[str]]:
