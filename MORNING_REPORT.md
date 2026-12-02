@@ -1,32 +1,34 @@
-# Morning report: Tuesday 2026-12-01 (08:00 Mazatlan)
+# Morning report, 2026-12-02
 
-## Nightly test run
-- Tonight was a share night: 5 of the 23 test builds (Infernalist, Pathfinder, Chronomancer, Tactician, Acolyte of Chayula). It ran 04:00 to 08:03 UTC.
-- **5 of 5 finished, 0 crashed, 0 hung (no timeouts). 0 of 5 passed every check.**
-- The only failure, on all 5: **too slow.** Each build took 43 to 64 minutes against a 20-minute limit.
-  - Infernalist (Bonestorm, staff): 44 min, 8,835,987 DPS
-  - Pathfinder (Rain of Arrows, bow): 46 min, 973,359 DPS
-  - Chronomancer (Bonestorm, staff): 45 min, 3,531,106 DPS
-  - Tactician (Rapid Shot, crossbow): 64 min, 2,671,130 DPS
-  - Acolyte of Chayula (Flicker Strike, staff): 43 min, 2,056,075 DPS
-- Good news: the same 5 builds are 20% to 41% faster than on 11-29, with damage numbers identical to the digit. So the speed-up changed nothing about the builds.
-- Note: this run used the engine from before today's two speed-ups (tasks 70 and 71), so it doesn't show their effect yet.
+## Last night's test run (5 builds, 1 of the 5 nightly groups)
+- **5 of 5 builds finished. 0 of 5 passed every check.** None hung or timed out, and nothing crashed.
+- **The one failure, on all 5: too slow.** Each build took 30 to 61 minutes (the goal is under 20).
+  - Blood Mage (Bonestorm): 42 min, 2.03M damage
+  - Titan (Supercharged Slam): 35 min, 3.21M
+  - Disciple of Varashta (Bonestorm): 61 min, 4.29M
+  - Witchhunter (Rapid Shot): 41 min, 2.49M
+  - Oracle (Flame Breath): 30 min, 4.35M
+- Good news: the same 5 builds took 34-46% less time than on 11-29.
+- Damage moved a lot since 11-29 (Titan 10.88M down to 3.21M, Witchhunter 3.79M down to 2.49M, Disciple and Oracle up). These numbers mix several engine changes, including Mageblood and Megalomaniac now being counted at a typical roll instead of the best roll. Nobody has worked out how much of each drop comes from which change.
 
-## What the server session did today
-- **Task 70 done:** a faster engine (2026-12-01.1) is live. The build search got 17% faster with the same results.
-- **Task 71 nearly done:** the next speed-up (builds that look alike share one gear craft) passed its side-by-side test: same results to the digit, search 23% faster (1,212 s down to 936 s). The full test suite was still running when I checked; if it passes, it goes live.
-- Lodestone queue: finished the sweep with 0 failures. No new Lodestone leads or bugs came up tonight.
+## What the server session did
+- **Finished task 66 (practice reading a big patch's notes):** it turned the 0.5.0 patch notes into a list of changes in 4 minutes, without looking at the answers first. Gems: 19 of 39 matched Path of Building exactly. 3 more weren't in Path of Building's update, and only 2 were real misreads. Uniques: 18 of 19 right.
+- **Now:** no big task left. The open tasks need the PC, game data that doesn't exist yet, or you.
+- **Held-back messages from quiet hours:** "Breaker queue finished: sweep (0 failed)" (08:29) and the task 66 result above.
+
+## Possible bug
+- The Witchhunter's top-level build (Uber Endgame, 2.49M) does less damage than its Mid Endgame build (3.20M). On 11-29, 3 of 23 builds did this too, so it isn't new. Nobody has looked into why.
+
+## Lodestone (Breaker) leads
+- None new last night.
 
 ## Waiting for you (nothing is blocked)
-1. Mageblood / Megalomaniac: should guides assume a typical roll instead of a hand-picked one? With a typical roll the engine drops Mageblood for a rare belt in 9 of 12 tests.
-2. Should Whetstone guides try several gear orders? Up to 39% more boss damage, but about 3 times slower. Claude's recommendation: not by default.
-3. Class-weapon rule for Whetstone: later, once the data shows what the rule costs.
+- Should Whetstone guides try several gear orders? It costs about 3x the time for 0-39% more boss damage. Claude's recommendation: not by default.
+- Whetstone's rule that each class only uses its own weapons: should it change once we can show what the rule costs?
 
 ## 3 most useful next steps
-1. Finish task 71 (suite, go live), then check it on a second, attack-based prompt.
-2. Keep cutting build time: the search itself is now the biggest piece (about 23 to 27 minutes per build in this run). That needs design work, not small fixes.
-3. Tonight's sweep covers 5 different builds on the faster engine: compare their times to see how close we are to 20 minutes.
+1. Speed up the skill search, which is now the slowest part of a build. This is design work, not a quick fix.
+2. Find out why the Witchhunter's Uber build does less damage than its Mid build.
+3. When you're back at the PC: the PC-only tasks (ladder checks and the Path of Building export).
 
-## Not checked
-- I couldn't pull the latest repo changes this morning (permission not granted), so the server notes may be a little newer than what I read.
-- I didn't see the final result of task 71's test suite. It was still running.
+Note: this morning check couldn't run "git pull" (it needed approval). The local copy already has the server's 12-02 notes. I didn't check whether anything newer is on GitHub.
