@@ -153,6 +153,28 @@ def test_patch_gem_level_field_and_support_types(pob):
     assert abs(pob.calc(["CritChance"])["CritChance"] - c0) < 1e-9
 
 
+def test_patch_gem_rescale_shift_and_set_stats(pob):
+    """Notes' "now X-Y at gem levels A-B" (rescale: ratio interpolated between A and B), "+1 chain at every level"
+    (shift) and a per-level stat set at every level; all undone by patch_reset (task 66)."""
+    def sets(name):
+        g = pob.send("gem_dump", keys=[name])["gems"][name]["sets"]
+        return {s["label"]: s["levels"] for s in (g.values() if isinstance(g, dict) else g)}
+    before = sets("Earthquake")["Aftershock"]
+    a1, a20 = before["1"]["baseMultiplier"], before["20"]["baseMultiplier"]
+    pob.send("patch_gem", skill="Earthquake", set="Aftershock", rescale={"baseMultiplier": [1, a1 * 2, 20, a20 * 3]})
+    after = sets("Earthquake")
+    assert abs(after["Aftershock"]["1"]["baseMultiplier"] - a1 * 2) < 1e-6
+    assert abs(after["Aftershock"]["20"]["baseMultiplier"] - a20 * 3) < 1e-6
+    rm = sets("Rolling Magma")["Rolling Magma"]["20"]["number_of_chains"]
+    pob.send("patch_gem", skill="Rolling Magma", shift={"number_of_chains": 1})
+    assert sets("Rolling Magma")["Rolling Magma"]["20"]["number_of_chains"] == rm + 1
+    pob.send("patch_gem", skill="Rolling Magma", level={"number_of_chains": 7})
+    assert sets("Rolling Magma")["Rolling Magma"]["1"]["number_of_chains"] == 7
+    pob.send("patch_reset")
+    assert sets("Earthquake")["Aftershock"] == before
+    assert sets("Rolling Magma")["Rolling Magma"]["20"]["number_of_chains"] == rm
+
+
 def test_patch_gem_add_remove_rename_stats(pob):
     """Patch-notes mode: constant stats added, removed and renamed on a gem, then reset."""
     pob.new()

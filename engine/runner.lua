@@ -1233,9 +1233,39 @@ function handlers.patch_gem(cmd)
 	if not ge then error("no gem called " .. tostring(cmd.skill or cmd.id)) end
 	local done = {}
 	-- level = {field = value}: every gem level's field (critChance, cooldown, storedUses...) set to value
+	-- (a stat set's per-level stat by that name is set too: "3 seconds at all gem levels"; with set, only that set's)
+	-- shift = {field or stat = delta}: added at every level ("now Chains 3 times at level 1 (previously 2) ... 5 at 20
+	-- (previously 4)")
+	local function eachLevelValue(key, fn)
+		local n = 0
+		for si, set in ipairs(ge.statSets or {}) do
+			if not cmd.set or cmd.set == si or cmd.set == set.label then
+				for i, name in ipairs(set.stats or {}) do
+					if name == key then
+						for _, lv in pairs(set.levels or {}) do
+							if type(lv[i]) == "number" then remember(lv, i); lv[i] = fn(lv[i]); n = n + 1 end
+						end
+					end
+				end
+			end
+		end
+		return n
+	end
 	for field, v in pairs(cmd.level or {}) do
-		for _, lv in pairs(ge.levels or {}) do remember(lv, field); lv[field] = v end
+		local onGem = false
+		for _, lv in pairs(ge.levels or {}) do if lv[field] ~= nil then onGem = true end end
+		if onGem or eachLevelValue(field, function() return v end) == 0 then
+			for _, lv in pairs(ge.levels or {}) do remember(lv, field); lv[field] = v end
+		end
 		table.insert(done, field .. "=" .. tostring(v) .. " at every level")
+	end
+	for key, d in pairs(cmd.shift or {}) do
+		local n = eachLevelValue(key, function(x) return x + d end)
+		for _, lv in pairs(ge.levels or {}) do
+			if type(lv[key]) == "number" then remember(lv, key); lv[key] = lv[key] + d; n = n + 1 end
+		end
+		if n == 0 then error("shift: " .. key .. " not found on " .. id) end
+		table.insert(done, key .. string.format(" %+g at every level", d))
 	end
 	-- require_types = {"Damage", ...}: a support's requireSkillTypes replaced (what it may support)
 	if cmd.require_types then
@@ -1249,7 +1279,7 @@ function handlers.patch_gem(cmd)
 		table.insert(done, "supports: " .. table.concat(cmd.require_types, " / "))
 	end
 	for si, set in ipairs(ge.statSets or {}) do
-		if not cmd.set or cmd.set == si then
+		if not cmd.set or cmd.set == si or cmd.set == set.label then
 			for _, cs in ipairs(set.constantStats or {}) do
 				local v = cmd.constant and cmd.constant[cs[1]]
 				if v ~= nil then remember(cs, 2); cs[2] = v; table.insert(done, cs[1] .. "=" .. v) end
@@ -1284,11 +1314,63 @@ function handlers.patch_gem(cmd)
 			end
 		end
 	end
+	-- base_multiplier: the damage multiplier scaled. No set: the gem's and every stat set's own ("deals 10% more
+	-- damage"); with set (index or label, e.g. "Aftershock"): only that set's own, or the gem's if it has none.
 	if cmd.base_multiplier then
-		for _, lv in pairs(ge.levels or {}) do
-			if lv.baseMultiplier then remember(lv, "baseMultiplier"); lv.baseMultiplier = lv.baseMultiplier * cmd.base_multiplier end
+		local own = false
+		for si, set in ipairs(ge.statSets or {}) do
+			if not cmd.set or cmd.set == si or cmd.set == set.label then
+				for _, lv in pairs(set.levels or {}) do
+					if lv.baseMultiplier then own = true; remember(lv, "baseMultiplier"); lv.baseMultiplier = lv.baseMultiplier * cmd.base_multiplier end
+				end
+			end
 		end
-		table.insert(done, "baseMultiplier x" .. cmd.base_multiplier)
+		if not cmd.set or not own then
+			for _, lv in pairs(ge.levels or {}) do
+				if lv.baseMultiplier then remember(lv, "baseMultiplier"); lv.baseMultiplier = lv.baseMultiplier * cmd.base_multiplier end
+			end
+		end
+		table.insert(done, "baseMultiplier x" .. cmd.base_multiplier .. (cmd.set and (" (" .. cmd.set .. ")") or ""))
+	end
+	-- rescale = {key = {lvA, newA, lvB, newB}}: patch notes' "now X-Y at gem levels A-B". The ratio new / old is taken
+	-- at levels A and B, interpolated linearly by level between them (held outside), and applied at every level, so
+	-- the game's curve keeps its shape. key: a gem level field (cooldown, critChance, attackSpeedMultiplier,
+	-- baseMultiplier) or a stat set's per-level stat by name; with set, baseMultiplier is that set's own.
+	local function ratioAt(r, ra, rb, lvl)
+		if lvl <= r[1] then return ra elseif lvl >= r[3] then return rb end
+		return ra + (rb - ra) * (lvl - r[1]) / (r[3] - r[1])
+	end
+	for key, r in pairs(cmd.rescale or {}) do
+		local hit = false
+		local function apply(levels, get, put)
+			local a, b = levels[r[1]] and get(levels[r[1]]), levels[r[3]] and get(levels[r[3]])
+			if not (a and b) or a == 0 or b == 0 then return end
+			local ra, rb = r[2] / a, r[4] / b
+			for lvl, lv in pairs(levels) do
+				local v = get(lv)
+				if type(v) == "number" then put(lv, v * ratioAt(r, ra, rb, lvl)) end
+			end
+			hit = true
+			table.insert(done, key .. string.format(" x%.3f..x%.3f (levels %d-%d)", ra, rb, r[1], r[3]))
+		end
+		for si, set in ipairs(ge.statSets or {}) do
+			if not cmd.set or cmd.set == si or cmd.set == set.label then
+				if key == "baseMultiplier" then
+					apply(set.levels or {}, function(lv) return lv.baseMultiplier end,
+						function(lv, v) remember(lv, "baseMultiplier"); lv.baseMultiplier = v end)
+				else
+					for i, name in ipairs(set.stats or {}) do
+						if name == key then
+							apply(set.levels or {}, function(lv) return lv[i] end, function(lv, v) remember(lv, i); lv[i] = v end)
+						end
+					end
+				end
+			end
+		end
+		if not hit then
+			apply(ge.levels or {}, function(lv) return lv[key] end, function(lv, v) remember(lv, key); lv[key] = v end)
+		end
+		if not hit then error("rescale: " .. key .. " not found on " .. id) end
 	end
 	build.buildFlag = true
 	frame()
@@ -1344,8 +1426,21 @@ function handlers.gem_dump(cmd)
 				sets[si] = cs
 			end
 			local l1, l20 = ge.levels and ge.levels[1] or {}, ge.levels and ge.levels[20] or {}
-			out[key] = { id = id, require = req, constant = sets,
+			-- per stat set: label, own damage multiplier and per-level stats at levels 1 and 20 (for rescale)
+			local per = {}
+			for si, set in ipairs(ge.statSets or {}) do
+				local lv = {}
+				for _, L in ipairs({ 1, 20 }) do
+					local row = set.levels and set.levels[L] or {}
+					local st = { baseMultiplier = row.baseMultiplier }
+					for i, name in ipairs(set.stats or {}) do if type(row[i]) == "number" then st[name] = row[i] end end
+					lv[tostring(L)] = st
+				end
+				per[si] = { label = set.label, levels = lv }
+			end
+			out[key] = { id = id, require = req, constant = sets, sets = per,
 				crit = { l1.critChance, l20.critChance }, cooldown = { l1.cooldown, l20.cooldown },
+				attack_speed = { l1.attackSpeedMultiplier, l20.attackSpeedMultiplier },
 				base_multiplier = { l1.baseMultiplier, l20.baseMultiplier } }
 		end
 	end

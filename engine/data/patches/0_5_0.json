@@ -1,0 +1,704 @@
+{
+ "patch": "0.5.0 (practice, task 66: written 2026-12-02 from the notes at poe2db.tw/Version_0.5.0 and PoB v0.15.0's data only, before looking at PoB v0.16.0)",
+ "_not_expressed": "Gathering Storm, Ghost Dance / Time of Need rewording (CDR), Eternal Rage, Feral Invocation, Flame Breath energy penalty, Grim Feast cooldown, Lightning Arrow chaining, Mirage Archer channelling, Shattering Spite, Tame Beast's new 40-84% more damage (no stat name), Snipe's 33-50% vs unique, Infernal Legion II fire res, Bhatair's per-2-rage, Corrupting Cry / Decaying Hex / Paquate's / Doedre's reworks, seal rules, quality changes (Boneshatter, Ice Strike, Shred, Whirling Assault, Fragmentation Rounds, Poisonburst, Toxic Growth, Gathering Storm), mana costs, command skill movement, Advancing Storm / Morgana's Tempest, Atziri's Impatience, Atziri's Acuity / Reverie / Zerphi's / Hollow Mask / Svalinn / Glowswarm / Eshtera-Safrin-Zaida reworks, the 0.5 passive tree and ascendancies (needs PoB's tree).",
+ "changes": [
+  {
+   "gem": "Comet",
+   "set": "Comet",
+   "rescale": {
+    "spell_minimum_base_cold_damage": [
+     11,
+     212,
+     20,
+     787
+    ],
+    "spell_maximum_base_cold_damage": [
+     11,
+     318,
+     20,
+     1181
+    ]
+   },
+   "note": "Comet: Now deals 212 to 318 Cold Damage at Gem level 11 (previously 223 to 335), scaling up to 787 to 1181 damage at Gem level 20 (previously 829 to 1243)."
+  },
+  {
+   "gem": "Comet",
+   "set": "Fire-Infused",
+   "rescale": {
+    "spell_minimum_base_cold_damage": [
+     11,
+     212,
+     20,
+     787
+    ],
+    "spell_maximum_base_cold_damage": [
+     11,
+     318,
+     20,
+     1181
+    ],
+    "spell_minimum_base_fire_damage": [
+     11,
+     212,
+     20,
+     787
+    ],
+    "spell_maximum_base_fire_damage": [
+     11,
+     318,
+     20,
+     1181
+    ]
+   },
+   "note": "Fire-Infused Comet now deals 212 to 318 Fire and Cold Damage at Gem level 11 (previously 279 to 418), scaling to 787 to 1181 Fire and Cold Damage at Gem level 20 (previously 1036 to 1554)."
+  },
+  {
+   "gem": "Cull the Weak",
+   "rescale": {
+    "baseMultiplier": [
+     3,
+     1.09,
+     20,
+     2.81
+    ]
+   },
+   "level": {
+    "attackSpeedMultiplier": -25
+   },
+   "constant": {
+    "base_melee_dash_range": 75
+   },
+   "note": "Cull The Weak: Now Deals 109-281% of Attack Damage at Gem Levels 3-20 (previously 60%-156%). Attack speed is now 75% of base (previously 60%). The Maximum Dash range has been increased by 15%."
+  },
+  {
+   "gem": "Earthquake",
+   "set": "Aftershock",
+   "rescale": {
+    "baseMultiplier": [
+     1,
+     1.84,
+     20,
+     6.66
+    ]
+   },
+   "note": "Earthquake: Aftershock now deals 184-666% of Attack damage at Gem levels 1-20 (previously 160-580%)."
+  },
+  {
+   "id": "FortifyingCryShockwavePlayer",
+   "level": {
+    "off_hand_minimum_added_physical_damage_per_15_shield_armour": 5,
+    "off_hand_maximum_added_physical_damage_per_15_shield_armour": 7
+   },
+   "note": "Fortifying Cry: Shield Wave now deals 5 to 7 Added Physical Damage per 15 Armour on Shield (previously 6 to 8)."
+  },
+  {
+   "gem": "Freezing Salvo",
+   "rescale": {
+    "active_skill_chill_effect_+%_final": [
+     3,
+     34,
+     20,
+     68
+    ],
+    "active_skill_hit_damage_freeze_multiplier_+%_final": [
+     3,
+     34,
+     20,
+     68
+    ]
+   },
+   "note": "Freezing Salvo: Now has 34-68% more Magnitude of Chill inflicted and more Freeze Buildup at Gem levels 3-20 (previously 56-107%)."
+  },
+  {
+   "gem": "Ice Shot",
+   "set": "Shards",
+   "remove": [
+    "active_skill_hit_damage_freeze_multiplier_+%_final"
+   ],
+   "note": "Ice Shot: Ice Shards no longer have 25% more Freeze Buildup."
+  },
+  {
+   "id": "MagmaSprayPlayer",
+   "level": {
+    "off_hand_minimum_added_fire_damage_per_15_shield_armour": 5,
+    "off_hand_maximum_added_fire_damage_per_15_shield_armour": 7,
+    "off_hand_minimum_added_fire_damage_per_15_shield_evasion": 5,
+    "off_hand_maximum_added_fire_damage_per_15_shield_evasion": 7
+   },
+   "note": "Magma Barrier: Now deals 5 to 7 Added Fire Damage per 15 Armour and Evasion on Shield (previously 6 to 8)."
+  },
+  {
+   "gem": "Oil Barrage",
+   "set": "Base",
+   "base_multiplier": 1.1,
+   "note": "Oil Barrage now deals 10% more damage at all levels"
+  },
+  {
+   "gem": "Oil Barrage",
+   "set": "Empowered",
+   "base_multiplier": 0.9,
+   "constant": {
+    "electric_spit_empowered_channel_consume_power_charge_per_X_ms": 1500
+   },
+   "note": "while Empowered Oil Barrage now deals 10% less damage at all levels. Empowered Oil Barrage now consumes a power charge every 1.5 seconds (previously every 2 seconds)."
+  },
+  {
+   "gem": "Poisonburst Arrow",
+   "set": "Poison Burst",
+   "level": {
+    "base_skill_effect_duration": 3000
+   },
+   "note": "Poisonburst Arrow: Poison duration is now 3 seconds at all Gem levels (previously 3-4.9 seconds at Gem levels 1-20)."
+  },
+  {
+   "gem": "Pounce",
+   "rescale": {
+    "cooldown": [
+     3,
+     6,
+     20,
+     5.1
+    ]
+   },
+   "note": "Pounce: Now has a Cooldown of 6-5.1 seconds at gem levels 3-20 (previously 4.9-4 seconds)."
+  },
+  {
+   "gem": "Rend",
+   "set": "Lightning-Charged",
+   "rescale": {
+    "baseMultiplier": [
+     1,
+     1.3,
+     20,
+     4.05
+    ]
+   },
+   "note": "Rend: Lightning-Charged Rend now deals 130-405% Attack Damage at levels 1-20 (previously 120-586%)."
+  },
+  {
+   "gem": "Resonating Shield",
+   "level": {
+    "off_hand_minimum_added_physical_damage_per_15_shield_armour": 5,
+    "off_hand_maximum_added_physical_damage_per_15_shield_armour": 7
+   },
+   "note": "Resonating Shield: Now deals 5 to 7 Added Physical Damage per 15 Armour on Shield (previously 6 to 8)."
+  },
+  {
+   "gem": "Shield Wall",
+   "level": {
+    "off_hand_minimum_added_physical_damage_per_15_shield_armour": 5,
+    "off_hand_maximum_added_physical_damage_per_15_shield_armour": 7
+   },
+   "note": "Shield Wall: Now deals 5 to 7 Added Physical Damage per 15 Armour on Shield (previously 6 to 8)."
+  },
+  {
+   "gem": "Rolling Magma",
+   "shift": {
+    "number_of_chains": 1
+   },
+   "note": "Rolling Magma: Now Chains 3 times at Gem level 1 (previously 2), scaling up to Chain 5 times at Gem level 20 (previously 4)."
+  },
+  {
+   "gem": "Rolling Slam",
+   "set": "First Slam",
+   "rescale": {
+    "baseMultiplier": [
+     1,
+     0.75,
+     20,
+     2.72
+    ]
+   },
+   "note": "Rolling Slam: Now has +1 second to total Attack time (previously +1.5 seconds). First Slam 75-272% at 1-20 (previously 90-367%)."
+  },
+  {
+   "gem": "Rolling Slam",
+   "set": "Second Slam",
+   "rescale": {
+    "baseMultiplier": [
+     1,
+     1.5,
+     20,
+     5.43
+    ]
+   },
+   "note": "Second Slam now deals 150-543% of Attack Damage at Gem levels 1-20 (previously 180-735%)."
+  },
+  {
+   "gem": "Rolling Slam",
+   "constant": {
+    "total_attack_time_+_ms": 1000
+   },
+   "note": "Rolling Slam: Now has +1 second to total Attack time (previously +1.5 seconds)."
+  },
+  {
+   "gem": "Snipe",
+   "set": "Arrow",
+   "rescale": {
+    "baseMultiplier": [
+     3,
+     1.21,
+     20,
+     3.12
+    ]
+   },
+   "note": "Snipe: Now deals 121-312% of Attack Damage at Gem levels 3-20 (previously 133-343%)"
+  },
+  {
+   "gem": "Snipe",
+   "set": "Explosion",
+   "rescale": {
+    "baseMultiplier": [
+     3,
+     4.84,
+     20,
+     14.49
+    ]
+   },
+   "note": "Explosion now deals 484-1449% of Attack Damage at Gem levels 3-20 (previously 454-1358%)."
+  },
+  {
+   "gem": "Snipe",
+   "set": "Icy Blast",
+   "rescale": {
+    "baseMultiplier": [
+     3,
+     7.64,
+     20,
+     30.67
+    ]
+   },
+   "constant": {
+    "active_skill_base_area_of_effect_radius": 30
+   },
+   "note": "Icy Blast now deals 764-3067% of Attack Damage at Gem levels 3-20 (previously 913-3062%). Icy blast Explosion radius is now 3 metres (previously 3.2). (33-50% more vs Unique at 3-20: level 20 unchanged at 50; not expressed)"
+  },
+  {
+   "gem": "Tempest Bell",
+   "constant": {
+    "base_number_of_tempest_bells_allowed": 3
+   },
+   "note": "Tempest Bell: maximum number of active Bells increased to 3 (previously 1)."
+  },
+  {
+   "gem": "Tempest Bell",
+   "set": "Shockwave",
+   "rescale": {
+    "baseMultiplier": [
+     3,
+     0.45,
+     20,
+     1.19
+    ]
+   },
+   "constant": {
+    "bell_shockwave_cooldown_ms": 300
+   },
+   "note": "Its Shockwave now deals 45-119% of Attack Damage at Gem levels 3-20 (previously 60-132%), and can trigger once every 0.3 seconds instead of 0.25 seconds."
+  },
+  {
+   "gem": "Toxic Growth",
+   "constant": {
+    "base_number_of_projectiles": 5,
+    "number_of_poisonbloom_arrow_bloom_allowed": 5
+   },
+   "note": "Toxic Growth: Now fires 5 Pustules (previously 4), with a Limit of 5 Pustules (previously 12)."
+  },
+  {
+   "gem": "Volcano",
+   "level": {
+    "critChance": 8
+   },
+   "note": "Volcano: Now has a base Critical Hit Chance of 8% (previously 5%)."
+  },
+  {
+   "gem": "Wing Blast",
+   "set": "Shockwave",
+   "base_multiplier": 1.25,
+   "note": "Wing Blast: Shockwave now deals 25% more damage at all Levels."
+  },
+  {
+   "id": "DefianceBannerPlayer",
+   "constant": {
+    "active_skill_base_area_of_effect_radius": 60
+   },
+   "remove": [
+    "movement_speed_+%_final_while_performing_action"
+   ],
+   "note": "Defiance Banner, Dread Banner, and War Banner: No longer have a Movement Speed penalty during use. Now have a Banner Aura base radius of 6 metres (previously 4.5)."
+  },
+  {
+   "id": "DreadBannerPlayer",
+   "constant": {
+    "active_skill_base_area_of_effect_radius": 60
+   },
+   "remove": [
+    "movement_speed_+%_final_while_performing_action"
+   ],
+   "note": "Defiance Banner, Dread Banner, and War Banner: No longer have a Movement Speed penalty during use. Now have a Banner Aura base radius of 6 metres (previously 4.5)."
+  },
+  {
+   "id": "WarBannerPlayer",
+   "constant": {
+    "active_skill_base_area_of_effect_radius": 60
+   },
+   "remove": [
+    "movement_speed_+%_final_while_performing_action"
+   ],
+   "note": "Defiance Banner, Dread Banner, and War Banner: No longer have a Movement Speed penalty during use. Now have a Banner Aura base radius of 6 metres (previously 4.5)."
+  },
+  {
+   "gem": "Ghost Dance",
+   "rescale": {
+    "base_skill_effect_duration": [
+     4,
+     11700,
+     20,
+     10100
+    ]
+   },
+   "note": "Ghost Dance: Now Gains a Ghost Shroud every 11.7-10.1 seconds at Gem levels 4-20 (previously 7.6-6.1)."
+  },
+  {
+   "gem": "Time of Need",
+   "rescale": {
+    "base_skill_effect_duration": [
+     8,
+     9300,
+     20,
+     8100
+    ]
+   },
+   "note": "Time of Need: interval reduced to 9.3-8.1 seconds at Gem levels 8-20 (previously 11.3-10.1)."
+  },
+  {
+   "gem": "Culmination II",
+   "constant": {
+    "base_combo_stacks_decay_delay_ms": 6000,
+    "skill_maximum_number_of_combo_stacks": 10,
+    "support_damage_+%_final_per_combo_stack": 4
+   },
+   "remove": [
+    "combo_falloff_speed_+%"
+   ],
+   "note": "Culmination II: No longer has Combo count loss 50% slower. Lose Combo after 6 seconds (previously 4). Up to 10 Combo (previously 20), 4% more Damage per Combo (previously 2%)."
+  },
+  {
+   "gem": "Infernal Legion I",
+   "constant": {
+    "minion_fire_damage_%_of_maximum_life_taken_per_minute": 600,
+    "support_minions_ignite_for_%_max_life": 10
+   },
+   "note": "Infernal Legion I: Minions take 10% of their maximum Life as Fire Damage per second (previously 20%), Ignite as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life (previously 20%). (II: +20% minion Fire Resistance, not expressed)"
+  },
+  {
+   "gem": "Infernal Legion II",
+   "constant": {
+    "minion_fire_damage_%_of_maximum_life_taken_per_minute": 600,
+    "support_minions_ignite_for_%_max_life": 10
+   },
+   "note": "Infernal Legion II: Minions take 10% of their maximum Life as Fire Damage per second (previously 20%), Ignite as though dealing Base Fire Damage equal to 10% of Minion's Maximum Life (previously 20%). (II: +20% minion Fire Resistance, not expressed)"
+  },
+  {
+   "gem": "Rage I",
+   "require_types": [
+    "Melee",
+    "Minion"
+   ],
+   "note": "Rage I, Rage II, and Rage III: Can now support Minion Skills."
+  },
+  {
+   "gem": "Rage II",
+   "require_types": [
+    "Melee",
+    "Minion"
+   ],
+   "note": "Rage I, Rage II, and Rage III: Can now support Minion Skills."
+  },
+  {
+   "gem": "Rage III",
+   "require_types": [
+    "Melee",
+    "Minion"
+   ],
+   "note": "Rage I, Rage II, and Rage III: Can now support Minion Skills."
+  },
+  {
+   "gem": "Uhtred's Augury",
+   "constant": {
+    "supported_active_skill_gem_level_+_if_two_other_supports": 2
+   },
+   "note": "Uhtred's Augury: +2 to level if exactly two other supports (previously +3)."
+  },
+  {
+   "gem": "Uhtred's Omen",
+   "constant": {
+    "supported_active_skill_gem_level_+_if_one_other_support": 2
+   },
+   "note": "Uhtred's Omen: +2 to level if exactly one other Support (previously +3)."
+  },
+  {
+   "gem": "Volt",
+   "constant": {
+    "support_static_charge_charge_gain_per_metre": 2,
+    "support_static_charge_%_damage_gained_as_lightning_per_10_charge": 10
+   },
+   "note": "Volt: 2 Voltaic Charge per metre (previously 3). 1% of Damage as extra Lightning per Voltaic Charge consumed (previously 5% per ten) = 10 per ten."
+  },
+  {
+   "gem": "Ratha's Assault",
+   "constant": {
+    "attack_speed_+%": 10,
+    "crossbow_load_x_bolts_on_dodge": 4,
+    "support_double_barrel_number_of_crossbow_bolts_+": 3
+   },
+   "note": "Ratha's Assault: Load 4 Bolts When You Dodge (previously 5), Load 3 Additional Bolts (previously 4), 10% Increased Attack Speed (previously 20%)."
+  },
+  {
+   "gem": "Bhatair's Vengeance",
+   "constant": {
+    "supported_skill_grants_shatter_fang_to_you_and_allies_in_presence_for_base_X_ms_on_freeze": 15000
+   },
+   "note": "Bhatair's Vengeance: ... for 15 seconds (previously 20). (per 2 Rage instead of 1: no stat for it in the old data, not expressed)"
+  },
+  {
+   "gem": "Salvo",
+   "constant": {
+    "support_salvo_additional_projectiles_fired_per_seal": 1,
+    "support_salvo_maximum_seals": 6,
+    "support_salvo_seals_gain_base_interval_ms": 1000
+   },
+   "note": "Salvo Support: gains a Seal every 1 second (previously 2), up to 6 (previously 3), one projectile per Seal (previously 2)."
+  },
+  {
+   "gem": "Arjun's Medal",
+   "constant": {
+    "chance_to_load_a_bolt_on_killing_an_enemy_%": 25
+   },
+   "note": "Arjun's Medal: 25% chance to load a bolt on Killing Blow (previously 100%)."
+  },
+  {
+   "gem": "Dialla's Desire",
+   "constant": {
+    "supported_active_skill_gem_quality_%": 5
+   },
+   "note": "Dialla's Desire: +5% to Quality of Supported Skills (previously +10%)."
+  },
+  {
+   "unique": "Hyrri's Ire",
+   "replace": [
+    [
+     "{variant:2}(200-250)% increased Evasion Rating",
+     "{variant:2}(100-150)% increased Evasion Rating"
+    ],
+    [
+     "{variant:2}Gain (15-25)% of Damage as Extra Cold Damage",
+     "{variant:2}Gain (10-20)% of Damage as Extra Cold Damage"
+    ]
+   ],
+   "note": "Hyrri's Ire: 100-150% Increased Evasion Rating (previously 200-250%), Gain 10-20% of Damage as Extra Cold Damage (previously 15-25%)."
+  },
+  {
+   "unique": "The Brass Dome",
+   "replace": [
+    [
+     "{variant:3}(700-800)% increased Armour",
+     "{variant:3}(500-600)% increased Armour"
+    ]
+   ],
+   "note": "The Brass Dome: 500-600% increased Armour (previously 700-800%)."
+  },
+  {
+   "unique": "Keeper of the Arc",
+   "replace": [
+    [
+     "{variant:2}(150-250)% increased Armour and Energy Shield",
+     "{variant:2}(240-340)% increased Armour and Energy Shield"
+    ]
+   ],
+   "note": "Keeper of the Arc: 240-340% increased Armour and Energy Shield (previously 150-250%)."
+  },
+  {
+   "unique": "Blackflame",
+   "replace": [
+    [
+     "{tags:fire}Enemies Ignited by you take Chaos Damage instead of Fire Damage from Ignite",
+     ""
+    ],
+    [
+     "50% increased Ignite Magnitude",
+     "(80-100)% increased Ignite Magnitude"
+    ],
+    [
+     "{tags:fire}50% reduced Ignite Duration on Enemies",
+     "{tags:fire}(60-75)% reduced Ignite Duration on Enemies"
+    ]
+   ],
+   "add": [
+    "Withered you inflict also increases Fire Damage taken",
+    "Ignite you Inflict deals Chaos Damage instead of Fire damage",
+    "Withered does not expire on enemies Ignited by you"
+   ],
+   "note": "Blackflame: no longer 'Enemies Ignited by you take Chaos Damage instead of Fire Damage from Ignite'; now Withered you inflict also increases Fire Damage taken, Ignite you Inflict deals Chaos Damage instead of Fire damage, Withered does not expire on enemies Ignited by you; 80-100% increased Ignite Magnitude (previously 50%), 60-75% reduced Ignite Duration (previously 50%)."
+  },
+  {
+   "unique": "Blistering Bond",
+   "add": [
+    "Fire Damage also Contributes to Bleeding Magnitude",
+    "Bleeding you Inflict deals Fire damage instead of Physical damage"
+   ],
+   "note": "Blistering Bond: now has Fire Damage also Contributes to Bleeding Magnitude, and Bleeding you Inflict deals Fire damage instead of Physical damage."
+  },
+  {
+   "unique": "Radiant Grief",
+   "replace": [
+    [
+     "as though dealt 100 Base Fire Damage",
+     "as though dealt 200 Base Fire Damage"
+    ]
+   ],
+   "note": "Radiant Grief: Ignited as though dealt 200 Base Fire Damage (previously 100)."
+  },
+  {
+   "unique": "Levinstone",
+   "replace": [
+    [
+     "{tags:lightning}+1 to Level of all Lightning Skills",
+     "Lightning Skills Chain +1 times"
+    ]
+   ],
+   "note": "Levinstone: no longer +1 to Level of all Lightning Skills; now Lightning Skills Chain +1 times."
+  },
+  {
+   "unique": "Sine Aequo",
+   "replace": [
+    [
+     "{variant:2}(100-150)% increased Armour, Evasion and Energy Shield",
+     "{variant:2}(150-200)% increased Armour, Evasion and Energy Shield"
+    ],
+    [
+     "{variant:2}Enemies Immobilised by you take 20% more Damage",
+     "{variant:2}(30-50)% increased Damage against Immobilised Enemies"
+    ]
+   ],
+   "note": "Sine Aequo: 150-200% increased Armour, Evasion and Energy Shield (previously 100-150%); no longer Immobilised take 20% more Damage; now 30-50% increased Damage against Immobilised Enemies."
+  },
+  {
+   "unique": "Seed of Cataclysm",
+   "replace": [
+    [
+     "{tags:caster}(30-50)% increased Critical Spell Damage Bonus\n",
+     ""
+    ]
+   ],
+   "add": [
+    "5% reduced Critical Spell Damage Bonus per Critical Hit you've dealt with Spells Recently",
+    "(15-30)% chance for Spell Damage with Critical Hits to be Lucky"
+   ],
+   "note": "Seed of Cataclysm: no longer 30-50% increased Critical Spell Damage Bonus; now 5% reduced Critical Spell Damage Bonus per Critical Hit you've dealt with Spells Recently, and 15-30% chance for Spell Damage with Critical Hits to be Lucky."
+  },
+  {
+   "unique": "Death's Harp",
+   "replace": [
+    [
+     "Bow Attacks fire 3 additional Arrows\n",
+     ""
+    ],
+    [
+     "+50% Surpassing chance to fire an additional Arrow",
+     "+(250-330)% Surpassing chance to fire an additional Arrow"
+    ]
+   ],
+   "note": "Death's Harp: no longer Bow Attacks Fire 3 Additional Arrows; now +250-330% Surpassing Chance to Fire an Additional Arrow."
+  },
+  {
+   "unique": "Chober Chaber",
+   "add": [
+    "+(2-3) to Level of all Minion Skills"
+   ],
+   "note": "Chober Chaber: now +2-3 to Level of All Minion Skills."
+  },
+  {
+   "unique": "Carnage Heart",
+   "add": [
+    "(25-50)% increased Damage while Leeching"
+   ],
+   "note": "Carnage Heart: now 25-50% increased Damage while Leeching."
+  },
+  {
+   "unique": "Ab Aeterno",
+   "replace": [
+    [
+     "10% less Movement and Skill Speed per Dodge Roll in the past 20 seconds",
+     ""
+    ],
+    [
+     "{variant:2}(100-150)% increased Armour, Evasion and Energy Shield",
+     "{variant:2}(200-250)% increased Armour, Evasion and Energy Shield"
+    ]
+   ],
+   "note": "Ab Aeterno: no longer 10% less Movement and Skill Speed per Dodge Roll; 200-250% increased Armour, Evasion and Energy Shield (previously 100-150%)."
+  },
+  {
+   "unique": "Soul Mantle",
+   "replace": [
+    [
+     "(20-30)% reduced Totem Life",
+     "+75 to Spirit"
+    ]
+   ],
+   "note": "Soul Mantle: no longer 20-30% reduced Totem Life; now +75 to Spirit."
+  },
+  {
+   "unique": "Plaguefinger",
+   "add": [
+    "Cannot inflict Elemental Ailments"
+   ],
+   "note": "Plaguefinger: now Cannot inflict Elemental Ailments."
+  },
+  {
+   "unique": "Prized Pain",
+   "replace": [
+    [
+     "Deal your Thorns Damage to Enemies you Stun with Melee Attacks",
+     "(15-25)% chance to deal your Thorns damage to enemies you Hit with Melee Attacks"
+    ]
+   ],
+   "note": "Prized Pain: no longer Thorns on Stun; now 15-25% chance to deal your Thorns damage to enemies you Hit with Melee Attacks."
+  },
+  {
+   "unique": "Elevore",
+   "replace": [
+    [
+     "Charms gain 0.5 charges per Second",
+     "Charms gain 1 charges per Second"
+    ],
+    [
+     "{variant:2}+1 Charm Slot",
+     "{variant:2}+(1-2) Charm Slots"
+    ]
+   ],
+   "note": "Elevore: Charms gain 1 Charge per second (previously 0.5), +1-2 Charm Slots (previously +1)."
+  },
+  {
+   "unique": "Sierran Inheritance",
+   "replace": [
+    [
+     "(30-50)% faster start of Energy Shield Recharge",
+     "(15-30)% increased Energy Shield Recharge Rate"
+    ]
+   ],
+   "note": "Sierran Inheritance: 15-30% increased Energy Shield Recharge Rate instead of 30-50% faster start of Energy Shield Recharge."
+  },
+  {
+   "unique": "Apep's Supremacy",
+   "replace": [
+    [
+     "(30-50)% faster start of Energy Shield Recharge\n",
+     ""
+    ]
+   ],
+   "note": "Apep's Supremacy: no longer 30-50% faster start of Energy Shield Recharge."
+  }
+ ]
+}

@@ -1130,3 +1130,18 @@ data/breaker/blind_unlocked.json data/breaker/blind_unlocked_51.json 5` (old = 1
   to a staff spell in the search.
 - **Verdict:** no find. The blind search alone can't rank across weapon kinds (known since task 38); Lodestone's ranking has to come from full-build
   finalists per weapon type (task 38's re-run, after the Saturday sweep). Task 48 closes.
+
+### Patch-notes practice on a big patch: 0.4 -> 0.5.0 (2026-12-02, task 66)
+Blind changes file data/patches/0_5_0.json (65 entries: 46 gem, 19 unique) from poe2db.tw/Version_0.5.0 and PoB v0.15.0
+only; 4 min 7 s from notes text to file by the server clock. New change types for it: `rescale` (notes' "X-Y at gem
+levels A-B": new / old ratio at A and B, interpolated between), `shift` (+1 chain at every level), `level` now also sets a
+stat set's per-level stat, `set` takes a label ("Aftershock"), and `base_multiplier` reaches a stat set's own multiplier.
+patch_check now compares per-set multipliers and per-level stats within 1%, and prints only the differing stats.
+**Graded** (data/patches/0_5_0_grade.txt): gems vs PoB v0.17.0 (v0.16.0 had the tree but no gem numbers): 19 of 39 gems
+match (3 of 39 unpatched); of the rest, by hand, only 2 are our misreads (Oil Barrage: charge interval put on one part
+only, and PoB's "10% more" is x1.125; Rage I-III minion support isn't in PoB at all). The others are stat renames PoB
+made with the patch, level-1 values outside the notes' range, or changes the notes don't state (Tempest Bell Impact -17%
+at L20). Uniques vs v0.21.0: 18 of 19 (Elevore's wording may not parse). **For launch day:** gem and unique number
+changes from notes are fast and mostly right; the misses are stat names PoB renames on the same day and unstated
+changes, which only PoB's update shows. After 0.5, PoB had the tree in ~2 days, gems ~3, uniques ~13 (changelog dates).
+Not done: DPS on real builds patched vs v0.17.0; the tree.

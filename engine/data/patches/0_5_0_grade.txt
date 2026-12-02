@@ -1,0 +1,130 @@
+Task 66: patch-notes practice on a big patch, 0.4 -> 0.5.0 (2026-12-02, Claude)
+Changes file: data/patches/0_5_0.json, written from poe2db.tw/Version_0.5.0 and PoB v0.15.0's data only (BEFORE game),
+before looking at any later PoB. Time from notes text to finished file: 4 min 7 s by the server clock (09:32:14 ->
+09:36:17 UTC), plus ~2 min adding the rescale / shift change types to the runner just before. Not timed: the reading
+of PoB v0.15.0's data that went with it (in that window).
+
+Which PoB is "the real patched game": v0.16.0 (2026-05-30) has the 0.5 tree but NOT the gem numbers (unpatched v0.15.0
+matches it on 39 of 39 gems). Gem data came in v0.17.0 (2026-06-01, "Add new 0.5 Data"); unique changes only in v0.20.0
+(2026-06-11, "Update Uniques with 0.5 changes"). So gems are graded against v0.17.0, uniques against v0.21.0.
+
+GEMS (tools/patch_check.py, numbers within 1% at gem levels 1 and 20):
+  unpatched v0.15.0 vs v0.17.0: 3 of 39 gems match; patched: 19 of 39.
+  Of the 20 that still differ, by hand:
+  - number read right, PoB also renamed / reshaped the stat (not knowable from the notes): Culmination II, Salvo and
+    Freezing Salvo (seal stats standardised: the notes say so), Ghost Dance and Time of Need (interval now a
+    cooldown-modifiable stat: the notes say "no longer a duration"; numbers right at the levels the notes give),
+    Poisonburst Arrow (3 s right; PoB made it a constant), Banners (radius right; PoB dropped 2 more movement stats).
+  - number right in the notes' levels, off only at level 1 (outside the range the notes give: the ratio is held):
+    Comet L1 34.2 vs 35, Pounce L1 6.12 vs 6, Freezing Salvo L1 30.4 vs 30, Tempest Bell Shockwave L1 0.375 vs 0.45.
+  - changes PoB has that the notes don't state: Tempest Bell Impact 4.9 -> 4.08 at L20 (-17%), bells allowed 1 at L1
+    rising to 3 (notes: "increased to 3"), Comet fall time stat, Volcano sustain stat, Shield Wall stat rename.
+  - MISREAD by us: Oil Barrage power-charge interval written for the Empowered part only (PoB changed it in part 1
+    too); Oil Barrage "10% more" is x1.125 in PoB (0.8 -> 0.9, 2.5 -> 2.81), Empowered x0.91 (3.43 -> 3.12).
+  - Not in PoB at all: Rage I-III "can now support Minion Skills" (PoB v0.17.0 and v0.21.0 still Melee only).
+  - Not expressed (no stat name in the old data): Infernal Legion II +20% minion fire res, Snipe's 33-50% vs unique
+    (PoB: 31-50), Tame Beast's new 40-84% more damage, and the list in the file's _not_expressed.
+  Net, counting only the numbers the notes give: 2 gems with a real misread (Oil Barrage, Rage) of 39 entries' gems.
+
+UNIQUES (19 entries; new lines present in v0.21.0's Current variant, checked by hand):
+  18 of 19 right. Elevore: content right, wording not ("Charms gain 1 charges per Second", "+(1-2) Charm Slots" vs
+  PoB's "1 charge", "+(1-2) Charm Slot"): PoB may not parse ours. PoB added to Apep's Supremacy a line the notes
+  don't mention (100% chance to Poison on Hit with Spell Damage).
+
+NOT DONE: DPS on real builds (patched v0.15.0 vs v0.17.0), passive tree / ascendancies (0.5's new tree: wait for PoB),
+the ~20 reworked supports / uniques in _not_expressed. For 1.0: PoB took 2 days for the tree, 3 for gems, ~13 for uniques
+after 0.5 (dates from PoB's changelog; the 0.5.0 launch date itself not checked).
+
+--- patch_check compare, patched v0.15.0 vs v0.17.0 ---
+Patched PoB 0.15.0 (111 changes applied) vs real PoB 0.17.0:
+  19 of 39 gems match (numbers within 1%)
+  same Arjun's Medal
+  same Bhatair's Vengeance
+  DIFF Comet: set 1 comet_explosion_delay_ms: ours 470 vs PoB None
+      set 1 comet_fall_time_ms: ours None vs PoB 550
+      set 2 comet_explosion_delay_ms: ours 470 vs PoB None
+      set 2 comet_fall_time_ms: ours None vs PoB 550
+      Comet L1 spell_maximum_base_cold_damage: ours 34.173134328358 vs PoB 35
+      Fire-Infused L1 spell_maximum_base_cold_damage: ours 34.234449760766 vs PoB 35
+      Fire-Infused L1 spell_maximum_base_fire_damage: ours 34.234449760766 vs PoB 35
+  same Cull the Weak
+  DIFF Culmination II: set 1 support_culmination_damage_+%_final_per_combo_stack: ours None vs PoB 4
+      set 1 support_damage_+%_final_per_combo_stack: ours 4 vs PoB None
+  DIFF DefianceBannerPlayer: set 1 movement_speed_acceleration_+%_per_second_while_performing_action: ours 160 vs PoB None
+      set 1 movement_speed_while_performing_action_locked_duration_%: ours 50 vs PoB None
+  same Dialla's Desire
+  DIFF DreadBannerPlayer: set 1 movement_speed_acceleration_+%_per_second_while_performing_action: ours 160 vs PoB None
+      set 1 movement_speed_while_performing_action_locked_duration_%: ours 50 vs PoB None
+  same Earthquake
+  same FortifyingCryShockwavePlayer
+  DIFF Freezing Salvo: set 1 base_maximum_seals_for_skill: ours None vs PoB 10
+      set 1 freezing_salvo_maximum_number_of_seals: ours 10 vs PoB None
+      set 1 skill_rapid_fire_repeats_per_broken_seal: ours None vs PoB 1
+      Freezing Salvo L1 active_skill_chill_effect_+%_final: ours 30.357142857143 vs PoB 30
+      Freezing Salvo L1 active_skill_hit_damage_freeze_multiplier_+%_final: ours 30.357142857143 vs PoB 30
+      Freezing Salvo L1 base_skill_seal_gain_interval_ms: ours None vs PoB 750
+      Freezing Salvo L1 freezing_salvo_seals_gain_base_interval_ms: ours 750 vs PoB None
+      Freezing Salvo L20 base_skill_seal_gain_interval_ms: ours None vs PoB 750
+      Freezing Salvo L20 freezing_salvo_seals_gain_base_interval_ms: ours 750 vs PoB None
+  DIFF Ghost Dance: set 1 skill_base_ghost_dance_grants_%_evasion_as_energy_shield_when_hit: ours 5 vs PoB None
+      set 1 skill_base_ghost_dance_grants_%_evasion_as_es_regeneration_per_minute_if_have_lost_ghost_dance_shroud_recently: ours None vs PoB 120
+      Ghost Dance L1 base_cooldown_modifiable_repeat_interval_ms: ours None vs PoB 12000
+      Ghost Dance L1 base_skill_effect_duration: ours 12155.844155844 vs PoB None
+      Ghost Dance L20 base_cooldown_modifiable_repeat_interval_ms: ours None vs PoB 10100
+      Ghost Dance L20 base_skill_effect_duration: ours 10100 vs PoB None
+  same Ice Shot
+  same Infernal Legion I
+  DIFF Infernal Legion II: set 1 minion_fire_damage_resistance_%: ours None vs PoB 20
+  same MagmaSprayPlayer
+  DIFF Oil Barrage: base_multiplier: ours [0.88, 2.75] vs PoB [0.9, 2.81]
+      set 1 electric_spit_empowered_channel_consume_power_charge_per_X_ms: ours 2000 vs PoB 1500
+      Empowered L1 baseMultiplier: ours 0.99 vs PoB None
+      Empowered L20 baseMultiplier: ours 3.087 vs PoB 3.12
+  DIFF Poisonburst Arrow: set 2 base_skill_effect_duration: ours None vs PoB 3000
+      Poison Burst L1 base_skill_effect_duration: ours 3000 vs PoB None
+      Poison Burst L20 base_skill_effect_duration: ours 3000 vs PoB None
+  DIFF Pounce: cooldown: ours [6.1224489795918, 5.1] vs PoB [6, 5.1]
+  DIFF Rage I: require: ours ['Melee', 'Minion'] vs PoB ['Melee']
+  DIFF Rage II: require: ours ['Melee', 'Minion'] vs PoB ['Melee']
+  DIFF Rage III: require: ours ['Melee', 'Minion'] vs PoB ['Melee']
+  same Ratha's Assault
+  same Rend
+  same Resonating Shield
+  same Rolling Magma
+  same Rolling Slam
+  DIFF Salvo: set 1 base_maximum_seals_for_skill: ours None vs PoB 6
+      set 1 base_skill_seal_gain_interval_ms: ours None vs PoB 1000
+      set 1 skill_additional_projectiles_per_seal_broken: ours None vs PoB 1
+      set 1 support_salvo_additional_projectiles_fired_per_seal: ours 1 vs PoB None
+      set 1 support_salvo_maximum_seals: ours 6 vs PoB None
+      set 1 support_salvo_seals_gain_base_interval_ms: ours 1000 vs PoB None
+  DIFF Shield Wall: set 1 ice_crystals_hazard_damage_+%_final_for_first_500_ms_when_not_killed_by_self: ours -80 vs PoB None
+      set 1 shield_wall_damage_+%_final_for_first_500_ms_when_not_killed_by_self: ours None vs PoB -80
+  DIFF Snipe: base_multiplier: ours [1.0007518796992, 3.12] vs PoB [None, 3.12]
+      set 3 snipe_damage_+%_final_if_created_from_unique: ours 50 vs PoB None
+      Icy Blast L1 snipe_damage_+%_final_if_created_from_unique: ours None vs PoB 31
+      Icy Blast L20 snipe_damage_+%_final_if_created_from_unique: ours None vs PoB 50
+  DIFF Tempest Bell: set 1 base_number_of_tempest_bells_allowed: ours 3 vs PoB None
+      set 1 skill_specific_stat_description_mode: ours None vs PoB 1
+      Tempest Bell L1 base_number_of_tempest_bells_allowed: ours None vs PoB 1
+      Tempest Bell L20 base_number_of_tempest_bells_allowed: ours None vs PoB 3
+      Impact L1 baseMultiplier: ours 1.2 vs PoB None
+      Impact L1 base_number_of_tempest_bells_allowed: ours None vs PoB 0
+      Impact L20 baseMultiplier: ours 4.9 vs PoB 4.08
+      Impact L20 base_number_of_tempest_bells_allowed: ours None vs PoB 0
+      Shockwave L1 baseMultiplier: ours 0.375 vs PoB 0.45
+      Shockwave L1 base_number_of_tempest_bells_allowed: ours None vs PoB 0
+      Shockwave L20 base_number_of_tempest_bells_allowed: ours None vs PoB 0
+  DIFF Time of Need: Time of Need L1 base_cooldown_modifiable_repeat_interval_ms: ours None vs PoB 10000
+      Time of Need L1 base_skill_effect_duration: ours 9876.1061946903 vs PoB None
+      Time of Need L20 base_cooldown_modifiable_repeat_interval_ms: ours None vs PoB 8100
+      Time of Need L20 base_skill_effect_duration: ours 8100 vs PoB None
+  same Toxic Growth
+  same Uhtred's Augury
+  same Uhtred's Omen
+  DIFF Volcano: set 1 volcano_sustains_every_%_of_cast_time: ours None vs PoB 100
+      set 2 volcano_sustains_every_%_of_cast_time: ours None vs PoB 100
+  same Volt
+  DIFF WarBannerPlayer: set 1 movement_speed_acceleration_+%_per_second_while_performing_action: ours 160 vs PoB None
+      set 1 movement_speed_while_performing_action_locked_duration_%: ours 50 vs PoB None
+  same Wing Blast
