@@ -797,6 +797,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    404'd, the builds web page is behind a Cloudflare challenge (403 from the server), Wayback has no recent builds calls.
    Needs a browser (Kyle's Chrome / PC session) to read the page's network calls once. Kyle 12-02 asked for the crit-ignite
    Infernalist ladder check (task 34): blocked on the same thing from the server.
+74. [ ] (added 2026-12-03 00:35 UTC, roadmap week 3: "scan the patched game -> compare with what really happened"; task 66's 'Not done: DPS') Damage grade of the blind 0.5.0 changes file: condition_scan run --base-only (new: round-1 builds, no conditions, no tree) on PoB v0.15.0, v0.15.0 + 0_5_0.json, v0.17.0, same engine code; condition_scan grade sorts each skill: match / right way / wrong way / missed / false. Running: ~/pd74.sh -> ~/pd74/{before,patched,real}.json, grade.txt. Then: write the result in BREAKER.md (Patch-notes practice), copy the three scans to data/breaker/patch_practice/.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber

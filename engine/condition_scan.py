@@ -14,6 +14,9 @@ something the skill needs from elsewhere.
   python condition_scan.py report data/breaker/conditions.json
   python condition_scan.py diff OLD.json NEW.json   (damage per skill; launch day: what the patch moved)
   python condition_scan.py stamp   (the engine code this would scan with)
+  python condition_scan.py run --base-only --out ...   (damage per skill only, no conditions: ~1/50 of the time;
+                                                       for diff, e.g. patch-notes practice: patched old PoB vs real new)
+  python condition_scan.py grade BEFORE.json PATCHED.json REAL.json   (did a changes file move each skill as PoB's update did)
 """
 from __future__ import annotations
 
@@ -44,13 +47,13 @@ def code_stamp() -> str:
     return h.hexdigest()[:12]
 
 
-def run(workers: int, out: Path, cls: str | None = None, asc: str | None = None) -> None:
+def run(workers: int, out: Path, cls: str | None = None, asc: str | None = None, base_only: bool = False) -> None:
     import generate as g
     from gear import make_stage
     from optimize import total_dps
     from pob import POB_SRC, PoB
 
-    conds = conditions(POB_SRC)
+    conds = [] if base_only else conditions(POB_SRC)
     with PoB() as p:
         catalog = p.send("skill_catalog")["skills"]
         classes = p.list_classes()
@@ -166,17 +169,52 @@ def diff(old: dict, new: dict, margin: float = 0.05) -> str:
     return "\n".join(out)
 
 
+
+def grade(before: dict, patched: dict, real: dict, margin: float = 0.05) -> str:
+    """Patch-notes practice: per skill, the damage move our changes file made (patched / before) vs the one PoB's own
+    update made (real / before). A skill matches when both moves agree within `margin` (relative, on the ratio)."""
+    ok = lambda r: bool(r) and not r.get("error") and (r.get("dps") or 0) > 0
+    a, p, r = before["skills"], patched["skills"], real["skills"]
+    out = [f"before {before.get('pob')} | patched {patched.get('pob')} | real {real.get('pob')}"]
+    if len({before.get("code"), patched.get("code"), real.get("code")}) > 1:
+        out.append("WARNING: scanned with different engine code: some moves are ours, not the game's")
+    both = sorted(n for n in a if ok(a[n]) and ok(p.get(n)) and ok(r.get(n)))
+    rows = []
+    for n in both:
+        mp, mr = p[n]["dps"] / a[n]["dps"], r[n]["dps"] / a[n]["dps"]
+        if abs(mp - 1) < margin and abs(mr - 1) < margin:
+            continue
+        kind = ("match" if abs(mp / mr - 1) < margin else
+                "missed" if abs(mp - 1) < margin else          # PoB's update moved it, our file didn't
+                "false" if abs(mr - 1) < margin else           # our file moved it, PoB's update didn't
+                "right way" if (mp > 1) == (mr > 1) else "wrong way")
+        rows.append((kind, mp - 1, mr - 1, n))
+    still = len(both) - len(rows)
+    count = {k: sum(1 for x in rows if x[0] == k) for k in ("match", "right way", "wrong way", "missed", "false")}
+    out.append(f"{len(both)} skills in all three; {still} unmoved in both (under {margin:.0%}); moved: "
+               + ", ".join(f"{k} {v}" for k, v in count.items()))
+    out.append("  kind        ours    PoB's  skill")
+    order = {"match": 0, "right way": 1, "wrong way": 2, "missed": 3, "false": 4}
+    out += [f"  {k:<10} {x:+7.0%} {y:+7.0%}  {n}" for k, x, y, n in sorted(rows, key=lambda t: (order[t[0]], -abs(t[2])))]
+    gone = sorted(n for n in a if ok(a[n]) and (not ok(p.get(n)) or not ok(r.get(n))))
+    if gone:
+        out.append("Not in all three (error / 0 dps somewhere): " + ", ".join(gone))
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "run":
         arg = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
         workers = int(arg("--workers") or 6)
         out = Path(arg("--out")) if arg("--out") else OUT
-        run(workers, out, arg("--class"), arg("--ascendancy"))
+        run(workers, out, arg("--class"), arg("--ascendancy"), "--base-only" in sys.argv)
     elif cmd == "report":
         print(report(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))))
     elif cmd == "diff":
         print(diff(*(json.loads(Path(x).read_text(encoding="utf-8")) for x in sys.argv[2:4])))
+    elif cmd == "grade":
+        print(grade(*(json.loads(Path(x).read_text(encoding="utf-8")) for x in sys.argv[2:5])))
     elif cmd == "stamp":
         print(code_stamp())
     else:
