@@ -19,6 +19,7 @@ import argparse
 import json
 import struct
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -87,16 +88,16 @@ def ndic(b: bytes) -> list[str]:
     return names
 
 
-def parse_search(b: bytes, dictionary) -> dict:
-    """{"characters": N, key: {name: share}} from a search response. dictionary(hash) -> list of names."""
+def search_counts(b: bytes) -> dict:
+    """A search response as {"characters": N, "dims": {poe.ninja dimension: {"dictionary": hash, "counts": [[key, n]]}}}
+    for the dimensions we keep. fetch_meta_browser.js writes the same shape from a browser (see --counts)."""
     result = pb_fields(dict(pb_fields(b))[1])
-    total = next(v for f, v in result if f == 1)
     refs = {}
     for f, v in result:
         if f == 6:
             d = dict(pb_fields(v))
             refs[d[1].decode()] = d[2].decode()
-    out: dict = {"characters": total}
+    dims = {}
     for f, v in result:
         if f != 2:
             continue
@@ -104,23 +105,41 @@ def parse_search(b: bytes, dictionary) -> dict:
         name = dim[0][1].decode()
         if name not in DIMENSIONS:
             continue
-        names = dictionary(refs[dim[1][1].decode()])
-        shares = {}
+        counts = []
         for g, entry in dim:
-            if g != 3:
-                continue
-            e = dict(pb_fields(entry))
-            key, n = e.get(1, 0), e.get(2, 0)
-            if key < len(names):
-                shares[names[key]] = round(n / total, 5)
+            if g == 3:
+                e = dict(pb_fields(entry))
+                counts.append([e.get(1, 0), e.get(2, 0)])
+        dims[name] = {"dictionary": refs[dim[1][1].decode()], "counts": counts}
+    return {"characters": next(v for f, v in result if f == 1), "dims": dims}
+
+
+def shares_from_counts(counts: dict, dictionary) -> dict:
+    """{"characters": N, key: {name: share}} from search_counts' shape. dictionary(hash) -> list of names."""
+    total = counts["characters"]
+    out: dict = {"characters": total}
+    for name, dim in counts["dims"].items():
+        if name not in DIMENSIONS:
+            continue
+        names = dictionary(dim["dictionary"])
+        shares = {names[key]: round(n / total, 5) for key, n in dim["counts"] if key < len(names)}
         out[DIMENSIONS[name]] = dict(sorted(shares.items(), key=lambda kv: -kv[1]))
     return out
+
+
+def parse_search(b: bytes, dictionary) -> dict:
+    """{"characters": N, key: {name: share}} from a search response. dictionary(hash) -> list of names."""
+    return shares_from_counts(search_counts(b), dictionary)
 
 
 # poe.ninja's builds API moved (found 2026-12-02 from the live page, task 73): data/index-state lists buildLeagues
 # (name, url slug) but no versions; the version comes from data/snapshot-versions?league=<slug>; search and character
 # live under /api/protected/poe2/builds/<version>/..., dictionaries under /api/lookup/poe2/builds/dictionary/<hash>.
 # No headers or cookies needed; Cloudflare rate-limits fast bursts (429 after ~60 character calls at 250 ms).
+# 2026-12-02 (task 73): /api/protected/ answers scripts with Cloudflare's "Attention Required" 403 from the server
+# and from Kyle's PC alike (same URL the page fetches); a browser visit gets it. snapshot-versions, index-state and
+# the dictionaries still work from scripts. So: run fetch_meta_browser.js on the builds page, save its output, and
+# pass it with --counts. Not worked around with browser-like headers on purpose.
 SITE = "https://poe.ninja"
 
 
@@ -168,27 +187,47 @@ def newest_build_league() -> tuple[str, str, str]:
     return snapshot()
 
 
-def fetch(league: str | None = None) -> dict:
-    name, version, overview = snapshot(league)
+def _dictionaries():
     cache: dict[str, list[str]] = {}
 
     def dictionary(h: str) -> list[str]:
         if h not in cache:
             cache[h] = ndic(dictionary_raw(h))
         return cache[h]
+    return dictionary
 
-    data = parse_search(search(version, overview), dictionary)
+
+def _stamp(name: str, data: dict) -> dict:
     return {"league": name, "fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"), **data}
+
+
+def fetch(league: str | None = None) -> dict:
+    name, version, overview = snapshot(league)
+    return _stamp(name, parse_search(search(version, overview), _dictionaries()))
+
+
+def from_counts(path: str) -> dict:
+    """meta_usage from fetch_meta_browser.js's output (the search fetched in a browser); names looked up here."""
+    counts = json.loads(Path(path).read_text(encoding="utf-8"))
+    return _stamp(counts["league"], shares_from_counts(counts, _dictionaries()))
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--league")
+    ap.add_argument("--counts", help="JSON from fetch_meta_browser.js (the search is Cloudflare-blocked for scripts)")
     args = ap.parse_args()
-    data = fetch(args.league)
+    try:
+        data = from_counts(args.counts) if args.counts else fetch(args.league)
+    except urllib.error.HTTPError as e:
+        if e.code == 403 and "/api/protected/" in e.url:
+            sys.exit("poe.ninja's builds search is blocked for scripts (Cloudflare 403). Run engine/tools/"
+                     "fetch_meta_browser.js on poe.ninja/poe2/builds/<league> in a browser, save its output, "
+                     "then: python engine/tools/fetch_meta.py --counts <file>. Kept the old file.")
+        raise
     if data["characters"] < 1000:
         sys.exit(f"Only {data['characters']} characters on poe.ninja: not enough to call anything meta. Kept the old file.")
-    OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+    OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
     print(f"{data['league']}: {data['characters']:,} characters")
     for key in DIMENSIONS.values():
         top = list(data.get(key, {}).items())[:5]

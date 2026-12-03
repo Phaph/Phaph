@@ -1,4 +1,5 @@
 """Build-around anchors, the off-meta toggle and random builds."""
+import json
 import random
 
 from anchors import find_unique, resolve, unique_slot
@@ -7,7 +8,7 @@ from generate import random_unique, weapon_options
 from meta import meta_factor
 from optimize import optimise_supports
 from prompt import parse_prompt
-from tools.fetch_meta import ndic, parse_search
+from tools.fetch_meta import ndic, parse_search, search_counts, shares_from_counts
 
 CATALOG = {
     "classes": [{"name": "Witch", "ascendancies": ["Infernalist", "Blood Mage", "Lich"]}],
@@ -80,6 +81,10 @@ def test_poe_ninja_formats_decode():
     result = msg((1, 100), (2, dim), (6, ref))
     data = parse_search(msg((1, result)), lambda h: ["Amazon", "Lich"])
     assert data["characters"] == 100 and data["ascendancy"] == {"Lich": 0.7, "Amazon": 0.3}
+    # The browser path (fetch_meta_browser.js -> --counts) hands over search_counts' shape as JSON.
+    counts = search_counts(msg((1, result)))
+    assert counts == {"characters": 100, "dims": {"class": {"dictionary": "h1", "counts": [[0, 30], [1, 70]]}}}
+    assert shares_from_counts(json.loads(json.dumps(counts)), lambda h: ["Amazon", "Lich"]) == data
 
 
 def test_anchor_unique_is_worn_and_keystone_held(pob):
