@@ -1,34 +1,40 @@
-# Morning report, 2026-12-02
+# Morning report: Thursday 2026-12-03
 
-## Last night's test run (5 builds, 1 of the 5 nightly groups)
-- **5 of 5 builds finished. 0 of 5 passed every check.** None hung or timed out, and nothing crashed.
-- **The one failure, on all 5: too slow.** Each build took 30 to 61 minutes (the goal is under 20).
-  - Blood Mage (Bonestorm): 42 min, 2.03M damage
-  - Titan (Supercharged Slam): 35 min, 3.21M
-  - Disciple of Varashta (Bonestorm): 61 min, 4.29M
-  - Witchhunter (Rapid Shot): 41 min, 2.49M
-  - Oracle (Flame Breath): 30 min, 4.35M
-- Good news: the same 5 builds took 34-46% less time than on 11-29.
-- Damage moved a lot since 11-29 (Titan 10.88M down to 3.21M, Witchhunter 3.79M down to 2.49M, Disciple and Oracle up). These numbers mix several engine changes, including Mageblood and Megalomaniac now being counted at a typical roll instead of the best roll. Nobody has worked out how much of each drop comes from which change.
+## Last night's test run (5 builds, 04:00 to 07:52 UTC)
+- **5 of 5 builds finished. None hung or timed out. 0 of 5 passed every check.**
+- The failure every build had: **too slow.** Builds took 34 to 57 minutes, and the limit is 20. They are 27 to 31% faster than on 11-29,
+  but still not close to the limit.
+- 2 builds came up short on skills at endgame: the Lich had 5 skills and the Shaman had 4.
+
+| Build | Damage (Uber) | Time |
+|---|---|---|
+| Bonestorm Lich (staff) | 3.12M | 37 min |
+| Supercharged Slam Warbringer (2H mace) | 2.57M | 49 min |
+| Wind Serpent's Fury Amazon (spear) | 1.20M | 57 min |
+| Rapid Shot Gemling Legionnaire (crossbow) | 2.61M | 53 min |
+| Flame Breath Shaman (talisman) | 3.04M | 34 min |
+
+## Things that looked like bugs
+- **The Gemling's endgame build did less damage than its mid-game build.** The server session checked this and it is **not a bug**: the
+  endgame build is made for bosses. Its boss damage went up 50% (1.93M to 2.89M), and its damage against regular monsters went down 34%.
+  The Witchhunter (12-02) had the same pattern and has not been re-checked.
+- Warbringer and Gemling damage fell a lot compared with 11-29 (8.17M to 2.57M, and 5.96M to 2.61M). The cause is a fix from earlier
+  (Earthquake damage was being over-counted), so the new numbers are the more honest ones.
+- No Lodestone leads came in overnight. Lodestone's queue only ran this test.
 
 ## What the server session did
-- **Finished task 66 (practice reading a big patch's notes):** it turned the 0.5.0 patch notes into a list of changes in 4 minutes, without looking at the answers first. Gems: 19 of 39 matched Path of Building exactly. 3 more weren't in Path of Building's update, and only 2 were real misreads. Uniques: 18 of 19 right.
-- **Now:** no big task left. The open tasks need the PC, game data that doesn't exist yet, or you.
-- **Held-back messages from quiet hours:** "Breaker queue finished: sweep (0 failed)" (08:29) and the task 66 result above.
-
-## Possible bug
-- The Witchhunter's top-level build (Uber Endgame, 2.49M) does less damage than its Mid Endgame build (3.20M). On 11-29, 3 of 23 builds did this too, so it isn't new. Nobody has looked into why.
-
-## Lodestone (Breaker) leads
-- None new last night.
-
-## Waiting for you (nothing is blocked)
-- Should Whetstone guides try several gear orders? It costs about 3x the time for 0-39% more boss damage. Claude's recommendation: not by default.
-- Whetstone's rule that each class only uses its own weapons: should it change once we can show what the rule costs?
+- Finished: read last night's test run, and checked the Gemling build (not a bug, see above).
+- Working on now: nothing. It is waiting for tonight's test run (04:00 UTC 12-04).
+- Tasks still open: 29 (no game data for it), 34 (needs a build run), 53 (needs the PC), 56 (needs Kyle), and 9-11 and 14 (old
+  features; check they are still wanted before starting).
+- **Waiting for Kyle (nothing is blocked):**
+  - Should guides try several gear orders? It gains 0-39% boss damage but takes about 3 times as long. Claude's advice: not by default.
+  - Should Whetstone keep the rule that each class only uses its own weapons?
+- Held messages from quiet hours: one message. It said the 08:51 test run finished with 0 failures.
 
 ## 3 most useful next steps
-1. Speed up the skill search, which is now the slowest part of a build. This is design work, not a quick fix.
-2. Find out why the Witchhunter's Uber build does less damage than its Mid build.
-3. When you're back at the PC: the PC-only tasks (ladder checks and the Path of Building export).
+1. **Build speed.** All 5 builds still fail on time. The skill search is now the slowest part, and speeding it up needs design work.
+2. **Missing skills at endgame.** Find out why the Lich and Shaman ended up with only 5 and 4 skills.
+3. **Patch-notes day practice.** This is the next item on the roadmap, and the PC tasks (34, 53) can be done when you are back on the PC.
 
-Note: this morning check couldn't run "git pull" (it needed approval). The local copy already has the server's 12-02 notes. I didn't check whether anything newer is on GitHub.
+*Not checked this morning: the full results file (only its log was read), and the Witchhunter's endgame vs mid-game damage.*
