@@ -1,32 +1,40 @@
-2026-12-02T04:00:11Z sweep lane 1 of 5: 23 builds in all, 7200s limit each, 6 cpus, -> engine/data/baseline/az_sweep_server.json
-#2 Blood Mage build ...
-   Bonestorm Blood Mage Staff  2,029,133 dps  2502s  1 issues
-     - slow: 42 minutes
+2026-12-03T04:00:14Z sweep lane 2 of 5: 23 builds in all, 7200s limit each, 6 cpus, -> engine/data/baseline/az_sweep_server.json
+#3 Lich build ...
+   Bonestorm Lich Staff  3,121,909 dps  2236s  2 issues
+     - only 5 skills at endgame
+     - slow: 37 minutes
 
 0 of 1 prompts pass every check (PoB 0.23.1)
+    1  only 5 skills at endgame
     1  slow
-#7 Titan build ...
-   Supercharged Slam Titan Two Hand Mace  3,205,730 dps  2086s  1 issues
-     - slow: 35 minutes
+#8 Warbringer build ...
+   Supercharged Slam Warbringer Two Hand Mace  2,570,458 dps  2927s  1 issues
+     - slow: 49 minutes
 
 0 of 2 prompts pass every check (PoB 0.23.1)
     2  slow
-#12 Disciple of Varashta build ...
-   Bonestorm Disciple of Varashta Staff  4,285,335 dps  3654s  1 issues
-     - slow: 61 minutes
+    1  only 5 skills at endgame
+#13 Amazon build ...
+   Wind Serpent's Fury Amazon Spear  1,201,750 dps  3405s  1 issues
+     - slow: 57 minutes
 
 0 of 3 prompts pass every check (PoB 0.23.1)
     3  slow
-#17 Witchhunter build ...
-   Rapid Shot Witchhunter Crossbow  2,485,799 dps  2445s  1 issues
-     - slow: 41 minutes
+    1  only 5 skills at endgame
+#18 Gemling Legionnaire build ...
+   Rapid Shot Gemling Legionnaire Crossbow  2,614,553 dps  3203s  1 issues
+     - slow: 53 minutes
 
 0 of 4 prompts pass every check (PoB 0.23.1)
     4  slow
-#22 Oracle build ...
-   Flame Breath Oracle Talisman  4,348,206 dps  1812s  1 issues
-     - slow: 30 minutes
+    1  only 5 skills at endgame
+#23 Shaman build ...
+   Flame Breath Shaman Talisman  3,042,570 dps  2061s  2 issues
+     - only 4 skills at endgame
+     - slow: 34 minutes
 
 0 of 5 prompts pass every check (PoB 0.23.1)
     5  slow
-2026-12-02T07:29:27Z sweep lane 1 finished
+    1  only 5 skills at endgame
+    1  only 4 skills at endgame
+2026-12-03T07:51:54Z sweep lane 2 finished
