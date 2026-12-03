@@ -1145,3 +1145,21 @@ at L20). Uniques vs v0.21.0: 18 of 19 (Elevore's wording may not parse). **For l
 changes from notes are fast and mostly right; the misses are stat names PoB renames on the same day and unstated
 changes, which only PoB's update shows. After 0.5, PoB had the tree in ~2 days, gems ~3, uniques ~13 (changelog dates).
 Not done: DPS on real builds patched vs v0.17.0; the tree.
+**Damage grade (task 74, 2026-12-03):** 152 round-1 builds (one per main skill, no tree; `condition_scan run --base-only
+--xml-dir`) made once on PoB v0.15.0, then the same saved builds scored by `tools/patch_dps.py` on v0.15.0, v0.15.0 + our
+0_5_0.json, and v0.17.0; `condition_scan grade` (data/breaker/patch_practice/0_5_0/). Of 149 skills scored on all three:
+**129 move under 5% on both sides, 4 match PoB to the percent** (Cull the Weak +126% vs +125%, Rolling Slam +32%, Snipe
+-10%, Comet -5%), **1 right way, too small** (Oil Barrage +10% vs +206%: the known misread), **0 false moves, 15 missed**.
+Of the 15 missed, 6 have no gem data change between the two PoBs besides the icon (Rain of Arrows +415%, Firestorm +203%,
+Detonate Dead +83%, Seismic Cry -18%, Primal Strikes -17%, Hexblast -7%): PoB calc code or shared data moved them, which
+no notes file can express; not traced further. The rest change gem data outside our file: modelling PoB added or dropped
+(Flicker Strike burst hits per power charge +285%, Thunderstorm hit frequency -22%, Frost Bomb's exposure mod removed -7%,
+Shattering Palm no longer flagged unarmed +11%), Flame Breath +6628% (gains a -98% energy line; what made the damage jump
+not traced), and per-level numbers the notes don't give (Plasma Blast base multipliers -7%, Rolling Magma damage -5%: likely
+unstated changes, notes not re-read to confirm). Skeletal Reaver -19%: minion, not traced.
+**Trap found on the way:** v0.15.0 gave Minion Pact II's 35% more damage with no minion present; v0.16.0+ needs one
+(MinionPresenceCount >= 1). 134 of the 152 builds carried it, so every one of them read -26% on v0.17.0. Builds made on
+each PoB's own data (first try) were worse still: gear differs (v0.17.0 renames mace types, every wand build errors), 3 of
+130 skills graded right. Grades above are with Minion Pact II removed from the saved builds. The live engine's PoB has the
+minion check. **For launch day:** a changes file gets the stated gem numbers right on damage too; the misses are PoB's own
+calc and modelling changes, which only arrive with PoB's update, so post-notes damage numbers carry that unknown.

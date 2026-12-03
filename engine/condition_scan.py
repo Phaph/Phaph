@@ -16,6 +16,7 @@ something the skill needs from elsewhere.
   python condition_scan.py stamp   (the engine code this would scan with)
   python condition_scan.py run --base-only --out ...   (damage per skill only, no conditions: ~1/50 of the time;
                                                        for diff, e.g. patch-notes practice: patched old PoB vs real new)
+  python condition_scan.py run --base-only --xml-dir D ...   (also save each build, for tools/patch_dps.py)
   python condition_scan.py grade BEFORE.json PATCHED.json REAL.json   (did a changes file move each skill as PoB's update did)
 """
 from __future__ import annotations
@@ -47,7 +48,8 @@ def code_stamp() -> str:
     return h.hexdigest()[:12]
 
 
-def run(workers: int, out: Path, cls: str | None = None, asc: str | None = None, base_only: bool = False) -> None:
+def run(workers: int, out: Path, cls: str | None = None, asc: str | None = None, base_only: bool = False,
+        xml_dir: Path | None = None) -> None:
     import generate as g
     from gear import make_stage
     from optimize import total_dps
@@ -87,6 +89,8 @@ def run(workers: int, out: Path, cls: str | None = None, asc: str | None = None,
             try:
                 base = total_dps(p.calc(g.FIELDS))
                 rec["dps"] = round(base)
+                if xml_dir:   # the same build, re-scored on another PoB (tools/patch_dps.py): gear stays fixed
+                    (xml_dir / (re.sub(r"[^\w-]", "_", s["name"]) + ".xml")).write_text(p.save_xml(), encoding="utf-8")
                 if base > 0:
                     for cond in conds:
                         p.set_config(**{cond: True})
@@ -105,6 +109,8 @@ def run(workers: int, out: Path, cls: str | None = None, asc: str | None = None,
 
     mine: list = []
     out.parent.mkdir(parents=True, exist_ok=True)
+    if xml_dir:
+        xml_dir.mkdir(parents=True, exist_ok=True)
     try:
         with ThreadPoolExecutor(workers, initializer=g._bind, initargs=(mine,)) as pool:
             list(pool.map(one, todo))
@@ -208,7 +214,8 @@ if __name__ == "__main__":
         arg = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
         workers = int(arg("--workers") or 6)
         out = Path(arg("--out")) if arg("--out") else OUT
-        run(workers, out, arg("--class"), arg("--ascendancy"), "--base-only" in sys.argv)
+        run(workers, out, arg("--class"), arg("--ascendancy"), "--base-only" in sys.argv,
+            Path(arg("--xml-dir")) if arg("--xml-dir") else None)
     elif cmd == "report":
         print(report(json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))))
     elif cmd == "diff":
