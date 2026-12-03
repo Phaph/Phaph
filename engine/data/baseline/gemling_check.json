@@ -1,0 +1,144 @@
+{
+ "pob_version": "0.23.1",
+ "results": {
+  "Gemling Legionnaire build": {
+   "prompt": "Gemling Legionnaire build",
+   "read_as": [
+    "Ascendancy: Gemling Legionnaire (Mercenary)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Rapid Shot",
+   "ascendancy": "Gemling Legionnaire",
+   "weapon": "Crossbow",
+   "search_seconds": 1434,
+   "fails": [
+    "slow: 56 minutes"
+   ],
+   "seconds": 3373,
+   "stages": {
+    "act1": {
+     "dps": 588,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Blazing Critical",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 3219,
+     "items": 9,
+     "uniques": [
+      "Goldrim, Felt Cap",
+      "Wake of Destruction, Secured Leggings"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 17776,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "interludes": {
+     "dps": 71717,
+     "items": 9,
+     "uniques": [],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "early": {
+     "dps": 736756,
+     "items": 11,
+     "uniques": [],
+     "boss": 334181,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "mid": {
+     "dps": 3970006,
+     "items": 12,
+     "uniques": [],
+     "boss": 1926028,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 2614553,
+     "items": 14,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 2889705,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    }
+   },
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Crossbow Shot + Blazing Critical, Ammo Conservation III, Double Barrel III, Stoicism II, Concoct II",
+    "Herald of Ash + "
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Fresh Clip II",
+    "Rapid Attacks II"
+   ],
+   "total_dps": 2614553,
+   "boss_dps": 2889705,
+   "skills": 9,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  }
+ },
+ "updated": "2026-12-03 09:57"
+}
