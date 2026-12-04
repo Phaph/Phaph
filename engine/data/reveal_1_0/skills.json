@@ -1,0 +1,3581 @@
+{
+ "source": "poe2db.tw class pages (GGG 1.0 announcement tooltips)",
+ "fetched": "2026-12-05",
+ "status": "pre-launch, not in PoB",
+ "not_gems": [
+  "Bladed_Trap",
+  "Miscellaneous",
+  "Oros_Sacrifice"
+ ],
+ "skills": {
+  "Ambushing": {
+   "name": "Ambushing",
+   "kind": "An Attack is Ambusing if it is used while you are in Stealth and causes you to break Stealth. Channelling Skills cannot Ambush.",
+   "tags": [
+    "Any Hit from an Ambushing Attack is an Ambushing Hit. If you deal an Ambushing Hit to a target",
+    "you have Ambushed that target."
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "13",
+    "Cost": "23 Mana",
+    "Attack Speed": "80% of base",
+    "Attack Damage": "144%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Cleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.",
+   "sections": [
+    {
+     "title": "Detonate",
+     "lines": []
+    },
+    {
+     "title": "Detonator",
+     "lines": [
+      "Tier: 9",
+      "Level: 9",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Trap",
+      "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness."
+     ]
+    },
+    {
+     "title": "Has no Sockets",
+     "lines": [
+      "Traps Triggered have 26% more area of effect"
+     ]
+    },
+    {
+     "title": "Shadow Assault",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "AoE, Melee, Strike",
+     "lines": [
+      "Tier: 5",
+      "Level: 13",
+      "Cost: 17 Mana",
+      "Attack Speed: 110% of base",
+      "Attack Damage: 78%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike."
+     ]
+    },
+    {
+     "title": "Vengeance Razor",
+     "lines": []
+    },
+    {
+     "title": "Dagger",
+     "lines": [
+      "Physical Damage: 9-20",
+      "Elemental Damage: 41-61, 22-36, 2-74",
+      "Critical Hit Chance: 15.00%",
+      "Attacks per Second: 2.02",
+      "Requires: Level 48, 25 Dex, 19 Int",
+      "Ambushing Strikes are [LunarisBoost|Lunaris Boosted]",
+      "Adds 41 to 61 Fire Damage",
+      "Adds 22 to 36 Cold Damage",
+      "Adds 2 to 74 Lightning Damage",
+      "12% increased Attack Speed",
+      "Leeches 5.57% of Physical Damage as Mana"
+     ]
+    },
+    {
+     "title": "Viper Strike",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Melee, Strike, Trigger, Chaos",
+      "Tier: 1",
+      "Level: 13",
+      "Cost: 22 Mana",
+      "Attack Speed: 85% of base",
+      "Attack Damage: 164%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target."
+     ]
+    },
+    {
+     "title": "Whirling Blades",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "Projectile, Physical",
+     "lines": [
+      "Tier: 7",
+      "Level: 13",
+      "Cost: 40 Mana",
+      "Added Attack Time: +0.60s",
+      "Attack Damage: 65%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.",
+      "Fires 20 projectiles",
+      "Fires 1 additional projectile for each Darkness spent when Ambushing",
+      "Fires 35% more projectiles while Dual Wielding",
+      "250% more magnitude of Impale"
+     ]
+    },
+    {
+     "title": "Inflicts Impale on Hit",
+     "lines": []
+    }
+   ],
+   "tooltip": "Ambushing\nAn Attack is Ambusing if it is used while you are in Stealth and causes you to break Stealth. Channelling Skills cannot Ambush.\nAny Hit from an Ambushing Attack is an Ambushing Hit. If you deal an Ambushing Hit to a target, you have Ambushed that target.\nBlade of Night\nAttack\nAoE, Melee, Strike, Trigger, Duration, Remnant\nTier: 3\nLevel: 13\nCost: 23 Mana\nAttack Speed: 80% of base\nAttack Damage: 144%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nCleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.\nDetonate\nDetonator\nTier: 9\nLevel: 9\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Trap\nTrigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.\nHas no Sockets\nTraps Triggered have 26% more area of effect\nShadow Assault\nAttack\nAoE, Melee, Strike\nTier: 5\nLevel: 13\nCost: 17 Mana\nAttack Speed: 110% of base\nAttack Damage: 78%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nStrike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike.\nVengeance Razor\nDagger\nPhysical Damage: 9-20\nElemental Damage: 41-61, 22-36, 2-74\nCritical Hit Chance: 15.00%\nAttacks per Second: 2.02\nRequires: Level 48, 25 Dex, 19 Int\nAmbushing Strikes are [LunarisBoost|Lunaris Boosted]\nAdds 41 to 61 Fire Damage\nAdds 22 to 36 Cold Damage\nAdds 2 to 74 Lightning Damage\n12% increased Attack Speed\nLeeches 5.57% of Physical Damage as Mana\nViper Strike\nAttack\nAoE, Melee, Strike, Trigger, Chaos\nTier: 1\nLevel: 13\nCost: 22 Mana\nAttack Speed: 85% of base\nAttack Damage: 164%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nPerform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.\nWhirling Blades\nAttack\nProjectile, Physical\nTier: 7\nLevel: 13\nCost: 40 Mana\nAdded Attack Time: +0.60s\nAttack Damage: 65%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nSpin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.\nFires 20 projectiles\nFires 1 additional projectile for each Darkness spent when Ambushing\nFires 35% more projectiles while Dual Wielding\n250% more magnitude of Impale\nInflicts Impale on Hit",
+   "is_gem": false,
+   "page": "https://poe2db.tw/us/Ambushing",
+   "shown_on": "Shadow"
+  },
+  "Amplification": {
+   "name": "Amplification",
+   "kind": "Support",
+   "tags": [
+    "Lightning"
+   ],
+   "fields": {
+    "Category": "Overcharge",
+    "Cost Multiplier": "120%",
+    "Support Requirements": "+5 Dex"
+   },
+   "gem_level": null,
+   "description": "Supports any skill that Hits enemies, making its Shocks more effective.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "30% increased Magnitude of Shocks inflicted with Supported Skills"
+     ]
+    }
+   ],
+   "tooltip": "Amplification\nSupport\nLightning\nCategory: Overcharge\nCost Multiplier: 120%\nSupport Requirements: +5 Dex\nSupports any skill that Hits enemies, making its Shocks more effective.\n30% increased Magnitude of Shocks inflicted with Supported Skills",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Amplification",
+   "shown_on": "Duelist"
+  },
+  "Blade Conduit": {
+   "name": "Blade Conduit",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Lightning",
+    "Duration",
+    "Nova"
+   ],
+   "fields": {
+    "Tier": "9",
+    "Level": "13",
+    "Cost": "54 Mana",
+    "Cooldown Time": "6.00s",
+    "Attack Speed": "65% of base",
+    "Attack Damage": "288%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Use your Sword as a conduit for Lightning, calling down a surging Nova around you, leaving behind Shocked Ground.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Converts 100% of Physical damage to Lightning damage",
+      "Explosion and Shocked Ground radius are 3 metres",
+      "Shocked Ground duration is 4 seconds",
+      "Additional Effects From Quality:",
+      "(0-20)% increased Cooldown Recovery Rate"
+     ]
+    }
+   ],
+   "tooltip": "Blade Conduit\nAttack\nAoE, Lightning, Duration, Nova\nTier: 9\nLevel: 13\nCost: 54 Mana\nCooldown Time: 6.00s\nAttack Speed: 65% of base\nAttack Damage: 288%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: One Hand Sword, Two Hand Sword\nUse your Sword as a conduit for Lightning, calling down a surging Nova around you, leaving behind Shocked Ground.\nConverts 100% of Physical damage to Lightning damage\nExplosion and Shocked Ground radius are 3 metres\nShocked Ground duration is 4 seconds\nAdditional Effects From Quality:\n(0-20)% increased Cooldown Recovery Rate",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Blade_Conduit",
+   "shown_on": "Duelist"
+  },
+  "Blade Plunge": {
+   "name": "Blade Plunge",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Channelling"
+   ],
+   "fields": {
+    "Tier": "5",
+    "Level": "13",
+    "Cost": "27.9 Mana per second",
+    "Attack Speed": "150% of base",
+    "Attack Damage": "155%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "Single Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Plunge your blade into the ground, damaging nearby targets and sending out multiple fissures that Trigger Buried Blade when they end. All Buried Blades explode after you finish Channelling. Channelling for an additional attack time primes the Buried Blades, causing their explosions to deal more damage in a larger area. Using this Skill from Blood Stance or Sand Stance creates Blood Pools or sand disks around the Buried Blades, damaging nearby enemies for as long as you hold the Skill.",
+   "sections": [
+    {
+     "title": "Blade Plunge",
+     "lines": [
+      "Creates 3 fissures",
+      "Maximum Channelling time is 4 seconds",
+      "Modifiers to Attack speed also affect this Skill's cost",
+      "Plunge damage radius is 1.1 metres",
+      "Fissure branches do not create a Blade",
+      "Triggers Buried Blade at fissure end location"
+     ]
+    },
+    {
+     "title": "Explosion",
+     "lines": [
+      "Attack Damage: 244%",
+      "Explosion radius is 1.7 metres",
+      "Primed blade explosions deal 100% more damage",
+      "Primed blade explosions have +0.6 metres to radius",
+      "Inflicts Bleeding on Hit if used from Blood Stance",
+      "Charged Blade explosions Convert 60% of Physical damage to Lightning damage and fire lightning bolts at nearby enemies"
+     ]
+    },
+    {
+     "title": "Lightning Bolts",
+     "lines": [
+      "Attack Damage: 177%",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Chains 2 times",
+      "Zaps target within 3.5 metre radius",
+      "Zaps 5 targets"
+     ]
+    },
+    {
+     "title": "Blood Ground",
+     "lines": [
+      "Deals 144.4 Physical damage per second",
+      "Maximum Channelling time is 4 seconds",
+      "Blood Ground radius is 2 metres",
+      "Blood Ground duration after Channelling ends is 4 seconds"
+     ]
+    },
+    {
+     "title": "Sand Disks",
+     "lines": [
+      "Attack Damage: 111%",
+      "Disks Hit every 0.15 seconds",
+      "Disks gain up to 100% more area of effect over 0.15 seconds",
+      "Disk radius is 2 metres"
+     ]
+    },
+    {
+     "title": "Eruption",
+     "lines": [
+      "Attack Damage: 66%",
+      "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearvy targets.",
+      "Eruption radius is 1 metre",
+      "Blade duration is 8 seconds",
+      "Limit 10 active Blades",
+      "Blades charge for 4 seconds when Hit by Lightning beams",
+      "Additional Effects From Quality:",
+      "(0-0.4) metres to eruption radius"
+     ]
+    },
+    {
+     "title": "Charged Blades",
+     "lines": [
+      "Attack Damage: 43%",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Zaps every 0.6 seconds",
+      "Zaps targets within 3.5 metre radius",
+      "Zaps 3 targets"
+     ]
+    }
+   ],
+   "tooltip": "Blade Plunge\nAttack\nAoE, Melee, Trigger, Sustained, Physical, Duration, Channelling\nTier: 5\nLevel: 13\nCost: 27.9 Mana per second\nAttack Speed: 150% of base\nAttack Damage: 155%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: Single Two Hand Sword\nPlunge your blade into the ground, damaging nearby targets and sending out multiple fissures that Trigger Buried Blade when they end. All Buried Blades explode after you finish Channelling. Channelling for an additional attack time primes the Buried Blades, causing their explosions to deal more damage in a larger area. Using this Skill from Blood Stance or Sand Stance creates Blood Pools or sand disks around the Buried Blades, damaging nearby enemies for as long as you hold the Skill.\nBlade Plunge\nCreates 3 fissures\nMaximum Channelling time is 4 seconds\nModifiers to Attack speed also affect this Skill's cost\nPlunge damage radius is 1.1 metres\nFissure branches do not create a Blade\nTriggers Buried Blade at fissure end location\nExplosion\nAttack Damage: 244%\nExplosion radius is 1.7 metres\nPrimed blade explosions deal 100% more damage\nPrimed blade explosions have +0.6 metres to radius\nInflicts Bleeding on Hit if used from Blood Stance\nCharged Blade explosions Convert 60% of Physical damage to Lightning damage and fire lightning bolts at nearby enemies\nLightning Bolts\nAttack Damage: 177%\nConverts 100% of Physical damage to Lightning damage\nChains 2 times\nZaps target within 3.5 metre radius\nZaps 5 targets\nBlood Ground\nDeals 144.4 Physical damage per second\nMaximum Channelling time is 4 seconds\nBlood Ground radius is 2 metres\nBlood Ground duration after Channelling ends is 4 seconds\nSand Disks\nAttack Damage: 111%\nDisks Hit every 0.15 seconds\nDisks gain up to 100% more area of effect over 0.15 seconds\nDisk radius is 2 metres\nEruption\nAttack Damage: 66%\nA blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearvy targets.\nEruption radius is 1 metre\nBlade duration is 8 seconds\nLimit 10 active Blades\nBlades charge for 4 seconds when Hit by Lightning beams\nAdditional Effects From Quality:\n(0-0.4) metres to eruption radius\nCharged Blades\nAttack Damage: 43%\nConverts 100% of Physical damage to Lightning damage\nZaps every 0.6 seconds\nZaps targets within 3.5 metre radius\nZaps 3 targets",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Blade_Plunge",
+   "shown_on": "Duelist"
+  },
+  "Blade Vortex": {
+   "name": "Blade Vortex",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Channelling"
+   ],
+   "fields": {
+    "Tier": "11",
+    "Level": "13",
+    "Cost": "15.3 Mana per second",
+    "Attack Speed": "160% of base",
+    "Attack Damage": "25%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Channel to periodically Extract Impales from targets in a large radius around you, creating blades that are pulled into orbit around you. These blades disintegrate after Hitting enemies a fixed number of times, but continue orbiting if you stop Channelling. Your weapon also orbits you as a blade while Channelling, but returns to your hand when you stop.",
+   "sections": [
+    {
+     "title": "Blade Plunge",
+     "lines": [
+      "Hits one Impaled target per Attack time to create a blade",
+      "Removes an Impale from a Corpse instead if no target was Hit"
+     ]
+    },
+    {
+     "title": "Cannot Impale",
+     "lines": [
+      "40% more attack speed while Dual Wielding",
+      "Other modifiers to Attack speed also affect this Skill's cost",
+      "Extraction radius is 6 metres",
+      "Modifiers to number of Impales Extracted also apply to number of Impales removed from Corpses"
+     ]
+    },
+    {
+     "title": "Blades",
+     "lines": [
+      "Cannot inflict or Extract Impale",
+      "Blade radius is 0.7 metres",
+      "Blade orbit radius is 1.5 metres",
+      "Blades orbit you every 0.67 seconds",
+      "Maximum 50 non-weapon blades",
+      "Non-weapon blades disintegrate after 5 Hits"
+     ]
+    },
+    {
+     "title": "Enhanced Blades",
+     "lines": [
+      "Blades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude",
+      "Spectral blades Gain 100% of damage as Chaos damage",
+      "Electrified blades Gain 50% of damage as Lightning damage, and their Lightning damage Contributes to Electrocution Buildup",
+      "Blades deal 100% more damage for each additional Impale Extracted to create them"
+     ]
+    }
+   ],
+   "tooltip": "Blade Vortex\nAttack\nAoE, Sustained, Physical, Duration, Channelling\nTier: 11\nLevel: 13\nCost: 15.3 Mana per second\nAttack Speed: 160% of base\nAttack Damage: 25%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nChannel to periodically Extract Impales from targets in a large radius around you, creating blades that are pulled into orbit around you. These blades disintegrate after Hitting enemies a fixed number of times, but continue orbiting if you stop Channelling. Your weapon also orbits you as a blade while Channelling, but returns to your hand when you stop.\nBlade Plunge\nHits one Impaled target per Attack time to create a blade\nRemoves an Impale from a Corpse instead if no target was Hit\nCannot Impale\n40% more attack speed while Dual Wielding\nOther modifiers to Attack speed also affect this Skill's cost\nExtraction radius is 6 metres\nModifiers to number of Impales Extracted also apply to number of Impales removed from Corpses\nBlades\nCannot inflict or Extract Impale\nBlade radius is 0.7 metres\nBlade orbit radius is 1.5 metres\nBlades orbit you every 0.67 seconds\nMaximum 50 non-weapon blades\nNon-weapon blades disintegrate after 5 Hits\nEnhanced Blades\nBlades Extracted from Poisoned targets Poison on Hit, with 500% more Magnitude\nSpectral blades Gain 100% of damage as Chaos damage\nElectrified blades Gain 50% of damage as Lightning damage, and their Lightning damage Contributes to Electrocution Buildup\nBlades deal 100% more damage for each additional Impale Extracted to create them",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Blade_Vortex",
+   "shown_on": "Shadow"
+  },
+  "Blade of Night": {
+   "name": "Blade of Night",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Trigger",
+    "Duration",
+    "Remnant"
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "13",
+    "Cost": "23 Mana",
+    "Attack Speed": "80% of base",
+    "Attack Damage": "144%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Cleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.",
+   "sections": [
+    {
+     "title": "Blade of Night",
+     "lines": [
+      "+0.5 metres to Melee Strike Range",
+      "30% more attack speed while Dual Wielding"
+     ]
+    },
+    {
+     "title": "Engulf in Darkness",
+     "lines": [
+      "Attack Damage: 94%",
+      "Applies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed",
+      "The explosion leaves a Remnant that grants 5 Darkness",
+      "Inflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness",
+      "Remnant lasts 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness lasts 6 seconds"
+     ]
+    },
+    {
+     "title": "Normal Strikes",
+     "lines": []
+    },
+    {
+     "title": "Ambushing",
+     "lines": [
+      "40% more Attack Speed",
+      "+0.5 metres to Melee Strike Range",
+      "While Dual Wielding, both weapons Hit separately, with 35% less Damage"
+     ]
+    }
+   ],
+   "tooltip": "Blade of Night\nAttack\nAoE, Melee, Strike, Trigger, Duration, Remnant\nTier: 3\nLevel: 13\nCost: 23 Mana\nAttack Speed: 80% of base\nAttack Damage: 144%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nCleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.\nBlade of Night\n+0.5 metres to Melee Strike Range\n30% more attack speed while Dual Wielding\nEngulf in Darkness\nAttack Damage: 94%\nApplies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed\nThe explosion leaves a Remnant that grants 5 Darkness\nInflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness\nRemnant lasts 12 seconds\nExplosion radius is 1.8 metres\nEngulfed in Darkness lasts 6 seconds\nNormal Strikes\nAmbushing\n40% more Attack Speed\n+0.5 metres to Melee Strike Range\nWhile Dual Wielding, both weapons Hit separately, with 35% less Damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Blade_of_Night",
+   "shown_on": "Shadow"
+  },
+  "Blood Rage": {
+   "name": "Blood Rage",
+   "kind": "Buff",
+   "tags": [
+    "Conditional"
+   ],
+   "fields": {
+    "Tier": "9",
+    "Level": "13",
+    "Cost": "19 Life",
+    "Cooldown Time": "8.70s",
+    "Requires": "Level 52, 51 Str, 51 Dex"
+   },
+   "gem_level": 13,
+   "description": "Overcome the fury of battle to consume all your current Rage to gain Frenzy Charges.",
+   "sections": [
+    {
+     "title": "Consumes all Rage on use",
+     "lines": [
+      "5% Surpassing Chance to gain a Frenzy Charge per Rage Consumed"
+     ]
+    }
+   ],
+   "tooltip": "Blood Rage\nBuff\nConditional\nTier: 9\nLevel: 13\nCost: 19 Life\nCooldown Time: 8.70s\nRequires: Level 52, 51 Str, 51 Dex\nOvercome the fury of battle to consume all your current Rage to gain Frenzy Charges.\nConsumes all Rage on use\n5% Surpassing Chance to gain a Frenzy Charge per Rage Consumed",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Blood_Rage",
+   "shown_on": "Duelist"
+  },
+  "Bloodied Blade": {
+   "name": "Bloodied Blade",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Channelling"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "20 (Max)",
+    "Cost": "62 Mana"
+   },
+   "gem_level": 20,
+   "description": "[AddedAttackTime|Added Attack Time]: +0.50s",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Attack Damage: 187%",
+      "Requires: Level 90, 86 Str, 86 Dex",
+      "Requires: One Hand Sword, Two Hand Sword",
+      "Whirl forward and perform two slashing Strikes. Hitting a Parried target causes an explosion of gore that inflicts Bleeding, and consuming a Frenzy Charge to use this Skill causes the explosion from every target Hit. Holding down the Skill places you in Ready Stance, or Blood Stance if it inflicted Bleeding."
+     ]
+    },
+    {
+     "title": "Strikes",
+     "lines": [
+      "+0.8 metres to Melee Strike Range",
+      "Performs an additional main hand Hit while Dual Wielding"
+     ]
+    },
+    {
+     "title": "Explosion",
+     "lines": [
+      "Attack Damage: 235%"
+     ]
+    },
+    {
+     "title": "Inflicts Bleeding",
+     "lines": [
+      "Explosion radius is 1.5 metres"
+     ]
+    },
+    {
+     "title": "Ready Stance",
+     "lines": [
+      "Channel to maintain a readied stance that causes many Sword Skills to have stronger effects. Most Skills end Ready Stance when used, but Warcries and Marks can be used while maintaining Ready Stance."
+     ]
+    }
+   ],
+   "tooltip": "Bloodied Blade\nAttack\nAoE, Melee, Strike, Physical, Channelling\nTier: 1\nLevel: 20 (Max)\nCost: 62 Mana\n[AddedAttackTime|Added Attack Time]: +0.50s\nAttack Damage: 187%\nRequires: Level 90, 86 Str, 86 Dex\nRequires: One Hand Sword, Two Hand Sword\nWhirl forward and perform two slashing Strikes. Hitting a Parried target causes an explosion of gore that inflicts Bleeding, and consuming a Frenzy Charge to use this Skill causes the explosion from every target Hit. Holding down the Skill places you in Ready Stance, or Blood Stance if it inflicted Bleeding.\nStrikes\n+0.8 metres to Melee Strike Range\nPerforms an additional main hand Hit while Dual Wielding\nExplosion\nAttack Damage: 235%\nInflicts Bleeding\nExplosion radius is 1.5 metres\nReady Stance\nChannel to maintain a readied stance that causes many Sword Skills to have stronger effects. Most Skills end Ready Stance when used, but Warcries and Marks can be used while maintaining Ready Stance.",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Bloodied_Blade",
+   "shown_on": "Duelist"
+  },
+  "Charged Slash": {
+   "name": "Charged Slash",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Projectile",
+    "Lightning"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "13",
+    "Cost": "18 Mana",
+    "Attack Damage": "144%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Slash in front of you, dealing Shocking Hits. If used from Ready Stance, instead perform a spinning slash that creates Chaining Projectiles of electricity. Charges Buried Blades on Hit.",
+   "sections": [
+    {
+     "title": "Base",
+     "lines": [
+      "+0.5 metres to Melee Strike Range",
+      "Converts 75% of Physical damage to Lightning damage",
+      "325% more chance to Shock",
+      "While Dual Wielding, both weapons Hit separately with 30% less damage",
+      "Additional Effects From Quality:",
+      "(0-25)% increased Magnitude of Shock Inflicted"
+     ]
+    },
+    {
+     "title": "Readied",
+     "lines": []
+    },
+    {
+     "title": "Readied Spin",
+     "lines": [
+      "Cost: 34 Mana",
+      "Attack Speed: 60% of base",
+      "Attack Damage: 133%",
+      "+0.5 metres to Melee Strike Range",
+      "Converts 75% of Physical damage to Lightning damage",
+      "Performs 2 additional Hits while Dual Wielding",
+      "20% less damage while Dual Wielding"
+     ]
+    },
+    {
+     "title": "Cannot Shock",
+     "lines": []
+    },
+    {
+     "title": "Projectiles",
+     "lines": [
+      "Attack Damage: 129%",
+      "Converts 100% Physical damage to Lightning damage",
+      "Fires 5 Projectiles"
+     ]
+    },
+    {
+     "title": "Cannot Shock",
+     "lines": [
+      "Chains 3 times",
+      "Additional Effects From Quality:",
+      "Chains +(0-2) times"
+     ]
+    }
+   ],
+   "tooltip": "Charged Slash\nAttack\nAoE, Melee, Strike, Projectile, Lightning\nTier: 1\nLevel: 13\nCost: 18 Mana\nAttack Damage: 144%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: One Hand Sword, Two Hand Sword\nSlash in front of you, dealing Shocking Hits. If used from Ready Stance, instead perform a spinning slash that creates Chaining Projectiles of electricity. Charges Buried Blades on Hit.\nBase\n+0.5 metres to Melee Strike Range\nConverts 75% of Physical damage to Lightning damage\n325% more chance to Shock\nWhile Dual Wielding, both weapons Hit separately with 30% less damage\nAdditional Effects From Quality:\n(0-25)% increased Magnitude of Shock Inflicted\nReadied\nReadied Spin\nCost: 34 Mana\nAttack Speed: 60% of base\nAttack Damage: 133%\n+0.5 metres to Melee Strike Range\nConverts 75% of Physical damage to Lightning damage\nPerforms 2 additional Hits while Dual Wielding\n20% less damage while Dual Wielding\nCannot Shock\nProjectiles\nAttack Damage: 129%\nConverts 100% Physical damage to Lightning damage\nFires 5 Projectiles\nCannot Shock\nChains 3 times\nAdditional Effects From Quality:\nChains +(0-2) times",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Charged_Slash",
+   "shown_on": "Duelist"
+  },
+  "Cloak of Darkness": {
+   "name": "Cloak of Darkness",
+   "kind": "Buff",
+   "tags": [
+    "Persistent"
+   ],
+   "fields": {
+    "Level": "14",
+    "Reservation": "60 Spirit",
+    "Requires": "Level 58, Dex 57, Int 57"
+   },
+   "gem_level": 14,
+   "description": "Coalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Gain 10 Guard per Darkness consumed",
+      "Guard duration is 4 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Cloak of Darkness\nBuff\nPersistent\nLevel: 14\nReservation: 60 Spirit\nRequires: Level 58, Dex 57, Int 57\nCoalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard.\nGain 10 Guard per Darkness consumed\nGuard duration is 4 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Cloak_of_Darkness",
+   "shown_on": "Shadow"
+  },
+  "Cluster Trap": {
+   "name": "Cluster Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Projectile",
+    "Trigger",
+    "Physical",
+    "Hazard"
+   ],
+   "fields": {
+    "Tier": "13",
+    "Level": "13",
+    "Cost": "60 Mana",
+    "Cooldown Time": "8.00s",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Throw a Trap that fires a mass of small bomb Projectiles when Triggered. The bombs explode after a delay, or when Detonated. Both the Trap and the bombs Impale enemies with shrapnel when they explode.",
+   "sections": [
+    {
+     "title": "Cluster Trap",
+     "lines": [
+      "Attack Damage: 199%",
+      "250% more Impale Magnitude",
+      "Impales 3 times on Hit",
+      "Explosion radius is 2.4 metres"
+     ]
+    },
+    {
+     "title": "Projectiles",
+     "lines": [
+      "Attack Damage: 94%",
+      "Detonation time is 2 seconds",
+      "Number of Projectiles cannot be modified",
+      "Fires 15 projectiles",
+      "250% more Impale Magnitude"
+     ]
+    },
+    {
+     "title": "Impale on Hit",
+     "lines": []
+    },
+    {
+     "title": "Projectiles cannot Fork",
+     "lines": []
+    },
+    {
+     "title": "Fires Projectiles in a circle",
+     "lines": [
+      "Explosion radius is 1.2 metres"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Cluster Trap\nAttack\nAoE, Trap, Projectile, Trigger, Physical, Hazard\nTier: 13\nLevel: 13\nCost: 60 Mana\nCooldown Time: 8.00s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Trap\nThrow a Trap that fires a mass of small bomb Projectiles when Triggered. The bombs explode after a delay, or when Detonated. Both the Trap and the bombs Impale enemies with shrapnel when they explode.\nCluster Trap\nAttack Damage: 199%\n250% more Impale Magnitude\nImpales 3 times on Hit\nExplosion radius is 2.4 metres\nProjectiles\nAttack Damage: 94%\nDetonation time is 2 seconds\nNumber of Projectiles cannot be modified\nFires 15 projectiles\n250% more Impale Magnitude\nImpale on Hit\nProjectiles cannot Fork\nFires Projectiles in a circle\nExplosion radius is 1.2 metres\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Cluster_Trap",
+   "shown_on": "Shadow"
+  },
+  "Conceal": {
+   "name": "Conceal",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Category": "Conceal",
+    "Cost Multiplier": "110%",
+    "Support Requirements": "+5 Dex (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which can put you into Stealth, causing them to grant you Darkness when they do.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Gain 10 Darkness when you enter Stealth with Supported skills"
+     ]
+    }
+   ],
+   "tooltip": "Conceal\nSupport\nCategory: Conceal\nCost Multiplier: 110%\nSupport Requirements: +5 Dex (5)\nSupports Skills which can put you into Stealth, causing them to grant you Darkness when they do.\nGain 10 Darkness when you enter Stealth with Supported skills",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Conceal",
+   "shown_on": "Shadow"
+  },
+  "Concussive Trap": {
+   "name": "Concussive Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Duration",
+    "Payoff",
+    "Hazard",
+    "Wind"
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "20 (Max)",
+    "Cost": "60 Mana",
+    "Cooldown Time": "6.00s (3 uses)",
+    "Requires": [
+     "Level 90, 86 Dex, 86 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Throw a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release a cone of embers that Spread the Ignite as Ignited Ground, and any gas clouds in the area are expanded.",
+   "sections": [
+    {
+     "title": "Shockwave",
+     "lines": [
+      "Attack Damage: 290%",
+      "500% more Stun buildup"
+     ]
+    },
+    {
+     "title": "Knocks Back Enemies",
+     "lines": [
+      "Shockwave radius is 3.2 metres",
+      "Gas clouds in area gain 50% more area of effect"
+     ]
+    },
+    {
+     "title": "Icy Blast",
+     "lines": [
+      "Attack Damage: 1363%",
+      "Converts 100% of Physical damage to Cold damage",
+      "Blast radius is 2 metres"
+     ]
+    },
+    {
+     "title": "Embers",
+     "lines": [
+      "Converts 100% of Physical damage to Fire damage",
+      "Ignited Ground radius is 1.5 metres",
+      "Ignited Ground duration is 4 seconds"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Concussive Trap\nAttack\nAoE, Trap, Trigger, Duration, Payoff, Hazard, Wind\nTier: 3\nLevel: 20 (Max)\nCost: 60 Mana\nCooldown Time: 6.00s (3 uses)\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Trap\nThrow a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release a cone of embers that Spread the Ignite as Ignited Ground, and any gas clouds in the area are expanded.\nShockwave\nAttack Damage: 290%\n500% more Stun buildup\nKnocks Back Enemies\nShockwave radius is 3.2 metres\nGas clouds in area gain 50% more area of effect\nIcy Blast\nAttack Damage: 1363%\nConverts 100% of Physical damage to Cold damage\nBlast radius is 2 metres\nEmbers\nConverts 100% of Physical damage to Fire damage\nIgnited Ground radius is 1.5 metres\nIgnited Ground duration is 4 seconds\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Concussive_Trap",
+   "shown_on": "Shadow"
+  },
+  "Contingency Plan": {
+   "name": "Contingency Plan",
+   "kind": "Buff",
+   "tags": [],
+   "fields": {
+    "Tier": "11",
+    "Level": "13",
+    "Cost": "57 Mana",
+    "Cooldown Time": "50.00s",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Refresh all your Traps' cooldowns, and Empower the next few Traps you throw to deal more damage. Does not break Stealth.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "36% increased Cooldown Recovery Speed",
+      "Empowered Traps deal 22% increased Damage"
+     ]
+    }
+   ],
+   "tooltip": "Contingency Plan\nBuff\nTier: 11\nLevel: 13\nCost: 57 Mana\nCooldown Time: 50.00s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nRefresh all your Traps' cooldowns, and Empower the next few Traps you throw to deal more damage. Does not break Stealth.\n36% increased Cooldown Recovery Speed\nEmpowered Traps deal 22% increased Damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Contingency_Plan",
+   "shown_on": "Shadow"
+  },
+  "Cyclone": {
+   "name": "Cyclone",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained",
+    "Channelling",
+    "Wind"
+   ],
+   "fields": {
+    "Tier": "7",
+    "Level": "20 (Max)",
+    "Cost": "49.3 Mana per second",
+    "Attack Speed": "330% of base",
+    "Attack Damage": "78%",
+    "Requires": [
+     "Level 90, 86 Str, 86 Dex",
+     "Dual Swords, Two Hand Sword"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling.",
+   "sections": [
+    {
+     "title": "Cyclone",
+     "lines": [
+      "While Dual Wielding, 35% less attack speed and both weapons Hit separately",
+      "Other modifiers to Attack speed also affect this Skill's cost",
+      "Blood and Sand enhancements last 8 seconds",
+      "Cannot be Knocked Back while Channelling",
+      "Elemental cyclones Gain 50% of damage as damage of the corresponding Type",
+      "Additional Effects From Quality:",
+      "(0-20)% reduced Movement Speed Penalty while moving"
+     ]
+    },
+    {
+     "title": "Sand-Enhanced",
+     "lines": [
+      "Attack Damage: 62%",
+      "While Dual Wielding, 35% less attack speed and both weapons Hit separately",
+      "Disks Hit every 0.15 seconds",
+      "Disks gain up to 150% more area of effect over 1.20 seconds",
+      "Disk radius is 0.9 metres",
+      "Sends out 1 Disk every 0.33 seconds"
+     ]
+    },
+    {
+     "title": "Blood-Enhanced",
+     "lines": [
+      "Attack Damage: 234%"
+     ]
+    },
+    {
+     "title": "Inflicts Bleeding",
+     "lines": [
+      "While Dual Wielding, 35% less attack speed and both weapons Hit separately",
+      "Wave radius is 1.5 metres",
+      "Sends out 5 waves every 3.1 seconds in a spiral",
+      "Modifiers to Attack Speed also apply to wave creation rate"
+     ]
+    }
+   ],
+   "tooltip": "Cyclone\nAttack\nAoE, Melee, Strike, Sustained, Channelling, Wind\nTier: 7\nLevel: 20 (Max)\nCost: 49.3 Mana per second\nAttack Speed: 330% of base\nAttack Damage: 78%\nRequires: Level 90, 86 Str, 86 Dex\nRequires: Dual Swords, Two Hand Sword\nChannel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling.\nCyclone\nWhile Dual Wielding, 35% less attack speed and both weapons Hit separately\nOther modifiers to Attack speed also affect this Skill's cost\nBlood and Sand enhancements last 8 seconds\nCannot be Knocked Back while Channelling\nElemental cyclones Gain 50% of damage as damage of the corresponding Type\nAdditional Effects From Quality:\n(0-20)% reduced Movement Speed Penalty while moving\nSand-Enhanced\nAttack Damage: 62%\nWhile Dual Wielding, 35% less attack speed and both weapons Hit separately\nDisks Hit every 0.15 seconds\nDisks gain up to 150% more area of effect over 1.20 seconds\nDisk radius is 0.9 metres\nSends out 1 Disk every 0.33 seconds\nBlood-Enhanced\nAttack Damage: 234%\nInflicts Bleeding\nWhile Dual Wielding, 35% less attack speed and both weapons Hit separately\nWave radius is 1.5 metres\nSends out 5 waves every 3.1 seconds in a spiral\nModifiers to Attack Speed also apply to wave creation rate",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Cyclone",
+   "shown_on": "Duelist"
+  },
+  "Darkness": {
+   "name": "Darkness",
+   "kind": "Ambushing Attacks expend all of your Darkness to deal 3% more damage per Darkness expended. By default you have 30 maximum Darkness, and Darkness only decays if you do not gain any for a long time.",
+   "tags": [
+    "Darkness and Rage fight for control of your emotions. Gaining Darkness while have Rage will cause you to lose Rage if there isn't space for both",
+    "and vice versa."
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "13",
+    "Cost": "23 Mana",
+    "Attack Speed": "80% of base",
+    "Attack Damage": "144%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Cleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.",
+   "sections": [
+    {
+     "title": "Conceal",
+     "lines": []
+    },
+    {
+     "title": "Support",
+     "lines": [
+      "Category: Conceal",
+      "Cost Multiplier: 110%",
+      "Support Requirements: +5 Dex (5)",
+      "Supports Skills which can put you into Stealth, causing them to grant you Darkness when they do.",
+      "Gain 10 Darkness when you enter Stealth with Supported skills"
+     ]
+    },
+    {
+     "title": "Detonate",
+     "lines": []
+    },
+    {
+     "title": "Detonator",
+     "lines": [
+      "Tier: 9",
+      "Level: 9",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Trap",
+      "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness."
+     ]
+    },
+    {
+     "title": "Has no Sockets",
+     "lines": [
+      "Traps Triggered have 26% more area of effect"
+     ]
+    },
+    {
+     "title": "Duplicity",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trigger, Duration, Channelling, Remnant",
+      "Tier: 9",
+      "Level: 9",
+      "Attack Damage: 125%",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Dagger & Parrying Shield, Dual Daggers",
+      "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you."
+     ]
+    },
+    {
+     "title": "Eclipse",
+     "lines": []
+    },
+    {
+     "title": "Spell",
+     "lines": []
+    },
+    {
+     "title": "Buff, Conditional",
+     "lines": [
+      "Tier: 13",
+      "Level: 13",
+      "Cost: 57 Mana",
+      "Cast Time: 0.75s",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Any Martial Weapon, Unarmed",
+      "Build Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
+      "Requires 100 Glory to use",
+      "Attacks count as being used from Stealth and expending maximum Darkness"
+     ]
+    },
+    {
+     "title": "Shades' durations are paused",
+     "lines": [
+      "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
+     ]
+    },
+    {
+     "title": "Engulf in Darkness",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trigger, Duration, Remnant",
+      "Level: 18",
+      "Attack Damage: 127%",
+      "Requires: Level 78",
+      "Requires: Any Martial Weapon, Unarmed",
+      "Inflicts the Engulfed in Darkness Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.",
+      "Remnants last for 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness duration is 6 seconds"
+     ]
+    },
+    {
+     "title": "Grim Bargain",
+     "lines": []
+    },
+    {
+     "title": "Buff",
+     "lines": []
+    },
+    {
+     "title": "Persistent",
+     "lines": [
+      "Level: 8",
+      "Reservation: 60 Spirit",
+      "Requires: Level 26, 28 Dex, 28 Int",
+      "You've made a dark deal with Prospero. While active, you gain Darkness on Critical Hit and your Darkness is more powerful.",
+      "Gain 5 Darkness on Critical Hit",
+      "Skills that consume Darkness coount as consuming 10% increased amount of Darkness"
+     ]
+    },
+    {
+     "title": "Null Trap",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trap, Trigger, Chaos, Duration, Hazard",
+      "Tier: 11",
+      "Level: 20 (Max)",
+      "Cost: 51 Mana",
+      "Cooldown Time: 5.00s",
+      "Requires: Level 90, 86 Dex, 86 Int",
+      "Requires: Trap",
+      "Throws a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering [EngulfInDarkness|Engulf In Darkness] on each target hit."
+     ]
+    },
+    {
+     "title": "Shadow Extraction",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "AoE, Melee, Strike",
+     "lines": [
+      "Tier: 7",
+      "Level: 13",
+      "Cost: 46 Mana",
+      "Attack Speed: 55% of base",
+      "Attack Damage: 122%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy."
+     ]
+    },
+    {
+     "title": "Whirling Blades",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "Projectile, Physical",
+     "lines": [
+      "Tier: 7",
+      "Level: 13",
+      "Cost: 40 Mana",
+      "Added Attack Time: +0.60s",
+      "Attack Damage: 65%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.",
+      "Fires 20 projectiles",
+      "Fires 1 additional projectile for each Darkness spent when Ambushing",
+      "Fires 35% more projectiles while Dual Wielding",
+      "250% more magnitude of Impale"
+     ]
+    },
+    {
+     "title": "Inflicts Impale on Hit",
+     "lines": [
+      "Darkness Ref /11"
+     ]
+    },
+    {
+     "title": "Darkness",
+     "lines": [
+      "Ambushing Attacks expend all of your Darkness to deal 3% more damage per Darkness expended. By default you have 30 maximum Darkness, and Darkness only decays if you do not gain any for a long time.",
+      "Darkness and Rage fight for control of your emotions. Gaining Darkness while have Rage will cause you to lose Rage if there isn't space for both, and vice versa."
+     ]
+    },
+    {
+     "title": "Blade of Night",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Melee, Strike, Trigger, Duration, Remnant",
+      "Tier: 3",
+      "Level: 13",
+      "Cost: 23 Mana",
+      "Attack Speed: 80% of base",
+      "Attack Damage: 144%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Cleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe."
+     ]
+    },
+    {
+     "title": "Cloak of Darkness",
+     "lines": []
+    },
+    {
+     "title": "Buff",
+     "lines": []
+    },
+    {
+     "title": "Persistent",
+     "lines": [
+      "Level: 14",
+      "Reservation: 60 Spirit",
+      "Requires: Level 58, Dex 57, Int 57",
+      "Coalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard.",
+      "Gain 10 Guard per Darkness consumed",
+      "Guard duration is 4 seconds"
+     ]
+    },
+    {
+     "title": "Conceal",
+     "lines": []
+    },
+    {
+     "title": "Support",
+     "lines": [
+      "Category: Conceal",
+      "Cost Multiplier: 110%",
+      "Support Requirements: +5 Dex (5)",
+      "Supports Skills which can put you into Stealth, causing them to grant you Darkness when they do.",
+      "Gain 10 Darkness when you enter Stealth with Supported skills"
+     ]
+    },
+    {
+     "title": "Detonate",
+     "lines": []
+    },
+    {
+     "title": "Detonator",
+     "lines": [
+      "Tier: 9",
+      "Level: 9",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Trap",
+      "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness."
+     ]
+    },
+    {
+     "title": "Has no Sockets",
+     "lines": [
+      "Traps Triggered have 26% more area of effect"
+     ]
+    },
+    {
+     "title": "Duplicity",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trigger, Duration, Channelling, Remnant",
+      "Tier: 9",
+      "Level: 9",
+      "Attack Damage: 125%",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Dagger & Parrying Shield, Dual Daggers",
+      "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you."
+     ]
+    },
+    {
+     "title": "Eclipse",
+     "lines": []
+    },
+    {
+     "title": "Spell",
+     "lines": []
+    },
+    {
+     "title": "Buff, Conditional",
+     "lines": [
+      "Tier: 13",
+      "Level: 13",
+      "Cost: 57 Mana",
+      "Cast Time: 0.75s",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Any Martial Weapon, Unarmed",
+      "Build Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
+      "Requires 100 Glory to use",
+      "Attacks count as being used from Stealth and expending maximum Darkness"
+     ]
+    },
+    {
+     "title": "Shades' durations are paused",
+     "lines": [
+      "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
+     ]
+    },
+    {
+     "title": "Engulf in Darkness",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trigger, Duration, Remnant",
+      "Level: 18",
+      "Attack Damage: 127%",
+      "Requires: Level 78",
+      "Requires: Any Martial Weapon, Unarmed",
+      "Inflicts the Engulfed in Darkness Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.",
+      "Remnants last for 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness duration is 6 seconds"
+     ]
+    },
+    {
+     "title": "Grim Bargain",
+     "lines": []
+    },
+    {
+     "title": "Buff",
+     "lines": []
+    },
+    {
+     "title": "Persistent",
+     "lines": [
+      "Level: 8",
+      "Reservation: 60 Spirit",
+      "Requires: Level 26, 28 Dex, 28 Int",
+      "You've made a dark deal with Prospero. While active, you gain Darkness on Critical Hit and your Darkness is more powerful.",
+      "Gain 5 Darkness on Critical Hit",
+      "Skills that consume Darkness coount as consuming 10% increased amount of Darkness"
+     ]
+    },
+    {
+     "title": "Null Trap",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trap, Trigger, Chaos, Duration, Hazard",
+      "Tier: 11",
+      "Level: 20 (Max)",
+      "Cost: 51 Mana",
+      "Cooldown Time: 5.00s",
+      "Requires: Level 90, 86 Dex, 86 Int",
+      "Requires: Trap",
+      "Throws a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering [EngulfInDarkness|Engulf In Darkness] on each target hit."
+     ]
+    },
+    {
+     "title": "Shadow Extraction",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "AoE, Melee, Strike",
+     "lines": [
+      "Tier: 7",
+      "Level: 13",
+      "Cost: 46 Mana",
+      "Attack Speed: 55% of base",
+      "Attack Damage: 122%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy."
+     ]
+    },
+    {
+     "title": "Whirling Blades",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "Projectile, Physical",
+     "lines": [
+      "Tier: 7",
+      "Level: 13",
+      "Cost: 40 Mana",
+      "Added Attack Time: +0.60s",
+      "Attack Damage: 65%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.",
+      "Fires 20 projectiles",
+      "Fires 1 additional projectile for each Darkness spent when Ambushing",
+      "Fires 35% more projectiles while Dual Wielding",
+      "250% more magnitude of Impale"
+     ]
+    },
+    {
+     "title": "Inflicts Impale on Hit",
+     "lines": []
+    },
+    {
+     "title": "Acronym\">",
+     "lines": [
+      "Monsters mods /1 NameLevelPre/SufDescriptionWeight",
+      "1Uniquemonster ignores delve darkness mechanic [1]",
+      "Misc mods /2 NameLevelDomainPre/SufDescriptionWeight",
+      "1SanctumRelicUniqueZarokh, the Temporal drops Against the Darkness",
+      "1VaultKeyReliquarySetUniqueChest drops Against the Darkness",
+      "Item /1",
+      "Zarokh's Reliquary Key: Against the DarknessChest drops Against the Darkness",
+      "Unique /1 Relics",
+      "The Desperate Alliance Vase Relic"
+     ]
+    },
+    {
+     "title": "Relics",
+     "lines": [
+      "Zarokh, the Temporal drops Against the Darkness",
+      "Zarokh, the Temporal deals 100% more Damage",
+      "Zarokh, the Temporal takes 75% less Damage",
+      "This item is destroyed when applied to a Trial",
+      "Ascendancy Passive /2"
+     ]
+    },
+    {
+     "title": "Embrace the Darkness",
+     "lines": [
+      "Ascendancy: Acolyte of Chayula",
+      "Character: Monk"
+     ]
+    },
+    {
+     "title": "You have no Spirit",
+     "lines": [
+      "Base Maximum Darkness is 100",
+      "Damage taken is Reserved from Darkness before being taken from Life or Energy Shield",
+      "Darkness Reservation lasts for 5 seconds",
+      "+10 to Maximum Darkness per Level"
+     ]
+    },
+    {
+     "title": "Deepening Shadows",
+     "lines": [
+      "Ascendancy: Acolyte of Chayula",
+      "Character: Monk",
+      "1% increased maximum Darkness per 1% Chaos Resistance"
+     ]
+    }
+   ],
+   "tooltip": "Darkness\nAmbushing Attacks expend all of your Darkness to deal 3% more damage per Darkness expended. By default you have 30 maximum Darkness, and Darkness only decays if you do not gain any for a long time.\nDarkness and Rage fight for control of your emotions. Gaining Darkness while have Rage will cause you to lose Rage if there isn't space for both, and vice versa.\nBlade of Night\nAttack\nAoE, Melee, Strike, Trigger, Duration, Remnant\nTier: 3\nLevel: 13\nCost: 23 Mana\nAttack Speed: 80% of base\nAttack Damage: 144%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nCleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.\nConceal\nSupport\nCategory: Conceal\nCost Multiplier: 110%\nSupport Requirements: +5 Dex (5)\nSupports Skills which can put you into Stealth, causing them to grant you Darkness when they do.\nGain 10 Darkness when you enter Stealth with Supported skills\nDetonate\nDetonator\nTier: 9\nLevel: 9\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Trap\nTrigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.\nHas no Sockets\nTraps Triggered have 26% more area of effect\nDuplicity\nAttack\nAoE, Trigger, Duration, Channelling, Remnant\nTier: 9\nLevel: 9\nAttack Damage: 125%\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Dagger & Parrying Shield, Dual Daggers\nPrepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.\nEclipse\nSpell\nBuff, Conditional\nTier: 13\nLevel: 13\nCost: 57 Mana\nCast Time: 0.75s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Any Martial Weapon, Unarmed\nBuild Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.\nRequires 100 Glory to use\nAttacks count as being used from Stealth and expending maximum Darkness\nShades' durations are paused\nAfter the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second\nEngulf in Darkness\nAttack\nAoE, Trigger, Duration, Remnant\nLevel: 18\nAttack Damage: 127%\nRequires: Level 78\nRequires: Any Martial Weapon, Unarmed\nInflicts the Engulfed in Darkness Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.\nRemnants last for 12 seconds\nExplosion radius is 1.8 metres\nEngulfed in Darkness duration is 6 seconds\nGrim Bargain\nBuff\nPersistent\nLevel: 8\nReservation: 60 Spirit\nRequires: Level 26, 28 Dex, 28 Int\nYou've made a dark deal with Prospero. While active, you gain Darkness on Critical Hit and your Darkness is more powerful.\nGain 5 Darkness on Critical Hit\nSkills that consume Darkness coount as consuming 10% increased amount of Darkness\nNull Trap\nAttack\nAoE, Trap, Trigger, Chaos, Duration, Hazard\nTier: 11\nLevel: 20 (Max)\nCost: 51 Mana\nCooldown Time: 5.00s\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Trap\nThrows a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering [EngulfInDarkness|Engulf In Darkness] on each target hit.\nShadow Extraction\nAttack\nAoE, Melee, Strike\nTier: 7\nLevel: 13\nCost: 46 Mana\nAttack Speed: 55% of base\nAttack Damage: 122%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nSpin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.\nWhirling Blades\nAttack\nProjectile, Physical\nTier: 7\nLevel: 13\nCost: 40 Mana\nAdded Attack Time: +0.60s\nAttack Damage: 65%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nSpin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.\nFires 20 projectiles\nFires 1 additional projectile for each Darkness spent when Ambushing\nFires 35% more projectiles while Dual Wielding\n250% more magnitude of Impale\nInflicts Impale on Hit\nDarkness Ref /11\nDarkness\nAmbushing Attacks expend all of your Darkness to deal 3% more damage per Darkness expended. By default you have 30 maximum Darkness, and Darkness only decays if you do not gain any for a long time.\nDarkness and Rage fight for control of your emotions. Gaining Darkness while have Rage will cause you to lose Rage if there isn't space for both, and vice versa.\nBlade of Night\nAttack\nAoE, Melee, Strike, Trigger, Duration, Remnant\nTier: 3\nLevel: 13\nCost: 23 Mana\nAttack Speed: 80% of base\nAttack Damage: 144%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nCleave with your dagger, Trigger Engulf in Darkness on enemies Hit. When Ambushing, dash to your target and Hit all enemies within a wide swathe.\nCloak of Darkness\nBuff\nPersistent\nLevel: 14\nReservation: 60 Spirit\nRequires: Level 58, Dex 57, Int 57\nCoalesce the shadows around you to protect you from harm While active, any Darkness that you consume will be converted into Guard.\nGain 10 Guard per Darkness consumed\nGuard duration is 4 seconds\nConceal\nSupport\nCategory: Conceal\nCost Multiplier: 110%\nSupport Requirements: +5 Dex (5)\nSupports Skills which can put you into Stealth, causing them to grant you Darkness when they do.\nGain 10 Darkness when you enter Stealth with S",
+   "is_gem": false,
+   "page": "https://poe2db.tw/us/Darkness",
+   "shown_on": "Shadow"
+  },
+  "Detonate": {
+   "name": "Detonate",
+   "kind": "Detonator",
+   "tags": [],
+   "fields": {
+    "Tier": "9",
+    "Level": "9",
+    "Requires": [
+     "Level 31, 32 Dex, 32 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 9,
+   "description": "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.",
+   "sections": [
+    {
+     "title": "Has no Sockets",
+     "lines": [
+      "Traps Triggered have 26% more area of effect"
+     ]
+    }
+   ],
+   "tooltip": "Detonate\nDetonator\nTier: 9\nLevel: 9\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Trap\nTrigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.\nHas no Sockets\nTraps Triggered have 26% more area of effect",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Detonate",
+   "shown_on": "Shadow"
+  },
+  "Duplicity": {
+   "name": "Duplicity",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trigger",
+    "Duration",
+    "Channelling",
+    "Remnant"
+   ],
+   "fields": {
+    "Tier": "9",
+    "Level": "9",
+    "Attack Damage": "125%",
+    "Requires": [
+     "Level 31, 32 Dex, 32 Int",
+     "Dagger & Parrying Shield, Dual Daggers"
+    ]
+   },
+   "gem_level": 9,
+   "description": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.",
+   "sections": [
+    {
+     "title": "Duplicity",
+     "lines": [
+      "Can Block Damage from enemies within 2 metres",
+      "Can Block Projectile Damage from enemies within 4 metres",
+      "Shades have 327 maximum Life",
+      "Engulf targets within 2.5 metre radius"
+     ]
+    },
+    {
+     "title": "Engulf in Darkness",
+     "lines": [
+      "Attack Damage: 94%",
+      "Applies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed",
+      "The explosion leaves a Remnant that grants 5 Darkness",
+      "Inflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness",
+      "Remnant lasts 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness lasts 6 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Duplicity\nAttack\nAoE, Trigger, Duration, Channelling, Remnant\nTier: 9\nLevel: 9\nAttack Damage: 125%\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Dagger & Parrying Shield, Dual Daggers\nPrepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.\nDuplicity\nCan Block Damage from enemies within 2 metres\nCan Block Projectile Damage from enemies within 4 metres\nShades have 327 maximum Life\nEngulf targets within 2.5 metre radius\nEngulf in Darkness\nAttack Damage: 94%\nApplies Engulfed in Darkness, which explodes for Attack damage if the target dies or is Immobilised while Engulfed\nThe explosion leaves a Remnant that grants 5 Darkness\nInflicting Impale on an enemy Engulfed in Darkness also grants 1 Darkness\nRemnant lasts 12 seconds\nExplosion radius is 1.8 metres\nEngulfed in Darkness lasts 6 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Duplicity",
+   "shown_on": "Shadow"
+  },
+  "Earthrend": {
+   "name": "Earthrend",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Sustained",
+    "Duration"
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "13",
+    "Cost": "19 Mana",
+    "Attack Damage": "66%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Gouge the ground with your sword, creating a damaging fissure that causes a blade to erupt at its terminus. If used from Ready Stance, instead create a series of blades along the length of the fissure.",
+   "sections": [
+    {
+     "title": "Fissure",
+     "lines": [
+      "Triggers Buried Blade at fissure end location",
+      "Additional Effects From Quality:",
+      "(0-20)% increased Area of Effect"
+     ]
+    },
+    {
+     "title": "Eruption",
+     "lines": [
+      "Attack Damage: 66%",
+      "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets.",
+      "Eruption radius is 1 metre",
+      "Blade duration is 8 seconds",
+      "Limit 10 active Blades",
+      "Blades charge for 4 seconds when Hit by Lightning Beams",
+      "Additional Effects From Quality:",
+      "+(0-0.2) metres to eruption radius"
+     ]
+    },
+    {
+     "title": "Charged Blades",
+     "lines": [
+      "Attack Damage: 28%",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Zaps every 0.6 seconds",
+      "Zaps targets within 3.5 metre radius",
+      "Zaps 3 targets"
+     ]
+    }
+   ],
+   "tooltip": "Earthrend\nAttack\nAoE, Melee, Trigger, Sustained, Duration\nTier: 3\nLevel: 13\nCost: 19 Mana\nAttack Damage: 66%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: One Hand Sword, Two Hand Sword\nGouge the ground with your sword, creating a damaging fissure that causes a blade to erupt at its terminus. If used from Ready Stance, instead create a series of blades along the length of the fissure.\nFissure\nTriggers Buried Blade at fissure end location\nAdditional Effects From Quality:\n(0-20)% increased Area of Effect\nEruption\nAttack Damage: 66%\nA blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets.\nEruption radius is 1 metre\nBlade duration is 8 seconds\nLimit 10 active Blades\nBlades charge for 4 seconds when Hit by Lightning Beams\nAdditional Effects From Quality:\n+(0-0.2) metres to eruption radius\nCharged Blades\nAttack Damage: 28%\nConverts 100% of Physical damage to Lightning damage\nZaps every 0.6 seconds\nZaps targets within 3.5 metre radius\nZaps 3 targets",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Earthrend",
+   "shown_on": "Duelist"
+  },
+  "Echoing Strikes": {
+   "name": "Echoing Strikes",
+   "kind": "Spell",
+   "tags": [
+    "Buff",
+    "Duration"
+   ],
+   "fields": {
+    "Tier": "9",
+    "Level": "1",
+    "Cost": "18 Mana",
+    "Cooldown Time": "12.80s",
+    "Cast Time": "0.80s",
+    "Requires": "One Hand Sword, Two Hand Sword"
+   },
+   "gem_level": 1,
+   "description": "Become swift and deadly, Consuming your Frenzy Charges on use to Empower your next Strike to create afteriimages that use that same Strike in additional locations.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Empower duration is 10 seconds",
+      "50% less damage with Afterimages",
+      "Creates 2 afterimages and 1 additional afterimage per Frenzy Charge Consumed"
+     ]
+    }
+   ],
+   "tooltip": "Echoing Strikes\nSpell\nBuff, Duration\nTier: 9\nLevel: 1\nCost: 18 Mana\nCooldown Time: 12.80s\nCast Time: 0.80s\nRequires: One Hand Sword, Two Hand Sword\nBecome swift and deadly, Consuming your Frenzy Charges on use to Empower your next Strike to create afteriimages that use that same Strike in additional locations.\nEmpower duration is 10 seconds\n50% less damage with Afterimages\nCreates 2 afterimages and 1 additional afterimage per Frenzy Charge Consumed",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Echoing_Strikes",
+   "shown_on": "Duelist"
+  },
+  "Eclipse": {
+   "name": "Eclipse",
+   "kind": "Spell",
+   "tags": [
+    "Buff",
+    "Conditional"
+   ],
+   "fields": {
+    "Tier": "13",
+    "Level": "13",
+    "Cost": "57 Mana",
+    "Cast Time": "0.75s",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Any Martial Weapon, Unarmed"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Build Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Requires 100 Glory to use",
+      "Attacks count as being used from Stealth and expending maximum Darkness"
+     ]
+    },
+    {
+     "title": "Shades' durations are paused",
+     "lines": [
+      "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
+     ]
+    }
+   ],
+   "tooltip": "Eclipse\nSpell\nBuff, Conditional\nTier: 13\nLevel: 13\nCost: 57 Mana\nCast Time: 0.75s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Any Martial Weapon, Unarmed\nBuild Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.\nRequires 100 Glory to use\nAttacks count as being used from Stealth and expending maximum Darkness\nShades' durations are paused\nAfter the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Eclipse",
+   "shown_on": "Shadow"
+  },
+  "Electrocution Trap": {
+   "name": "Electrocution Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Lightning",
+    "Hazard"
+   ],
+   "fields": {
+    "Tier": "9",
+    "Level": "13",
+    "Cost": "31 Mana",
+    "Cooldown Time": "4.00s (3 uses)",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Throw a Trap that discharges a blast of electricity when Triggered, Electrocuting targets caught in the blast. Any Impale on targets Hits is Electrified, causing it to deal extra Lightning damage and also Electrocute when Extracted.",
+   "sections": [
+    {
+     "title": "Electrocution Trap",
+     "lines": [
+      "Attack Damage: 141%",
+      "Converts 100% of Physical damage to Lightning damage",
+      "Lightning damage from this skill Contributes to Electroction Buildup",
+      "100% more Electrocution buildup"
+     ]
+    },
+    {
+     "title": "Cannot Shock",
+     "lines": [
+      "Blast radius is 2.4 metres"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Electrocution Trap\nAttack\nAoE, Trap, Trigger, Lightning, Hazard\nTier: 9\nLevel: 13\nCost: 31 Mana\nCooldown Time: 4.00s (3 uses)\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Trap\nThrow a Trap that discharges a blast of electricity when Triggered, Electrocuting targets caught in the blast. Any Impale on targets Hits is Electrified, causing it to deal extra Lightning damage and also Electrocute when Extracted.\nElectrocution Trap\nAttack Damage: 141%\nConverts 100% of Physical damage to Lightning damage\nLightning damage from this skill Contributes to Electroction Buildup\n100% more Electrocution buildup\nCannot Shock\nBlast radius is 2.4 metres\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Electrocution_Trap",
+   "shown_on": "Shadow"
+  },
+  "Engage": {
+   "name": "Engage",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "13",
+    "Cost": "38 Mana",
+    "Attack Damage": "144%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Stab forward with your weapon, causing Knockback and Stun buildup. Hitting an enemy that has been Parried Consumes the Debuff to cause an explosion around them and grant you a Frenzy Charge. This Skill can be used while using other Skills to interrupt them.",
+   "sections": [
+    {
+     "title": "Engage",
+     "lines": [
+      "+0.8 metres to Melee Strike Range",
+      "100% more Stun buildup",
+      "200% more Knockback Distance",
+      "Consumes Parried on Hit to grant 1 Frenzy Charge",
+      "While Dual Wielding, both weapons Hit separately with 30% less damage"
+     ]
+    },
+    {
+     "title": "Knocks Back Enemies",
+     "lines": []
+    },
+    {
+     "title": "Explosion",
+     "lines": [
+      "Attack Damage: 249%",
+      "100% more Stun buildup",
+      "200% more Knockback Distance",
+      "Explosion radius is 2 metres",
+      "Additional Effects From Quality:",
+      "+(0-0.4) metres to explosion radius"
+     ]
+    }
+   ],
+   "tooltip": "Engage\nAttack\nAoE, Melee, Strike\nTier: 1\nLevel: 13\nCost: 38 Mana\nAttack Damage: 144%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: One Hand Sword, Two Hand Sword\nStab forward with your weapon, causing Knockback and Stun buildup. Hitting an enemy that has been Parried Consumes the Debuff to cause an explosion around them and grant you a Frenzy Charge. This Skill can be used while using other Skills to interrupt them.\nEngage\n+0.8 metres to Melee Strike Range\n100% more Stun buildup\n200% more Knockback Distance\nConsumes Parried on Hit to grant 1 Frenzy Charge\nWhile Dual Wielding, both weapons Hit separately with 30% less damage\nKnocks Back Enemies\nExplosion\nAttack Damage: 249%\n100% more Stun buildup\n200% more Knockback Distance\nExplosion radius is 2 metres\nAdditional Effects From Quality:\n+(0-0.4) metres to explosion radius",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Engage",
+   "shown_on": "Duelist"
+  },
+  "Eroding Sands": {
+   "name": "Eroding Sands",
+   "kind": "Support",
+   "tags": [
+    "Physical"
+   ],
+   "fields": {
+    "Level": "13"
+   },
+   "gem_level": 13,
+   "description": "Copying the level of the Sword Slash Gem this is Socketed into",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Support Requirements: +5 Str",
+      "Supports Skills which create Sand Disks, causing those Sand Disks to Break Armour on Hit.",
+      "Hits from Sand Disks Created by Supported Skills Break 88 Armour"
+     ]
+    }
+   ],
+   "tooltip": "Eroding Sands\nSupport\nPhysical\nLevel: 13\nCopying the level of the Sword Slash Gem this is Socketed into\nSupport Requirements: +5 Str\nSupports Skills which create Sand Disks, causing those Sand Disks to Break Armour on Hit.\nHits from Sand Disks Created by Supported Skills Break 88 Armour",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Eroding_Sands",
+   "shown_on": "Duelist"
+  },
+  "Ethereal Knives": {
+   "name": "Ethereal Knives",
+   "kind": "Attack",
+   "tags": [
+    "Projectile",
+    "Physical",
+    "Chaos"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "20 (Max)",
+    "Cost": "35 Mana",
+    "Attack Speed": "75% of base",
+    "Attack Damage": "94%",
+    "Requires": [
+     "Level 90, 86 Dex, 86 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Flip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful [SpectralImpale|Spectral Impales].",
+   "sections": [
+    {
+     "title": "Standard",
+     "lines": [
+      "Fires 12 Projectiles",
+      "Fires 35% more Projectiles while Dual Wielding",
+      "250% more Impale Magnitude"
+     ]
+    },
+    {
+     "title": "Impales on Hit",
+     "lines": []
+    },
+    {
+     "title": "Stealth",
+     "lines": [
+      "Fires 12 Projectiles",
+      "Fires 35% more Projectiles while Dual Wielding",
+      "35% more Projectile Speed",
+      "125% more Impale Magnitude",
+      "Impales inflicted are [SpectralImpale|Spectral]",
+      "Does not Hit, but Impales targets as though Hitting"
+     ]
+    }
+   ],
+   "tooltip": "Ethereal Knives\nAttack\nProjectile, Physical, Chaos\nTier: 1\nLevel: 20 (Max)\nCost: 35 Mana\nAttack Speed: 75% of base\nAttack Damage: 94%\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Dagger\nFlip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful [SpectralImpale|Spectral Impales].\nStandard\nFires 12 Projectiles\nFires 35% more Projectiles while Dual Wielding\n250% more Impale Magnitude\nImpales on Hit\nStealth\nFires 12 Projectiles\nFires 35% more Projectiles while Dual Wielding\n35% more Projectile Speed\n125% more Impale Magnitude\nImpales inflicted are [SpectralImpale|Spectral]\nDoes not Hit, but Impales targets as though Hitting",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Ethereal_Knives",
+   "shown_on": "Shadow"
+  },
+  "Fire Trap": {
+   "name": "Fire Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Fire",
+    "Detonator",
+    "Hazard"
+   ],
+   "fields": {
+    "Tier": "5",
+    "Level": "13",
+    "Cost": "38 Mana",
+    "Cooldown Time": "6.00s (2 uses)",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Throw a Trap that deals Fire damage when Triggered and is particularly effective at Igniting targets.",
+   "sections": [
+    {
+     "title": "Fire Trap",
+     "lines": [
+      "Attack Damage: 352%",
+      "Converts 100% of Physical damage to Fire damage",
+      "Inflicts 400% more Flammability Magnitude",
+      "100% more Ignite Magnitude",
+      "Explosion radius is 2.4 metres"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Fire Trap\nAttack\nAoE, Trap, Trigger, Fire, Detonator, Hazard\nTier: 5\nLevel: 13\nCost: 38 Mana\nCooldown Time: 6.00s (2 uses)\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Trap\nThrow a Trap that deals Fire damage when Triggered and is particularly effective at Igniting targets.\nFire Trap\nAttack Damage: 352%\nConverts 100% of Physical damage to Fire damage\nInflicts 400% more Flammability Magnitude\n100% more Ignite Magnitude\nExplosion radius is 2.4 metres\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Fire_Trap",
+   "shown_on": "Shadow"
+  },
+  "Freezing Trap": {
+   "name": "Freezing Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Projectile",
+    "Trigger",
+    "Cold",
+    "Hazard",
+    "[Fragment]"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "20 (Max)",
+    "Cost": "47 Mana",
+    "Cooldown Time": "6.00s (2 uses)",
+    "Requires": [
+     "Level 90, 86 Dex, 86 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Throw a Trap that emits an icy burst followed by a series of smaller explosions when Triggered, with very high potential to Freeze targets. Extracting Impale from a target Triggers an Ice Fragment to fly out, and explode after a short delay.",
+   "sections": [
+    {
+     "title": "Primary Explosion",
+     "lines": [
+      "Attack Damage: 217%",
+      "Converts 100% of Physical damage to Cold damage",
+      "250% more Freeze Buildup",
+      "Extracts an additional Impale on Hit",
+      "Explosion radius is 2 metres",
+      "Creates 8 small explosions"
+     ]
+    },
+    {
+     "title": "Small Explosions",
+     "lines": [
+      "Attack Damage: 44%",
+      "Converts 100% of Physical damage to Cold damage",
+      "250% more Freeze Buildup",
+      "Explosion radius is 1 metre"
+     ]
+    },
+    {
+     "title": "Ice Fragments",
+     "lines": [
+      "Attack Damage: 140%",
+      "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+      "Detonation Time is 2.5 seconds",
+      "Converts 100% of Physical damage to Cold damage",
+      "60% more Projectile Speed",
+      "Explosion radius is 1.8 metres"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Freezing Trap\nAttack\nAoE, Trap, Projectile, Trigger, Cold, Hazard, [Fragment]\nTier: 1\nLevel: 20 (Max)\nCost: 47 Mana\nCooldown Time: 6.00s (2 uses)\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Trap\nThrow a Trap that emits an icy burst followed by a series of smaller explosions when Triggered, with very high potential to Freeze targets. Extracting Impale from a target Triggers an Ice Fragment to fly out, and explode after a short delay.\nPrimary Explosion\nAttack Damage: 217%\nConverts 100% of Physical damage to Cold damage\n250% more Freeze Buildup\nExtracts an additional Impale on Hit\nExplosion radius is 2 metres\nCreates 8 small explosions\nSmall Explosions\nAttack Damage: 44%\nConverts 100% of Physical damage to Cold damage\n250% more Freeze Buildup\nExplosion radius is 1 metre\nIce Fragments\nAttack Damage: 140%\nProjectiles which explode to deal Attack Cold Damage in an area after a short delay.\nDetonation Time is 2.5 seconds\nConverts 100% of Physical damage to Cold damage\n60% more Projectile Speed\nExplosion radius is 1.8 metres\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Freezing_Trap",
+   "shown_on": "Shadow"
+  },
+  "Galvanising Blades": {
+   "name": "Galvanising Blades",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Category": "Galvanising Blades",
+    "Cost Multiplier": "130%",
+    "Support Requirements": "+5 Dex"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which create Buried Blades, causing you and Allies to gain more damage the more Buried Blades are nearby.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Buried Blades from Supported Skills grant 3% more damage with Melee weapons to you or Allies if within 2 metres",
+      "A maximum of 5 Blades can affect each target"
+     ]
+    }
+   ],
+   "tooltip": "Galvanising Blades\nSupport\nCategory: Galvanising Blades\nCost Multiplier: 130%\nSupport Requirements: +5 Dex\nSupports Skills which create Buried Blades, causing you and Allies to gain more damage the more Buried Blades are nearby.\nBuried Blades from Supported Skills grant 3% more damage with Melee weapons to you or Allies if within 2 metres\nA maximum of 5 Blades can affect each target",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Galvanising_Blades",
+   "shown_on": "Duelist"
+  },
+  "Gouge": {
+   "name": "Gouge",
+   "kind": "Support",
+   "tags": [
+    "Fragment",
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Physical"
+   ],
+   "fields": {
+    "Category": "Gouge",
+    "Support Requirements": "+5 Str"
+   },
+   "gem_level": null,
+   "description": "Supports Attacks you use yourself, causing them to carve Flesh Chunks from targets when inflicting Bleeding.",
+   "sections": [
+    {
+     "title": "Support",
+     "lines": [
+      "Supported Skills Trigger Flesh Chunks when they inflict Bleeding"
+     ]
+    },
+    {
+     "title": "Flesh Chunks",
+     "lines": []
+    }
+   ],
+   "tooltip": "Gouge\nSupport\nFragment, Attack, AoE, Projectile, Trigger, Physical\nCategory: Gouge\nSupport Requirements: +5 Str\nSupports Attacks you use yourself, causing them to carve Flesh Chunks from targets when inflicting Bleeding.\nSupport\nSupported Skills Trigger Flesh Chunks when they inflict Bleeding\nFlesh Chunks",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Gouge",
+   "shown_on": "Duelist"
+  },
+  "Grim Bargain": {
+   "name": "Grim Bargain",
+   "kind": "Buff",
+   "tags": [
+    "Persistent"
+   ],
+   "fields": {
+    "Level": "8",
+    "Reservation": "60 Spirit",
+    "Requires": "Level 26, 28 Dex, 28 Int"
+   },
+   "gem_level": 8,
+   "description": "You've made a dark deal with Prospero. While active, you gain Darkness on Critical Hit and your Darkness is more powerful.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Gain 5 Darkness on Critical Hit",
+      "Skills that consume Darkness coount as consuming 10% increased amount of Darkness"
+     ]
+    }
+   ],
+   "tooltip": "Grim Bargain\nBuff\nPersistent\nLevel: 8\nReservation: 60 Spirit\nRequires: Level 26, 28 Dex, 28 Int\nYou've made a dark deal with Prospero. While active, you gain Darkness on Critical Hit and your Darkness is more powerful.\nGain 5 Darkness on Critical Hit\nSkills that consume Darkness coount as consuming 10% increased amount of Darkness",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Grim_Bargain",
+   "shown_on": "Shadow"
+  },
+  "Haemorrhage": {
+   "name": "Haemorrhage",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Payoff"
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "20 (Max)",
+    "Cost": "30 Mana",
+    "Attack Speed": "125% of base",
+    "Attack Damage": "103%",
+    "Requires": [
+     "Level 90, 86 Str, 86 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Perform a series of three extended slashes that open wounds in your target. Bleeding targets Hit have their Bleeding [Rupture|Ruptured], causing the Bleeding damage to be dealt more quickly. The Final Strike has a longer range, [Rupture|Ruptures] more Bleeding, and is performed immediately if you use this Skill from Ready Stance. Hitting a Bleeding target causes its blood to erupt in an explosion of gore.",
+   "sections": [
+    {
+     "title": "Normal Strikes",
+     "lines": [
+      "Hitting a Bleeding target [Rupture|Ruptures] Bleeding equal to 200% of Physical Hit damage dealt",
+      "+2.5 metres to Melee Strike Range",
+      "First Attack Hits separately with",
+      "both weapons while Dual Wielding",
+      "20% less damage while Dual Wielding"
+     ]
+    },
+    {
+     "title": "Final Strike",
+     "lines": [
+      "Hitting a Bleeding target [Rupture|Ruptures] Bleeding equal to 400% of Physical Hit damage dealt",
+      "25% less Attack Speed",
+      "+4.8 metres to Melee Strike Range",
+      "While Dual Wielding, both weapons Hit separately with 20%",
+      "less damage"
+     ]
+    },
+    {
+     "title": "Explosion",
+     "lines": [
+      "Attack Damage: 250%",
+      "20% less damage while Dual Wielding",
+      "Explosion radius is 1.4 metres"
+     ]
+    }
+   ],
+   "tooltip": "Haemorrhage\nAttack\nAoE, Melee, Strike, Physical, Payoff\nTier: 3\nLevel: 20 (Max)\nCost: 30 Mana\nAttack Speed: 125% of base\nAttack Damage: 103%\nRequires: Level 90, 86 Str, 86 Dex\nRequires: One Hand Sword, Two Hand Sword\nPerform a series of three extended slashes that open wounds in your target. Bleeding targets Hit have their Bleeding [Rupture|Ruptured], causing the Bleeding damage to be dealt more quickly. The Final Strike has a longer range, [Rupture|Ruptures] more Bleeding, and is performed immediately if you use this Skill from Ready Stance. Hitting a Bleeding target causes its blood to erupt in an explosion of gore.\nNormal Strikes\nHitting a Bleeding target [Rupture|Ruptures] Bleeding equal to 200% of Physical Hit damage dealt\n+2.5 metres to Melee Strike Range\nFirst Attack Hits separately with\nboth weapons while Dual Wielding\n20% less damage while Dual Wielding\nFinal Strike\nHitting a Bleeding target [Rupture|Ruptures] Bleeding equal to 400% of Physical Hit damage dealt\n25% less Attack Speed\n+4.8 metres to Melee Strike Range\nWhile Dual Wielding, both weapons Hit separately with 20%\nless damage\nExplosion\nAttack Damage: 250%\n20% less damage while Dual Wielding\nExplosion radius is 1.4 metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Haemorrhage",
+   "shown_on": "Duelist"
+  },
+  "Heavy Swing": {
+   "name": "Heavy Swing",
+   "kind": "Support",
+   "tags": [
+    "Attack",
+    "Melee",
+    "Physical"
+   ],
+   "fields": {
+    "Category": "Heavy Swing",
+    "Support Requirements": "+5 Str"
+   },
+   "gem_level": null,
+   "description": "Supports Melee Attacks, boosting their Physical damage at the cost of Attack Speed.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Skills deal 35% more Melee Physical Damage",
+      "Supported Skills have 10% less Attack Speed"
+     ]
+    }
+   ],
+   "tooltip": "Heavy Swing\nSupport\nAttack, Melee, Physical\nCategory: Heavy Swing\nSupport Requirements: +5 Str\nSupports Melee Attacks, boosting their Physical damage at the cost of Attack Speed.\nSupported Skills deal 35% more Melee Physical Damage\nSupported Skills have 10% less Attack Speed",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Heavy_Swing",
+   "shown_on": "Duelist"
+  },
+  "Infernal Step": {
+   "name": "Infernal Step",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Fire"
+   ],
+   "fields": {
+    "Level": "19",
+    "Cost": "0 Mana",
+    "Attack Speed": "49% of base",
+    "Attack Damage": "227%",
+    "Requires": [
+     "Level 84",
+     "Two Hand Sword"
+    ]
+   },
+   "gem_level": 19,
+   "description": "Take fire damage as you traverse through an infernal realm to teleport and Strike enemies. The more you use this skill, the more you become marked by Sacrificial Flames which increase the damage taken, damage dealt, and number of additional Strikes made when using this skill.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "When you use this Skill, gain 1 [SacrificialFlame|Sacrificial Flame] then take 400 Fire Damage per [SacrificialFlame|Sacrificial Flame]",
+      "15% more Damage per [SacrificialFlame|Sacrificial Flame]",
+      "Teleports and Strikes 2 times, plus 3 additional",
+      "times per [SacrificialFlame|Sacrificial Flame]",
+      "Additional Strikes have 113% more Attack speed"
+     ]
+    }
+   ],
+   "tooltip": "Infernal Step\nAttack\nAoE, Melee, Strike, Fire\nLevel: 19\nCost: 0 Mana\nAttack Speed: 49% of base\nAttack Damage: 227%\nRequires: Level 84\nRequires: Two Hand Sword\nTake fire damage as you traverse through an infernal realm to teleport and Strike enemies. The more you use this skill, the more you become marked by Sacrificial Flames which increase the damage taken, damage dealt, and number of additional Strikes made when using this skill.\nWhen you use this Skill, gain 1 [SacrificialFlame|Sacrificial Flame] then take 400 Fire Damage per [SacrificialFlame|Sacrificial Flame]\n15% more Damage per [SacrificialFlame|Sacrificial Flame]\nTeleports and Strikes 2 times, plus 3 additional\ntimes per [SacrificialFlame|Sacrificial Flame]\nAdditional Strikes have 113% more Attack speed",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Infernal_Step",
+   "shown_on": "Duelist"
+  },
+  "Intimidate": {
+   "name": "Intimidate",
+   "kind": "Attack",
+   "tags": [
+    "Warcry",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Nova"
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "13",
+    "Cost": "56 Mana",
+    "Cooldown Time": "8.00s",
+    "Use Time": "0.80s",
+    "Requires": "Level 52, 51 Str, 51 Dex"
+   },
+   "gem_level": 13,
+   "description": "Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge",
+   "sections": [
+    {
+     "title": "Intimidate",
+     "lines": [
+      "Empowers one Attack per 10 enemy Power in range, counting up to 50 Power",
+      "Intimidates enemies for 8 seconds",
+      "Warcry radius is 4 metres",
+      "Empowered Attacks Trigger a Shockwave on up to the first 5 enemies Hit"
+     ]
+    },
+    {
+     "title": "Shockwave",
+     "lines": [
+      "Attack Damage: 86%",
+      "70% more Stun buildup",
+      "Explosion radius is 1.4 metres",
+      "Additional Effects From Quality:",
+      "Explosion radius is 0(0-0.3) metres"
+     ]
+    }
+   ],
+   "tooltip": "Intimidate\nAttack\nWarcry, AoE, Melee, Trigger, Nova\nTier: 3\nLevel: 13\nCost: 56 Mana\nCooldown Time: 8.00s\nUse Time: 0.80s\nRequires: Level 52, 51 Str, 51 Dex\nPerform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge\nIntimidate\nEmpowers one Attack per 10 enemy Power in range, counting up to 50 Power\nIntimidates enemies for 8 seconds\nWarcry radius is 4 metres\nEmpowered Attacks Trigger a Shockwave on up to the first 5 enemies Hit\nShockwave\nAttack Damage: 86%\n70% more Stun buildup\nExplosion radius is 1.4 metres\nAdditional Effects From Quality:\nExplosion radius is 0(0-0.3) metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Intimidate",
+   "shown_on": "Duelist"
+  },
+  "Nightmare": {
+   "name": "Nightmare",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Duration",
+    "Conditional"
+   ],
+   "fields": {
+    "Level": "13",
+    "Cost": "68 Mana",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Build Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creates of nightmare. These demonic shades act on their own and no longer copy your Skills, but can move and Attack freely until the energy animating them expires.",
+   "sections": [
+    {
+     "title": "Nightmare",
+     "lines": [
+      "Generate 13 Glory for each Shade you create",
+      "Requires 100 Glory to use",
+      "Demon Shade duration is 20 seconds"
+     ]
+    },
+    {
+     "title": "Shade Whip",
+     "lines": []
+    }
+   ],
+   "tooltip": "Nightmare\nAttack\nAoE, Melee, Strike, Duration, Conditional\nLevel: 13\nCost: 68 Mana\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nBuild Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creates of nightmare. These demonic shades act on their own and no longer copy your Skills, but can move and Attack freely until the energy animating them expires.\nNightmare\nGenerate 13 Glory for each Shade you create\nRequires 100 Glory to use\nDemon Shade duration is 20 seconds\nShade Whip",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Nightmare",
+   "shown_on": "Shadow"
+  },
+  "Null Trap": {
+   "name": "Null Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Chaos",
+    "Duration",
+    "Hazard"
+   ],
+   "fields": {
+    "Tier": "11",
+    "Level": "20 (Max)",
+    "Cost": "51 Mana",
+    "Cooldown Time": "5.00s",
+    "Requires": [
+     "Level 90, 86 Dex, 86 Int",
+     "Trap"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Throws a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering [EngulfInDarkness|Engulf In Darkness] on each target hit.",
+   "sections": [
+    {
+     "title": "Null Trap",
+     "lines": [
+      "Attack Damage: 471%",
+      "Converts 100% of Physical damage to Chaos damage",
+      "Explosion radius is 3.2 metres"
+     ]
+    },
+    {
+     "title": "Engulf in Darkness",
+     "lines": [
+      "Attack Damage: 145%",
+      "Inflicts the [EngulfedInDarkness|Engulfed in Darkness] Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.",
+      "Remnants last for 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness duration is 6 seconds"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Null Trap\nAttack\nAoE, Trap, Trigger, Chaos, Duration, Hazard\nTier: 11\nLevel: 20 (Max)\nCost: 51 Mana\nCooldown Time: 5.00s\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Trap\nThrows a Trap that rips a hole in space when Triggered, dealing chaos damage and Triggering [EngulfInDarkness|Engulf In Darkness] on each target hit.\nNull Trap\nAttack Damage: 471%\nConverts 100% of Physical damage to Chaos damage\nExplosion radius is 3.2 metres\nEngulf in Darkness\nAttack Damage: 145%\nInflicts the [EngulfedInDarkness|Engulfed in Darkness] Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.\nRemnants last for 12 seconds\nExplosion radius is 1.8 metres\nEngulfed in Darkness duration is 6 seconds\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Null_Trap",
+   "shown_on": "Shadow"
+  },
+  "Perforate": {
+   "name": "Perforate",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained",
+    "Physical"
+   ],
+   "fields": {
+    "Tier": "5",
+    "Level": "20 (Max)",
+    "Cost": "29 Mana",
+    "Attack Speed": "130% of base",
+    "Attack Damage": "140%",
+    "Requires": [
+     "Level 90, 86 Str, 86 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Stab forward three times in rapid succession. The Final Strike in the sequence drills forward, causing rapid additional Hits that inflict Bleeding. Using this Skill from Ready Stance immediately performs the Final Strike, and additionally causes the drill's first Hit against each enemy to release a Blood Nova if you are in Blood Stance or Sand Disks if you are in Sand Stance.",
+   "sections": [
+    {
+     "title": "Strikes",
+     "lines": [
+      "+0.5 metres to Melee Strike Range",
+      "Second and third Attack Hit separately with",
+      "both weapons while Dual Wielding",
+      "20% less damage while Dual Wielding"
+     ]
+    },
+    {
+     "title": "Drill",
+     "lines": [
+      "Attack Damage: 56%",
+      "400% more Magnitude of Bleeding inflicted"
+     ]
+    },
+    {
+     "title": "Inflicts Bleeding on Hit",
+     "lines": [
+      "20% less damage while Dual Wielding",
+      "Drill Length is 3.2 metres",
+      "100% more Area of Effect with Two-Handed Weapons",
+      "Drill Hits every 0.15 seconds"
+     ]
+    },
+    {
+     "title": "Blood Waves",
+     "lines": [
+      "Attack Damage: 312%"
+     ]
+    },
+    {
+     "title": "Inflicts Bleeding",
+     "lines": [
+      "While Dual Wielding, both weapons Hit separately with 20%",
+      "less damage",
+      "Wave radius is 1 metre",
+      "Sends out 5 waves in a nova"
+     ]
+    },
+    {
+     "title": "Sand Disks",
+     "lines": [
+      "Attack Damage: 326%",
+      "While Dual Wielding, both weapons Hit separately with 20%",
+      "less damage",
+      "Disks Hit every 0.15 seconds",
+      "Disks gain up to 150% more area of effect over 0.40 seconds",
+      "Disk radius is 0.5 metres",
+      "Sends out 1 Disk per side"
+     ]
+    }
+   ],
+   "tooltip": "Perforate\nAttack\nAoE, Melee, Strike, Sustained, Physical\nTier: 5\nLevel: 20 (Max)\nCost: 29 Mana\nAttack Speed: 130% of base\nAttack Damage: 140%\nRequires: Level 90, 86 Str, 86 Dex\nRequires: One Hand Sword, Two Hand Sword\nStab forward three times in rapid succession. The Final Strike in the sequence drills forward, causing rapid additional Hits that inflict Bleeding. Using this Skill from Ready Stance immediately performs the Final Strike, and additionally causes the drill's first Hit against each enemy to release a Blood Nova if you are in Blood Stance or Sand Disks if you are in Sand Stance.\nStrikes\n+0.5 metres to Melee Strike Range\nSecond and third Attack Hit separately with\nboth weapons while Dual Wielding\n20% less damage while Dual Wielding\nDrill\nAttack Damage: 56%\n400% more Magnitude of Bleeding inflicted\nInflicts Bleeding on Hit\n20% less damage while Dual Wielding\nDrill Length is 3.2 metres\n100% more Area of Effect with Two-Handed Weapons\nDrill Hits every 0.15 seconds\nBlood Waves\nAttack Damage: 312%\nInflicts Bleeding\nWhile Dual Wielding, both weapons Hit separately with 20%\nless damage\nWave radius is 1 metre\nSends out 5 waves in a nova\nSand Disks\nAttack Damage: 326%\nWhile Dual Wielding, both weapons Hit separately with 20%\nless damage\nDisks Hit every 0.15 seconds\nDisks gain up to 150% more area of effect over 0.40 seconds\nDisk radius is 0.5 metres\nSends out 1 Disk per side",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Perforate",
+   "shown_on": "Duelist"
+  },
+  "Pestilent Volley": {
+   "name": "Pestilent Volley",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Projectile",
+    "Chaos",
+    "Duration",
+    "Payoff"
+   ],
+   "fields": {
+    "Tier": "3",
+    "Level": "13",
+    "Cost": "38 Mana",
+    "Attack Speed": "75% of base",
+    "Attack Damage": "44%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the largest active Poison affecting the enemy the knife lodged in. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.",
+   "sections": [
+    {
+     "title": "Projectiles",
+     "lines": [
+      "Detonation Time is 0.6 seconds",
+      "Fires 6 Projectiles"
+     ]
+    },
+    {
+     "title": "Cannot Chain",
+     "lines": [
+      "Explosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target"
+     ]
+    },
+    {
+     "title": "Gas Cloud",
+     "lines": []
+    },
+    {
+     "title": "Cannot Chain",
+     "lines": [
+      "Does not Hit, but inflicts Gaseous Poison on targets as though Hitting them",
+      "Radius grows by 20% every second, up to 80%"
+     ]
+    },
+    {
+     "title": "Explosion",
+     "lines": [
+      "Attack Damage: 548%",
+      "Converts 100% of Physical damage to Fire"
+     ]
+    },
+    {
+     "title": "Cannot Chain",
+     "lines": []
+    }
+   ],
+   "tooltip": "Pestilent Volley\nAttack\nAoE, Projectile, Chaos, Duration, Payoff\nTier: 3\nLevel: 13\nCost: 38 Mana\nAttack Speed: 75% of base\nAttack Damage: 44%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nJump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the largest active Poison affecting the enemy the knife lodged in. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.\nProjectiles\nDetonation Time is 0.6 seconds\nFires 6 Projectiles\nCannot Chain\nExplosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target\nGas Cloud\nCannot Chain\nDoes not Hit, but inflicts Gaseous Poison on targets as though Hitting them\nRadius grows by 20% every second, up to 80%\nExplosion\nAttack Damage: 548%\nConverts 100% of Physical damage to Fire\nCannot Chain",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Pestilent_Volley",
+   "shown_on": "Shadow"
+  },
+  "Poison Trap": {
+   "name": "Poison Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Fire",
+    "Chaos",
+    "Detonator",
+    "Hazard"
+   ],
+   "fields": {
+    "Tier": "7",
+    "Level": "13",
+    "Cost": "24 Mana",
+    "Cooldown Time": "3.00s (3 uses)",
+    "Requires": [
+     "Level 52",
+     "Trap"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Throw a Trap that spews Poisonous gas when Triggered. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.",
+   "sections": [
+    {
+     "title": "Fire Trap",
+     "lines": [
+      "Attack Damage: 474%",
+      "Does not Hit, but inflicts Necrotic Poison on targets as though Hitting them",
+      "Gains 10% more radius per second, up to a maximum of 40%",
+      "Cloud radius is 1.6 metres",
+      "Cloud duration is 8 seconds"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Poison Trap\nAttack\nAoE, Trap, Trigger, Fire, Chaos, Detonator, Hazard\nTier: 7\nLevel: 13\nCost: 24 Mana\nCooldown Time: 3.00s (3 uses)\nRequires: Level 52\nRequires: Trap\nThrow a Trap that spews Poisonous gas when Triggered. The cloud will detonate if hit by a Detonator skill or Ignited Ground, creating a fiery explosion.\nFire Trap\nAttack Damage: 474%\nDoes not Hit, but inflicts Necrotic Poison on targets as though Hitting them\nGains 10% more radius per second, up to a maximum of 40%\nCloud radius is 1.6 metres\nCloud duration is 8 seconds\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Poison_Trap",
+   "shown_on": "Shadow"
+  },
+  "Rain of Steel": {
+   "name": "Rain of Steel",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Projectile",
+    "Trigger",
+    "Sustained",
+    "Duration",
+    "Conditional"
+   ],
+   "fields": {
+    "Tier": "13",
+    "Level": "13",
+    "Cost": "41 Mana",
+    "Attack Speed": "50% of base",
+    "Attack Damage": "282%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Build Glory by Heavy Stunning enemies. When you have maximum Glory, you can call forth a hail of swords at the target location. Each sword damages enemies as it lands and leaves behind a Buried Blade.",
+   "sections": [
+    {
+     "title": "Rain of Steel",
+     "lines": [
+      "Requires 40 Glory to use",
+      "This skill generates 200% of Monster Power as Glory when you Heavy Stun a target",
+      "Fires 18 Projectiles which Trigger Buried Blade on impact",
+      "+10 to Limit for Buried Blade Triggered this way",
+      "Storm length is 9 metres",
+      "Storm width is 3 metres",
+      "Impact radius is 0.8 metres"
+     ]
+    },
+    {
+     "title": "Buried Blade",
+     "lines": []
+    }
+   ],
+   "tooltip": "Rain of Steel\nAttack\nAoE, Melee, Projectile, Trigger, Sustained, Duration, Conditional\nTier: 13\nLevel: 13\nCost: 41 Mana\nAttack Speed: 50% of base\nAttack Damage: 282%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: One Hand Sword, Two Hand Sword\nBuild Glory by Heavy Stunning enemies. When you have maximum Glory, you can call forth a hail of swords at the target location. Each sword damages enemies as it lands and leaves behind a Buried Blade.\nRain of Steel\nRequires 40 Glory to use\nThis skill generates 200% of Monster Power as Glory when you Heavy Stun a target\nFires 18 Projectiles which Trigger Buried Blade on impact\n+10 to Limit for Buried Blade Triggered this way\nStorm length is 9 metres\nStorm width is 3 metres\nImpact radius is 0.8 metres\nBuried Blade",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Rain_of_Steel",
+   "shown_on": "Duelist"
+  },
+  "Rending Dash": {
+   "name": "Rending Dash",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Physical",
+    "Travel",
+    "Payoff"
+   ],
+   "fields": {
+    "Tier": "5",
+    "Level": "13",
+    "Cost": "44 Mana",
+    "Cooldown Time": "4.5s",
+    "Attack Speed": "90% of base",
+    "Attack Damage": "141%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Dash through an enemy or target location, dealing damage as you travel. Wind Blades on enemies Hit activate immediately and deal extra damage, and enemies suffering from Blood Loss lose extra life. Can be used in Ready Stance without breaking the stance.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Wind Blades on targets Hit immediately Activate, dealing 50% more damage",
+      "Consumes the target's Blood Loss to cause it to Lose Life equal to 70% of consumed Blood Loss at a rate of 10% of maximum Life per second",
+      "Dash width is 1.2 metres",
+      "Additional Effects From Quality:",
+      "+(0-0.4) metres to dash width"
+     ]
+    }
+   ],
+   "tooltip": "Rending Dash\nAttack\nAoE, Melee, Physical, Travel, Payoff\nTier: 5\nLevel: 13\nCost: 44 Mana\nCooldown Time: 4.5s\nAttack Speed: 90% of base\nAttack Damage: 141%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: One Hand Sword, Two Hand Sword\nDash through an enemy or target location, dealing damage as you travel. Wind Blades on enemies Hit activate immediately and deal extra damage, and enemies suffering from Blood Loss lose extra life. Can be used in Ready Stance without breaking the stance.\nWind Blades on targets Hit immediately Activate, dealing 50% more damage\nConsumes the target's Blood Loss to cause it to Lose Life equal to 70% of consumed Blood Loss at a rate of 10% of maximum Life per second\nDash width is 1.2 metres\nAdditional Effects From Quality:\n+(0-0.4) metres to dash width",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Rending_Dash",
+   "shown_on": "Duelist"
+  },
+  "Sand Scour": {
+   "name": "Sand Scour",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained",
+    "Channelling"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "20 (Max)",
+    "Cost": "54 Mana"
+   },
+   "gem_level": 20,
+   "description": "[AddedAttackTime|Added Attack Time]: +0.25s",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Attack Damage: 218%",
+      "Requires: Level 90, 86 Str, 86 Dex",
+      "Requires: One Hand Sword, Two Hand Sword",
+      "Step backwards and slash forward while flinging sand, Blinding enemies and Heavy Stunning enemies that are Primed for Stun. Consumes a Frenzy Charge if possible to additionally fire Sand Disks. This Skill can be used while using other Skills to interrupt them, and can be held to enter Ready Stance after use, or Sand Stance instead if an enemy was Heavy Stunned or a Frenzy Charge was Consumed."
+     ]
+    },
+    {
+     "title": "Strike",
+     "lines": []
+    },
+    {
+     "title": "Blind enemies on Hit",
+     "lines": [
+      "+1.9 metres to Melee Strike Range",
+      "While Dual Wielding, both weapons Hit separately with 35%",
+      "less damage"
+     ]
+    },
+    {
+     "title": "Sand Disks",
+     "lines": [
+      "Attack Damage: 91%",
+      "Sends out 3 Disks",
+      "Disks Hit every 0.15 seconds",
+      "Disks gain up to 150% more area of effect over 1.40 seconds",
+      "Disk radius is 0.7 metres"
+     ]
+    },
+    {
+     "title": "Ready Stance",
+     "lines": [
+      "Channel to maintain a readied stance that causes many Sword Skills to have stronger effects. Most Skills end Ready Stance when used, but Warcries and Marks can be used while maintaining Ready Stance."
+     ]
+    }
+   ],
+   "tooltip": "Sand Scour\nAttack\nAoE, Melee, Strike, Sustained, Channelling\nTier: 1\nLevel: 20 (Max)\nCost: 54 Mana\n[AddedAttackTime|Added Attack Time]: +0.25s\nAttack Damage: 218%\nRequires: Level 90, 86 Str, 86 Dex\nRequires: One Hand Sword, Two Hand Sword\nStep backwards and slash forward while flinging sand, Blinding enemies and Heavy Stunning enemies that are Primed for Stun. Consumes a Frenzy Charge if possible to additionally fire Sand Disks. This Skill can be used while using other Skills to interrupt them, and can be held to enter Ready Stance after use, or Sand Stance instead if an enemy was Heavy Stunned or a Frenzy Charge was Consumed.\nStrike\nBlind enemies on Hit\n+1.9 metres to Melee Strike Range\nWhile Dual Wielding, both weapons Hit separately with 35%\nless damage\nSand Disks\nAttack Damage: 91%\nSends out 3 Disks\nDisks Hit every 0.15 seconds\nDisks gain up to 150% more area of effect over 1.40 seconds\nDisk radius is 0.7 metres\nReady Stance\nChannel to maintain a readied stance that causes many Sword Skills to have stronger effects. Most Skills end Ready Stance when used, but Warcries and Marks can be used while maintaining Ready Stance.",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Sand_Scour",
+   "shown_on": "Duelist"
+  },
+  "Scapegoat": {
+   "name": "Scapegoat",
+   "kind": "Buff",
+   "tags": [
+    "Persistent",
+    "Trigger",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "18",
+    "Cooldown Time": "3.00s",
+    "Requires": "Level 78"
+   },
+   "gem_level": 18,
+   "description": "When you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Shades have 1433 maximum Life",
+      "Additional Effects From Quality:",
+      "Shades have (0-20)% increased maximum Life"
+     ]
+    }
+   ],
+   "tooltip": "Scapegoat\nBuff\nPersistent, Trigger, Duration\nLevel: 18\nCooldown Time: 3.00s\nRequires: Level 78\nWhen you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.\nShades have 1433 maximum Life\nAdditional Effects From Quality:\nShades have (0-20)% increased maximum Life",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Scapegoat",
+   "shown_on": "Shadow"
+  },
+  "Scrap Collector": {
+   "name": "Scrap Collector",
+   "kind": "Buff",
+   "tags": [
+    "Persistent",
+    "Remnant"
+   ],
+   "fields": {
+    "Level": "12",
+    "Reservation": "30 Spirit",
+    "Requires": "Level 46, 46 Dex, 46 Int"
+   },
+   "gem_level": 12,
+   "description": "Scavenge the battlefield for scrap parts to use as explosives. While active, your Traps and Grenades leave behind Scrap Remnants when they detonate. Collecting Scraps will let you gain Ordnance which allow extra uses of your Trap and Grenade cooldowns.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "58% Surpassing Chance to spawn a Scrap Part Remnant when one of your Grenades or Traps Detonates",
+      "Scrap Remnants last for 8 seconds",
+      "Gain an Ordnance after collecting 4 Scrap Parts",
+      "Ordnance can be used to bypass the cooldown of Grenade and Trap Skills",
+      "Maximum 3 Ordnance"
+     ]
+    }
+   ],
+   "tooltip": "Scrap Collector\nBuff\nPersistent, Remnant\nLevel: 12\nReservation: 30 Spirit\nRequires: Level 46, 46 Dex, 46 Int\nScavenge the battlefield for scrap parts to use as explosives. While active, your Traps and Grenades leave behind Scrap Remnants when they detonate. Collecting Scraps will let you gain Ordnance which allow extra uses of your Trap and Grenade cooldowns.\n58% Surpassing Chance to spawn a Scrap Part Remnant when one of your Grenades or Traps Detonates\nScrap Remnants last for 8 seconds\nGain an Ordnance after collecting 4 Scrap Parts\nOrdnance can be used to bypass the cooldown of Grenade and Trap Skills\nMaximum 3 Ordnance",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Scrap_Collector",
+   "shown_on": "Shadow"
+  },
+  "Shade": {
+   "name": "Shade",
+   "kind": "Shades are spectral clones of you. Enemies cannot distinguish between you and your Shades, and will target a Shade as if it were you.",
+   "tags": [
+    "Shades cannot move and will not act on their own",
+    "but Ambushing with a Melee Attack will cause your Shades to also peform that Attack if they are in range of a target."
+   ],
+   "fields": {
+    "Tier": "9",
+    "Level": "9",
+    "Attack Damage": "125%",
+    "Requires": [
+     "Level 31, 32 Dex, 32 Int",
+     "Dagger & Parrying Shield, Dual Daggers"
+    ]
+   },
+   "gem_level": 9,
+   "description": "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.",
+   "sections": [
+    {
+     "title": "Eclipse",
+     "lines": []
+    },
+    {
+     "title": "Spell",
+     "lines": []
+    },
+    {
+     "title": "Buff, Conditional",
+     "lines": [
+      "Tier: 13",
+      "Level: 13",
+      "Cost: 57 Mana",
+      "Cast Time: 0.75s",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Any Martial Weapon, Unarmed",
+      "Build Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
+      "Requires 100 Glory to use",
+      "Attacks count as being used from Stealth and expending maximum Darkness"
+     ]
+    },
+    {
+     "title": "Shades' durations are paused",
+     "lines": [
+      "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
+     ]
+    },
+    {
+     "title": "Golem Hunger",
+     "lines": []
+    },
+    {
+     "title": "Dagger",
+     "lines": [
+      "Physical Damage: 31-96",
+      "Critical Hit Chance: 15.00%",
+      "Attacks per Second: 2.09",
+      "Requires: Level 53, 57 Dex, 40 Int",
+      "+1 to Shade Limit",
+      "123% increased Physical Damage",
+      "+167 to Accuracy Rating",
+      "19% increased Attack Speed",
+      "Gain 29 Mana per enemy killed"
+     ]
+    },
+    {
+     "title": "Nightmare",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Melee, Strike, Duration, Conditional",
+      "Level: 13",
+      "Cost: 68 Mana",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Build Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creates of nightmare. These demonic shades act on their own and no longer copy your Skills, but can move and Attack freely until the energy animating them expires."
+     ]
+    },
+    {
+     "title": "Scapegoat",
+     "lines": []
+    },
+    {
+     "title": "Buff",
+     "lines": []
+    },
+    {
+     "title": "Persistent, Trigger, Duration",
+     "lines": [
+      "Level: 18",
+      "Cooldown Time: 3.00s",
+      "Requires: Level 78",
+      "When you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.",
+      "Shades have 1433 maximum Life",
+      "Additional Effects From Quality:",
+      "Shades have (0-20)% increased maximum Life"
+     ]
+    },
+    {
+     "title": "Shadow Assault",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "AoE, Melee, Strike",
+     "lines": [
+      "Tier: 5",
+      "Level: 13",
+      "Cost: 17 Mana",
+      "Attack Speed: 110% of base",
+      "Attack Damage: 78%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike."
+     ]
+    },
+    {
+     "title": "Shadow Extraction",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "AoE, Melee, Strike",
+     "lines": [
+      "Tier: 7",
+      "Level: 13",
+      "Cost: 46 Mana",
+      "Attack Speed: 55% of base",
+      "Attack Damage: 122%",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy."
+     ]
+    },
+    {
+     "title": "Shroud",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Melee, Trigger, Duration, Travel",
+      "Tier: 1",
+      "Level: 20 (Max)",
+      "Cost: 81 Mana",
+      "Cooldown Time: 7.00s",
+      "Attack Speed: 80% of base",
+      "Attack Damage: 94%",
+      "Requires: Level 90, 86 Dex, 86 Int",
+      "Requires: Dagger",
+      "Cloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them."
+     ]
+    },
+    {
+     "title": "Volatile Shades",
+     "lines": []
+    },
+    {
+     "title": "Support",
+     "lines": [
+      "Level: Copies parent gem level",
+      "Attack Damage: 125%",
+      "Support Requirements: +5 Int (5)",
+      "Supports Skills which create Shades, causing them to Trigger an explosion on death.",
+      "Explosion radius is 1.6 metres",
+      "Modifiers to Shade Damage also apply to explosion Damage",
+      "Shade MTX /3"
+     ]
+    },
+    {
+     "title": "Shade Portrait Frame",
+     "lines": [
+      "Portrait Frame Modification, Shade",
+      "Trial of the Ancestors supporter pack: Shade",
+      "Adds the Shade Portrait Frame to this character."
+     ]
+    },
+    {
+     "title": "Haunting Shade Portrait Frame",
+     "lines": [
+      "Portrait Frame Modification, Shade",
+      "Trial of the Ancestors supporter pack: Haunting Shade",
+      "Adds the Haunting Shade Portrait Frame to this character."
+     ]
+    },
+    {
+     "title": "Midnight Shade Portrait Frame",
+     "lines": [
+      "Portrait Frame Modification, Shade",
+      "Trial of the Ancestors supporter pack: Midnight Shade",
+      "Adds the Midnight Shade Portrait Frame to this character."
+     ]
+    }
+   ],
+   "tooltip": "Shade\nShades are spectral clones of you. Enemies cannot distinguish between you and your Shades, and will target a Shade as if it were you.\nShades cannot move and will not act on their own, but Ambushing with a Melee Attack will cause your Shades to also peform that Attack if they are in range of a target.\nWhen a Shade peforms your Skill, their portion deals 50% less damage, but is otherwise identical to the portion you peform and is part of the same Skill use. Any damage dealt is dealt by you, not the Shade. The damage penalty only applies to Skills you are also performing.\nShades have a default duration of 6 seconds (unless killed faster), affected by modifiers to Skill Effect Duration. You have a default Shade Limit of 3.\nDuplicity\nAttack\nAoE, Trigger, Duration, Channelling, Remnant\nTier: 9\nLevel: 9\nAttack Damage: 125%\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Dagger & Parrying Shield, Dual Daggers\nPrepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.\nEclipse\nSpell\nBuff, Conditional\nTier: 13\nLevel: 13\nCost: 57 Mana\nCast Time: 0.75s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Any Martial Weapon, Unarmed\nBuild Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.\nRequires 100 Glory to use\nAttacks count as being used from Stealth and expending maximum Darkness\nShades' durations are paused\nAfter the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second\nGolem Hunger\nDagger\nPhysical Damage: 31-96\nCritical Hit Chance: 15.00%\nAttacks per Second: 2.09\nRequires: Level 53, 57 Dex, 40 Int\n+1 to Shade Limit\n123% increased Physical Damage\n+167 to Accuracy Rating\n19% increased Attack Speed\nGain 29 Mana per enemy killed\nNightmare\nAttack\nAoE, Melee, Strike, Duration, Conditional\nLevel: 13\nCost: 68 Mana\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nBuild Glory by creating Shades. When you have maximum Glory, invoke unspeakable powers to create a new Shade, then transform all of your Shades into invulnerable creates of nightmare. These demonic shades act on their own and no longer copy your Skills, but can move and Attack freely until the energy animating them expires.\nScapegoat\nBuff\nPersistent, Trigger, Duration\nLevel: 18\nCooldown Time: 3.00s\nRequires: Level 78\nWhen you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.\nShades have 1433 maximum Life\nAdditional Effects From Quality:\nShades have (0-20)% increased maximum Life\nShadow Assault\nAttack\nAoE, Melee, Strike\nTier: 5\nLevel: 13\nCost: 17 Mana\nAttack Speed: 110% of base\nAttack Damage: 78%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nStrike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike.\nShadow Extraction\nAttack\nAoE, Melee, Strike\nTier: 7\nLevel: 13\nCost: 46 Mana\nAttack Speed: 55% of base\nAttack Damage: 122%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nSpin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.\nShroud\nAttack\nAoE, Melee, Trigger, Duration, Travel\nTier: 1\nLevel: 20 (Max)\nCost: 81 Mana\nCooldown Time: 7.00s\nAttack Speed: 80% of base\nAttack Damage: 94%\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Dagger\nCloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.\nVolatile Shades\nSupport\nLevel: Copies parent gem level\nAttack Damage: 125%\nSupport Requirements: +5 Int (5)\nSupports Skills which create Shades, causing them to Trigger an explosion on death.\nExplosion radius is 1.6 metres\nModifiers to Shade Damage also apply to explosion Damage\nShade MTX /3\nShade Portrait Frame\nPortrait Frame Modification, Shade\nTrial of the Ancestors supporter pack: Shade\nAdds the Shade Portrait Frame to this character.\nHaunting Shade Portrait Frame\nPortrait Frame Modification, Shade\nTrial of the Ancestors supporter pack: Haunting Shade\nAdds the Haunting Shade Portrait Frame to this character.\nMidnight Shade Portrait Frame\nPortrait Frame Modification, Shade\nTrial of the Ancestors supporter pack: Midnight Shade\nAdds the Midnight Shade Portrait Frame to this character.",
+   "is_gem": false,
+   "page": "https://poe2db.tw/us/Shade",
+   "shown_on": "Shadow"
+  },
+  "Shadow Assault": {
+   "name": "Shadow Assault",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike"
+   ],
+   "fields": {
+    "Tier": "5",
+    "Level": "13",
+    "Cost": "17 Mana",
+    "Attack Speed": "110% of base",
+    "Attack Damage": "78%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Strike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike.",
+   "sections": [
+    {
+     "title": "Shadow Assault",
+     "lines": [
+      "First and third Attack Hit separately with both weapons while Dual Wielding",
+      "Shades have 641 maximum Life"
+     ]
+    },
+    {
+     "title": "Shade Dash",
+     "lines": [
+      "Attack Speed: 90% of base",
+      "Attack Damage: 177%",
+      "Hits with both weapons while Dual Wielding"
+     ]
+    }
+   ],
+   "tooltip": "Shadow Assault\nAttack\nAoE, Melee, Strike\nTier: 5\nLevel: 13\nCost: 17 Mana\nAttack Speed: 110% of base\nAttack Damage: 78%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nStrike rapidly three times, with the Final Strike creating a Shade that dashes through enemies, and causing any other Shades you have to teleport to the target and repeat the dash. When Ambushing, dash to target and immediately perform the Final Strike.\nShadow Assault\nFirst and third Attack Hit separately with both weapons while Dual Wielding\nShades have 641 maximum Life\nShade Dash\nAttack Speed: 90% of base\nAttack Damage: 177%\nHits with both weapons while Dual Wielding",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Shadow_Assault",
+   "shown_on": "Shadow"
+  },
+  "Shadow Extraction": {
+   "name": "Shadow Extraction",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike"
+   ],
+   "fields": {
+    "Tier": "7",
+    "Level": "13",
+    "Cost": "46 Mana",
+    "Attack Speed": "55% of base",
+    "Attack Damage": "122%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Spin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.",
+   "sections": [
+    {
+     "title": "Shadow Extraction",
+     "lines": [
+      "Performs an additional main hand Hit while Dual Wielding",
+      "Shades have 64% of your maximum Life"
+     ]
+    },
+    {
+     "title": "Backstab",
+     "lines": [
+      "Attack Damage: 177%",
+      "While Dual Wielding, both weapons Hit separately, with 35% less Damage"
+     ]
+    }
+   ],
+   "tooltip": "Shadow Extraction\nAttack\nAoE, Melee, Strike\nTier: 7\nLevel: 13\nCost: 46 Mana\nAttack Speed: 55% of base\nAttack Damage: 122%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nSpin forward, Hitting targets around you twice. Hitting an enemies that is Engulfed in Darkness Consumes the Debuff, manifesting a Shade that backstabs the enemy.\nShadow Extraction\nPerforms an additional main hand Hit while Dual Wielding\nShades have 64% of your maximum Life\nBackstab\nAttack Damage: 177%\nWhile Dual Wielding, both weapons Hit separately, with 35% less Damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Shadow_Extraction",
+   "shown_on": "Shadow"
+  },
+  "Shattering Parry": {
+   "name": "Shattering Parry",
+   "kind": "Support",
+   "tags": [
+    "Physical"
+   ],
+   "fields": {
+    "Level": "1"
+   },
+   "gem_level": 1,
+   "description": "Will copy the level of the Gem it is Socketed into",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Support Requirements: +5 Dex",
+      "Supports Skills which apply Parried, causing you to Break Armour on applying the Parried Debuff.",
+      "Break 50 Armour on applying the Parried Debuff with Supported Skills"
+     ]
+    }
+   ],
+   "tooltip": "Shattering Parry\nSupport\nPhysical\nLevel: 1\nWill copy the level of the Gem it is Socketed into\nSupport Requirements: +5 Dex\nSupports Skills which apply Parried, causing you to Break Armour on applying the Parried Debuff.\nBreak 50 Armour on applying the Parried Debuff with Supported Skills",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Shattering_Parry",
+   "shown_on": "Duelist"
+  },
+  "Shrapnel Trap": {
+   "name": "Shrapnel Trap",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Hazard"
+   ],
+   "fields": {
+    "Level": "1",
+    "Cost": "0 Mana",
+    "Cooldown Time": "3.00s (4 uses)",
+    "Requires": "Trap"
+   },
+   "gem_level": 1,
+   "description": "Throw a Trap that sprays shards of metal when Triggered, damaging and impaling nearby enemies.",
+   "sections": [
+    {
+     "title": "Shrapnel Trap",
+     "lines": [
+      "Attack Damage: 50%",
+      "200% more Impale Magnitude",
+      "Impales 3 times on Hit",
+      "Explosion radius is 1.8 metres"
+     ]
+    },
+    {
+     "title": "Throw",
+     "lines": []
+    }
+   ],
+   "tooltip": "Shrapnel Trap\nAttack\nAoE, Trap, Trigger, Hazard\nLevel: 1\nCost: 0 Mana\nCooldown Time: 3.00s (4 uses)\nRequires: Trap\nThrow a Trap that sprays shards of metal when Triggered, damaging and impaling nearby enemies.\nShrapnel Trap\nAttack Damage: 50%\n200% more Impale Magnitude\nImpales 3 times on Hit\nExplosion radius is 1.8 metres\nThrow",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Shrapnel_Trap",
+   "shown_on": "Shadow"
+  },
+  "Shroud": {
+   "name": "Shroud",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Duration",
+    "Travel"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "20 (Max)",
+    "Cost": "81 Mana",
+    "Cooldown Time": "7.00s",
+    "Attack Speed": "80% of base",
+    "Attack Damage": "94%",
+    "Requires": [
+     "Level 90, 86 Dex, 86 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 20,
+   "description": "Cloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.",
+   "sections": [
+    {
+     "title": "Shroud",
+     "lines": []
+    },
+    {
+     "title": "Can't be Evaded",
+     "lines": [
+      "300% more Stun buildup",
+      "Explosion radius is 2.5 metres",
+      "Blinds Unique monsters within 8 metre radius",
+      "While not in Stealth, killing an enemy",
+      "resets this Skill's Cooldown"
+     ]
+    },
+    {
+     "title": "Shade",
+     "lines": [
+      "Shades have 97% of your maximum Life"
+     ]
+    }
+   ],
+   "tooltip": "Shroud\nAttack\nAoE, Melee, Trigger, Duration, Travel\nTier: 1\nLevel: 20 (Max)\nCost: 81 Mana\nCooldown Time: 7.00s\nAttack Speed: 80% of base\nAttack Damage: 94%\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Dagger\nCloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.\nShroud\nCan't be Evaded\n300% more Stun buildup\nExplosion radius is 2.5 metres\nBlinds Unique monsters within 8 metre radius\nWhile not in Stealth, killing an enemy\nresets this Skill's Cooldown\nShade\nShades have 97% of your maximum Life",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Shroud",
+   "shown_on": "Shadow"
+  },
+  "Slicing Winds": {
+   "name": "Slicing Winds",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Wind"
+   ],
+   "fields": {
+    "Level": "5",
+    "Cost": "8 Mana",
+    "Attack Speed": "110% of base",
+    "Attack Damage": "100%",
+    "Requires": [
+     "Level 14, 17 Str, 17 Dex",
+     "One Hand Sword, Two Hand Sword"
+    ]
+   },
+   "gem_level": 5,
+   "description": "Perform a series of slashes forward that project solid wind, dealing damage and applying Wind Blades to enemies Hit.",
+   "sections": [
+    {
+     "title": "Normal Strikes",
+     "lines": []
+    },
+    {
+     "title": "Inflicts Wind Blades on Hit",
+     "lines": [
+      "Both weapons Hit separately while Dual Wilding",
+      "Slash length is 5 metres"
+     ]
+    },
+    {
+     "title": "Third Strike",
+     "lines": []
+    }
+   ],
+   "tooltip": "Slicing Winds\nAttack\nAoE, Melee, Strike, Physical, Wind\nLevel: 5\nCost: 8 Mana\nAttack Speed: 110% of base\nAttack Damage: 100%\nRequires: Level 14, 17 Str, 17 Dex\nRequires: One Hand Sword, Two Hand Sword\nPerform a series of slashes forward that project solid wind, dealing damage and applying Wind Blades to enemies Hit.\nNormal Strikes\nInflicts Wind Blades on Hit\nBoth weapons Hit separately while Dual Wilding\nSlash length is 5 metres\nThird Strike",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Slicing_Winds",
+   "shown_on": "Duelist"
+  },
+  "Stealth": {
+   "name": "Stealth",
+   "kind": "Stealth calls upon the power of the underworld to shroud your movements. While you are in Stealth, enemies will not be aware of you. Enemies that are currently fighting you will immediately lose track of you, though most Unique Monsters will lash out wildly in an attempt to find you.",
+   "tags": [
+    "While you are in Stealth",
+    "enemy Detection Ranges will be visible. When you enter an enemy's Detection Range",
+    "a cone extends from the enemy towards you. If it touches you before you leave their Detection Range",
+    "the enemy will detect you and break your Stealth. If you are Sprinting",
+    "the enemy will detect you immediately. Larger enemies have larger Detection Ranges and Unique Monsters have extremely large Detection Ranges. Blinding an enemy dramatically reduces its Detection Range."
+   ],
+   "fields": {
+    "Category": "Conceal",
+    "Cost Multiplier": "110%",
+    "Support Requirements": "+5 Dex (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which can put you into Stealth, causing them to grant you Darkness when they do.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Gain 10 Darkness when you enter Stealth with Supported skills"
+     ]
+    },
+    {
+     "title": "Contingency Plan",
+     "lines": []
+    },
+    {
+     "title": "Buff",
+     "lines": [
+      "Tier: 11",
+      "Level: 13",
+      "Cost: 57 Mana",
+      "Cooldown Time: 50.00s",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Refresh all your Traps' cooldowns, and Empower the next few Traps you throw to deal more damage. Does not break Stealth.",
+      "36% increased Cooldown Recovery Speed",
+      "Empowered Traps deal 22% increased Damage"
+     ]
+    },
+    {
+     "title": "Detonate",
+     "lines": []
+    },
+    {
+     "title": "Detonator",
+     "lines": [
+      "Tier: 9",
+      "Level: 9",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Trap",
+      "Trigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness."
+     ]
+    },
+    {
+     "title": "Has no Sockets",
+     "lines": [
+      "Traps Triggered have 26% more area of effect"
+     ]
+    },
+    {
+     "title": "Duplicity",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Trigger, Duration, Channelling, Remnant",
+      "Tier: 9",
+      "Level: 9",
+      "Attack Damage: 125%",
+      "Requires: Level 31, 32 Dex, 32 Int",
+      "Requires: Dagger & Parrying Shield, Dual Daggers",
+      "Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you."
+     ]
+    },
+    {
+     "title": "Eclipse",
+     "lines": []
+    },
+    {
+     "title": "Spell",
+     "lines": []
+    },
+    {
+     "title": "Buff, Conditional",
+     "lines": [
+      "Tier: 13",
+      "Level: 13",
+      "Cost: 57 Mana",
+      "Cast Time: 0.75s",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Any Martial Weapon, Unarmed",
+      "Build Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.",
+      "Requires 100 Glory to use",
+      "Attacks count as being used from Stealth and expending maximum Darkness"
+     ]
+    },
+    {
+     "title": "Shades' durations are paused",
+     "lines": [
+      "After the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second"
+     ]
+    },
+    {
+     "title": "Ethereal Knives",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": []
+    },
+    {
+     "title": "Projectile, Physical, Chaos",
+     "lines": [
+      "Tier: 1",
+      "Level: 20 (Max)",
+      "Cost: 35 Mana",
+      "Attack Speed: 75% of base",
+      "Attack Damage: 94%",
+      "Requires: Level 90, 86 Dex, 86 Int",
+      "Requires: Dagger",
+      "Flip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful [SpectralImpale|Spectral Impales]."
+     ]
+    },
+    {
+     "title": "Shroud",
+     "lines": []
+    },
+    {
+     "title": "Attack",
+     "lines": [
+      "AoE, Melee, Trigger, Duration, Travel",
+      "Tier: 1",
+      "Level: 20 (Max)",
+      "Cost: 81 Mana",
+      "Cooldown Time: 7.00s",
+      "Attack Speed: 80% of base",
+      "Attack Damage: 94%",
+      "Requires: Level 90, 86 Dex, 86 Int",
+      "Requires: Dagger",
+      "Cloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them."
+     ]
+    },
+    {
+     "title": "Whispers of the Damned",
+     "lines": []
+    },
+    {
+     "title": "Warcry",
+     "lines": []
+    },
+    {
+     "title": "AoE, Chaos, Duration, Spread",
+     "lines": [
+      "Tier: 5",
+      "Level: 13",
+      "Cost: 56 Mana",
+      "Cooldown Time: 6.00s",
+      "Cast Time: 0.8s",
+      "Requires: Level 52, 51 Dex, 51 Int",
+      "Requires: Dagger",
+      "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth",
+      "Warcry radius is 6 metres",
+      "Links enemies' fates for 8 seconds",
+      "Empowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power",
+      "Empowered Attacks gain 42% of their damage as extra Chaos damage",
+      "Additional Effects From Quality:",
+      "Empowered Attacks Gain (0-10)% of Damage as extra Chaos Damage"
+     ]
+    },
+    {
+     "title": "Acronym\">",
+     "lines": [
+      "Skill Gem /1"
+     ]
+    },
+    {
+     "title": "Shroud",
+     "lines": [
+      "Gain Stealth after not using Skills or being Hit for a short time.",
+      "Monsters mods /1 NameLevelPre/SufDescriptionWeight",
+      "1Unique500% increased Stealth"
+     ]
+    },
+    {
+     "title": "Community Wiki",
+     "lines": []
+    }
+   ],
+   "tooltip": "Stealth\nStealth calls upon the power of the underworld to shroud your movements. While you are in Stealth, enemies will not be aware of you. Enemies that are currently fighting you will immediately lose track of you, though most Unique Monsters will lash out wildly in an attempt to find you.\nWhile you are in Stealth, enemy Detection Ranges will be visible. When you enter an enemy's Detection Range, a cone extends from the enemy towards you. If it touches you before you leave their Detection Range, the enemy will detect you and break your Stealth. If you are Sprinting, the enemy will detect you immediately. Larger enemies have larger Detection Ranges and Unique Monsters have extremely large Detection Ranges. Blinding an enemy dramatically reduces its Detection Range.\nDealing or taking Hit damage or using a Skill also breaks Stealth, including if your Minions or Totems Hit an enemy. Traps and Marks are exceptions which do not break Stealth, and Traps will not be Triggered by enemies while you are in Stealth.\nWhenever you enter or break Stealth, all enemies in the vicinity gain High Alert for 8 seconds.\nSkill Cooldowns do not recover while in Stealth, though Traps regain one cooldown use upon entering Stealth.\nYou have no Presence while in Stealth.\nConceal\nSupport\nCategory: Conceal\nCost Multiplier: 110%\nSupport Requirements: +5 Dex (5)\nSupports Skills which can put you into Stealth, causing them to grant you Darkness when they do.\nGain 10 Darkness when you enter Stealth with Supported skills\nContingency Plan\nBuff\nTier: 11\nLevel: 13\nCost: 57 Mana\nCooldown Time: 50.00s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nRefresh all your Traps' cooldowns, and Empower the next few Traps you throw to deal more damage. Does not break Stealth.\n36% increased Cooldown Recovery Speed\nEmpowered Traps deal 22% increased Damage\nDetonate\nDetonator\nTier: 9\nLevel: 9\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Trap\nTrigger all of your placed Traps, causing them to detonate in the order in which you placed them with more damage and area of effect. If you use this Skill from Stealth, all of the detonations count as Ambushing, and gain damage from your Darkness.\nHas no Sockets\nTraps Triggered have 26% more area of effect\nDuplicity\nAttack\nAoE, Trigger, Duration, Channelling, Remnant\nTier: 9\nLevel: 9\nAttack Damage: 125%\nRequires: Level 31, 32 Dex, 32 Int\nRequires: Dagger & Parrying Shield, Dual Daggers\nPrepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, Trigger Engulf in Darkness on them and other enemies in the vicinity, and teleport behind them in Stealth, leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.\nEclipse\nSpell\nBuff, Conditional\nTier: 13\nLevel: 13\nCost: 57 Mana\nCast Time: 0.75s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Any Martial Weapon, Unarmed\nBuild Glory by gaining Darkness, When you have maximum Glory, you may entreat Prospero for aid, binding your Shades to your will. While the Skill lasts, every Attack you make counts as being used from Stealth and your Shades cannot expire. However, your Darkness drains at an accelerating rate, and the Skill ends when you run out.\nRequires 100 Glory to use\nAttacks count as being used from Stealth and expending maximum Darkness\nShades' durations are paused\nAfter the first 4 seconds, drains 6 Darkness per second, increasing by 40% each second\nEthereal Knives\nAttack\nProjectile, Physical, Chaos\nTier: 1\nLevel: 20 (Max)\nCost: 35 Mana\nAttack Speed: 75% of base\nAttack Damage: 94%\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Dagger\nFlip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful [SpectralImpale|Spectral Impales].\nShroud\nAttack\nAoE, Melee, Trigger, Duration, Travel\nTier: 1\nLevel: 20 (Max)\nCost: 81 Mana\nCooldown Time: 7.00s\nAttack Speed: 80% of base\nAttack Damage: 94%\nRequires: Level 90, 86 Dex, 86 Int\nRequires: Dagger\nCloak yourself in shadow, dash in the target direction and enter Stealth, Triggering a Shade to appear at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used while using other Skills to interrupt them.\nWhispers of the Damned\nWarcry\nAoE, Chaos, Duration, Spread\nTier: 5\nLevel: 13\nCost: 56 Mana\nCooldown Time: 6.00s\nCast Time: 0.8s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nWhisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth\nWarcry radius is 6 metres\nLinks enemies' fates for 8 seconds\nEmpowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power\nEmpowered Attacks gain 42% of their damage as extra Chaos damage\nAdditional Effects From Quality:\nEmpowered Attacks Gain (0-10)% of Damage as extra Chaos Damage\nAcronym\">\nSkill Gem /1\nShroud\nGain Stealth after not using Skills or being Hit for a short time.\nMonsters mods /1 NameLevelPre/SufDescriptionWeight\n1Unique500% increased Stealth\nCommunity Wiki",
+   "is_gem": false,
+   "page": "https://poe2db.tw/us/Stealth",
+   "shown_on": "Shadow"
+  },
+  "Surprise Attack": {
+   "name": "Surprise Attack",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Category": "Blind",
+    "Cost Multiplier": "110%",
+    "Support Requirements": "+5 Dex"
+   },
+   "gem_level": null,
+   "description": "Supports any skill that Hits enemies, causing it to Blind on Hit against enemies on full life.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Skills Blind full life Enemies on Hit"
+     ]
+    }
+   ],
+   "tooltip": "Surprise Attack\nSupport\nCategory: Blind\nCost Multiplier: 110%\nSupport Requirements: +5 Dex\nSupports any skill that Hits enemies, causing it to Blind on Hit against enemies on full life.\nSupported Skills Blind full life Enemies on Hit",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Surprise_Attack",
+   "shown_on": "Duelist"
+  },
+  "Sword Slash": {
+   "name": "Sword Slash",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained"
+   ],
+   "fields": {
+    "Level": "13",
+    "Cost": "0 Mana",
+    "Attack Damage": "222%",
+    "Requires": [
+     "Level 52",
+     "Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Strike with your Sword. Fires a shockwave if used in Ready Stance, a blood wave from Blood Stance, or a sand disk from Sand Stance.",
+   "sections": [
+    {
+     "title": "Sword Slash",
+     "lines": [
+      "Causes a Shock when Attacking from Ready Stance"
+     ]
+    },
+    {
+     "title": "Shockwave",
+     "lines": []
+    }
+   ],
+   "tooltip": "Sword Slash\nAttack\nAoE, Melee, Strike, Sustained\nLevel: 13\nCost: 0 Mana\nAttack Damage: 222%\nRequires: Level 52\nRequires: Two Hand Sword\nStrike with your Sword. Fires a shockwave if used in Ready Stance, a blood wave from Blood Stance, or a sand disk from Sand Stance.\nSword Slash\nCauses a Shock when Attacking from Ready Stance\nShockwave",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Sword_Slash",
+   "shown_on": "Duelist"
+  },
+  "Viper Strike": {
+   "name": "Viper Strike",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Trigger",
+    "Chaos"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "13",
+    "Cost": "22 Mana",
+    "Attack Speed": "85% of base",
+    "Attack Damage": "164%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.",
+   "sections": [
+    {
+     "title": "Viper Strike",
+     "lines": [
+      "+0.3 metres to Melee Strike Range"
+     ]
+    },
+    {
+     "title": "Hits inflict Poison",
+     "lines": [
+      "100% more Magnitude of Poison inflicted",
+      "While Dual Wielding, both weapons Hit separately, with 25% less Damage",
+      "Targets can be affected by +1 Poisons from this skill at the same time while Dual Wielding",
+      "Ambushing an enemy Empowers your next 3 Melee",
+      "Attacks to Trigger Virulent Burst on Hit"
+     ]
+    },
+    {
+     "title": "Virulent Burst",
+     "lines": [
+      "Attack Damage: 59%",
+      "Explodes in an area, applying Poison on Hit."
+     ]
+    },
+    {
+     "title": "Hits inflict Poison",
+     "lines": [
+      "200% more Magnitude of Poison Inflicted",
+      "Explosion radius is 1.4 metres"
+     ]
+    }
+   ],
+   "tooltip": "Viper Strike\nAttack\nAoE, Melee, Strike, Trigger, Chaos\nTier: 1\nLevel: 13\nCost: 22 Mana\nAttack Speed: 85% of base\nAttack Damage: 164%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nPerform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a target.\nViper Strike\n+0.3 metres to Melee Strike Range\nHits inflict Poison\n100% more Magnitude of Poison inflicted\nWhile Dual Wielding, both weapons Hit separately, with 25% less Damage\nTargets can be affected by +1 Poisons from this skill at the same time while Dual Wielding\nAmbushing an enemy Empowers your next 3 Melee\nAttacks to Trigger Virulent Burst on Hit\nVirulent Burst\nAttack Damage: 59%\nExplodes in an area, applying Poison on Hit.\nHits inflict Poison\n200% more Magnitude of Poison Inflicted\nExplosion radius is 1.4 metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Viper_Strike",
+   "shown_on": "Shadow"
+  },
+  "Volatile Shades": {
+   "name": "Volatile Shades",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Level": "Copies parent gem level",
+    "Attack Damage": "125%",
+    "Support Requirements": "+5 Int (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which create Shades, causing them to Trigger an explosion on death.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Explosion radius is 1.6 metres",
+      "Modifiers to Shade Damage also apply to explosion Damage"
+     ]
+    }
+   ],
+   "tooltip": "Volatile Shades\nSupport\nLevel: Copies parent gem level\nAttack Damage: 125%\nSupport Requirements: +5 Int (5)\nSupports Skills which create Shades, causing them to Trigger an explosion on death.\nExplosion radius is 1.6 metres\nModifiers to Shade Damage also apply to explosion Damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Volatile_Shades",
+   "shown_on": "Shadow"
+  },
+  "Whirling Blades": {
+   "name": "Whirling Blades",
+   "kind": "Attack",
+   "tags": [
+    "Projectile",
+    "Physical"
+   ],
+   "fields": {
+    "Tier": "7",
+    "Level": "13",
+    "Cost": "40 Mana",
+    "Added Attack Time": "+0.60s",
+    "Attack Damage": "65%",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Fires 20 projectiles",
+      "Fires 1 additional projectile for each Darkness spent when Ambushing",
+      "Fires 35% more projectiles while Dual Wielding",
+      "250% more magnitude of Impale"
+     ]
+    },
+    {
+     "title": "Inflicts Impale on Hit",
+     "lines": []
+    }
+   ],
+   "tooltip": "Whirling Blades\nAttack\nProjectile, Physical\nTier: 7\nLevel: 13\nCost: 40 Mana\nAdded Attack Time: +0.60s\nAttack Damage: 65%\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nSpin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.\nFires 20 projectiles\nFires 1 additional projectile for each Darkness spent when Ambushing\nFires 35% more projectiles while Dual Wielding\n250% more magnitude of Impale\nInflicts Impale on Hit",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Whirling_Blades",
+   "shown_on": "Shadow"
+  },
+  "Whispers of the Damned": {
+   "name": "Whispers of the Damned",
+   "kind": "Warcry",
+   "tags": [
+    "AoE",
+    "Chaos",
+    "Duration",
+    "Spread"
+   ],
+   "fields": {
+    "Tier": "5",
+    "Level": "13",
+    "Cost": "56 Mana",
+    "Cooldown Time": "6.00s",
+    "Cast Time": "0.8s",
+    "Requires": [
+     "Level 52, 51 Dex, 51 Int",
+     "Dagger"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Warcry radius is 6 metres",
+      "Links enemies' fates for 8 seconds",
+      "Empowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power",
+      "Empowered Attacks gain 42% of their damage as extra Chaos damage",
+      "Additional Effects From Quality:",
+      "Empowered Attacks Gain (0-10)% of Damage as extra Chaos Damage"
+     ]
+    }
+   ],
+   "tooltip": "Whispers of the Damned\nWarcry\nAoE, Chaos, Duration, Spread\nTier: 5\nLevel: 13\nCost: 56 Mana\nCooldown Time: 6.00s\nCast Time: 0.8s\nRequires: Level 52, 51 Dex, 51 Int\nRequires: Dagger\nWhisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth\nWarcry radius is 6 metres\nLinks enemies' fates for 8 seconds\nEmpowers 1 Attack for every 10 Power of enemies in range, counting up to 50 Power\nEmpowered Attacks gain 42% of their damage as extra Chaos damage\nAdditional Effects From Quality:\nEmpowered Attacks Gain (0-10)% of Damage as extra Chaos Damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Whispers_of_the_Damned",
+   "shown_on": "Shadow"
+  },
+  "Wind Blades": {
+   "name": "Wind Blades",
+   "kind": "Support",
+   "tags": [
+    "Attack",
+    "Melee",
+    "Physical"
+   ],
+   "fields": {
+    "Category": "Wind Blades",
+    "Cost Multiplier": "120%",
+    "Support Requirements": "+5 Dex"
+   },
+   "gem_level": null,
+   "description": "Supports Melee Attacks that Hit and are made with Bladed weapons, causing them to inflict Wind Blades on Hit.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Hits from Supported Skills inflict 1 Wind Blade"
+     ]
+    }
+   ],
+   "tooltip": "Wind Blades\nSupport\nAttack, Melee, Physical\nCategory: Wind Blades\nCost Multiplier: 120%\nSupport Requirements: +5 Dex\nSupports Melee Attacks that Hit and are made with Bladed weapons, causing them to inflict Wind Blades on Hit.\nHits from Supported Skills inflict 1 Wind Blade",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Wind_Blades",
+   "shown_on": "Duelist"
+  },
+  "Worldcutter": {
+   "name": "Worldcutter",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Duration",
+    "Channelling",
+    "Staged"
+   ],
+   "fields": {
+    "Tier": "11",
+    "Level": "13",
+    "Cost": "15 Mana",
+    "Attack Time": "2.67s",
+    "Attack Damage": "282%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "Two Hand Sword"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Channel to encase your sword with power and release to cleave the world in twain. Each Stage increases the area and damage of Strike. This Skill has its own Attack time.",
+   "sections": [
+    {
+     "title": "Strike",
+     "lines": [
+      "+1.3 metres to Melee Strike Range",
+      "Maximum 3 Stages",
+      "Channelling ends 1 second after reaching maximum Stages",
+      "200% more Damage per additional Stage",
+      "Additional Effects From Quality:",
+      "(0-10%) more Damage per additional Stage"
+     ]
+    },
+    {
+     "title": "Blood-Enhanced",
+     "lines": [
+      "Deals 72.2 Physical damage per second",
+      "+1.3 metres to Melee Strike Range",
+      "200% more damage per stage",
+      "Blood Ground duration is 8 seconds"
+     ]
+    },
+    {
+     "title": "Sand-Enhanced",
+     "lines": [
+      "Attack Damage: 111%",
+      "+1.3 metres to Melee Strike Range",
+      "200% more damage per stage",
+      "Sandstorm duration is 1.2 seconds",
+      "Sandstorm hits every 0.15 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Worldcutter\nAttack\nAoE, Melee, Strike, Duration, Channelling, Staged\nTier: 11\nLevel: 13\nCost: 15 Mana\nAttack Time: 2.67s\nAttack Damage: 282%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: Two Hand Sword\nChannel to encase your sword with power and release to cleave the world in twain. Each Stage increases the area and damage of Strike. This Skill has its own Attack time.\nStrike\n+1.3 metres to Melee Strike Range\nMaximum 3 Stages\nChannelling ends 1 second after reaching maximum Stages\n200% more Damage per additional Stage\nAdditional Effects From Quality:\n(0-10%) more Damage per additional Stage\nBlood-Enhanced\nDeals 72.2 Physical damage per second\n+1.3 metres to Melee Strike Range\n200% more damage per stage\nBlood Ground duration is 8 seconds\nSand-Enhanced\nAttack Damage: 111%\n+1.3 metres to Melee Strike Range\n200% more damage per stage\nSandstorm duration is 1.2 seconds\nSandstorm hits every 0.15 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Worldcutter",
+   "shown_on": "Duelist"
+  }
+ }
+}
