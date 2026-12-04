@@ -1,0 +1,59 @@
+# 1.0 pre-patch check (2026-12-04, before the Dec 7 patch notes)
+
+Source: poe2db.tw/us/Version_1.0.0, a community summary of Jonathan Rogers' 1.0 interviews (dated Dec 03, 2026;
+second-hand, partly from translations). Nothing here is a patch number. Every row is "announced direction", not fact,
+until the notes on Dec 7. poe2db also has a 1.0 passive tree page (poe2db.tw/passive-1.0/), node layout only, no stats.
+No datamined 1.0 gems or uniques were on poe2db when checked (2026-12-04).
+
+## What was announced, and what it hits
+| Announced (interview summary) | Our builds / leads it hits | Check on notes day |
+|---|---|---|
+| Crit chance removed from the passive tree; only crit damage stays. Gear gives the chance. Daggers ~25% base, ~60% reachable. Crit top end nerfed. | Every crit build. Measured below: -18% to -49% on the lead builds with tree crit chance left empty. Leads: Skyfall Infernalist, Invoker crit, Bonestorm (Pinpoint Critical in 3 sweep builds: Infernalist, Blood Mage, Lich). Shadow dagger bleed (BUILD.md direction 1, crit bleed). | Crit nodes' new lines; weapon base crit; crit supports (Pinpoint Critical, Blazing Critical) |
+| Cast on crit top end comes down. | triggers.py Cast on Critical estimates (guides show them beside the total). | Cast on Critical gem numbers |
+| Gemling nerfed via quality bonuses of specific skill gems, not the ascendancy. | Sweep #18 Gemling Legionnaire (Rapid Shot Crossbow). | Which gems' quality lines change |
+| Gemling and Martial Artist "too strong, not intended". | Sweep Martial Artist (Flicker Strike Staff); Flicker Strike also on Acolyte and Invoker. | Martial Artist nodes, Flicker Strike |
+| One-button builds that need no item investment get nerfed. | Not mapped to a build: "no investment" isn't something we measure. | Read the notes for named skills |
+| Poison: one gas cloud per monster (no stacking); poison buffed a lot; base duration 2 s -> "probably 6 s". | Poison sweep builds: Pathfinder Rain of Arrows (Poison II, Deadly Poison II), Deadeye Rain of Arrows (Poison II). Dark Effigy vs Poisoned lead (dead). | Poison base duration / magnitude; gas cloud skills |
+| Passive tree rework (the big 1.0 change): aimed at every build taking all jewel sockets; no life nodes; no masteries. | Every build's tree. Jewel-heavy Uber builds (Abyssal Lich: Heart of the Well, Megalomaniac, 3 Grand Spectrums). | Needs PoB 1.0 tree data: our tree optimiser can't run on 1.0 before it |
+| Many support gems reworked, many support penalties removed. | Every support search (most damage comes from supports). | Support gem changes into the changes file |
+| Balance planned for 0.5.5 held back for 1.0: "a lot of buffs and nerfs". | Everything. | The whole notes |
+| New: Shadow (Assassin, Infiltrator), Duelist, league mechanics, bleed builds up Blood Loss, necrotic poison stacks infinitely. | Not in PoB yet. | Claude theory from notes until PoB 1.0 |
+
+## Measured: crit chance taken off the tree (engine/tools/crit_tree_whatif.py, data/breaker/crit_tree_1_0.json)
+What was done: each saved lead build (and its baseline) loaded in PoB as saved; every allocated non-ascendancy tree
+node's "Critical Hit Chance" lines removed (crit damage lines kept); damage vs a pinnacle boss and the mapping clear
+score before and after. Gear crit chance kept.
+
+Limits (read before quoting):
+- The freed points are left EMPTY. In 1.0 they go to something else (crit damage, by the interview), so the real
+  loss is smaller than this. This is a worst case for "tree crit chance gone, nothing else changed".
+- Supports, gear and tree were not re-searched.
+- Numbers are from the saved code as loaded (its mapping setup), not the guide's boss setup, so they differ from the
+  saved boss numbers (Skyfall 22.1M here vs 32.0M saved; Earthquake 0.78M vs 13.0M: that gap was not looked into).
+  Use the before/after ratio, not the absolute numbers.
+- Tree crit chance on a 1.0 tree may not be removed exactly like this; the claim is from an interview summary.
+
+| Build (side) | Crit chance | Boss dps change | Lead vs its baseline, before -> after |
+|---|---|---|---|
+| Skyfall Infernalist (lead) | 58.1% -> 28.6% | -30% | 2.82x -> 2.51x Comet: lead holds |
+| Comet Infernalist (baseline) | 46.5% -> 28.2% | -21% | |
+| Bonestorm Lich, full channel (lead) | 81.0% -> 45.0% | -32% | 1.01x -> 0.83x Comet: on this setup Comet overtakes |
+| Comet Lich (baseline) | 73.4% -> 44.3% | -17% | |
+| Earthquake Titan 1H (lead, engine .67) | 62.5% -> 31.3% | -40% | 0.46x -> 0.46x Slam on this setup (saved boss setup has it ahead: gap not explained) |
+| Supercharged Slam Titan (baseline) | 49.5% -> 22.2% | -40% | |
+| Rain of Arrows Deadeye (lead) | 47.3% -> 27.6% | -34% | 1.55x -> 1.49x Ice Shot |
+| Ice Shot Deadeye (baseline) | 58.9% -> 36.0% | -31% | |
+| Wind Serpent's Fury Amazon (dead lead) | 36.3% -> 16.8% | -37% | 0.70x -> 0.60x Lightning Spear |
+| Armour Piercing Rounds Tactician (dead lead) | 37.3% -> 25.3% | -18% | baseline -1% (9.0% crit) |
+| Fireball Blood Mage (Leopold's, dead) | 59.1% -> 23.7% | -49% | |
+| Dark Effigy Lich (dead) | 33.7% -> 12.7% | -42% | |
+
+Read: every crit build loses about a fifth to a half with its tree crit chance gone and nothing put back. Skyfall's
+lead over Comet shrinks but holds on this setup; Bonestorm's edge over Comet goes away on this setup (Comet takes less
+crit chance from the tree). Quote these as "if the interview claim holds and the points went nowhere".
+
+## Notes day plan (Dec 7), in order
+1. Changes file from the notes (BREAKER_PLAYBOOK.md), crit lines first.
+2. Re-run this what-if with the notes' real numbers in place of "removed".
+3. Re-check the leads in the table above first; flag any whose lead over its baseline drops under the bar.
+4. Tree rework and new classes wait for PoB 1.0.

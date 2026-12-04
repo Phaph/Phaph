@@ -1,0 +1,663 @@
+[
+ {
+  "file": "armour_piercing_rounds_breaks_armour_itself_tactician.json",
+  "spec": "Armour Piercing Rounds Tactician",
+  "side": "lead",
+  "main": [
+   "Armour Piercing Rounds",
+   "Close Combat II",
+   "Deliberation",
+   "Elemental Armament II",
+   "Fresh Clip II",
+   "Rapid Attacks II"
+  ],
+  "saved_boss": 3189042,
+  "boss": 1141220,
+  "boss_nocrit": 938626,
+  "clear": 1833548,
+  "clear_nocrit": 1506996,
+  "crit": 37.2933,
+  "crit_nocrit": 25.3242,
+  "nodes": 13,
+  "node_names": [
+   "Attack Critical Chance",
+   "Critical Chance",
+   "Crossbow Critical Chance",
+   "Dispatch Foes",
+   "Tainted Strike"
+  ]
+ },
+ {
+  "file": "armour_piercing_rounds_breaks_armour_itself_tactician.json",
+  "spec": null,
+  "side": "baseline",
+  "main": [
+   "Armour Piercing Rounds",
+   "Deliberation",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Exploit Weakness",
+   "Fresh Clip II"
+  ],
+  "saved_boss": 2459027,
+  "boss": 2014021,
+  "boss_nocrit": 2002389,
+  "clear": 1713877,
+  "clear_nocrit": 1703985,
+  "crit": 9.009,
+  "crit_nocrit": 8.514,
+  "nodes": 1,
+  "node_names": [
+   "Crossbow Critical Chance"
+  ]
+ },
+ {
+  "file": "bonestorm_at_full_channel_every_caster.json",
+  "spec": "Bonestorm Lich",
+  "side": "lead",
+  "main": [
+   "Bonestorm",
+   "Considered Casting",
+   "Deliberation",
+   "Dialla's Desire",
+   "Extraction",
+   "Multishot II"
+  ],
+  "saved_boss": 10536516,
+  "boss": 4573223,
+  "boss_nocrit": 3116104,
+  "clear": 4575471,
+  "clear_nocrit": 3118190,
+  "crit": 81,
+  "crit_nocrit": 45,
+  "nodes": 16,
+  "node_names": [
+   "Careful Assassin",
+   "Controlling Magic",
+   "Critical Chance",
+   "Critical Overload",
+   "Jagged Shards",
+   "Spell Critical Chance",
+   "True Strike"
+  ]
+ },
+ {
+  "file": "bonestorm_at_full_channel_every_caster.json",
+  "spec": "Comet Lich",
+  "side": "baseline",
+  "main": [
+   "Comet",
+   "Considered Casting",
+   "Embitter",
+   "Magnified Area II",
+   "Pinpoint Critical",
+   "Scouring Flame"
+  ],
+  "saved_boss": 5782797,
+  "boss": 4527429,
+  "boss_nocrit": 3774262,
+  "clear": 2620307,
+  "clear_nocrit": 2143086,
+  "crit": 73.42,
+  "crit_nocrit": 44.3,
+  "nodes": 8,
+  "node_names": [
+   "Careful Assassin",
+   "Controlling Magic",
+   "Critical Chance",
+   "Shredding Force",
+   "Spell Critical Chance",
+   "Spell Critical Chance and Critical Ailment Effect"
+  ]
+ },
+ {
+  "file": "coiling_bolts_breaks_armour_for_bonestorm_lich.json",
+  "spec": "Bonestorm Lich",
+  "side": "lead",
+  "main": [
+   "Bonestorm",
+   "Considered Casting",
+   "Deliberation",
+   "Dialla's Desire",
+   "Extraction",
+   "Multishot II"
+  ],
+  "saved_boss": 7197037,
+  "boss": 2985011,
+  "boss_nocrit": 1606758,
+  "clear": 3401133,
+  "clear_nocrit": 1833490,
+  "crit": 87.75,
+  "crit_nocrit": 39.6,
+  "nodes": 24,
+  "node_names": [
+   "Careful Assassin",
+   "Controlling Magic",
+   "Critical Chance",
+   "Critical Exploit",
+   "Critical Overload",
+   "Heartstopping",
+   "Jagged Shards",
+   "Spell Critical Chance",
+   "Sudden Escalation",
+   "Throatseeker",
+   "True Strike"
+  ]
+ },
+ {
+  "file": "coiling_bolts_breaks_armour_for_bonestorm_lich.json",
+  "spec": null,
+  "side": "baseline",
+  "main": [
+   "Bonestorm",
+   "Considered Casting",
+   "Deliberation",
+   "Dialla's Desire",
+   "Extraction",
+   "Multishot II"
+  ],
+  "saved_boss": 6587514,
+  "boss": 2985011,
+  "boss_nocrit": 1606758,
+  "clear": 3401133,
+  "clear_nocrit": 1833490,
+  "crit": 87.75,
+  "crit_nocrit": 39.6,
+  "nodes": 24,
+  "node_names": [
+   "Careful Assassin",
+   "Controlling Magic",
+   "Critical Chance",
+   "Critical Exploit",
+   "Critical Overload",
+   "Heartstopping",
+   "Jagged Shards",
+   "Spell Critical Chance",
+   "Sudden Escalation",
+   "Throatseeker",
+   "True Strike"
+  ]
+ },
+ {
+  "file": "dark_effigy_vs_poisoned.json",
+  "spec": "Dark Effigy Lich",
+  "side": "lead",
+  "main": [
+   "Dark Effigy",
+   "Blindside",
+   "Chaos Mastery",
+   "Dialla's Desire",
+   "Extraction",
+   "Magnified Area II"
+  ],
+  "saved_boss": 1029616,
+  "boss": 896578,
+  "boss_nocrit": 518378,
+  "clear": 1183485,
+  "clear_nocrit": 684260,
+  "crit": 33.73,
+  "crit_nocrit": 12.72,
+  "nodes": 17,
+  "node_names": [
+   "Careful Assassin",
+   "Controlling Magic",
+   "Critical Chance",
+   "Critical Exploit",
+   "Critical Overload",
+   "Jagged Shards",
+   "Spell Critical Chance",
+   "Sudden Escalation"
+  ]
+ },
+ {
+  "file": "dark_effigy_vs_poisoned.json",
+  "spec": null,
+  "side": "baseline",
+  "main": [
+   "Dark Effigy",
+   "Blindside",
+   "Chaos Mastery",
+   "Dialla's Desire",
+   "Extraction",
+   "Magnified Area II"
+  ],
+  "saved_boss": 726762,
+  "boss": 896578,
+  "boss_nocrit": 518378,
+  "clear": 1183485,
+  "clear_nocrit": 684260,
+  "crit": 33.73,
+  "crit_nocrit": 12.72,
+  "nodes": 17,
+  "node_names": [
+   "Careful Assassin",
+   "Controlling Magic",
+   "Critical Chance",
+   "Critical Exploit",
+   "Critical Overload",
+   "Jagged Shards",
+   "Spell Critical Chance",
+   "Sudden Escalation"
+  ]
+ },
+ {
+  "file": "earthquake_titan_one_hand_mace.json",
+  "spec": "Earthquake Titan",
+  "side": "lead",
+  "main": [
+   "Earthquake",
+   "Close Combat II",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Magnified Area II",
+   "Overextend"
+  ],
+  "saved_boss": 13012339,
+  "boss": 780346,
+  "boss_nocrit": 449014,
+  "clear": 781008,
+  "clear_nocrit": 449574,
+  "crit": 58.79,
+  "crit_nocrit": 27.61,
+  "nodes": 17,
+  "node_names": [
+   "Attack Critical Chance",
+   "Bonded Precision",
+   "Critical Chance",
+   "Critical Chance and Damage",
+   "Direct Approach",
+   "Overwhelming Strike",
+   "Vulgar Methods"
+  ]
+ },
+ {
+  "file": "earthquake_titan_one_hand_mace.json",
+  "spec": "Earthshatter Titan",
+  "side": "baseline",
+  "main": [
+   "Earthshatter",
+   "Close Combat II",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Magnified Area II",
+   "Overextend"
+  ],
+  "saved_boss": 930318,
+  "boss": 334004,
+  "boss_nocrit": 234654,
+  "clear": 626682,
+  "clear_nocrit": 440789,
+  "crit": 62.83,
+  "crit_nocrit": 39.39,
+  "nodes": 12,
+  "node_names": [
+   "Attack Critical Chance",
+   "Bonded Precision",
+   "Critical Chance",
+   "Critical Chance and Damage",
+   "Overwhelming Strike",
+   "Vulgar Methods"
+  ]
+ },
+ {
+  "file": "leopold_s_applause_penetration_below_0.json",
+  "spec": "Fireball Blood Mage",
+  "side": "lead",
+  "main": [
+   "Fireball",
+   "Fire Penetration I",
+   "Considered Casting",
+   "Deliberation",
+   "Dialla's Desire",
+   "Elemental Focus"
+  ],
+  "saved_boss": 1382287,
+  "boss": 662950,
+  "boss_nocrit": 340377,
+  "clear": 777230,
+  "clear_nocrit": 415166,
+  "crit": 59.1,
+  "crit_nocrit": 23.7,
+  "nodes": 19,
+  "node_names": [
+   "Critical Chance",
+   "Critical Exploit",
+   "Critical Overload",
+   "Direct Approach",
+   "Jagged Shards",
+   "Shredding Force",
+   "Spell Critical Chance",
+   "Spell Critical Chance and Critical Ailment Effect",
+   "Sudden Escalation"
+  ]
+ },
+ {
+  "file": "leopold_s_applause_penetration_below_0.json",
+  "spec": null,
+  "side": "baseline",
+  "main": [
+   "Fireball",
+   "Considered Casting",
+   "Deliberation",
+   "Dialla's Desire",
+   "Fire Mastery",
+   "Xoph's Pyre"
+  ],
+  "saved_boss": 1398832,
+  "boss": 963118,
+  "boss_nocrit": 592656,
+  "clear": 726619,
+  "clear_nocrit": 433617,
+  "crit": 56.85,
+  "crit_nocrit": 23.7,
+  "nodes": 20,
+  "node_names": [
+   "Critical Chance",
+   "Critical Exploit",
+   "Critical Overload",
+   "Direct Approach",
+   "Shredding Force",
+   "Spell Critical Chance",
+   "Spell Critical Chance and Critical Ailment Effect",
+   "Sudden Escalation",
+   "Vulgar Methods"
+  ]
+ },
+ {
+  "file": "maligaro_s_virtuosity_pinpoint_critical_skeletal_sniper_lich.json",
+  "spec": "Skeletal Sniper Lich",
+  "side": "lead",
+  "main": [
+   "Skeletal Sniper",
+   "Pinpoint Critical",
+   "Dialla's Desire",
+   "Feeding Frenzy I",
+   "Fire Attunement",
+   "Rapid Attacks II"
+  ],
+  "saved_boss": 41499,
+  "boss": 41054,
+  "boss_nocrit": 35435,
+  "clear": 48963,
+  "clear_nocrit": 42344,
+  "crit": 0,
+  "crit_nocrit": 0,
+  "nodes": 4,
+  "node_names": [
+   "Minion Critical Chance",
+   "Necrotic Touch"
+  ]
+ },
+ {
+  "file": "maligaro_s_virtuosity_pinpoint_critical_skeletal_sniper_lich.json",
+  "spec": null,
+  "side": "baseline",
+  "main": [
+   "Skeletal Sniper",
+   "Chaos Mastery",
+   "Dialla's Desire",
+   "Feeding Frenzy I",
+   "Fire Attunement",
+   "Rapid Attacks II"
+  ],
+  "saved_boss": 43169,
+  "boss": 42332,
+  "boss_nocrit": 37126,
+  "clear": 50386,
+  "clear_nocrit": 44269,
+  "crit": 0,
+  "crit_nocrit": 0,
+  "nodes": 4,
+  "node_names": [
+   "Minion Critical Chance",
+   "Necrotic Touch"
+  ]
+ },
+ {
+  "file": "rain_of_arrows_deadeye.json",
+  "spec": "Rain of Arrows Deadeye",
+  "side": "lead",
+  "main": [
+   "Rain of Arrows",
+   "Concentrated Area",
+   "Deliberation",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Overextend"
+  ],
+  "saved_boss": 3249569,
+  "boss": 2050697,
+  "boss_nocrit": 1355066,
+  "clear": 587208,
+  "clear_nocrit": 387021,
+  "crit": 47.2584,
+  "crit_nocrit": 27.5577,
+  "nodes": 12,
+  "node_names": [
+   "Careful Assassin",
+   "Critical Chance",
+   "Heartstopping",
+   "Near Sighted",
+   "Serrated Edges",
+   "Struck Through",
+   "Throatseeker",
+   "True Strike"
+  ]
+ },
+ {
+  "file": "rain_of_arrows_deadeye.json",
+  "spec": "Ice Shot Deadeye",
+  "side": "baseline",
+  "main": [
+   "Ice Shot",
+   "Close Combat II",
+   "Deliberation",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Overextend"
+  ],
+  "saved_boss": 1640436,
+  "boss": 1324050,
+  "boss_nocrit": 909771,
+  "clear": 1056745,
+  "clear_nocrit": 726129,
+  "crit": 58.86,
+  "crit_nocrit": 36.04,
+  "nodes": 15,
+  "node_names": [
+   "Accuracy and Critical Chance",
+   "Attack Critical Chance",
+   "Critical Chance",
+   "Heartstopping",
+   "Near Sighted",
+   "Serrated Edges",
+   "Struck Through",
+   "Tainted Strike"
+  ]
+ },
+ {
+  "file": "skyfall_infernalist_wand.json",
+  "spec": "Skyfall Infernalist",
+  "side": "lead",
+  "main": [
+   "Skyfall",
+   "Considered Casting",
+   "Eternal Flame I",
+   "Magnified Area II",
+   "Scouring Flame",
+   "Tul's Stillness"
+  ],
+  "saved_boss": 32006766,
+  "boss": 22098342,
+  "boss_nocrit": 15545169,
+  "clear": 13180318,
+  "clear_nocrit": 9036326,
+  "crit": 58.1,
+  "crit_nocrit": 28.56,
+  "nodes": 16,
+  "node_names": [
+   "Controlling Magic",
+   "Critical Overload",
+   "Jagged Shards",
+   "Shapeshifted Critical Chance",
+   "Shredding Force",
+   "Spell Critical Chance",
+   "Spell Critical Chance and Critical Ailment Effect",
+   "Spirit of the Wolf",
+   "Sudden Escalation"
+  ]
+ },
+ {
+  "file": "skyfall_infernalist_wand.json",
+  "spec": "Comet Infernalist",
+  "side": "baseline",
+  "main": [
+   "Comet",
+   "Cold Mastery",
+   "Considered Casting",
+   "Dialla's Desire",
+   "Magnified Area II",
+   "Scouring Flame"
+  ],
+  "saved_boss": 10121082,
+  "boss": 7838127,
+  "boss_nocrit": 6192448,
+  "clear": 4693845,
+  "clear_nocrit": 3647016,
+  "crit": 46.54,
+  "crit_nocrit": 28.21,
+  "nodes": 13,
+  "node_names": [
+   "Controlling Magic",
+   "Critical Chance",
+   "Critical Overload",
+   "Direct Approach",
+   "Shapeshifted Critical Chance",
+   "Shredding Force",
+   "Spell Critical Chance",
+   "Spell Critical Chance and Critical Ailment Effect",
+   "Spirit of the Wolf",
+   "Sudden Escalation"
+  ]
+ },
+ {
+  "file": "wind_serpent_s_fury_amazon.json",
+  "spec": "Wind Serpent's Fury Amazon",
+  "side": "lead",
+  "main": [
+   "Wind Serpent's Fury",
+   "Atalui's Bloodletting",
+   "Close Combat II",
+   "Heavy Swing",
+   "Heft",
+   "Magnified Area II"
+  ],
+  "saved_boss": 1029746,
+  "boss": 995830,
+  "boss_nocrit": 630378,
+  "clear": 659982,
+  "clear_nocrit": 407629,
+  "crit": 36.34,
+  "crit_nocrit": 16.77,
+  "nodes": 16,
+  "node_names": [
+   "Accuracy and Critical Chance",
+   "Attack Critical Chance",
+   "Critical Chance",
+   "Heartstopping",
+   "Serrated Edges",
+   "Spear Critical Chance",
+   "Struck Through",
+   "Tainted Strike"
+  ]
+ },
+ {
+  "file": "wind_serpent_s_fury_amazon.json",
+  "spec": "Lightning Spear Amazon",
+  "side": "baseline",
+  "main": [
+   "Lightning Spear",
+   "Blindside",
+   "Elemental Armament II",
+   "Magnified Area II",
+   "Multishot II",
+   "Overextend"
+  ],
+  "saved_boss": 1433879,
+  "boss": 1429697,
+  "boss_nocrit": 1046340,
+  "clear": 1421663,
+  "clear_nocrit": 1039257,
+  "crit": 58.3,
+  "crit_nocrit": 37.91,
+  "nodes": 13,
+  "node_names": [
+   "Accuracy and Critical Chance",
+   "Attack Critical Chance",
+   "Critical Chance",
+   "Dispatch Foes",
+   "Heartstopping",
+   "Spear Critical Chance",
+   "Struck Through"
+  ]
+ },
+ {
+  "file": "earthquake_titan_one_hand_mace.json",
+  "spec": "Earthquake Titan",
+  "side": "lead",
+  "main": [
+   "Earthquake",
+   "Close Combat II",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Magnified Area II",
+   "Overextend"
+  ],
+  "saved_boss": 9179171,
+  "boss": 771765,
+  "boss_nocrit": 464885,
+  "clear": 772498,
+  "clear_nocrit": 465549,
+  "crit": 62.48,
+  "crit_nocrit": 31.3,
+  "nodes": 17,
+  "node_names": [
+   "Attack Critical Chance",
+   "Bonded Precision",
+   "Critical Chance",
+   "Critical Chance and Damage",
+   "Direct Approach",
+   "Overwhelming Strike",
+   "Vulgar Methods"
+  ]
+ },
+ {
+  "file": "earthquake_titan_one_hand_mace.json",
+  "spec": "Supercharged Slam Titan",
+  "side": "baseline",
+  "main": [
+   "Supercharged Slam",
+   "Bleed IV",
+   "Bloodlust",
+   "Close Combat II",
+   "Magnified Area II",
+   "Overextend"
+  ],
+  "saved_boss": 6796667,
+  "boss": 1690252,
+  "boss_nocrit": 1019276,
+  "clear": 1861717,
+  "clear_nocrit": 1120926,
+  "crit": 49.54,
+  "crit_nocrit": 22.19,
+  "nodes": 13,
+  "node_names": [
+   "Attack Critical Chance",
+   "Bonded Precision",
+   "Critical Chance",
+   "Critical Chance and Damage",
+   "Overwhelming Strike",
+   "Vulgar Methods"
+  ]
+ }
+]
