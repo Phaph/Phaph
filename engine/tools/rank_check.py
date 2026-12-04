@@ -48,7 +48,7 @@ def run(blind: Path, only: set[str] | None, top: int, stage: str, out: Path, lig
             t0 = time.time()
             try:
                 if orders > 1:
-                    b = best_of(spec, orders, stage, workers)
+                    b = best_of(spec, orders, stage, workers, by="boss_dps")   # the search check stays on boss DPS
                     res["skills"][r["skill"]] = {"search_rank": i, "search_score": r["score"], "boss_dps": b["boss_dps"],
                                                  "dps": b["dps"], "seconds": b["seconds"], "orders": b["orders"],
                                                  "boss_sources": b["boss_sources"], "code": b["code"]}

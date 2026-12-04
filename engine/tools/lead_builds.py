@@ -52,7 +52,7 @@ def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1)
                 if s.get("error") or "now" in s["baseline"]:
                     continue
                 g = best_of(plain, orders, key, workers)   # the same build without the pieces, on today's engine
-                s["baseline"]["now"] = {k: g[k] for k in ("dps", "boss_dps", "orders")}
+                s["baseline"]["now"] = {k: g.get(k) for k in ("dps", "boss_dps", "clear", "orders")}
                 print(f"{lead['name']} [{key}] baseline now: {g['boss_dps']:,.0f}", flush=True)
             path.write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
             continue
@@ -87,15 +87,15 @@ def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1)
                 if b.get("vs_spec"):   # a skill lead: the baseline is a popular skill's full build, not the same one
                     plain = dict(b["vs_spec"])
                 g0 = best_of(plain, orders, key, workers)   # the same build without the pieces, on today's engine
-                rec["stages"][key] = {"dps": g["dps"], "boss_dps": g["boss_dps"], "code": g["code"], "orders": g["orders"],
+                rec["stages"][key] = {"dps": g["dps"], "boss_dps": g["boss_dps"], "clear": g.get("clear"), "code": g["code"], "orders": g["orders"],
                                       "supports": g["supports"], "notes": g["notes"],
                                       "baseline": {"dps": round(base.get("dps") or 0),
                                                    "boss_dps": round(base.get("boss_dps") or 0),
-                                                   "now": {k: g0[k] for k in ("dps", "boss_dps", "orders", "code")}},
+                                                   "now": {k: g0.get(k) for k in ("dps", "boss_dps", "clear", "orders", "code")}},
                                       "seconds": round(time.time() - t0)}
             except Exception as e:  # noqa: BLE001 - one lead must not stop the rest
                 rec["stages"][key] = {"error": f"{type(e).__name__}: {e}"}
-            print(f"{lead['name']} [{key}]: {rec['stages'][key].get('error') or rec['stages'][key]['boss_dps']}", flush=True)
+            print(f"{lead['name']} [{key}]: {rec['stages'][key].get('error') or (rec['stages'][key].get('clear'), rec['stages'][key]['boss_dps'])}", flush=True)
         rec["updated"] = time.strftime("%Y-%m-%d %H:%M")
         path.write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
 
@@ -108,14 +108,23 @@ def report(out: Path) -> str:
             if s.get("error"):
                 lines.append(f"  {r['lead']} [{key}]: {s['error']}")
                 continue
-            now = (s["baseline"].get("now") or {}).get("boss_dps")
-            base = now or s["baseline"]["boss_dps"]
-            gain = s["boss_dps"] / base - 1 if base else 0
-            when = "today's engine" if now else "the saved job, an older engine"
+            now_rec = s["baseline"].get("now") or {}
+            when = "today's engine" if now_rec else "the saved job, an older engine"
             if r.get("vs"):
                 when = f"vs {r['vs']}, same engine"
-            lines.append(f"  {r['lead']} [{key}]: boss {s['boss_dps']:,} vs {base:,} without the pieces ({when}: {gain:+.0%}); "
-                         f"mapping {s['dps']:,}; orders {s.get('orders') or 'ONE'} vs {(s['baseline'].get('now') or {}).get('orders') or 'ONE'}; supports {', '.join(s['supports'])}")
+            # The bar is mapping clear (Kyle 2026-12-05); builds saved before then have no clear score: boss as before.
+            if s.get("clear") and now_rec.get("clear"):
+                gain = s["clear"] / now_rec["clear"] - 1
+                bgain = s["boss_dps"] / now_rec["boss_dps"] - 1 if now_rec.get("boss_dps") else 0
+                lines.append(f"  {r['lead']} [{key}]: clear {s['clear']:,} vs {now_rec['clear']:,} ({when}: {gain:+.0%}); "
+                             f"boss {s['boss_dps']:,} vs {now_rec.get('boss_dps') or 0:,} ({bgain:+.0%}); orders {s.get('orders') or 'ONE'} "
+                             f"vs {now_rec.get('orders') or 'ONE'}; supports {', '.join(s['supports'])}")
+                continue
+            base = now_rec.get("boss_dps") or s["baseline"]["boss_dps"]
+            gain = s["boss_dps"] / base - 1 if base else 0
+            lines.append(f"  {r['lead']} [{key}]: boss {s['boss_dps']:,} vs {base:,} without the pieces ({when}: {gain:+.0%}; "
+                         f"no clear score, built before 2026-12-05); mapping {s['dps']:,}; orders {s.get('orders') or 'ONE'} "
+                         f"vs {now_rec.get('orders') or 'ONE'}; supports {', '.join(s['supports'])}")
     return "\n".join(lines)
 
 

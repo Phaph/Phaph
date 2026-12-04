@@ -31,14 +31,16 @@ def build(spec: dict, order: str, stage: str = "end") -> dict:
     from guide import build_stage
     t0 = time.time()
     g = build_stage(spec, stage)
-    return {"boss_dps": round(g.boss_dps), "dps": round(g.dps), "code": g.code, "sources": g.sources, "boss_sources": g.boss_sources,
+    return {"boss_dps": round(g.boss_dps), "dps": round(g.dps), "clear": round(g.clear), "code": g.code, "sources": g.sources, "boss_sources": g.boss_sources,
             "seconds": round(time.time() - t0),
             "supports": g.supports, "notes": g.notes}
 
 
-def best_of(spec: dict, orders: int = 3, stage: str = "end", workers: int = 1) -> dict:
-    """The spec built in several slot orders, each in its own process (an order changes module state): the best boss
-    damage, plus {"orders": {order: boss dps or error}}. All failed: RuntimeError."""
+def best_of(spec: dict, orders: int = 3, stage: str = "end", workers: int = 1, by: str | None = None) -> dict:
+    """The spec built in several slot orders, each in its own process (an order changes module state): the best by
+    `by` ("clear" = mapping clear score, "boss_dps"; default: Lodestone's mode, LODESTONE_MODE, mapping unless set),
+    plus {"orders": {order: that number or error}}. All failed: RuntimeError."""
+    by = by or rank_key()
     got = {}
     with ProcessPoolExecutor(workers, mp_context=mp.get_context("spawn"), max_tasks_per_child=1) as pool:
         jobs = {o: pool.submit(build, spec, o, stage) for o in ORDERS[:orders]}
@@ -50,8 +52,14 @@ def best_of(spec: dict, orders: int = 3, stage: str = "end", workers: int = 1) -
     ok = [r for r in got.values() if r.get("boss_dps")]
     if not ok:
         raise RuntimeError("; ".join(r.get("error", "no boss dps") for r in got.values()))
-    return {**max(ok, key=lambda r: r["boss_dps"]), "seconds": sum(r["seconds"] for r in ok),
-            "orders": {o: r.get("boss_dps") or r.get("error") for o, r in got.items()}}
+    return {**max(ok, key=lambda r: r.get(by) or 0), "seconds": sum(r["seconds"] for r in ok), "ranked_by": by,
+            "orders": {o: r.get(by) or r.get("error") for o, r in got.items()}}
+
+
+def rank_key() -> str:
+    """The build number Lodestone ranks by: "clear" (mapping, the default since 2026-12-05) or "boss_dps"."""
+    import os
+    return "boss_dps" if os.environ.get("LODESTONE_MODE", "mapping") == "bossing" else "clear"
 
 
 def run(workers: int, files: list[Path], out: Path) -> None:

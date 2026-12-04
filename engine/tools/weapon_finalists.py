@@ -67,7 +67,7 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
         with lock:
             rec["finalists"][key] = res
             save()
-        print(f"  {w}: {key}: {res.get('boss_dps') or res.get('error')} ({res.get('seconds', 0)}s)", flush=True)
+        print(f"  {w}: {key}: clear {res.get('clear')}, boss {res.get('boss_dps') or res.get('error')} ({res.get('seconds', 0)}s)", flush=True)
 
     pool = ThreadPoolExecutor(max_workers=builds)
     sk_weapons = skill_weapons()
@@ -141,12 +141,18 @@ def report(d: dict) -> str:
                 luck = f"  best of {len(v)} orders, worst {min(v):,}" if v else "  ONE order: luck up to x4"
                 if f.get("boss_sources") and own < 0.5:
                     luck += f"  (own hits {own:.0%}, ailments {dots:.0%}: check what deals it)"
-                rows.append((f["boss_dps"], f["dps"], w, luck,
+                rows.append((f.get("clear") or 0, f["boss_dps"], f["dps"], w, luck,
                              key + "".join(f" [{x['name']} {x['share']:.0%}]" for x in other)))
-    rows.sort(reverse=True)
-    out = ["Cross-class ranking: each weapon type's best search finalists as full Uber Endgame builds (boss DPS, map DPS):"]
-    for i, (b, m, w, luck, key) in enumerate(rows, 1):
-        out.append(f"  {i:>2}. {key:<44} {w:<15} boss {b:>12,}  map {m:>12,}{luck}")
+    # Ranked by mapping clear (Kyle 2026-12-05: broken AoE mapping first). Files built before 'clear' was saved have
+    # none: those rank by boss DPS, and the header says so.
+    by_clear = any(r[0] for r in rows)
+    rows.sort(key=(lambda r: (r[0], r[1])) if by_clear else (lambda r: r[1]), reverse=True)
+    out = ["Cross-class ranking: each weapon type's best search finalists as full Uber Endgame builds, ranked by "
+           + ("mapping clear score (boss DPS, map DPS beside it):" if by_clear else
+              "boss DPS (this file has no clear scores: built before 2026-12-05):")]
+    for i, (c, b, m, w, luck, key) in enumerate(rows, 1):
+        out.append(f"  {i:>2}. {key:<44} {w:<15} " + (f"clear {c:>12,}  " if by_clear else "")
+                   + f"boss {b:>12,}  map {m:>12,}{luck}")
     same = [(w, k, first) for w, rec in d["weapons"].items() for k, first in (rec.get("same_as") or {}).items()]
     if same:
         out.append("Not built again (any-weapon attacks, one build on the first weapon): "

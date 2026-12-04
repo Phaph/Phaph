@@ -20,16 +20,21 @@ from __future__ import annotations
 import itertools
 import json
 import math
+import os
 import re
 import sqlite3
 import sys
 from pathlib import Path
 
-from optimize import total_dps
+from optimize import CLEAR_FIELDS, MODE_CONFIG, clear_score, total_dps
 from pob import PoB, PoBError
 
 DMG = ["TotalDPS", "TotalDotDPS", "FullDPS", "FullDotDPS", "CombinedDPS", "MinionDPS", "MinionDotDPS", "BleedDPS",
-       "PoisonDPS", "IgniteDPS"]
+       "PoisonDPS", "IgniteDPS", *CLEAR_FIELDS]
+# What Lodestone scores (Kyle 2026-12-05: broken AoE mapping is the #1 goal; those builds usually have enough boss
+# damage anyway). "mapping": the clear score (optimize.clear_score) vs normal monsters, culling counted at the rare
+# threshold (runner.lua). "bossing" (LODESTONE_MODE=bossing): total damage vs a pinnacle boss, the old default.
+MODE = os.environ.get("LODESTONE_MODE", "mapping")
 # stat: (PoB output that measures it, custom mod with {n}, how {n} is chosen: "flat" = a share of the current value)
 SCALERS = {
     "mana": ("Mana", "+{n} to maximum Mana", "flat"),
@@ -53,8 +58,13 @@ STEPS = (0.5, 1.0)   # add 50% and 100% of the stat's current value (or that muc
 RED_FLAG = 1.15   # speed alone scales damage about 1:1, so the bar is clearly above that
 
 
+def score(out: dict) -> float:
+    """Lodestone's damage number for one PoB output, in the current MODE."""
+    return clear_score(out) if MODE == "mapping" else total_dps(out)
+
+
 def _dmg(pob: PoB) -> float:
-    return total_dps(pob.calc(DMG))
+    return score(pob.calc(DMG))
 
 
 def dominant_group(pob: PoB) -> int | None:
@@ -93,15 +103,20 @@ def _clear(pob: PoB, kind: str) -> None:
 
 
 def boss(pob: PoB) -> None:
-    """Score against a pinnacle boss. Against normal monsters PoB counts culling as a damage multiplier (35% cull =
-    x1.54, and "100% increased Culling Strike Threshold" read as x2.2 damage), which drowns every real signal."""
+    """Score against a pinnacle boss. Against normal monsters stock PoB counts culling as a damage multiplier (35% cull
+    = x1.54); runner.lua now counts it at the rare threshold (10%, x1.11) in mapping, so mapping is usable."""
     pob.send("set_config", values={"enemyIsBoss": "Pinnacle"})
+
+
+def set_mode(pob: PoB) -> None:
+    """Set the enemy for Lodestone's MODE (mapping: normal monsters; bossing: a pinnacle boss)."""
+    pob.send("set_config", values=MODE_CONFIG[MODE])
 
 
 def scan(pob: PoB) -> dict:
     """Elasticity of damage to each stat for the build loaded in `pob`."""
     pob.send("set_custom_mods", text="")
-    boss(pob)
+    set_mode(pob)
     main = dominant_group(pob)
     d0 = _dmg(pob)
     mc = pob.send("minion_count")
@@ -119,7 +134,7 @@ def scan(pob: PoB) -> dict:
             o = pob.calc([field, *DMG])
             if kind == "count":
                 o[field] = pob.send("minion_count")["count"]
-            s1, d1 = o.get(field) or 0, total_dps(o)
+            s1, d1 = o.get(field) or 0, score(o)
             if s0 > 0 and s1 > s0 and d1 > 0:
                 rows.append({"add": n, "stat": round(s1, 1), "dps": round(d1), "elasticity": round(math.log(d1 / d0) / math.log(s1 / s0), 3)})
         _clear(pob, kind)
@@ -204,12 +219,12 @@ def pieces(pob: PoB) -> list[dict]:
 def ascendancy_passives(pob: PoB, stage) -> list[str]:
     """Round-1 builds (generate.evaluate, tree=False) take no passives at all, so an ascendancy's own passives were
     missing and every ascendancy of a class read the same (per-ascendancy scans, found 2026-11-19). Spend just the
-    ascendancy points (greedy, on boss damage). Returns the nodes taken."""
+    ascendancy points (greedy, on MODE's damage). Returns the nodes taken."""
     from optimize import metric_for
     if not stage.ascendancy_points:
         return []
     r = pob.optimise_tree(points=0, ascendancy_points=stage.ascendancy_points, def_weight=0.0,
-                          metric=metric_for("bossing"), refine=False)
+                          metric=metric_for(MODE), refine=False)
     return [x["node"] for x in r.get("steps") or []]
 
 
@@ -222,7 +237,7 @@ class Bench:
     def __init__(self, pob: PoB, replace: bool = True):
         self.pob = pob
         self.replace = replace   # a unique replaces the build's item in its slot (False: the old stacked way)
-        boss(pob)
+        set_mode(pob)
         self.group = dominant_group(pob)
         g = next(x for x in pob.send("groups")["groups"] if x["group"] == self.group)
         self.gems = [n for n in g["gems"] if n]
@@ -237,7 +252,7 @@ class Bench:
             loss = {}
             for s in own:
                 o = self.pob.try_skill(self.group, [g for g in self.gems if g != s], DMG)["output"]
-                loss[s] = self.base - total_dps(o)
+                loss[s] = self.base - score(o)
             self.pob.try_skill(self.group, self.gems, DMG)
             self.weakest = sorted(own, key=lambda s: loss[s])
 
@@ -284,7 +299,7 @@ class Bench:
             self.pob.send("set_custom_mods", text="")
             if prev:
                 self.pob.send("restore_slots", prev=prev, delete=tried)
-        return total_dps(o)
+        return score(o)
 
     def gain(self, ps: list[dict]) -> float:
         return self._dmg(ps) / self.base - 1 if self.base > 0 else 0.0
