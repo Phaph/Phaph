@@ -101,6 +101,20 @@ either way. Expected: the reveals' power is in the mechanics above (none modelle
 as provisional gems: Guillotine (10 s cooldown, value is bleed + cull), Explosive Grenade (PoB already has a gem of
 that name, so the clone would step aside), Liberator's Chariot (Glory-gated charge).
 
+Outside Shadow / Duelist (1.0 uniques page + 13 changed uniques, read 2026-12-05; not measured):
+- Windripper (bow): +30% as lightning and +30% as cold; Penetrate infinite lightning res of Shocked and cold res of
+  Chilled monsters. Elemental bow (our Ice Shot / Rain of Arrows Deadeye leads) vs high-res bosses.
+- Redblade Banner (tower shield): enemies in your Presence count as double Power. Doubles every per-Power effect:
+  warcry empowerment (Warrior), Deathblow's Reaper's Touch, Infernal Empowerment's Combust (10% more per Power).
+- Radiant Grief: light radius changes also apply to Ignite magnitude (light radius is cheap: a new scaling stat).
+- Hand of Weeping Black: Raise Zombie free (no corpse / Power Charge), zombies always empowered, infinite duration;
+  costs 20% life + ES per raise.
+- Xoph's Blood now grants Avatar of Fire; Blueflame Bracers: fire to cold, cold counts for ignite; Benevolence:
+  Chaos Incarnate + 212% ignite magnitude; Apron of Emiran / Beetlebite: aggravated bleed (any class).
+- Living Lightning support: lightning hits create chaining bundles (mapping); Fan the Flames: wind skills explode
+  ignited targets (0.1 s cooldown, 5 uses).
+- Bloodvials put a Bloodmark mod on a rare (weapon/quiver, armour/belt, amulet/ring); the mod list isn't public.
+
 ## Provisional 1.0 gems (Kyle 2026-12-05)
 14 revealed Duelist / Shadow attacks are usable in the engine as provisional gems: data/reveal_1_0/gems.json (hand
 written from poe2db's tooltips, data/reveal_1_0/skills.json), loaded by engine/pob.py `apply_reveal_gems` through the
