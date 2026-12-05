@@ -57,6 +57,7 @@ crit chance from the tree). Quote these as "if the interview claim holds and the
 2. Re-run this what-if with the notes' real numbers in place of "removed".
 3. Re-check the leads in the table above first; flag any whose lead over its baseline drops under the bar.
 4. Tree rework and new classes wait for PoB 1.0.
+5. The heavy rebuilds run on Kyle's PC: PC_TODO.md, "PC run on patch-notes day (Dec 7)".
 
 ## Provisional 1.0 gems (Kyle 2026-12-05)
 14 revealed Duelist / Shadow attacks are usable in the engine as provisional gems: data/reveal_1_0/gems.json (hand

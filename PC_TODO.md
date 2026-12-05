@@ -24,6 +24,37 @@ First message for the local session: "Read CLAUDE.md, PC_TODO.md and RESEARCH_BR
 
 ---
 
+# PC run on patch-notes day (Dec 7) — Kyle asked 2026-12-05
+
+Kyle: turn the PC on, open Docker Desktop, start a local Claude Code session in the repo and say
+"Do the Dec 7 PC run in PC_TODO.md". The server session writes the changes file from the notes first
+(PATCH_1_0_PRECHECK.md, notes-day plan); the PC does the heavy rebuilds. Each job checks in with
+`engine/tools/pc_report.sh <job> "<state>"` so the server's status.sh shows it. Never start the app or tunnel on the PC.
+
+Setup: `git pull`; build the engine image (`docker build`, as in DEPLOY_PC.md); copy the server's job database for
+lead_builds: on the server `docker cp phaph-app-1:/data/jobs.sqlite3 ~/jobs_copy.sqlite3`, then `scp whetstone:~/jobs_copy.sqlite3 .`.
+Results go to `engine/data/breaker/` on a branch `pc-dec7`, pushed; the server session reviews and merges them.
+
+Order (most urgent first):
+1. **Leads on the patched data.** `PATCH_FILE=<the Dec 7 changes file> python tools/lead_builds.py run --jobs <jobs db>
+   --orders 3 --workers 6`, then `report`. Mapping clear is the ranking (LODESTONE_MODE default), boss beside it.
+   Flag every lead whose lead over its baseline drops under the bar. Also run once without PATCH_FILE: the old files
+   have no clear score, so this is the clean before/after.
+2. **Crit what-if with the real numbers.** `tools/crit_tree_whatif.py` with the notes' crit lines in place of
+   "removed" (needs the edit the server session makes on Dec 7).
+3. **Weapon finalists re-ranked by map clear, patched.** `PATCH_FILE=... python tools/weapon_finalists.py run
+   --top 2 --workers 6 --orders 3`, then `report`. Resumable: fine to stop overnight and continue.
+4. **Provisional 1.0 gems, full builds.** `REVEAL_GEMS=1`, Uber Endgame builds of the best provisional gems from the
+   server's reveal ranking (scratchpad reveal_rank.json; the server session will commit the shortlist). Label results
+   as estimates: only the main hit is modelled (gems.json not_modelled).
+5. **poe.ninja meta pull** in Chrome (`tools/fetch_meta_browser.js`): last pre-1.0 snapshot for the archive.
+6. **Full test suite** on the PC after any engine change from the notes (the 52-minute run, ~2x faster there).
+
+Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-provisional: PATCH_1_0_PRECHECK.md
+("Provisional 1.0 gems").
+
+---
+
 # To do when back on the PC
 
 ## Kyle
