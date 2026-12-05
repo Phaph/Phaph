@@ -1,0 +1,43 @@
+{
+ "weapons": {
+  "Bow": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Rain of Arrows",
+     "ascendancy": "Titan",
+     "score": 1640384,
+     "spec": {
+      "name": "Rain of Arrows Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Ice Shot",
+     "ascendancy": "Deadeye",
+     "score": 390891,
+     "spec": {
+      "name": "Ice Shot Deadeye",
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "skill": "Ice Shot",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Rain of Arrows",
+      "boss_weapon_type": "Bow",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 389
+  }
+ },
+ "patch_file": null,
+ "reveal_gems": false
+}
