@@ -57,3 +57,28 @@ crit chance from the tree). Quote these as "if the interview claim holds and the
 2. Re-run this what-if with the notes' real numbers in place of "removed".
 3. Re-check the leads in the table above first; flag any whose lead over its baseline drops under the bar.
 4. Tree rework and new classes wait for PoB 1.0.
+
+## Provisional 1.0 gems (Kyle 2026-12-05)
+14 revealed Duelist / Shadow attacks are usable in the engine as provisional gems: data/reveal_1_0/gems.json (hand
+written from poe2db's tooltips, data/reveal_1_0/skills.json), loaded by engine/pob.py `apply_reveal_gems` through the
+runner command `reveal_gem` (a clone of Boneshatter's gem record, level curve and effectiveness with the tooltip's
+damage multiplier, attack speed, weapons, tags, conversion / projectiles / poison lines).
+- **Off by default.** Only a process started with `REVEAL_GEMS=1` has them. PoB's files are never changed; the gems
+  live in that process's memory. The live site never sets the variable.
+- Checked: poe2db's tooltip "Attack Damage" is PoB's baseMultiplier (Boneshatter: poe2db 222% / 312% at gem level
+  13 / 20 = PoB 2.22 / 3.12). Gems revealed at level 13 get their level 20 number from Boneshatter's curve (x1.405):
+  an estimate.
+- Only the main hit is modelled; each gem's `not_modelled` lists what's missing (stances, Stealth / Ambush, Shades,
+  Rupture, Sacrificial Flames, several knives hitting one target, Impale). So most of these read LOW, some a lot
+  (Haemorrhage without Rupture, Infernal Step without its Flames). Slicing Winds is skipped (normal strikes' damage
+  not shown). Traps, buffs, supports and Duelist / Shadow classes, trees and ascendancies aren't in.
+- Tests: tests/test_reveal.py (off by default; numbers land; no double add).
+
+**Undo** (any of these, smallest first):
+1. Don't set REVEAL_GEMS (the default): nothing loads.
+2. Empty the list in data/reveal_1_0/gems.json, or set "skip" on one gem.
+3. Code back to before: `git checkout pre-reveal-2026-12-05 -- engine/runner.lua engine/pob.py` (tag pushed), or
+   `git revert` the reveal commits.
+4. Engine image from before today: `poe2-optimizer:pre-reveal-2026-12-05` (same image the live site runs now).
+When PoB 1.0 ships with the real gems: PoB's own gem of the same name always wins (reveal_gem steps aside and says
+so); delete data/reveal_1_0/gems.json's entries then anyway.

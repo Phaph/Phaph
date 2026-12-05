@@ -60,6 +60,28 @@ def apply_patch_file(pob: "PoB") -> list[str]:
     return done
 
 
+REVEAL_FILE = Path(__file__).resolve().parent / "data" / "reveal_1_0" / "gems.json"
+
+
+def apply_reveal_gems(pob: "PoB") -> list[str]:
+    """Provisional 1.0 gems (Kyle 2026-12-05): with REVEAL_GEMS=1 every PoB process starts with the revealed skills of
+    data/reveal_1_0/gems.json added as gems (runner reveal_gem: a clone of a similar gem with the tooltip's numbers).
+    Off by default; the live site never sets it. Gems with "skip" are left out."""
+    if os.environ.get("REVEAL_GEMS") != "1":
+        return []
+    import json
+    done = []
+    for g in json.loads(REVEAL_FILE.read_text(encoding="utf-8"))["gems"]:
+        if g.get("skip") or not g.get("mult"):
+            continue
+        args = {k: g[k] for k in ("name", "template", "level", "mult", "speed", "types", "weapons", "tags", "req",
+                                  "tier", "flags", "constant", "stats") if g.get(k) is not None}
+        r = pob.send("reveal_gem", **args)
+        if not r.get("skipped"):   # PoB has the real gem now: it wins
+            done.append(g["name"])
+    return done
+
+
 class PoB:
     """One long-running PoB process. Commands are sent one at a time."""
 
@@ -83,6 +105,7 @@ class PoB:
         self.version = ready["version"]
         self.patch = ready.get("patch") or "unknown"   # game patch PoB's data is for, e.g. "0_5"
         self.patched = apply_patch_file(self)   # patch-notes mode: PATCH_FILE's number changes, if set
+        self.revealed = apply_reveal_gems(self)   # provisional 1.0 gems, only with REVEAL_GEMS=1
 
     on_event = None   # called with live events (e.g. tree steps) that arrive before a command's reply
     # Skills placed by a totem gem in this build: {"Fireball": "Spell Totem"}. Every group whose first gem is one of

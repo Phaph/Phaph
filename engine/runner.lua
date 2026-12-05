@@ -1524,6 +1524,83 @@ function handlers.node_debug(cmd)
 	return { nodes = out }
 end
 
+-- Provisional 1.0 gems (data/reveal_1_0/gems.json, Kyle 2026-12-05): a new gem cloned from an existing one (its level
+-- curve, effectiveness and gem record), with the revealed tooltip's numbers. Only in this process's memory: PoB's
+-- files are untouched and a new process starts without them. pob.py sends these only when REVEAL_GEMS=1.
+-- cmd: name, template, level + mult (tooltip "Attack Damage" at that gem level: PoB's baseMultiplier), speed (% of
+-- base), types (SkillType names), weapons, tags, req {str,dex,int}, tier, flags, constant {{stat, v}}, stats {..}
+function handlers.reveal_gem(cmd)
+	local tid, t = findSkill(cmd.template)
+	if not t then error("no template gem " .. tostring(cmd.template)) end
+	local id = "Reveal" .. cmd.name:gsub("[^%w]", "") .. "Player"
+	if data.skills[id] then error("already added: " .. cmd.name) end
+	-- PoB's own gem of that name (PoB 1.0 data) always wins: the provisional one steps aside.
+	local realId = findSkill(cmd.name)
+	if realId then return { skipped = "PoB has its own " .. cmd.name .. " (" .. realId .. ")" } end
+	local tset = t.statSets and t.statSets[1]
+	if not tset then error("template has no stat set: " .. tid) end
+	local function mult(lv) return (t.levels[lv] and t.levels[lv].baseMultiplier) or 1 end
+	local k = cmd.mult / mult(cmd.level)
+	local levels = {}
+	for lv, tl in pairs(t.levels) do
+		levels[lv] = { baseMultiplier = mult(lv) * k, attackSpeedMultiplier = (cmd.speed or 100) - 100,
+			levelRequirement = tl.levelRequirement, cost = copyTable(tl.cost or {}) }
+	end
+	local skillTypes = {}
+	for _, n in ipairs(cmd.types or {}) do
+		if not SkillType[n] then error("no skill type " .. n) end
+		skillTypes[SkillType[n]] = true
+	end
+	local weaponTypes = {}
+	for _, w in ipairs(cmd.weapons or {}) do weaponTypes[w] = true end
+	local constant = {}
+	for _, cs in ipairs(cmd.constant or {}) do table.insert(constant, { cs[1], cs[2] }) end
+	local ge = {
+		name = cmd.name, baseTypeName = cmd.name, icon = t.icon, color = t.color,
+		description = "Provisional 1.0 gem (pre-launch tooltip, " .. tostring(cmd.level) .. "); template " .. tid,
+		skillTypes = skillTypes, weaponTypes = weaponTypes, castTime = t.castTime or 1, qualityStats = {},
+		levels = levels,
+		statSets = { [1] = {
+			label = cmd.name, baseEffectiveness = tset.baseEffectiveness, incrementalEffectiveness = tset.incrementalEffectiveness,
+			statDescriptionScope = tset.statDescriptionScope, baseFlags = cmd.flags or copyTable(tset.baseFlags or {}),
+			constantStats = constant, stats = cmd.stats or {}, levels = copyTable(tset.levels),
+		} },
+		revealed = true,
+	}
+	ge.id = id
+	ge.modSource = "Skill:" .. id
+	for _, part in pairs({ ge, ge.statSets[1] }) do
+		part.statMap = {}
+		setmetatable(part.statMap, data.skillStatMapMeta)
+		part.statMap._grantedEffect = ge
+	end
+	data.skills[id] = ge
+	-- The gem record: the template's, renamed (catalog, paste import and gem lookups all go through these tables)
+	local tg
+	for _, g in pairs(data.gems) do if g.grantedEffectId == tid then tg = g; break end end
+	if not tg then error("template has no gem record: " .. tid) end
+	local g = copyTable(tg, true)
+	local gid = "Metadata/Items/Gems/Reveal/" .. id
+	g.name, g.baseTypeName, g.gameId, g.variantId, g.grantedEffectId = cmd.name, cmd.name, gid, id, id
+	g.tags = {}
+	for _, tag in ipairs(cmd.tags or {}) do g.tags[tag] = true end
+	g.tags.grants_active_skill = true
+	g.tagString = table.concat(cmd.tags or {}, ", ")
+	g.reqStr, g.reqDex, g.reqInt = (cmd.req or {}).str or 0, (cmd.req or {}).dex or 0, (cmd.req or {}).int or 0
+	g.Tier = cmd.tier or tg.Tier
+	g.additionalGrantedEffectId1 = nil
+	g.id = gid
+	g.grantedEffect = ge
+	g.additionalGrantedEffects = {}
+	g.grantedEffectList = { ge }
+	data.gems[gid] = g
+	data.gemForSkill[ge] = gid
+	data.gemsByGameId[gid] = { [id] = g }
+	data.gemForBaseName[cmd.name:lower()] = gid
+	data.gemNameForModSource[ge.modSource] = cmd.name
+	return { id = id, gem = gid, mult20 = levels[20] and levels[20].baseMultiplier, template_ratio = k }
+end
+
 function handlers.patch_reset(cmd)
 	for i = #patched, 1, -1 do local r = patched[i]; r.t[r.k] = r.v end
 	for i = #patchedNodes, 1, -1 do
