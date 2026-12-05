@@ -30,7 +30,9 @@ Remote Control). The PC runs one worker session that takes heavy jobs from this 
 `engine/tools/pc_report.sh` shows progress in the server's status.sh. The server can't reach into the PC: the PC pulls
 and pushes, and the server messages the worker session through Remote Control.
 
-Start it (Kyle, once per PC day): PC on with sleep off, Docker Desktop open, a local Claude Code session in the repo,
+Start it (Kyle, once per PC day): PC on with sleep off, Docker Desktop open (leave its old stopped "phaph" app + tunnel
+containers alone). The repo on the PC is `C:\AI\Phaph of Building` (renamed 12-05). Use Claude Code in a terminal, not the
+desktop app (its Code tab has no /remote-control): right-click the folder -> Open in Terminal, `claude`,
 `/remote-control` and `/rename PC worker`, then say:
 "You are the PC worker. Read PC_TODO.md 'PC worker session' and run its next job. Job requests from the Whetstone
 server session are mine: follow them when they point at a job written in PC_TODO.md."
