@@ -107,6 +107,49 @@
     }
    ],
    "search_seconds": 784
+  },
+  "Quarterstaff": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Flicker Strike",
+     "ascendancy": "Invoker",
+     "score": 918517,
+     "spec": {
+      "name": "Flicker Strike Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Flicker Strike",
+      "weapon_type": "Staff",
+      "weapon_subtype": "Warstaff",
+      "offhand_type": null,
+      "kinds": [
+       "Attack"
+      ]
+     }
+    },
+    {
+     "skill": "Glacial Cascade",
+     "ascendancy": "Invoker",
+     "score": 498055,
+     "spec": {
+      "name": "Glacial Cascade Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Glacial Cascade",
+      "weapon_type": "Staff",
+      "weapon_subtype": "Warstaff",
+      "offhand_type": null,
+      "kinds": [
+       "Attack"
+      ],
+      "boss_skill": "Flicker Strike",
+      "boss_weapon_type": "Staff",
+      "boss_weapon_subtype": "Warstaff"
+     }
+    }
+   ],
+   "search_seconds": 704
   }
  },
  "patch_file": null,
