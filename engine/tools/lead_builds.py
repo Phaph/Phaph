@@ -16,6 +16,7 @@ engine (baseline.now), and the report compares with that.
 from __future__ import annotations
 
 import json
+import os
 import re
 import sqlite3
 import sys
@@ -97,6 +98,8 @@ def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1)
                 rec["stages"][key] = {"error": f"{type(e).__name__}: {e}"}
             print(f"{lead['name']} [{key}]: {rec['stages'][key].get('error') or (rec['stages'][key].get('clear'), rec['stages'][key]['boss_dps'])}", flush=True)
         rec["updated"] = time.strftime("%Y-%m-%d %H:%M")
+        rec["patch_file"] = os.environ.get("PATCH_FILE") or None   # which game the numbers are for (Dec 7: patched vs not)
+        rec["reveal_gems"] = os.environ.get("REVEAL_GEMS") == "1"
         path.write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
@@ -112,6 +115,8 @@ def report(out: Path) -> str:
             when = "today's engine" if now_rec else "the saved job, an older engine"
             if r.get("vs"):
                 when = f"vs {r['vs']}, same engine"
+            if r.get("patch_file") or r.get("reveal_gems"):
+                when += f"; {r.get('patch_file') or 'unpatched'}{', REVEAL_GEMS' if r.get('reveal_gems') else ''}"
             # The bar is mapping clear (Kyle 2026-12-05); builds saved before then have no clear score: boss as before.
             if s.get("clear") and now_rec.get("clear"):
                 gain = s["clear"] / now_rec["clear"] - 1

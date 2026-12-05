@@ -10,6 +10,7 @@ game", with every weapon given a fair chance. Weekly (server free time or the PC
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -53,6 +54,11 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
     from generate import generate, plan_build
     from path_luck import best_of
     done = json.loads(out.read_text(encoding="utf-8")) if out.exists() else {"weapons": {}}
+    game = {"patch_file": os.environ.get("PATCH_FILE") or None, "reveal_gems": os.environ.get("REVEAL_GEMS") == "1"}
+    was = {"patch_file": done.get("patch_file"), "reveal_gems": bool(done.get("reveal_gems"))}   # files before 12-05: neither key
+    if done["weapons"] and was != game:   # resuming must not mix patched and unpatched builds in one file
+        sys.exit(f"{out} was built on {was}, this run is {game}: use another --out")
+    done.update(game)
     lock = threading.Lock()
 
     def save():
@@ -157,6 +163,7 @@ def report(d: dict) -> str:
     if same:
         out.append("Not built again (any-weapon attacks, one build on the first weapon): "
                    + "; ".join(f"{k} on {w} (see {first})" for w, k, first in same))
+    out.append(f"Game: {d.get('patch_file') or 'unpatched'}{', REVEAL_GEMS' if d.get('reveal_gems') else ''}")
     return "\n".join(out)
 
 
