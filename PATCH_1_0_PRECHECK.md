@@ -59,6 +59,17 @@ crit chance from the tree). Quote these as "if the interview claim holds and the
 4. Tree rework and new classes wait for PoB 1.0.
 5. The heavy rebuilds run on Kyle's PC: PC_TODO.md, "PC run on patch-notes day (Dec 7)".
 
+## poe2db read 2026-12-05 (interview summary + 1.0 pages), not in the table above
+Claims from GGG interviews as summarised on poe2db (Version_1.0.0), not patch notes:
+- Bleed support gem removed: bleed must come from bleed skills or conditional supports (Open Wound I/II on the 1.0 gems page). Hits BUILD.md's dagger bleed plan and any of our builds that add bleed by support (not checked yet).
+- Daggers ~25% base crit; ~60% crit chance still reachable from gear.
+- Cyclone Knight was "by far the strongest thing" at the Sao Paulo demo: heavy nerf expected. Stealth + Pounce may get a pre-launch nerf.
+- Gemling nerf targets outlier skills' gem qualities (example: Explosive Spear), not Advanced Thaumaturgy.
+- Jewel sockets sit inside node clusters (4-5 nodes to reach); five-mod jewels were a bug; about the same jewel count.
+- Support gems can be recut / reverted for gold (Gem Reshaping, after The Hooded One).
+- Bleed lasts 8 s; traps count as attacks and can leech.
+1.0 gems page lists ~20 skill gems and ~21 supports we have not captured (Guillotine, Summon Squire, the four Standards, Arcane Parry, Demon Magus, Open Wound I/II, Vampirism, Overchannel, ...). Duelist and Shadow pages: text unchanged from 12-04.
+
 ## Provisional 1.0 gems (Kyle 2026-12-05)
 14 revealed Duelist / Shadow attacks are usable in the engine as provisional gems: data/reveal_1_0/gems.json (hand
 written from poe2db's tooltips, data/reveal_1_0/skills.json), loaded by engine/pob.py `apply_reveal_gems` through the
