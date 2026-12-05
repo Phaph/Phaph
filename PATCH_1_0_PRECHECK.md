@@ -70,6 +70,31 @@ Claims from GGG interviews as summarised on poe2db (Version_1.0.0), not patch no
 - Bleed lasts 8 s; traps count as attacks and can leech.
 1.0 gems page lists ~20 skill gems and ~21 supports we have not captured (Guillotine, Summon Squire, the four Standards, Arcane Parry, Demon Magus, Open Wound I/II, Vampirism, Overchannel, ...). Duelist and Shadow pages: text unchanged from 12-04.
 
+## Overpowered candidates from the reveals (2026-12-05, hand math from tooltips, nothing modelled)
+Read as "where to look on notes day", not predictions. Numbers are the shown gem level; the tree, ascendancies (only
+Knight's nodes are shown), support numbers and stack caps are mostly unknown.
+1. Whispers of the Damned (dagger warcry, 6 s cooldown, 8 s link = full uptime): chaos damage dealt to one linked
+   enemy makes every other linked enemy lose that much life. A pack of N takes ~N x the chaos part. Mapping.
+   Open: does poison / DoT count ("Chaos damage dealt")? Infernal Empowerment (supports skills that Empower others)
+   adds Combust on kill: 10% more fire per 1 Power of the corpse, no cap shown.
+2. Oro's Sacrifice + Infernal Step: per use 2 + 3 strikes per Sacrificial Flame, 15% more damage per flame, weapon
+   +12% gain as fire per flame. 5 flames: 17 strikes x 1.75 x 1.6 = ~24x a no-flame use (assumes "more per" adds up
+   per flame). Cost 400 fire damage per flame per use. A maximum exists (the weapon says "at maximum") but isn't shown.
+   At maximum: 1 Frenzy Charge per second, which feeds 3.
+3. Worldcutter + Echoing Strikes (boss): 3 stages at "200% more per additional stage" = 5x (summed) to 9x
+   (compounding); Echoing Strikes makes 2 + 1 per Frenzy Charge afterimages at 50% less: 3 charges = 3.5x.
+   ~17-31x one Worldcutter hit every 12.8 s. Knight: +15% more with a rare/unique nearby.
+4. Darkness / Eclipse / Shades: 3% more per Darkness spent, no cap on the count (30 max by default = 1.9x); max
+   Darkness from the tree is the lever. Eclipse makes every attack an Ambush at max Darkness; up to 3 Shades repeat
+   Ambush melee at 50% less (2.5x). Shadow Assault in Eclipse ~4.75x before tree. Jonathan: Stealth + Pounce may be
+   nerfed before launch.
+5. Ethereal Knives: 12 knives (16 dual wielding, +1 per Darkness when Ambushing via Whirling Blades), "multiple can
+   Hit the same target". Point blank on a big boss: up to ~16 hits; our provisional gem counts 1.
+6. Squire (Knight): 20% more per different skill it used in 8 s, +25/+50 attributes per socketed gem, full gear.
+   Jonathan called it risky. Hiltless: added phys per 10 Blood Loss you have, each attack costs 8% life as Blood
+   Loss; cap / decay unknown. Cyclone: area has no cap (Jonathan), Blood waves 234% x 5 per 3.1 s scale with attack
+   speed. Kyle heard demo Cyclone may have dealt double damage (a bug): not checked.
+
 ## Provisional 1.0 gems (Kyle 2026-12-05)
 14 revealed Duelist / Shadow attacks are usable in the engine as provisional gems: data/reveal_1_0/gems.json (hand
 written from poe2db's tooltips, data/reveal_1_0/skills.json), loaded by engine/pob.py `apply_reveal_gems` through the
