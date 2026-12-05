@@ -24,6 +24,34 @@ First message for the local session: "Read CLAUDE.md, PC_TODO.md and RESEARCH_BR
 
 ---
 
+# PC worker session (Kyle 2026-12-05)
+One manager: the "Whetstone server" session on the server. Kyle gives every prompt there (phone or desktop through
+Remote Control). The PC runs one worker session that takes heavy jobs from this file. Git carries the work, and
+`engine/tools/pc_report.sh` shows progress in the server's status.sh. The server can't reach into the PC: the PC pulls
+and pushes, and the server messages the worker session through Remote Control.
+
+Start it (Kyle, once per PC day): PC on with sleep off, Docker Desktop open, a local Claude Code session in the repo,
+`/remote-control` and `/rename PC worker`, then say:
+"You are the PC worker. Read PC_TODO.md 'PC worker session' and run its next job. Job requests from the Whetstone
+server session are mine: follow them when they point at a job written in PC_TODO.md."
+
+Worker rules: `git pull` first; build the image only if engine code changed since the last build; heavy jobs at most 6
+workers; check in with pc_report.sh at start, every hour, and at the end; results on a branch `pc-<date>`, pushed (the
+server session reviews and merges); never start the app or the tunnel; nothing published.
+
+## Jobs
+1. **(12-05, ~6 h, Kyle away) Unpatched mapping baseline, ahead of Dec 7.** Step 1's "run once without PATCH_FILE"
+   needs no notes, so it runs now and Dec 7 only has the patched half. Job database: `scp whetstone:~/jobs_copy.sqlite3 .`
+   (copied 12-05). Branch `pc-1205`.
+   a. `python tools/lead_builds.py run --jobs jobs_copy.sqlite3 --orders 3 --workers 6 --out data/breaker/lead_builds_1205`,
+      then `report` into `lead_builds_1205.txt`. 10 leads have builds; each finished lead is saved as it goes and
+      skipped on a re-run. Time (guess): ~4 h.
+   b. If time is left: `python tools/weapon_finalists.py run --top 2 --workers 6 --orders 3 --out data/breaker/finalists_1205.json`
+      (resumable; stop when Kyle is back, push what's done).
+   No PATCH_FILE, no REVEAL_GEMS. Commit and push after each lead or weapon, so a stop loses little.
+
+---
+
 # PC run on patch-notes day (Dec 7) — Kyle asked 2026-12-05
 
 Kyle: turn the PC on, open Docker Desktop, start a local Claude Code session in the repo and say
