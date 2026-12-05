@@ -18,8 +18,11 @@ publishing). Times assume the server (8 cores); heavy runs go through the Breake
      passives and keystones: `{"passive": ..., "replace": [[old, new]], "add": [...]}` (runner `node_debug` shows a
      node's lines and parsed mods before and after).
    - base items: `{"base": "Ornate Ringmail", "armour": {"Armour": 725}}` (also weapon / req / flask / charm).
-   - What can't be written yet goes under `"not_expressible_yet"`: socket types, rule changes ("cooldown no longer recovers while ..."), brand-new skills and items.
-3. Check it applies: `PATCH_FILE=engine/data/patches/1_0.json` + any small run; `pob.patched` lists every change.
+   - What can't be written yet goes under `"_not_expressed"` (the key 0_5_0.json uses; the loader reads only `"changes"`): socket types, rule changes ("cooldown no longer recovers while ..."), brand-new skills and items.
+   PoB's exact current text for a `replace`: `python tools/patch_lookup.py <unique|passive|gem> "<name>"`.
+3. Check it applies: `python tools/patch_check.py validate --file data/patches/1_0.json` until "0 fail" (lists every
+   bad line at once). For 1.0 the file is split across agents: PATCH_1_0_PRECHECK.md, "Notes day: who writes the
+   changes file".
 
 ## 2. Scan the patched game (no Claude, ~1-12 h)
 - `PATCH=engine/data/patches/1_0.json engine/tools/breaker_day.sh` (text scan + diff vs the baseline, condition scan,

@@ -61,6 +61,31 @@ crit chance from the tree). Quote these as "if the interview claim holds and the
 4. Tree rework and new classes wait for PoB 1.0.
 5. The heavy rebuilds run on Kyle's PC: PC_TODO.md, "PC run on patch-notes day (Dec 7)".
 
+## Notes day: who writes the changes file (agreed with Kyle 2026-12-05)
+Step 1 above is what everything waits on, so on notes day it is split across agents (Kyle OK'd this; each agent costs
+usage, so only on that day). The main session runs it:
+1. **Fetch and split** (main session): save the notes to `engine/data/patches/1_0_notes.md` (poe2db.tw Version_1.0 or
+   the forum post; quote the source and time), then cut it into three files by section: `notes_gems.md` (skill and
+   support gems), `notes_items.md` (uniques, base items, flasks, charms, currency that changes numbers),
+   `notes_tree.md` (passives, keystones, ascendancies, class mechanics). Lines that fit none go to `notes_other.md`,
+   read by the main session.
+2. **Three writer agents in parallel** (Agent tool, general-purpose), one per file. Each writes only its own part,
+   `engine/data/patches/1_0_<gems|items|tree>.json` in the format of BREAKER_PLAYBOOK.md step 1, with:
+   - the note line kept in every entry's `"note"`, word for word;
+   - a `replace` old text copied from `python tools/patch_lookup.py <unique|passive|gem> "<name>"` (PoB's exact text,
+     never retyped from memory); "not in PoB" -> the line goes under `"_not_expressed"` with the reason;
+   - crit and the lines touching saved leads (table above) first;
+   - no guessed numbers: a note without a number ("damage increased") goes under `"_not_expressed"`;
+   - its part checked with `patch_check.py validate` until "0 fail" before it reports back.
+   The tree agent writes number changes only; reworks and new ascendancies wait for PoB 1.0 (step 4 above).
+3. **Checker agent** (after the writers, fresh context, never one of them): reads every entry against its `note` and
+   the notes file, and lists entries that misread the note (wrong number, wrong level, increased vs more, wrong
+   variant) and notes with a number that no entry covers. Reports only; the main session decides and fixes.
+4. **Merge** (main session): one `1_0.json` (changes in the order gems, items, tree; the three `_not_expressed`
+   joined), `validate` to "0 fail", commit, push, then the PC run (PC_TODO.md) and step 2 above.
+Cost (guess, not measured): 4 agent runs, each re-reading the format and the tools from scratch. Not used for the
+rebuilds (compute, PC) or for watching for PoB's 1.0 release (a script).
+
 ## poe2db read 2026-12-05 (interview summary + 1.0 pages), not in the table above
 Claims from GGG interviews as summarised on poe2db (Version_1.0.0), not patch notes:
 - Bleed support gem removed: bleed must come from bleed skills or conditional supports (Open Wound I/II on the 1.0 gems page). Hits BUILD.md's dagger bleed plan and any of our builds that add bleed by support (not checked yet).
