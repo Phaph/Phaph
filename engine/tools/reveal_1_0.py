@@ -43,8 +43,12 @@ def parse(text: str, name: str | None = None) -> dict | None:
         return None
     head = lines[:i]
     # The tooltip header: name, kind (Attack / Spell / Support ...), tags. The page's own title gives the name.
+    # Some titles are the URL slug ("Liberators_Chariot"): match letters only, keep the tooltip's spelling.
+    def key(x):
+        return re.sub(r"[^a-z0-9]", "", (x or "").lower())
     try:
-        n = max(k for k, l in enumerate(head) if l == name)
+        n = max(k for k, l in enumerate(head) if key(l) == key(name))
+        name = head[n]
     except ValueError:
         n = len(head) - 3
     rest = head[n + 1:]
@@ -89,7 +93,7 @@ def main(pages: Path, names_file: Path | None) -> None:
             skipped.append(f.stem)
             continue
         # Mechanic pages (Stealth, Darkness, Shade, Ambushing) quote a gem tooltip too: flagged, kept for their text.
-        rec["is_gem"] = rec["kind"] in ("Attack", "Spell", "Support", "Buff", "Warcry", "Detonator")
+        rec["is_gem"] = rec["kind"] in ("Attack", "Spell", "Support", "Buff", "Warcry", "Detonator", "Minion", "Banner")
         rec["page"] = f"https://poe2db.tw/us/{f.stem}"
         rec["shown_on"] = cls_of.get(f.stem)
         out[rec["name"] or f.stem] = rec

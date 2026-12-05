@@ -8,6 +8,31 @@
   "Oros_Sacrifice"
  ],
  "skills": {
+  "Abundant Remnants I": {
+   "name": "Abundant Remnants I",
+   "kind": "Support",
+   "tags": [
+    "Remnant"
+   ],
+   "fields": {
+    "Category": "Abundant Remnants",
+    "Support Requirements": "+5 Int (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which create Remnants, causing those Skills to create additional Remnants.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "25% chance for Supported Skills to create an additional Remnant"
+     ]
+    }
+   ],
+   "tooltip": "Abundant Remnants I\nSupport\nRemnant\nCategory: Abundant Remnants\nSupport Requirements: +5 Int (5)\nSupports Skills which create Remnants, causing those Skills to create additional Remnants.\n25% chance for Supported Skills to create an additional Remnant",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Abundant_Remnants_I",
+   "shown_on": "1.0 gems page"
+  },
   "Ambushing": {
    "name": "Ambushing",
    "kind": "An Attack is Ambusing if it is used while you are in Stealth and causes you to break Stealth. Channelling Skills cannot Ambush.",
@@ -168,6 +193,71 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Amplification",
    "shown_on": "Duelist"
+  },
+  "Ancestral Crescendo": {
+   "name": "Ancestral Crescendo",
+   "kind": "Support",
+   "tags": [
+    "Attack",
+    "Melee",
+    "Strike"
+   ],
+   "fields": {
+    "Category": "Crescendo",
+    "Cost Multiplier": "120%",
+    "Support Requirements": "+5 Int"
+   },
+   "gem_level": null,
+   "description": "Supports Strikes that perform a Final Strike at the end of a combination of attacks, causing the Final Strike to be Ancestrally Boosted.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Final Strike of Supported Skill is Ancestrally Boosted"
+     ]
+    }
+   ],
+   "tooltip": "Ancestral Crescendo\nSupport\nAttack, Melee, Strike\nCategory: Crescendo\nCost Multiplier: 120%\nSupport Requirements: +5 Int\nSupports Strikes that perform a Final Strike at the end of a combination of attacks, causing the Final Strike to be Ancestrally Boosted.\nFinal Strike of Supported Skill is Ancestrally Boosted",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Ancestral_Crescendo",
+   "shown_on": "1.0 gems page"
+  },
+  "Arcane Parry": {
+   "name": "Arcane Parry",
+   "kind": "Buff",
+   "tags": [
+    "Attack",
+    "Persistent",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Physical",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "13",
+    "Reservation": "30 Spirit",
+    "Requires": "Level 52, Dex 51, Int 51"
+   },
+   "gem_level": 13,
+   "description": "While active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger an Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration.",
+   "sections": [
+    {
+     "title": "Buff",
+     "lines": [
+      "Fully imbues your Parry in 4 seconds",
+      "+4 metres to Parry Range while fully Imbued"
+     ]
+    },
+    {
+     "title": "Arcane Wave",
+     "lines": []
+    }
+   ],
+   "tooltip": "Arcane Parry\nBuff\nAttack, Persistent, AoE, Melee, Trigger, Physical, Duration\nLevel: 13\nReservation: 30 Spirit\nRequires: Level 52, Dex 51, Int 51\nWhile active, imbues your Parry with Arcane Force over time. When fully imbued, your next successful Parry will Trigger an Arcane Wave, applying the Parried Debuff to all enemies Hit and enhancing your weapons with Mana Leech for a short duration.\nBuff\nFully imbues your Parry in 4 seconds\n+4 metres to Parry Range while fully Imbued\nArcane Wave",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Arcane_Parry",
+   "shown_on": "1.0 gems page"
   },
   "Blade Conduit": {
    "name": "Blade Conduit",
@@ -1371,6 +1461,72 @@
    "page": "https://poe2db.tw/us/Darkness",
    "shown_on": "Shadow"
   },
+  "Dart Traps": {
+   "name": "Dart Traps",
+   "kind": "Attack",
+   "tags": [
+    "Trigger",
+    "Projectile",
+    "Hazard"
+   ],
+   "fields": {
+    "Level": "18",
+    "Cooldown Time": "0.40s (5 uses)",
+    "Attack Damage": "120%",
+    "Requires": "Level 78"
+   },
+   "gem_level": 18,
+   "description": "This skill is Triggered when your Hazards are activated, and fires Maiming and Poisoning darts in a across pattern",
+   "sections": [
+    {
+     "title": "Hits inflict Poison",
+     "lines": []
+    },
+    {
+     "title": "Maim on Hit",
+     "lines": [
+      "Fires 4 Projectiles in a circle",
+      "Additional Effects From Quality:",
+      "(0-20)% increased Effect of Maim"
+     ]
+    }
+   ],
+   "tooltip": "Dart Traps\nAttack\nTrigger, Projectile, Hazard\nLevel: 18\nCooldown Time: 0.40s (5 uses)\nAttack Damage: 120%\nRequires: Level 78\nThis skill is Triggered when your Hazards are activated, and fires Maiming and Poisoning darts in a across pattern\nHits inflict Poison\nMaim on Hit\nFires 4 Projectiles in a circle\nAdditional Effects From Quality:\n(0-20)% increased Effect of Maim",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Dart_Traps",
+   "shown_on": "1.0 gems page"
+  },
+  "Demon Magus": {
+   "name": "Demon Magus",
+   "kind": "Minion",
+   "tags": [
+    "Companion",
+    "Persistent",
+    "Meta"
+   ],
+   "fields": {
+    "Level": "20 (Max)",
+    "Requires": "Level 90"
+   },
+   "gem_level": 20,
+   "description": "Summon a Reviving Demon Magus which casts socketed Spells.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Cost of Spells cast by Minion are paid by you",
+      "Spells cast by Minion cost 50% less",
+      "Minion deals 15% more Damage per different socketed Skill",
+      "Additional Effects From Quality:",
+      "Minion have 0(0-20)% more Maximum Life"
+     ]
+    }
+   ],
+   "tooltip": "Demon Magus\nMinion\nCompanion, Persistent, Meta\nLevel: 20 (Max)\nRequires: Level 90\nSummon a Reviving Demon Magus which casts socketed Spells.\nCost of Spells cast by Minion are paid by you\nSpells cast by Minion cost 50% less\nMinion deals 15% more Damage per different socketed Skill\nAdditional Effects From Quality:\nMinion have 0(0-20)% more Maximum Life",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Demon_Magus",
+   "shown_on": "1.0 gems page"
+  },
   "Detonate": {
    "name": "Detonate",
    "kind": "Detonator",
@@ -1626,6 +1782,34 @@
    "page": "https://poe2db.tw/us/Electrocution_Trap",
    "shown_on": "Shadow"
   },
+  "Elemental Penetration": {
+   "name": "Elemental Penetration",
+   "kind": "Support",
+   "tags": [
+    "Lightning",
+    "Cold",
+    "Fire"
+   ],
+   "fields": {
+    "Category": "Elemental Penetration",
+    "Cost Multiplier": "120%",
+    "Support Requirements": "+5 Int (5)"
+   },
+   "gem_level": null,
+   "description": "Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Skills Penetrate 30% of Enemy Elemental Resistances"
+     ]
+    }
+   ],
+   "tooltip": "Elemental Penetration\nSupport\nLightning, Cold, Fire\nCategory: Elemental Penetration\nCost Multiplier: 120%\nSupport Requirements: +5 Int (5)\nSupports any Skill that Hits, making those Hits Penetrate target Elemental resistances.\nSupported Skills Penetrate 30% of Enemy Elemental Resistances",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Elemental_Penetration",
+   "shown_on": "1.0 gems page"
+  },
   "Engage": {
    "name": "Engage",
    "kind": "Attack",
@@ -1677,6 +1861,40 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Engage",
    "shown_on": "Duelist"
+  },
+  "Engulf in Darkness": {
+   "name": "Engulf in Darkness",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Trigger",
+    "Duration",
+    "Remnant"
+   ],
+   "fields": {
+    "Level": "18",
+    "Attack Damage": "127%",
+    "Requires": [
+     "Level 78",
+     "Any Martial Weapon, Unarmed"
+    ]
+   },
+   "gem_level": 18,
+   "description": "Inflicts the Engulfed in Darkness Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Remnants last for 12 seconds",
+      "Explosion radius is 1.8 metres",
+      "Engulfed in Darkness duration is 6 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Engulf in Darkness\nAttack\nAoE, Trigger, Duration, Remnant\nLevel: 18\nAttack Damage: 127%\nRequires: Level 78\nRequires: Any Martial Weapon, Unarmed\nInflicts the Engulfed in Darkness Debuff. Explodes, dealing Attack damage if the target dies, or is Immobilised while Engulfed. The explosion leaves behind a Remnant that grants 5 Darkness when collected. Impaling an Engulfed enemy also grants 1 Darkness.\nRemnants last for 12 seconds\nExplosion radius is 1.8 metres\nEngulfed in Darkness duration is 6 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Engulf_in_Darkness",
+   "shown_on": "1.0 gems page"
   },
   "Eroding Sands": {
    "name": "Eroding Sands",
@@ -1754,6 +1972,143 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Ethereal_Knives",
    "shown_on": "Shadow"
+  },
+  "Explosive Grenade": {
+   "name": "Explosive Grenade",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Projectile",
+    "Grenade",
+    "Fire",
+    "Detonator"
+   ],
+   "fields": {
+    "Tier": "1",
+    "Level": "13",
+    "Cost": "38 Mana",
+    "Cooldown Time": "5.00 s (3 Times)",
+    "Attack Speed": "75% of base",
+    "Attack Damage": "535%",
+    "Requires": [
+     "Level 52, 51 Str, 51 Dex",
+     "Crossbow"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Detonation Time is 3 seconds",
+      "Converts 80% of Physical damage to Fire damage",
+      "Consumes 5 Heat if possible to",
+      "Gain 50% of damage as Fire damage",
+      "If firing multiple Projectiles, uses cooldown once for each"
+     ]
+    },
+    {
+     "title": "Projectiles cannot Fork",
+     "lines": [
+      "Explosion radius is 2.3 metres"
+     ]
+    }
+   ],
+   "tooltip": "Explosive Grenade\nAttack\nAoE, Projectile, Grenade, Fire, Detonator\nTier: 1\nLevel: 13\nCost: 38 Mana\nCooldown Time: 5.00 s (3 Times)\nAttack Speed: 75% of base\nAttack Damage: 535%\nRequires: Level 52, 51 Str, 51 Dex\nRequires: Crossbow\nFire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires\nDetonation Time is 3 seconds\nConverts 80% of Physical damage to Fire damage\nConsumes 5 Heat if possible to\nGain 50% of damage as Fire damage\nIf firing multiple Projectiles, uses cooldown once for each\nProjectiles cannot Fork\nExplosion radius is 2.3 metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Explosive_Grenade",
+   "shown_on": "1.0 gems page"
+  },
+  "Ezomyte Standard": {
+   "name": "Ezomyte Standard",
+   "kind": "Buff",
+   "tags": [
+    "Persistent",
+    "AoE",
+    "Aura",
+    "Meta"
+   ],
+   "fields": {
+    "Level": "13",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "The placed banner applies socketed Curse Skills to enemies within its area of effect.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "The banner's Aura also applies socketed Curse Skills to enemies.",
+      "Supported Curses have 21% reduced Magnitude."
+     ]
+    }
+   ],
+   "tooltip": "Ezomyte Standard\nBuff\nPersistent, AoE, Aura, Meta\nLevel: 13\nRequires: Level 52\nThe placed banner applies socketed Curse Skills to enemies within its area of effect.\nThe banner's Aura also applies socketed Curse Skills to enemies.\nSupported Curses have 21% reduced Magnitude.",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Ezomyte_Standard",
+   "shown_on": "1.0 gems page"
+  },
+  "Fan The Flames": {
+   "name": "Fan The Flames",
+   "kind": "Support",
+   "tags": [
+    "Spell",
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Fire"
+   ],
+   "fields": {
+    "Category": "Fan The Flames",
+    "Support Requirements": "+5 Str (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Wind Skills which Hit. Hits with Supported Skills against Ignited targets Trigger a fiery explosion, dealing damage to that target and targets in a cone behind them.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Trigger the [Matching] Fan the Flames skill when Hitting an Ignited enemy with Supported Skills"
+     ]
+    },
+    {
+     "title": "Fan the Flames ([Matching|S])",
+     "lines": [
+      "Level: Copies parent gem level",
+      "Cooldown Time: 0.10s (5 uses)",
+      "Cast Time: Instant",
+      "Critical Hit Chance: 7.00%",
+      "Causes a fiery explosion in a cone behind the target.",
+      "Deals (7-196) to (11-294) Fire Damage",
+      "Explosion radius is 3.5 metres"
+     ]
+    },
+    {
+     "title": "Cannot Ignite",
+     "lines": []
+    },
+    {
+     "title": "Fan the Flames ([Matching|A])",
+     "lines": [
+      "Level: Copies parent gem level",
+      "Cooldown Time: 0.10s (5 uses)",
+      "Critical Hit Chance: 7.00%",
+      "Attack Damage: 163%",
+      "Causes a fiery explosion in a cone behind the target, dealing Attack damage which is not based on your Weapon.",
+      "(7-196) to (11-294) base Fire Damage",
+      "Explosion radius is 3.5 metres"
+     ]
+    },
+    {
+     "title": "Cannot Ignite",
+     "lines": []
+    }
+   ],
+   "tooltip": "Fan The Flames\nSupport\nSpell, Attack, AoE, Trigger, Fire\nCategory: Fan The Flames\nSupport Requirements: +5 Str (5)\nSupports Wind Skills which Hit. Hits with Supported Skills against Ignited targets Trigger a fiery explosion, dealing damage to that target and targets in a cone behind them.\nTrigger the [Matching] Fan the Flames skill when Hitting an Ignited enemy with Supported Skills\nFan the Flames ([Matching|S])\nLevel: Copies parent gem level\nCooldown Time: 0.10s (5 uses)\nCast Time: Instant\nCritical Hit Chance: 7.00%\nCauses a fiery explosion in a cone behind the target.\nDeals (7-196) to (11-294) Fire Damage\nExplosion radius is 3.5 metres\nCannot Ignite\nFan the Flames ([Matching|A])\nLevel: Copies parent gem level\nCooldown Time: 0.10s (5 uses)\nCritical Hit Chance: 7.00%\nAttack Damage: 163%\nCauses a fiery explosion in a cone behind the target, dealing Attack damage which is not based on your Weapon.\n(7-196) to (11-294) base Fire Damage\nExplosion radius is 3.5 metres\nCannot Ignite",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Fan_The_Flames",
+   "shown_on": "1.0 gems page"
   },
   "Fire Trap": {
    "name": "Fire Trap",
@@ -1865,6 +2220,34 @@
    "page": "https://poe2db.tw/us/Freezing_Trap",
    "shown_on": "Shadow"
   },
+  "From the Icy Brink": {
+   "name": "From the Icy Brink",
+   "kind": "Support",
+   "tags": [
+    "Minion",
+    "Persistent"
+   ],
+   "fields": {
+    "Category": "Crazed Minions",
+    "Support Requirements": "+5 Int (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Minion Skills which summon Reviving Minions. Supported Minions which have Revived Recently are empowered by the icy cold of death.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Minions cause 200% more Freeze Buildup if they have Revived Recently",
+      "Supported Minions Convert 100% of Physical Damage to Cold Damage if they have Revived Recently",
+      "Supported Minions Gain 40% of Damage as Extra Cold Damage if they have Revived Recently"
+     ]
+    }
+   ],
+   "tooltip": "From the Icy Brink\nSupport\nMinion, Persistent\nCategory: Crazed Minions\nSupport Requirements: +5 Int (5)\nSupports Minion Skills which summon Reviving Minions. Supported Minions which have Revived Recently are empowered by the icy cold of death.\nSupported Minions cause 200% more Freeze Buildup if they have Revived Recently\nSupported Minions Convert 100% of Physical Damage to Cold Damage if they have Revived Recently\nSupported Minions Gain 40% of Damage as Extra Cold Damage if they have Revived Recently",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/From_the_Icy_Brink",
+   "shown_on": "1.0 gems page"
+  },
   "Galvanising Blades": {
    "name": "Galvanising Blades",
    "kind": "Support",
@@ -1889,6 +2272,29 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Galvanising_Blades",
    "shown_on": "Duelist"
+  },
+  "Glorious Carnage": {
+   "name": "Glorious Carnage",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Category": "Glorious Carnage",
+    "Support Requirements": "+5 Str (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which can require Glory, causing them to generate Glory when you kill a target.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Skills generate 1 Glory when you kill an enemy"
+     ]
+    }
+   ],
+   "tooltip": "Glorious Carnage\nSupport\nCategory: Glorious Carnage\nSupport Requirements: +5 Str (5)\nSupports Skills which can require Glory, causing them to generate Glory when you kill a target.\nSupported Skills generate 1 Glory when you kill an enemy",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Glorious_Carnage",
+   "shown_on": "1.0 gems page"
   },
   "Gouge": {
    "name": "Gouge",
@@ -1950,6 +2356,53 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Grim_Bargain",
    "shown_on": "Shadow"
+  },
+  "Guillotine": {
+   "name": "Guillotine",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Slam",
+    "Physical",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "13",
+    "Cooldown Time": "10.00s",
+    "Attack Speed": "50% of base",
+    "Attack Damage": "423%",
+    "Requires": [
+     "Level 52, 92 Str",
+     "Any Martial Weapon"
+    ]
+   },
+   "gem_level": 13,
+   "description": "Manifest the Executioner's guillotine to Slam your target after a shofr delay, dealing immense Bleeding damage and Culling enemies if their life is low enough. Enemies around you that can be Culled will be highlighted.",
+   "sections": [
+    {
+     "title": "Culling Strike",
+     "lines": []
+    },
+    {
+     "title": "Can't be Evaded",
+     "lines": []
+    },
+    {
+     "title": "Inflicts Bleeding on Hit",
+     "lines": [
+      "Impact radius is 2.2 metres",
+      "5% chance per enemy Power to gain Executioner for 20 seconds on Killing Blow",
+      "Guillotine fall delay is 2.5 seconds",
+      "Additional Effects From Quality:",
+      "(0-20)% more Magnitude of Bleeding inflicted"
+     ]
+    }
+   ],
+   "tooltip": "Guillotine\nAttack\nAoE, Melee, Slam, Physical, Duration\nLevel: 13\nCooldown Time: 10.00s\nAttack Speed: 50% of base\nAttack Damage: 423%\nRequires: Level 52, 92 Str\nRequires: Any Martial Weapon\nManifest the Executioner's guillotine to Slam your target after a shofr delay, dealing immense Bleeding damage and Culling enemies if their life is low enough. Enemies around you that can be Culled will be highlighted.\nCulling Strike\nCan't be Evaded\nInflicts Bleeding on Hit\nImpact radius is 2.2 metres\n5% chance per enemy Power to gain Executioner for 20 seconds on Killing Blow\nGuillotine fall delay is 2.5 seconds\nAdditional Effects From Quality:\n(0-20)% more Magnitude of Bleeding inflicted",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Guillotine",
+   "shown_on": "1.0 gems page"
   },
   "Haemorrhage": {
    "name": "Haemorrhage",
@@ -2037,6 +2490,105 @@
    "page": "https://poe2db.tw/us/Heavy_Swing",
    "shown_on": "Duelist"
   },
+  "Honourbound Blade": {
+   "name": "Honourbound Blade",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger"
+   ],
+   "fields": {
+    "Level": "13",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "Generate Valour in combat to become Honourbound, causing your Strikes to consume Valour to launch forward Waves of Justice.",
+   "sections": [
+    {
+     "title": "Honourbound",
+     "lines": [
+      "Become Honourbound on reaching maximum Valour",
+      "While Honourbound Strikes Consume 5 Valour to Trigger Waves of Justice",
+      "Cannot gain Valour while Honourbound",
+      "Count as having maximum Valour while Honourbound"
+     ]
+    },
+    {
+     "title": "Wave of Justice",
+     "lines": []
+    }
+   ],
+   "tooltip": "Honourbound Blade\nAttack\nAoE, Melee, Trigger\nLevel: 13\nRequires: Level 52\nGenerate Valour in combat to become Honourbound, causing your Strikes to consume Valour to launch forward Waves of Justice.\nHonourbound\nBecome Honourbound on reaching maximum Valour\nWhile Honourbound Strikes Consume 5 Valour to Trigger Waves of Justice\nCannot gain Valour while Honourbound\nCount as having maximum Valour while Honourbound\nWave of Justice",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Honourbound_Blade",
+   "shown_on": "1.0 gems page"
+  },
+  "Impaling Blade II": {
+   "name": "Impaling Blade II",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Level": "Copies parent gem level",
+    "Cooldown Time": "5.00s",
+    "Attack Damage": "343%",
+    "Support Requirements": "+5 Dex (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target in front of you, impaling them.",
+   "sections": [
+    {
+     "title": "Impales on Hit",
+     "lines": [
+      "Blade length is 4 metres"
+     ]
+    }
+   ],
+   "tooltip": "Impaling Blade II\nSupport\nLevel: Copies parent gem level\nCooldown Time: 5.00s\nAttack Damage: 343%\nSupport Requirements: +5 Dex (5)\nSupports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target in front of you, impaling them.\nImpales on Hit\nBlade length is 4 metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Impaling_Blade_II",
+   "shown_on": "1.0 gems page"
+  },
+  "Infernal Empowerment": {
+   "name": "Infernal Empowerment",
+   "kind": "Support",
+   "tags": [
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Fire"
+   ],
+   "fields": {
+    "Category": "Infernal Empowerment",
+    "Support Requirements": "+5 Str (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills that can Empower Skills other than themselves. Melee Attacks Empowered by Supported Skills will cause targets to Combust when Killed.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Melee Attacks Empowered by Supported Skills Trigger Combust on Killing Blow"
+     ]
+    },
+    {
+     "title": "Combust",
+     "lines": [
+      "Level: Copies parent gem level",
+      "Critical Hit Chance: 7.00%",
+      "Attack Damage: 122%",
+      "The enemy's Corpse violently explodes, dealing Fire damage in an area around it.",
+      "Converts 100% of Physical damage to Fire damage",
+      "Deals 10% more Fire Damage per 1 Power of exploding Corpse",
+      "Explosion radius is 1.6 metres"
+     ]
+    }
+   ],
+   "tooltip": "Infernal Empowerment\nSupport\nAttack, AoE, Trigger, Fire\nCategory: Infernal Empowerment\nSupport Requirements: +5 Str (5)\nSupports Skills that can Empower Skills other than themselves. Melee Attacks Empowered by Supported Skills will cause targets to Combust when Killed.\nMelee Attacks Empowered by Supported Skills Trigger Combust on Killing Blow\nCombust\nLevel: Copies parent gem level\nCritical Hit Chance: 7.00%\nAttack Damage: 122%\nThe enemy's Corpse violently explodes, dealing Fire damage in an area around it.\nConverts 100% of Physical damage to Fire damage\nDeals 10% more Fire Damage per 1 Power of exploding Corpse\nExplosion radius is 1.6 metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Infernal_Empowerment",
+   "shown_on": "1.0 gems page"
+  },
   "Infernal Step": {
    "name": "Infernal Step",
    "kind": "Attack",
@@ -2120,6 +2672,243 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Intimidate",
    "shown_on": "Duelist"
+  },
+  "Karui Standard": {
+   "name": "Karui Standard",
+   "kind": "Attack",
+   "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Melee",
+    "Slam",
+    "Trigger",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "13",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "Your placed Banners periodically thrust Earthen protrusions from the ground. Warcries performed near these protrusions will cause them to shatter, Slamming surrounding enemies and Buffing nearby Allies.",
+   "sections": [
+    {
+     "title": "Karui Standard",
+     "lines": [
+      "Creates 3 Earthen Protrusions when you place a banner",
+      "Placed banners create a Earthen Protrusions every 1.4 seconds",
+      "Modifiers to Cooldown Recovery Rate also apply to Earthen Protrusions frequency"
+     ]
+    },
+    {
+     "title": "Explosion",
+     "lines": []
+    }
+   ],
+   "tooltip": "Karui Standard\nAttack\nBuff, Persistent, AoE, Melee, Slam, Trigger, Duration\nLevel: 13\nRequires: Level 52\nYour placed Banners periodically thrust Earthen protrusions from the ground. Warcries performed near these protrusions will cause them to shatter, Slamming surrounding enemies and Buffing nearby Allies.\nKarui Standard\nCreates 3 Earthen Protrusions when you place a banner\nPlaced banners create a Earthen Protrusions every 1.4 seconds\nModifiers to Cooldown Recovery Rate also apply to Earthen Protrusions frequency\nExplosion",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Karui_Standard",
+   "shown_on": "1.0 gems page"
+  },
+  "Liberator's Chariot": {
+   "name": "Liberator's Chariot",
+   "kind": "Banner",
+   "tags": [
+    "Attack",
+    "AoE",
+    "Melee",
+    "Physical",
+    "Duration",
+    "Channelling",
+    "Travel",
+    "Conditional"
+   ],
+   "fields": {
+    "Level": "13",
+    "Cost": "7.2 Mana per second",
+    "Attack Damage": "474%",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. A Banner is placed on the Chariot while Channelling and remains for a duration after the charge ends.",
+   "sections": [
+    {
+     "title": "Charge",
+     "lines": [
+      "Requires 100 Glory to use",
+      "This skill generates 50% of Monster Power as Glory when you Hit with an Attack",
+      "800% more Stun buildup",
+      "Charge speed is affected by movement speed modifiers instead of Attack speed modifiers",
+      "30% increased Movement Speed while Charging"
+     ]
+    },
+    {
+     "title": "Explosion",
+     "lines": []
+    },
+    {
+     "title": "Banners",
+     "lines": []
+    }
+   ],
+   "tooltip": "Liberator's Chariot\nBanner\nAttack, AoE, Melee, Physical, Duration, Channelling, Travel, Conditional\nLevel: 13\nCost: 7.2 Mana per second\nAttack Damage: 474%\nRequires: Level 52\nBuild Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. A Banner is placed on the Chariot while Channelling and remains for a duration after the charge ends.\nCharge\nRequires 100 Glory to use\nThis skill generates 50% of Monster Power as Glory when you Hit with an Attack\n800% more Stun buildup\nCharge speed is affected by movement speed modifiers instead of Attack speed modifiers\n30% increased Movement Speed while Charging\nExplosion\nBanners",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Liberators_Chariot",
+   "shown_on": "1.0 gems page"
+  },
+  "Living Lightning": {
+   "name": "Living Lightning",
+   "kind": "Support",
+   "tags": [
+    "Spell",
+    "Attack",
+    "Melee",
+    "Trigger",
+    "Lightning",
+    "Duration",
+    "Chaining"
+   ],
+   "fields": {
+    "Category": "Living Lightning",
+    "Support Requirements": "+5 Int"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which Hit. Living Lightning bundles are created when dealing Lightning damage with Supported Skills - bundles of living electricity that target nearby enemies with Chaining bolts. Enemies will not directly engage these bundles of lightning, and can pass through them. Cannot Support Skills used by Minions.",
+   "sections": [
+    {
+     "title": "Support",
+     "lines": [
+      "Trigger Living Lightning on dealing Lightning Damage with Supported Skill"
+     ]
+    },
+    {
+     "title": "Living Lightning",
+     "lines": []
+    },
+    {
+     "title": "Living Bolt",
+     "lines": []
+    }
+   ],
+   "tooltip": "Living Lightning\nSupport\nSpell, Attack, Melee, Trigger, Lightning, Duration, Chaining\nCategory: Living Lightning\nSupport Requirements: +5 Int\nSupports Skills which Hit. Living Lightning bundles are created when dealing Lightning damage with Supported Skills - bundles of living electricity that target nearby enemies with Chaining bolts. Enemies will not directly engage these bundles of lightning, and can pass through them. Cannot Support Skills used by Minions.\nSupport\nTrigger Living Lightning on dealing Lightning Damage with Supported Skill\nLiving Lightning\nLiving Bolt",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Living_Lightning",
+   "shown_on": "1.0 gems page"
+  },
+  "Malignant Growth": {
+   "name": "Malignant Growth",
+   "kind": "Support",
+   "tags": [
+    "Spell",
+    "Attack",
+    "AoE",
+    "Trigger",
+    "Plant"
+   ],
+   "fields": {
+    "Category": "Accelerated Growth",
+    "Support Requirements": "+5 Int (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Plant Skills, causing them to Trigger a bundle of explosive blooming flowers after a delay when they Overgrow.",
+   "sections": [
+    {
+     "title": "Support",
+     "lines": []
+    },
+    {
+     "title": "Accerated Growth (S)",
+     "lines": []
+    },
+    {
+     "title": "Accerated Growth (A)",
+     "lines": [
+      "Level: 19 (Copied from Vine Arrow)",
+      "Attack Damage: 100%",
+      "Spawn a verdant flower that grows and explodes for Physical Attack damage which is not based on your Weapon's damage",
+      "194 to 292 base Physical Damage",
+      "Explosion radius is 2.5 metres",
+      "Explosion occurs after 3 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Malignant Growth\nSupport\nSpell, Attack, AoE, Trigger, Plant\nCategory: Accelerated Growth\nSupport Requirements: +5 Int (5)\nSupports Plant Skills, causing them to Trigger a bundle of explosive blooming flowers after a delay when they Overgrow.\nSupport\nAccerated Growth (S)\nAccerated Growth (A)\nLevel: 19 (Copied from Vine Arrow)\nAttack Damage: 100%\nSpawn a verdant flower that grows and explodes for Physical Attack damage which is not based on your Weapon's damage\n194 to 292 base Physical Damage\nExplosion radius is 2.5 metres\nExplosion occurs after 3 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Malignant_Growth",
+   "shown_on": "1.0 gems page"
+  },
+  "Maraketh Standard": {
+   "name": "Maraketh Standard",
+   "kind": "Attack",
+   "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Trigger",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "13",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "Your placed Banners periodically kick up Whirlwinds, Slowing enemies and Blinding them in its area of effect. Entering or leaving the Whirlwind collapses it, dealing damage, causing Knockback and Buffing nearby Allies.",
+   "sections": [
+    {
+     "title": "Maraketh Standard",
+     "lines": [
+      "Creates 3 Whirlwinds when you place a banner",
+      "Placed banners create a Whirlwind every 2.3 seconds",
+      "Placed banners add a stage to a Whirlwinds in their area every second",
+      "Modifiers to Cooldown Recovery Rate also apply to Whirlwind creation and stage gain frequency"
+     ]
+    },
+    {
+     "title": "Whirlwind",
+     "lines": []
+    }
+   ],
+   "tooltip": "Maraketh Standard\nAttack\nBuff, Persistent, AoE, Trigger, Duration\nLevel: 13\nRequires: Level 52\nYour placed Banners periodically kick up Whirlwinds, Slowing enemies and Blinding them in its area of effect. Entering or leaving the Whirlwind collapses it, dealing damage, causing Knockback and Buffing nearby Allies.\nMaraketh Standard\nCreates 3 Whirlwinds when you place a banner\nPlaced banners create a Whirlwind every 2.3 seconds\nPlaced banners add a stage to a Whirlwinds in their area every second\nModifiers to Cooldown Recovery Rate also apply to Whirlwind creation and stage gain frequency\nWhirlwind",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Maraketh_Standard",
+   "shown_on": "1.0 gems page"
+  },
+  "Molten Forge": {
+   "name": "Molten Forge",
+   "kind": "Attack",
+   "tags": [
+    "AoE",
+    "Slam",
+    "Trigger",
+    "Sustained",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "1",
+    "Cost": "14 Mana",
+    "Cooldown Time": "6.00s",
+    "Attack Damage": "90%",
+    "Requires": "One Hand Mace, Two Hand Mace"
+   },
+   "gem_level": 1,
+   "description": "Call down an Anvil from the sky, Slamming into the ground after a delay. Striking the Anvil creates a damaging shockwave, and builds up Forged in Flame on your Weapon, causing your Slam Skills to deal bonus Fire damage. When Ignited, the Anvil's shockwaves have increased area of effect and extra Fire Damage.",
+   "sections": [
+    {
+     "title": "Forge Slam",
+     "lines": [
+      "Impact radius is 2.4 metres",
+      "Anvil fall delay is 1 second"
+     ]
+    },
+    {
+     "title": "Molten Forge",
+     "lines": []
+    }
+   ],
+   "tooltip": "Molten Forge\nAttack\nAoE, Slam, Trigger, Sustained, Duration\nLevel: 1\nCost: 14 Mana\nCooldown Time: 6.00s\nAttack Damage: 90%\nRequires: One Hand Mace, Two Hand Mace\nCall down an Anvil from the sky, Slamming into the ground after a delay. Striking the Anvil creates a damaging shockwave, and builds up Forged in Flame on your Weapon, causing your Slam Skills to deal bonus Fire damage. When Ignited, the Anvil's shockwaves have increased area of effect and extra Fire Damage.\nForge Slam\nImpact radius is 2.4 metres\nAnvil fall delay is 1 second\nMolten Forge",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Molten_Forge",
+   "shown_on": "1.0 gems page"
   },
   "Nightmare": {
    "name": "Nightmare",
@@ -2211,6 +3000,86 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Null_Trap",
    "shown_on": "Shadow"
+  },
+  "Open Wound": {
+   "name": "Open Wound",
+   "kind": "Support",
+   "tags": [
+    "Physical"
+   ],
+   "fields": {
+    "Category": "Open Wound",
+    "Cost Multiplier": "120%",
+    "Support Requirements": "+5 Str"
+   },
+   "gem_level": null,
+   "description": "Supports Attacks that Hit, causing targets to take increased Physical damage from all sources while inflicted with Bleeding from those skills.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Targets take 15% increased Physical Damage while they are Bleeding from Supported Skills"
+     ]
+    }
+   ],
+   "tooltip": "Open Wound\nSupport\nPhysical\nCategory: Open Wound\nCost Multiplier: 120%\nSupport Requirements: +5 Str\nSupports Attacks that Hit, causing targets to take increased Physical damage from all sources while inflicted with Bleeding from those skills.\nTargets take 15% increased Physical Damage while they are Bleeding from Supported Skills",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Open_Wound",
+   "shown_on": "1.0 gems page"
+  },
+  "Open Wound II": {
+   "name": "Open Wound II",
+   "kind": "Support",
+   "tags": [
+    "Physical"
+   ],
+   "fields": {
+    "Category": "Open Wound",
+    "Cost Multiplier": "120%",
+    "Support Requirements": "+5 Str"
+   },
+   "gem_level": null,
+   "description": "Supports Attacks that Hit, increasing the duration of Bleeding they inflict and making targets take increased Physical damage from all sources for as long as that Bleed lasts.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Attacks have 15% increased Bleeding duration",
+      "Targets take 15% increased Physical Damage while they are Bleeding from Supported Skills"
+     ]
+    }
+   ],
+   "tooltip": "Open Wound II\nSupport\nPhysical\nCategory: Open Wound\nCost Multiplier: 120%\nSupport Requirements: +5 Str\nSupports Attacks that Hit, increasing the duration of Bleeding they inflict and making targets take increased Physical damage from all sources for as long as that Bleed lasts.\nSupported Attacks have 15% increased Bleeding duration\nTargets take 15% increased Physical Damage while they are Bleeding from Supported Skills",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Open_Wound_II",
+   "shown_on": "1.0 gems page"
+  },
+  "Overchannel": {
+   "name": "Overchannel",
+   "kind": "Support",
+   "tags": [
+    "Trigger",
+    "Channelling"
+   ],
+   "fields": {
+    "Category": "Overchannel",
+    "Support Requirements": "+5 Dex (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Channelling Skills. Channelling a Supported Skill for long enough causes it to deal more damage. Using a non-Channelling Skill immediately after you finish Channelling Empowers that Skill with the same bonus.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Gain Overchannel after Channelling Supported Skills for 1.5 seconds",
+      "Overchannell grants Skills 15% more damage"
+     ]
+    }
+   ],
+   "tooltip": "Overchannel\nSupport\nTrigger, Channelling\nCategory: Overchannel\nSupport Requirements: +5 Dex (5)\nSupports Channelling Skills. Channelling a Supported Skill for long enough causes it to deal more damage. Using a non-Channelling Skill immediately after you finish Channelling Empowers that Skill with the same bonus.\nGain Overchannel after Channelling Supported Skills for 1.5 seconds\nOverchannell grants Skills 15% more damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Overchannel",
+   "shown_on": "1.0 gems page"
   },
   "Perforate": {
    "name": "Perforate",
@@ -2452,6 +3321,32 @@
    "page": "https://poe2db.tw/us/Rain_of_Steel",
    "shown_on": "Duelist"
   },
+  "Rending Blade": {
+   "name": "Rending Blade",
+   "kind": "Support",
+   "tags": [],
+   "fields": {
+    "Level": "2"
+   },
+   "gem_level": 2,
+   "description": "Copying the Level of the Sword Slash gem this is Socketed into",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Cooldown Time: 5.00s",
+      "Attack Damage: 143%",
+      "Support Requirements: +5 Dex (5)",
+      "Supports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target in front of you.",
+      "Blade length is 4.5 metres"
+     ]
+    }
+   ],
+   "tooltip": "Rending Blade\nSupport\nLevel: 2\nCopying the Level of the Sword Slash gem this is Socketed into\nCooldown Time: 5.00s\nAttack Damage: 143%\nSupport Requirements: +5 Dex (5)\nSupports Strikes you use yourself, causing a gigantic sword to periodically erupt from the earth on Hitting a target in front of you.\nBlade length is 4.5 metres",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Rending_Blade",
+   "shown_on": "1.0 gems page"
+  },
   "Rending Dash": {
    "name": "Rending Dash",
    "kind": "Attack",
@@ -2553,6 +3448,31 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Sand_Scour",
    "shown_on": "Duelist"
+  },
+  "Sandstorm": {
+   "name": "Sandstorm",
+   "kind": "Support",
+   "tags": [
+    "Lightning"
+   ],
+   "fields": {
+    "Category": "Sandstorm",
+    "Support Requirements": "+5 Dex (5)"
+   },
+   "gem_level": null,
+   "description": "Supports Skills which create Sand Disks, causing those Sand Disks to deal extra Lightning damage but less Physical damage.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Sand Disks created by Supported Skills Gain 40% of damage as extra Lightning Damage"
+     ]
+    }
+   ],
+   "tooltip": "Sandstorm\nSupport\nLightning\nCategory: Sandstorm\nSupport Requirements: +5 Dex (5)\nSupports Skills which create Sand Disks, causing those Sand Disks to deal extra Lightning damage but less Physical damage.\nSand Disks created by Supported Skills Gain 40% of damage as extra Lightning Damage",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Sandstorm",
+   "shown_on": "1.0 gems page"
   },
   "Scapegoat": {
    "name": "Scapegoat",
@@ -3065,6 +3985,40 @@
    "page": "https://poe2db.tw/us/Slicing_Winds",
    "shown_on": "Duelist"
   },
+  "Soul Extraction": {
+   "name": "Soul Extraction",
+   "kind": "Spell",
+   "tags": [
+    "AoE",
+    "Sustained",
+    "Chaos",
+    "Duration",
+    "Channelling"
+   ],
+   "fields": {
+    "Level": "9",
+    "Cost": "18.8 Mana per second",
+    "Cast Time": "0.25",
+    "Requires": "Level 31, 57 Int"
+   },
+   "gem_level": 9,
+   "description": "Reach forward your hand and tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy in order to do massively increased Damage.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Cone Length is 3.8 metres",
+      "Deals 18.1 Chaos damage per second",
+      "Deals +334.5 Chaos damage per second if target has Decay",
+      "Removes 334.5 Decay from targets per second"
+     ]
+    }
+   ],
+   "tooltip": "Soul Extraction\nSpell\nAoE, Sustained, Chaos, Duration, Channelling\nLevel: 9\nCost: 18.8 Mana per second\nCast Time: 0.25\nRequires: Level 31, 57 Int\nReach forward your hand and tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy in order to do massively increased Damage.\nCone Length is 3.8 metres\nDeals 18.1 Chaos damage per second\nDeals +334.5 Chaos damage per second if target has Decay\nRemoves 334.5 Decay from targets per second",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Soul_Extraction",
+   "shown_on": "1.0 gems page"
+  },
   "Stealth": {
    "name": "Stealth",
    "kind": "Stealth calls upon the power of the underworld to shroud your movements. While you are in Stealth, enemies will not be aware of you. Enemies that are currently fighting you will immediately lose track of you, though most Unique Monsters will lash out wildly in an attempt to find you.",
@@ -3262,6 +4216,37 @@
    "page": "https://poe2db.tw/us/Stealth",
    "shown_on": "Shadow"
   },
+  "Summon Squire": {
+   "name": "Summon Squire",
+   "kind": "Minion",
+   "tags": [
+    "Companion",
+    "Persistent",
+    "Meta"
+   ],
+   "fields": {
+    "Level": "13",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "Summon a Reviving Companion to aid you in combat. Your Squire can be given equipment in the Skills Panel and will use socketed Skills.",
+   "sections": [
+    {
+     "title": "Is one level lower than you",
+     "lines": [
+      "Has 78 to all Attributes",
+      "Has +25 to each Attribute per Socketed Gem which requires that Attribute, doubled for Single-Attribute Gems",
+      "Can only use Non-Talisman Melee Martial Weapons",
+      "Can only use Melee Attacks, Warcries and Marks",
+      "Deal 20% more Damage for each different Skill your Squire has used in the past 8 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Summon Squire\nMinion\nCompanion, Persistent, Meta\nLevel: 13\nRequires: Level 52\nSummon a Reviving Companion to aid you in combat. Your Squire can be given equipment in the Skills Panel and will use socketed Skills.\nIs one level lower than you\nHas 78 to all Attributes\nHas +25 to each Attribute per Socketed Gem which requires that Attribute, doubled for Single-Attribute Gems\nCan only use Non-Talisman Melee Martial Weapons\nCan only use Melee Attacks, Warcries and Marks\nDeal 20% more Damage for each different Skill your Squire has used in the past 8 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Summon_Squire",
+   "shown_on": "1.0 gems page"
+  },
   "Surprise Attack": {
    "name": "Surprise Attack",
    "kind": "Support",
@@ -3322,6 +4307,69 @@
    "is_gem": true,
    "page": "https://poe2db.tw/us/Sword_Slash",
    "shown_on": "Duelist"
+  },
+  "Vaal Standard": {
+   "name": "Vaal Standard",
+   "kind": "Spell",
+   "tags": [
+    "Buff",
+    "Persistent",
+    "AoE",
+    "Trigger",
+    "Physical",
+    "Duration"
+   ],
+   "fields": {
+    "Level": "13",
+    "Requires": "Level 52"
+   },
+   "gem_level": 13,
+   "description": "Your placed Banners periodically forms fields of Blood Ground, dealing damage over time and applying Corrupted Blood to enemies in its area of effect, and Buffing Allies that enter them for a short time.",
+   "sections": [
+    {
+     "title": "Vaal Standard",
+     "lines": [
+      "Creates 2 Blood Fields when you place a Banner",
+      "Placed Banners create a Blood Field every 8 seconds",
+      "Modifiers to Cooldown Recovery Rate also apply to how frequently Blood Field frequency"
+     ]
+    },
+    {
+     "title": "Blood Field",
+     "lines": []
+    }
+   ],
+   "tooltip": "Vaal Standard\nSpell\nBuff, Persistent, AoE, Trigger, Physical, Duration\nLevel: 13\nRequires: Level 52\nYour placed Banners periodically forms fields of Blood Ground, dealing damage over time and applying Corrupted Blood to enemies in its area of effect, and Buffing Allies that enter them for a short time.\nVaal Standard\nCreates 2 Blood Fields when you place a Banner\nPlaced Banners create a Blood Field every 8 seconds\nModifiers to Cooldown Recovery Rate also apply to how frequently Blood Field frequency\nBlood Field",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Vaal_Standard",
+   "shown_on": "1.0 gems page"
+  },
+  "Vampirism": {
+   "name": "Vampirism",
+   "kind": "Support",
+   "tags": [
+    "Attack",
+    "Melee",
+    "Strike"
+   ],
+   "fields": {
+    "Category": "Vampirism",
+    "Support Requirements": "+5 Dex"
+   },
+   "gem_level": null,
+   "description": "Supports Strikes you use yourself, providing a powerful Vampiric Boost every few seconds. Cannot Support Skills used by Minions.",
+   "sections": [
+    {
+     "title": null,
+     "lines": [
+      "Supported Skills are Vampirically Boosted once every 6 seconds"
+     ]
+    }
+   ],
+   "tooltip": "Vampirism\nSupport\nAttack, Melee, Strike\nCategory: Vampirism\nSupport Requirements: +5 Dex\nSupports Strikes you use yourself, providing a powerful Vampiric Boost every few seconds. Cannot Support Skills used by Minions.\nSupported Skills are Vampirically Boosted once every 6 seconds",
+   "is_gem": true,
+   "page": "https://poe2db.tw/us/Vampirism",
+   "shown_on": "1.0 gems page"
   },
   "Viper Strike": {
    "name": "Viper Strike",
