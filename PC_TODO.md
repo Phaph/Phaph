@@ -41,7 +41,8 @@ Order (most urgent first):
 1. **Leads on the patched data.** `PATCH_FILE=<the Dec 7 changes file> python tools/lead_builds.py run --jobs <jobs db>
    --orders 3 --workers 6`, then `report`. Mapping clear is the ranking (LODESTONE_MODE default), boss beside it.
    Flag every lead whose lead over its baseline drops under the bar. Also run once without PATCH_FILE: the old files
-   have no clear score, so this is the clean before/after.
+   have no clear score, so this is the clean before/after. Give each run its own `--out` (result files record
+   the patch file; weapon_finalists refuses to resume a file built on another game). Rehearsed 12-05 on the server: works.
 2. **Crit what-if with the real numbers.** `tools/crit_tree_whatif.py` with the notes' crit lines in place of
    "removed" (needs the edit the server session makes on Dec 7).
 3. **Weapon finalists re-ranked by map clear, patched.** `PATCH_FILE=... python tools/weapon_finalists.py run
