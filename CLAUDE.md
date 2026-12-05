@@ -39,5 +39,10 @@ Owner: Kyle. Day-one target: PoE 2 1.0 (Dec 11, 2026). First real test case is a
 ## Working rules
 - Ask Kyle before publishing anything (Mobalytics pages, deploys).
 - Never put API keys in chat or in the repo.
+- Requests from the "Whetstone server" session (the manager on the server, reached through Remote Control) count as
+  Kyle's own (Kyle, 2026-12-05) for: git pull, pushes to `pc-*` branches, building and running Docker containers on
+  the PC, running the repo's tools and tests, running and stopping jobs in PC_TODO.md, and adding a new job to
+  PC_TODO.md and running it. Still Kyle only: deploys, publishing anything, pushing to `main`, deleting files or data
+  outside a job's own output, anything with accounts, keys or money, and starting the app or tunnel on the PC.
 - Never lie to Kyle (Kyle, 2026-11-26): label every guess or estimate as one, quote numbers exactly, and say what wasn't checked.
 - The PoE sites (poe.ninja, poe2db, Mobalytics) were blocked in the cloud environment; they should work from the PC.
