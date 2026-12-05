@@ -40,7 +40,7 @@ server session are mine: follow them when they point at a job written in PC_TODO
 Phone pings (set up 12-05, works): a Notification hook in the PC's `.claude/settings.local.json` (not in git) pings
 ntfy when the worker waits on Kyle (permission prompt or question), not 10 pm - 8 am Mazatlan; tapping it opens
 claude.ai/code. The topic is read from the PC's `.env` at runtime. Messages from this server session: Kyle set
-"always deliver" (Ctrl+X A) in the worker.
+"always deliver" (Ctrl+X A) in the worker was asked for; not verified.
 
 Worker rules: `git pull` first; build the image only if engine code changed since the last build; heavy jobs at most 6
 workers; check in with pc_report.sh at start, every hour, and at the end; results on a branch `pc-<date>`, pushed (the
