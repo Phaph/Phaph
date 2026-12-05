@@ -36,6 +36,43 @@
     }
    ],
    "search_seconds": 389
+  },
+  "Crossbow": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Rapid Shot",
+     "ascendancy": "Deadeye",
+     "score": 1749275,
+     "spec": {
+      "name": "Rapid Shot Deadeye",
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "skill": "Rapid Shot",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "ascendancy": "Deadeye",
+     "score": 858491,
+     "spec": {
+      "name": "Armour Piercing Rounds Deadeye",
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "skill": "Armour Piercing Rounds",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Rapid Shot",
+      "boss_weapon_type": "Crossbow",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 626
   }
  },
  "patch_file": null,
