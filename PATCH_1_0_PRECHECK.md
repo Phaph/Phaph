@@ -53,7 +53,9 @@ lead over Comet shrinks but holds on this setup; Bonestorm's edge over Comet goe
 crit chance from the tree). Quote these as "if the interview claim holds and the points went nowhere".
 
 ## Notes day plan (Dec 7), in order
-1. Changes file from the notes (BREAKER_PLAYBOOK.md), crit lines first.
+1. Changes file from the notes (BREAKER_PLAYBOOK.md), crit lines first. Then `python tools/patch_check.py validate
+   --file data/patches/<file>.json` (exit 1 if any line fails): every line PoB can't apply is listed at once. Fix them
+   all before any build run: the loader stops every build at the first bad line (seen in the 12-05 rehearsal).
 2. Re-run this what-if with the notes' real numbers in place of "removed".
 3. Re-check the leads in the table above first; flag any whose lead over its baseline drops under the bar.
 4. Tree rework and new classes wait for PoB 1.0.

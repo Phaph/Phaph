@@ -107,6 +107,25 @@ def test_patch_file_applies_on_start(tmp_path, monkeypatch):
         assert p.patched and "Earthquake" in p.patched[0]
 
 
+def test_patch_check_validate_lists_every_bad_line(tmp_path, monkeypatch):
+    """patch_check validate (notes-day dry run, 12-05): every line that can't apply is listed, not only the first,
+    and good lines after a bad one still apply."""
+    import json
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "engine" / "tools"))
+    import patch_check
+    f = tmp_path / "p.json"
+    f.write_text(json.dumps({"changes": [
+        {"unique": "Leopold's Applause", "replace": [["no such line anywhere", "x"]]},
+        {"gem": "Earthquake", "base_multiplier": 2.0},
+        {"unique": "No Such Unique Anywhere", "add": ["+1 to Strength"]}]}))
+    monkeypatch.delenv("PATCH_FILE", raising=False)
+    rep, bad = patch_check.validate(str(f))
+    assert bad == 2, rep
+    assert "FAIL   1" in rep and "ok     2 Earthquake" in rep and "FAIL   3" in rep
+
+
 def test_patch_unique_changes_text_and_resets(pob):
     """Patch-notes mode: a unique's line changed in PoB's unique database, then put back."""
     raw0 = next(u["raw"] for u in pob.list_uniques() if u["name"].startswith("Leopold's Applause"))

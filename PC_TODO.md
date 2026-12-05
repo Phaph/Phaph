@@ -36,6 +36,8 @@ lead_builds: on the server `docker cp phaph-app-1:/data/jobs.sqlite3 ~/jobs_copy
 Results go to `engine/data/breaker/` on a branch `pc-dec7`, pushed; the server session reviews and merges them.
 
 Order (most urgent first):
+0. **Check the changes file first:** `python tools/patch_check.py validate --file <the Dec 7 changes file>` must end
+   "0 fail" (exit 0). One bad line stops every build, with only the first bad line named.
 1. **Leads on the patched data.** `PATCH_FILE=<the Dec 7 changes file> python tools/lead_builds.py run --jobs <jobs db>
    --orders 3 --workers 6`, then `report`. Mapping clear is the ranking (LODESTONE_MODE default), boss beside it.
    Flag every lead whose lead over its baseline drops under the bar. Also run once without PATCH_FILE: the old files
