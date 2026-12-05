@@ -1,4 +1,5 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- 12-05 (late): 31 more 1.0 gems captured (91 pages); overpowered candidates + reveal ranking in PATCH_1_0_PRECHECK.md; Dec 7 PC run plan in PC_TODO.md.
 - **2026-11-30 19:40: no keepalive-sized task left.** Open tasks: 29 (no game data), 34 / 53 (PC, ladder), 56 / 57 (Kyle), 66 (big-patch
   notes practice: roadmap week 3, starts 12-02; heavy usage, needs a session with spare usage). Checked PC_TODO.md and the roadmap:
   week 2's 'leads become full builds' exists (tools/lead_builds.py). Build speed (the check every sweep build fails): 68 + 69 live

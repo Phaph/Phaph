@@ -45,7 +45,8 @@ Order (most urgent first):
 3. **Weapon finalists re-ranked by map clear, patched.** `PATCH_FILE=... python tools/weapon_finalists.py run
    --top 2 --workers 6 --orders 3`, then `report`. Resumable: fine to stop overnight and continue.
 4. **Provisional 1.0 gems, full builds.** `REVEAL_GEMS=1`, Uber Endgame builds of the best provisional gems from the
-   server's reveal ranking (scratchpad reveal_rank.json; the server session will commit the shortlist). Label results
+   server's reveal ranking (engine/data/reveal_1_0/rank_2026-12-05.json). Shortlist: Whirling Blades, Viper Strike,
+   Ethereal Knives (mapping), Cyclone, Sword Slash (bossing); best of each with its top ascendancy there. Label results
    as estimates: only the main hit is modelled (gems.json not_modelled).
 5. **poe.ninja meta pull** in Chrome (`tools/fetch_meta_browser.js`): last pre-1.0 snapshot for the archive.
 6. **Full test suite** on the PC after any engine change from the notes (the 52-minute run, ~2x faster there).

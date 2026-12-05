@@ -95,6 +95,12 @@ Knight's nodes are shown), support numbers and stack caps are mostly unknown.
    Loss; cap / decay unknown. Cyclone: area has no cap (Jonathan), Blood waves 234% x 5 per 3.1 s scale with attack
    speed. Kyle heard demo Cyclone may have dealt double damage (a bug): not checked.
 
+Search ranking with the 14 provisional gems (REVEAL_GEMS=1, any class, base hit only; data/reveal_1_0/rank_2026-12-05.json):
+best mapping #71 of 204 (Whirling Blades), best bossing #109 of 203 (Viper Strike); #1 is Bonestorm Infernalist
+either way. Expected: the reveals' power is in the mechanics above (none modelled), not their base numbers. Not added
+as provisional gems: Guillotine (10 s cooldown, value is bleed + cull), Explosive Grenade (PoB already has a gem of
+that name, so the clone would step aside), Liberator's Chariot (Glory-gated charge).
+
 ## Provisional 1.0 gems (Kyle 2026-12-05)
 14 revealed Duelist / Shadow attacks are usable in the engine as provisional gems: data/reveal_1_0/gems.json (hand
 written from poe2db's tooltips, data/reveal_1_0/skills.json), loaded by engine/pob.py `apply_reveal_gems` through the
