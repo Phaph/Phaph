@@ -1,40 +1,26 @@
-# Morning report: Friday 2026-12-04
+# Morning report, Saturday 2026-12-05 (08:00 Mazatlan)
 
-## Last night's test run (4 builds, 04:00 to 07:15 UTC)
-- **4 of 4 builds finished. None hung or timed out. 0 of 4 passed every check.**
-- The only failure, on every build: **too slow.** Builds took 42 to 66 minutes, and the limit is 20. They are 16 to 31% faster
-  than on 11-29, but still far from the limit.
-- No other problems were flagged (no missing skills this time).
+## Server work
+- Done since yesterday: the Lodestone search now ranks builds by mapping (clearing packs) first, with boss damage shown beside it. The revealed 1.0 skills from poe2db are loaded as test-only gems (not on the live site). The Dec 7 patch-day practice run worked from start to finish and found one gap, now fixed: result files now say which game version they were built on.
+- Working on now: the full Saturday A-to-Z sweep. It started at 05:40 UTC (it waited about 1.5 hours for a Lodestone scan to finish) and should end around 21:00 UTC.
+- Waiting for Kyle: nothing is blocked. Two open questions: (1) should Whetstone guides try several build orders (slower, up to 39% more boss damage)? Claude says not by default. (2) Should Whetstone keep the class-weapon rule? We'll show you what the rule costs first.
+- Messages held back overnight: none.
 
-| Build | Damage (Uber) | Time |
-|---|---|---|
-| Bonestorm Abyssal Lich (staff) | 2.94M | 42 min |
-| Supercharged Slam Smith of Kitava (2H mace) | 1.47M | 43 min |
-| Wind Serpent's Fury Spirit Walker (spear) | 1.41M | 66 min |
-| Flicker Strike Martial Artist (staff) | 1.14M | 44 min |
+## Overnight sweep (still running: 10 builds done so far)
+- **Builds that passed every check: 0 of 10.**
+- **Most common failure: too slow.** All 10 took 42 to 68 minutes to build. The limit is 20.
+- One other failure: the Lich build has only 5 skills at endgame.
+- **Hung builds (timeouts): none.**
+- Picks so far: Bonestorm on all 5 caster builds, Supercharged Slam on all 3 strength builds, Rain of Arrows on both bow builds.
 
-## Things that looked like bugs
-- **The Martial Artist's endgame build did less damage than its mid-game build** (1.14M vs 2.79M). The server session checked it:
-  **not a bug.** The endgame build is made for bosses, and its boss damage went up 35% (1.54M to 2.08M). The Gemling had the same pattern yesterday.
-  The other 3 builds also do more boss damage at endgame than at mid-game.
-- All 4 builds do less damage than on 11-29 (for example Smith of Kitava 8.41M to 1.47M). Part of this is the Earthquake fix (it was
-  over-counted before). The server session hasn't worked out how much of the drop each change caused.
-- Mageblood is still worn at endgame in 3 of 4 builds.
-- No Lodestone leads came in overnight. Lodestone's queue only ran this test.
+## Worth a look (guesses, not checked)
+- Both bow builds deal far less damage than the rest: Pathfinder 0.30M and Deadeye 0.67M, against 1.5M to 4.6M for the others. That could be a bug or a weak pick. I haven't compared them with earlier sweeps.
+- The same skill won for every caster. That could be a real sign Bonestorm is strong, or a sign the search leans one way. I haven't checked which.
+- No new Lodestone leads came in overnight.
 
-## What the server session did
-- Finished: read last night's test run and checked each build's boss damage (see above).
-- Working on now: nothing. It is waiting for tonight's test run (04:00 UTC 12-05).
-- Tasks still open: 29 (no game data for it), 34 (needs a build run), 53 (needs the PC), 56 (needs Kyle), and 9-11 and 14 (old
-  features; check they are still wanted before starting).
-- **Waiting for Kyle (nothing is blocked):**
-  - Should guides try several gear orders? It gains 0-39% boss damage but takes about 3 times as long. Claude's advice: not by default.
-  - Should Whetstone keep the rule that each class only uses its own weapons?
-- Held messages from quiet hours: one message. It said Lodestone's queue finished the test run with 0 failures.
+## Next 3 steps
+1. Once the sweep ends tonight, find out why the bow builds score so low.
+2. Build speed is still the check every build fails. The skill search now takes the most time, so it's next to speed up.
+3. Dec 7 patch notes: run the practice steps for real when the notes are out (in PC_TODO.md).
 
-## 3 most useful next steps
-1. **Build speed.** All 4 builds still fail on time. The skill search is the slowest part now, and speeding it up needs design work.
-2. **Find out why damage dropped since 11-29.** All 4 builds lost 36-83%. Earthquake's fix explains some of it, but not all of it has been measured.
-3. **Re-check the Witchhunter** (12-02, endgame below mid-game) the same way, to confirm it's the same boss trade-off and not a bug.
-
-*Not checked this morning: the full results file (only its log and the server session's notes were read).*
+Note: this morning's check couldn't download the latest changes (that needed approval), so this report uses the server's copy of the notes.
