@@ -1,6 +1,490 @@
 {
  "pob_version": "0.23.1",
  "results": {
+  "Infernalist build": {
+   "prompt": "Infernalist build",
+   "read_as": [
+    "Ascendancy: Infernalist (Witch)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Infernalist",
+   "weapon": "Staff",
+   "search_seconds": 1656,
+   "fails": [
+    "slow: 47 minutes"
+   ],
+   "seconds": 2825,
+   "stages": {
+    "act1": {
+     "dps": 1105,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 9913,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Erian's Cobble, Guarded Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Deliberation",
+      "Physical Mastery"
+     ]
+    },
+    "act34": {
+     "dps": 73118,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Doedre's Tenure, Stitched Gloves"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Extraction",
+      "Lightning Attunement"
+     ]
+    },
+    "interludes": {
+     "dps": 159989,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Irongrasp, Vagabond Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "early": {
+     "dps": 736962,
+     "items": 10,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "The Vertex, Tribal Mask",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 694185,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Pinpoint Critical"
+     ]
+    },
+    "mid": {
+     "dps": 1908741,
+     "items": 12,
+     "uniques": [
+      "Perfidy, Knight Armour",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 2086829,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    },
+    "end": {
+     "dps": 4644306,
+     "items": 13,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest",
+      "Mageblood, Utility Belt",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Megalomaniac, Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 6919879,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Dialla's Desire",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Feast of Flesh + Corpse Conservation, Gorge, Astral Projection, Zarokh's Revolt, Expand",
+    "Demon Form + Helbrym's Hide, Second Wind III, Cooldown Recovery II, Uhtred's Rite"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Dialla's Desire",
+    "Extraction",
+    "Multishot II",
+    "Pinpoint Critical"
+   ],
+   "total_dps": 4644306,
+   "boss_dps": 6919879,
+   "skills": 6,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Blood Mage build": {
+   "prompt": "Blood Mage build",
+   "read_as": [
+    "Ascendancy: Blood Mage (Witch)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Blood Mage",
+   "weapon": "Staff",
+   "search_seconds": 1578,
+   "fails": [
+    "slow: 57 minutes"
+   ],
+   "seconds": 3430,
+   "stages": {
+    "act1": {
+     "dps": 1105,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 3705,
+     "items": 9,
+     "uniques": [
+      "Erian's Cobble, Guarded Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Deliberation",
+      "Heft"
+     ]
+    },
+    "act34": {
+     "dps": 32212,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "interludes": {
+     "dps": 78656,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "The Bringer of Rain, Decorated Helm",
+      "Byrnabas, Wide Belt"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "early": {
+     "dps": 254258,
+     "items": 11,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Perfidy, Knight Armour",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 224416,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Deliberation",
+      "Heft",
+      "Pinpoint Critical"
+     ]
+    },
+    "mid": {
+     "dps": 1273106,
+     "items": 12,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 1424251,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    },
+    "end": {
+     "dps": 2029133,
+     "items": 14,
+     "uniques": [
+      "The Vertex, Tribal Mask",
+      "The Coming Calamity, Heroic Armour",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Eventide Petals, Veridical Chain",
+      "Mageblood, Utility Belt",
+      "Megalomaniac, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Flesh Crucible, Diamond",
+      "Heart of the Well, Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 2611376,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Dialla's Desire",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Life Remnants + Remnant Potency III, Harmonic Remnants II, Selfless Remnants, Khatal's Rejuvenation, Magnetic Remnants",
+    "Feast of Flesh + Corpse Conservation, Gorge, Astral Projection, Zarokh's Revolt, Expand"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Dialla's Desire",
+    "Extraction",
+    "Multishot II",
+    "Pinpoint Critical"
+   ],
+   "total_dps": 2029133,
+   "boss_dps": 2611376,
+   "skills": 10,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Lich build": {
+   "prompt": "Lich build",
+   "read_as": [
+    "Ascendancy: Lich (Witch)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Lich",
+   "weapon": "Staff",
+   "search_seconds": 1512,
+   "fails": [
+    "only 5 skills at endgame",
+    "slow: 42 minutes"
+   ],
+   "seconds": 2516,
+   "stages": {
+    "act1": {
+     "dps": 1105,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 4585,
+     "items": 9,
+     "uniques": [
+      "Erian's Cobble, Guarded Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Extraction",
+      "Physical Mastery"
+     ]
+    },
+    "act34": {
+     "dps": 41683,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "interludes": {
+     "dps": 113997,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Crown of the Victor, Iron Crown",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "early": {
+     "dps": 380868,
+     "items": 11,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 292717,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Pinpoint Critical"
+     ]
+    },
+    "mid": {
+     "dps": 1677508,
+     "items": 12,
+     "uniques": [
+      "Decree of Acuity, Ancient Visor",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Astramentis, Stellar Amulet",
+      "Grand Spectrum, Ruby",
+      "Against the Darkness, Time-Lost Diamond",
+      "Grand Spectrum, Emerald"
+     ],
+     "boss": 1733901,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    },
+    "end": {
+     "dps": 3121909,
+     "items": 13,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest",
+      "Mageblood, Utility Belt",
+      "Heart of the Well, Diamond",
+      "Megalomaniac, Diamond",
+      "Grand Spectrum, Ruby",
+      "Grand Spectrum, Sapphire"
+     ],
+     "boss": 4179946,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Dialla's Desire",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Feast of Flesh + Corpse Conservation, Gorge, Astral Projection, Zarokh's Revolt, Expand",
+    "Lightning Warp + Efficiency II, Rapid Casting II, Zenith II, Remnant Potency III, Harmonic Remnants II"
+   ],
+   "main_supports": [
+    "Considered Casting",
+    "Deliberation",
+    "Dialla's Desire",
+    "Multishot II",
+    "Pinpoint Critical"
+   ],
+   "total_dps": 3121909,
+   "boss_dps": 4179946,
+   "skills": 5,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
   "Abyssal Lich build": {
    "prompt": "Abyssal Lich build",
    "read_as": [
@@ -11,11 +495,11 @@
    "skill": "Bonestorm",
    "ascendancy": "Abyssal Lich",
    "weapon": "Staff",
-   "search_seconds": 1380,
+   "search_seconds": 1597,
    "fails": [
-    "slow: 42 minutes"
+    "slow: 49 minutes"
    ],
-   "seconds": 2520,
+   "seconds": 2931,
    "stages": {
     "act1": {
      "dps": 1105,
@@ -79,21 +563,20 @@
      ]
     },
     "early": {
-     "dps": 219067,
+     "dps": 281961,
      "items": 11,
      "uniques": [
       "Sire of Shards, Chiming Staff",
-      "Berek's Respite, Two-Stone Ring",
-      "Snakepit, Pearl Ring",
+      "Maligaro's Virtuosity, Fine Bracers",
       "Heart of the Well, Diamond"
      ],
-     "boss": 205970,
+     "boss": 250334,
      "skill": null,
      "supports": [
       "Brutality III",
       "Considered Casting",
       "Deliberation",
-      "Heft"
+      "Pinpoint Critical"
      ]
     },
     "mid": {
@@ -125,8 +608,8 @@
       "Heart of the Well, Diamond",
       "Megalomaniac, Diamond",
       "Grand Spectrum, Ruby",
-      "Grand Spectrum, Sapphire",
-      "Grand Spectrum, Emerald"
+      "Grand Spectrum, Emerald",
+      "Grand Spectrum, Sapphire"
      ],
      "boss": 2849609,
      "skill": null,
@@ -161,6 +644,603 @@
    "focus": {},
    "off_theme": []
   },
+  "Deadeye build": {
+   "prompt": "Deadeye build",
+   "read_as": [
+    "Ascendancy: Deadeye (Ranger)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Rain of Arrows",
+   "ascendancy": "Deadeye",
+   "weapon": "Bow",
+   "search_seconds": 1706,
+   "fails": [
+    "slow: 68 minutes"
+   ],
+   "seconds": 4092,
+   "stages": {
+    "act1": {
+     "dps": 531,
+     "items": 10,
+     "uniques": [
+      "Ironbound, Warden Bow",
+      "Greymake, Brimmed Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Fire Attunement"
+     ]
+    },
+    "act2": {
+     "dps": 1841,
+     "items": 10,
+     "uniques": [
+      "Doomfletch, Composite Bow",
+      "Mask of the Sanguimancer, Face Mask"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "act34": {
+     "dps": 5219,
+     "items": 10,
+     "uniques": [
+      "Doomfletch, Composite Bow",
+      "The Vertex, Tribal Mask",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "interludes": {
+     "dps": 8159,
+     "items": 10,
+     "uniques": [
+      "The Vertex, Tribal Mask",
+      "Valako's Vice, Plate Gauntlets",
+      "Wake of Destruction, Secured Leggings"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Charged Shots II",
+      "Deliberation",
+      "Lightning Attunement"
+     ]
+    },
+    "early": {
+     "dps": 72745,
+     "items": 12,
+     "uniques": [
+      "Atsak's Sight, Veiled Mask",
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 143890,
+     "skill": null,
+     "supports": [
+      "Charged Shots II",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "mid": {
+     "dps": 189398,
+     "items": 12,
+     "uniques": [
+      "Heart of the Well, Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 347492,
+     "skill": null,
+     "supports": [
+      "Charged Shots II",
+      "Concentrated Area",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "end": {
+     "dps": 672156,
+     "items": 14,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Kalandra's Touch, Ring",
+      "Mageblood, Utility Belt",
+      "Flesh Crucible, Diamond",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 3692727,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Overextend",
+      "Projectile Acceleration III"
+     ]
+    }
+   },
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Bow Shot + Blazing Critical, Alignment III, Charged Shots II, Alignment II, Spectral Volley",
+    "Mirage Deadeye + Second Wind III, Cooldown Recovery II, Uhtred's Rite, Clarity I, Compressed Duration II"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Overextend",
+    "Projectile Acceleration III"
+   ],
+   "total_dps": 672156,
+   "boss_dps": 3692727,
+   "skills": 9,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Pathfinder build": {
+   "prompt": "Pathfinder build",
+   "read_as": [
+    "Ascendancy: Pathfinder (Ranger)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Rain of Arrows",
+   "ascendancy": "Pathfinder",
+   "weapon": "Bow",
+   "search_seconds": 1899,
+   "fails": [
+    "slow: 64 minutes"
+   ],
+   "seconds": 3822,
+   "stages": {
+    "act1": {
+     "dps": 531,
+     "items": 10,
+     "uniques": [
+      "Ironbound, Warden Bow",
+      "Greymake, Brimmed Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Fire Attunement"
+     ]
+    },
+    "act2": {
+     "dps": 1732,
+     "items": 10,
+     "uniques": [
+      "Doomfletch, Composite Bow",
+      "Mask of the Sanguimancer, Face Mask"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "act34": {
+     "dps": 4433,
+     "items": 10,
+     "uniques": [
+      "Doomfletch, Composite Bow",
+      "The Vertex, Tribal Mask",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "interludes": {
+     "dps": 10938,
+     "items": 10,
+     "uniques": [
+      "The Vertex, Tribal Mask",
+      "Valako's Vice, Plate Gauntlets",
+      "Wake of Destruction, Secured Leggings"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Concentrated Area",
+      "Deliberation",
+      "Lightning Attunement"
+     ]
+    },
+    "early": {
+     "dps": 78557,
+     "items": 12,
+     "uniques": [
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 145814,
+     "skill": null,
+     "supports": [
+      "Concentrated Area",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "mid": {
+     "dps": 174295,
+     "items": 12,
+     "uniques": [
+      "Heart of the Well, Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 325071,
+     "skill": null,
+     "supports": [
+      "Charged Shots II",
+      "Concentrated Area",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "end": {
+     "dps": 301991,
+     "items": 15,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Heart of the Well, Diamond",
+      "Flesh Crucible, Diamond",
+      "Grand Spectrum, Ruby",
+      "Grand Spectrum, Sapphire",
+      "Grand Spectrum, Emerald"
+     ],
+     "boss": 1764073,
+     "skill": null,
+     "supports": [
+      "Charged Shots II",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Overextend"
+     ]
+    }
+   },
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Bow Shot + Blazing Critical, Alignment III, Charged Shots II, Alignment II, Spectral Volley",
+    "Herald of Ash + "
+   ],
+   "main_supports": [
+    "Charged Shots II",
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Overextend"
+   ],
+   "total_dps": 301991,
+   "boss_dps": 1764073,
+   "skills": 8,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Titan build": {
+   "prompt": "Titan build",
+   "read_as": [
+    "Ascendancy: Titan (Warrior)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Supercharged Slam",
+   "ascendancy": "Titan",
+   "weapon": "Two Hand Mace",
+   "search_seconds": 1507,
+   "fails": [
+    "slow: 54 minutes"
+   ],
+   "seconds": 3248,
+   "stages": {
+    "act1": {
+     "dps": 1583,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act2": {
+     "dps": 5960,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Sands of Silk, Shrouded Vest"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Fire Attunement",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 36078,
+     "items": 9,
+     "uniques": [
+      "Tidebreaker, Pointed Maul",
+      "Goldrim, Felt Cap",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Fire Attunement",
+      "Rapid Attacks II"
+     ]
+    },
+    "interludes": {
+     "dps": 91724,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Fire Attunement",
+      "Rapid Attacks II"
+     ]
+    },
+    "early": {
+     "dps": 589745,
+     "items": 10,
+     "uniques": [],
+     "boss": 465264,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Rapid Attacks II"
+     ]
+    },
+    "mid": {
+     "dps": 1589566,
+     "items": 12,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 1323543,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 3205730,
+     "items": 12,
+     "uniques": [
+      "Mageblood, Utility Belt",
+      "Against the Darkness, Time-Lost Diamond"
+     ],
+     "boss": 4776841,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Immolate",
+      "Magnified Area II",
+      "Overextend",
+      "Rapid Attacks II"
+     ]
+    }
+   },
+   "setups": [
+    "Wind Dancer + Uhtred's Exodus",
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Cannibalism I, Compressed Duration II, Prolonged Duration II",
+    "Sniper's Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Charge Profusion II",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II"
+   ],
+   "main_supports": [
+    "Close Combat II",
+    "Immolate",
+    "Magnified Area II",
+    "Overextend",
+    "Rapid Attacks II"
+   ],
+   "total_dps": 3205730,
+   "boss_dps": 4776841,
+   "skills": 7,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Warbringer build": {
+   "prompt": "Warbringer build",
+   "read_as": [
+    "Ascendancy: Warbringer (Warrior)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Supercharged Slam",
+   "ascendancy": "Warbringer",
+   "weapon": "Two Hand Mace",
+   "search_seconds": 1512,
+   "fails": [
+    "slow: 62 minutes"
+   ],
+   "seconds": 3747,
+   "stages": {
+    "act1": {
+     "dps": 1583,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act2": {
+     "dps": 5054,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Sands of Silk, Shrouded Vest"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 19335,
+     "items": 9,
+     "uniques": [
+      "Quecholli, Crumbling Maul",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Fire Attunement",
+      "Rapid Attacks II"
+     ]
+    },
+    "interludes": {
+     "dps": 91438,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Fire Attunement",
+      "Rapid Attacks II"
+     ]
+    },
+    "early": {
+     "dps": 497150,
+     "items": 10,
+     "uniques": [],
+     "boss": 370384,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Rapid Attacks II"
+     ]
+    },
+    "mid": {
+     "dps": 398712,
+     "items": 10,
+     "uniques": [
+      "Tidebreaker, Pointed Maul",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 317482,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Deadly Resolve",
+      "Elemental Armament II",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 2570458,
+     "items": 14,
+     "uniques": [
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 4968990,
+     "skill": null,
+     "supports": [
+      "Bleed IV",
+      "Bloodlust",
+      "Close Combat II",
+      "Magnified Area II",
+      "Overextend"
+     ]
+    }
+   },
+   "setups": [
+    "Wind Dancer + Uhtred's Exodus",
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Cannibalism I, Compressed Duration II, Prolonged Duration II",
+    "Sniper's Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Charge Profusion II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II"
+   ],
+   "main_supports": [
+    "Bleed IV",
+    "Bloodlust",
+    "Close Combat II",
+    "Magnified Area II",
+    "Overextend"
+   ],
+   "total_dps": 2570458,
+   "boss_dps": 4968990,
+   "skills": 9,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
   "Smith of Kitava build": {
    "prompt": "Smith of Kitava build",
    "read_as": [
@@ -171,11 +1251,11 @@
    "skill": "Supercharged Slam",
    "ascendancy": "Smith of Kitava",
    "weapon": "Two Hand Mace",
-   "search_seconds": 1156,
+   "search_seconds": 1350,
    "fails": [
-    "slow: 43 minutes"
+    "slow: 50 minutes"
    ],
-   "seconds": 2555,
+   "seconds": 3026,
    "stages": {
     "act1": {
      "dps": 1583,
@@ -307,6 +1387,631 @@
    "focus": {},
    "off_theme": []
   },
+  "Stormweaver build": {
+   "prompt": "Stormweaver build",
+   "read_as": [
+    "Ascendancy: Stormweaver (Sorceress)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Stormweaver",
+   "weapon": "Staff",
+   "search_seconds": 1537,
+   "fails": [
+    "slow: 47 minutes"
+   ],
+   "seconds": 2845,
+   "stages": {
+    "act1": {
+     "dps": 1028,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Extraction",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 5071,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Extraction",
+      "Physical Mastery"
+     ]
+    },
+    "act34": {
+     "dps": 41665,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "interludes": {
+     "dps": 115451,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Crown of the Victor, Iron Crown",
+      "Irongrasp, Vagabond Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "early": {
+     "dps": 259510,
+     "items": 11,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Astramentis, Stellar Amulet",
+      "Snakepit, Pearl Ring",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 202989,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Dialla's Desire",
+      "Extraction"
+     ]
+    },
+    "mid": {
+     "dps": 983751,
+     "items": 12,
+     "uniques": [
+      "Birth of Fury, Stone Greaves",
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 1051549,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    },
+    "end": {
+     "dps": 4203736,
+     "items": 13,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest",
+      "Kalandra's Touch, Ring",
+      "Mageblood, Utility Belt",
+      "Heart of the Well, Diamond",
+      "Megalomaniac, Diamond",
+      "Grand Spectrum, Ruby",
+      "Grand Spectrum, Sapphire"
+     ],
+     "boss": 6285833,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Dialla's Desire",
+      "Extraction",
+      "Multishot II"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Elemental Storm + Mana Flare, Cold Mastery, Cooldown Recovery II, Uhtred's Constellation, Uhtred's Rite",
+    "Feast of Flesh + Corpse Conservation, Gorge, Astral Projection, Zarokh's Revolt, Expand"
+   ],
+   "main_supports": [
+    "Considered Casting",
+    "Deliberation",
+    "Dialla's Desire",
+    "Extraction",
+    "Multishot II"
+   ],
+   "total_dps": 4203736,
+   "boss_dps": 6285833,
+   "skills": 6,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Chronomancer build": {
+   "prompt": "Chronomancer build",
+   "read_as": [
+    "Ascendancy: Chronomancer (Sorceress)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Chronomancer",
+   "weapon": "Staff",
+   "search_seconds": 1793,
+   "fails": [
+    "slow: 60 minutes"
+   ],
+   "seconds": 3622,
+   "stages": {
+    "act1": {
+     "dps": 1028,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Extraction",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 4896,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Extraction",
+      "Physical Mastery"
+     ]
+    },
+    "act34": {
+     "dps": 37299,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Crown of the Victor, Iron Crown",
+      "Astramentis, Stellar Amulet"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "interludes": {
+     "dps": 99857,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Irongrasp, Vagabond Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "early": {
+     "dps": 250418,
+     "items": 11,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Astramentis, Stellar Amulet",
+      "Snakepit, Pearl Ring",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 213472,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Pinpoint Critical"
+     ]
+    },
+    "mid": {
+     "dps": 930708,
+     "items": 12,
+     "uniques": [
+      "Astramentis, Stellar Amulet",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 990727,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    },
+    "end": {
+     "dps": 6646292,
+     "items": 14,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Kalandra's Touch, Ring",
+      "Against the Darkness, Time-Lost Diamond",
+      "Megalomaniac, Diamond",
+      "Flesh Crucible, Diamond",
+      "Grand Spectrum, Ruby",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 6490200,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Dialla's Desire",
+      "Extraction",
+      "Pinpoint Critical"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Time Snap + Second Wind III, Cooldown Recovery II, Uhtred's Rite, Rapid Casting III, Considered Casting",
+    "Temporal Rift + Second Wind III, Cooldown Recovery II, Potent Exposure, Slow Potency, Oisin's Oath"
+   ],
+   "main_supports": [
+    "Considered Casting",
+    "Deliberation",
+    "Dialla's Desire",
+    "Extraction",
+    "Pinpoint Critical"
+   ],
+   "total_dps": 6646292,
+   "boss_dps": 6490200,
+   "skills": 10,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Disciple of Varashta build": {
+   "prompt": "Disciple of Varashta build",
+   "read_as": [
+    "Ascendancy: Disciple of Varashta (Sorceress)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Disciple of Varashta",
+   "weapon": "Staff",
+   "search_seconds": 2143,
+   "fails": [
+    "slow: 99 minutes"
+   ],
+   "seconds": 5962,
+   "stages": {
+    "act1": {
+     "dps": 1028,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Extraction",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 4354,
+     "items": 9,
+     "uniques": [
+      "Greymake, Brimmed Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Extraction",
+      "Inexorable Critical I"
+     ]
+    },
+    "act34": {
+     "dps": 34182,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "interludes": {
+     "dps": 103302,
+     "items": 9,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Atsak's Sight, Veiled Mask",
+      "Irongrasp, Vagabond Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction"
+     ]
+    },
+    "early": {
+     "dps": 340708,
+     "items": 10,
+     "uniques": [
+      "Sire of Shards, Chiming Staff",
+      "Maligaro's Virtuosity, Fine Bracers",
+      "Astramentis, Stellar Amulet",
+      "Snakepit, Pearl Ring",
+      "Heart of the Well, Diamond"
+     ],
+     "boss": 260739,
+     "skill": null,
+     "supports": [
+      "Considered Casting",
+      "Deliberation",
+      "Extraction",
+      "Pinpoint Critical"
+     ]
+    },
+    "mid": {
+     "dps": 1441304,
+     "items": 11,
+     "uniques": [
+      "Perfidy, Knight Armour",
+      "Birth of Fury, Stone Greaves",
+      "Astramentis, Stellar Amulet",
+      "Ingenuity, Utility Belt",
+      "Heart of the Well, Diamond",
+      "Against the Darkness, Time-Lost Diamond"
+     ],
+     "boss": 1471293,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Extraction",
+      "Minion Pact II",
+      "Multishot II",
+      "Pinpoint Critical"
+     ]
+    },
+    "end": {
+     "dps": 4285335,
+     "items": 13,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest",
+      "Mageblood, Utility Belt",
+      "Megalomaniac, Diamond",
+      "Against the Darkness, Time-Lost Diamond",
+      "Heart of the Well, Diamond",
+      "Grand Spectrum, Ruby"
+     ],
+     "boss": 6090656,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Dialla's Desire",
+      "Elemental Focus",
+      "Minion Pact II",
+      "Multishot II"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Kelari, the Tainted Sands + Bidding III, Commandment, Kurgal's Leash, Muster, Sacrificial Lamb II",
+    "Navira, the Last Mirage + Bidding III, Commandment, Muster, Sacrificial Lamb II, Brutus' Brain"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Dialla's Desire",
+    "Elemental Focus",
+    "Minion Pact II",
+    "Multishot II"
+   ],
+   "total_dps": 4285335,
+   "boss_dps": 6090656,
+   "skills": 9,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Amazon build": {
+   "prompt": "Amazon build",
+   "read_as": [
+    "Ascendancy: Amazon (Huntress)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Wind Serpent's Fury",
+   "ascendancy": "Amazon",
+   "weapon": "Spear",
+   "search_seconds": 1871,
+   "fails": [
+    "slow: 80 minutes"
+   ],
+   "seconds": 4807,
+   "stages": {
+    "act1": {
+     "dps": 626,
+     "items": 10,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Magnified Area II"
+     ]
+    },
+    "act2": {
+     "dps": 2175,
+     "items": 10,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Lightning Attunement",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 10080,
+     "items": 10,
+     "uniques": [
+      "Perfidy, Knight Armour",
+      "Prism Guardian, Sectarian Crest Shield"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Lightning Attunement",
+      "Magnified Area II"
+     ]
+    },
+    "interludes": {
+     "dps": 21816,
+     "items": 10,
+     "uniques": [
+      "Perfidy, Knight Armour",
+      "Prism Guardian, Sectarian Crest Shield"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Heft",
+      "Magnified Area II"
+     ]
+    },
+    "early": {
+     "dps": 400473,
+     "items": 12,
+     "uniques": [
+      "Atziri's Contempt, Pronged Spear"
+     ],
+     "boss": 170985,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Fan The Flames",
+      "Magnified Area II"
+     ]
+    },
+    "mid": {
+     "dps": 922683,
+     "items": 13,
+     "uniques": [],
+     "boss": 430406,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Fan The Flames",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 1483091,
+     "items": 14,
+     "uniques": [
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 1249110,
+     "skill": null,
+     "supports": [
+      "Atalui's Bloodletting",
+      "Blazing Critical",
+      "Close Combat II",
+      "Magnified Area II",
+      "Overextend"
+     ]
+    }
+   },
+   "setups": [
+    "Magma Barrier + Uhtred's Exodus",
+    "Wind Dancer + Precision I, Dialla's Desire",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Sniper's Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Charge Profusion II"
+   ],
+   "main_supports": [
+    "Atalui's Bloodletting",
+    "Blazing Critical",
+    "Close Combat II",
+    "Magnified Area II",
+    "Overextend"
+   ],
+   "total_dps": 1483091,
+   "boss_dps": 1249110,
+   "skills": 10,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
   "Spirit Walker build": {
    "prompt": "Spirit Walker build",
    "read_as": [
@@ -317,11 +2022,11 @@
    "skill": "Wind Serpent's Fury",
    "ascendancy": "Spirit Walker",
    "weapon": "Spear",
-   "search_seconds": 1422,
+   "search_seconds": 1957,
    "fails": [
-    "slow: 66 minutes"
+    "slow: 102 minutes"
    ],
-   "seconds": 3957,
+   "seconds": 6099,
    "stages": {
     "act1": {
      "dps": 626,
@@ -450,6 +2155,567 @@
    "focus": {},
    "off_theme": []
   },
+  "Ritualist build": {
+   "prompt": "Ritualist build",
+   "read_as": [
+    "Ascendancy: Ritualist (Huntress)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Wind Serpent's Fury",
+   "ascendancy": "Ritualist",
+   "weapon": "Spear",
+   "search_seconds": 2120,
+   "fails": [
+    "slow: 86 minutes"
+   ],
+   "seconds": 5182,
+   "stages": {
+    "act1": {
+     "dps": 626,
+     "items": 10,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Magnified Area II"
+     ]
+    },
+    "act2": {
+     "dps": 2039,
+     "items": 10,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Lightning Attunement",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 9220,
+     "items": 10,
+     "uniques": [
+      "Goldrim, Felt Cap",
+      "Perfidy, Knight Armour",
+      "Berek's Pass, Two-Stone Ring"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Lightning Attunement",
+      "Magnified Area II"
+     ]
+    },
+    "interludes": {
+     "dps": 25488,
+     "items": 10,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Heft",
+      "Magnified Area II"
+     ]
+    },
+    "early": {
+     "dps": 270754,
+     "items": 12,
+     "uniques": [
+      "Atziri's Contempt, Pronged Spear"
+     ],
+     "boss": 135378,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Fan The Flames",
+      "Magnified Area II"
+     ]
+    },
+    "mid": {
+     "dps": 820164,
+     "items": 13,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest"
+     ],
+     "boss": 438346,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Fan The Flames",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 1763776,
+     "items": 14,
+     "uniques": [
+      "Hyrri's Ire, Armoured Vest",
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 1174717,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Fan The Flames",
+      "Magnified Area II",
+      "Rapid Attacks II"
+     ]
+    }
+   },
+   "setups": [
+    "Magma Barrier + Uhtred's Exodus",
+    "Wind Dancer + Dialla's Desire, Clarity II",
+    "Elemental Weakness + Cold Mastery, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II"
+   ],
+   "main_supports": [
+    "Close Combat II",
+    "Elemental Armament II",
+    "Fan The Flames",
+    "Magnified Area II",
+    "Rapid Attacks II"
+   ],
+   "total_dps": 1763776,
+   "boss_dps": 1174717,
+   "skills": 10,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Tactician build": {
+   "prompt": "Tactician build",
+   "read_as": [
+    "Ascendancy: Tactician (Mercenary)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Rapid Shot",
+   "ascendancy": "Tactician",
+   "weapon": "Crossbow",
+   "search_seconds": 2104,
+   "fails": [
+    "slow: 105 minutes"
+   ],
+   "seconds": 6288,
+   "stages": {
+    "act1": {
+     "dps": 588,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Blazing Critical",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 2366,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 15600,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "interludes": {
+     "dps": 61800,
+     "items": 9,
+     "uniques": [],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "early": {
+     "dps": 633440,
+     "items": 11,
+     "uniques": [],
+     "boss": 292002,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "mid": {
+     "dps": 2175872,
+     "items": 12,
+     "uniques": [],
+     "boss": 1036418,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 2811468,
+     "items": 16,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Mageblood, Utility Belt",
+      "Flesh Crucible, Diamond"
+     ],
+     "boss": 3043886,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    }
+   },
+   "setups": [
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Clarity I, Compressed Duration II, Prolonged Duration II",
+    "Wind Dancer + Uhtred's Exodus",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Fresh Clip II",
+    "Rapid Attacks II"
+   ],
+   "total_dps": 2811468,
+   "boss_dps": 3043886,
+   "skills": 12,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Witchhunter build": {
+   "prompt": "Witchhunter build",
+   "read_as": [
+    "Ascendancy: Witchhunter (Mercenary)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Rapid Shot",
+   "ascendancy": "Witchhunter",
+   "weapon": "Crossbow",
+   "search_seconds": 2126,
+   "fails": [
+    "slow: 75 minutes"
+   ],
+   "seconds": 4526,
+   "stages": {
+    "act1": {
+     "dps": 588,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Blazing Critical",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 3086,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 14688,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "interludes": {
+     "dps": 59341,
+     "items": 9,
+     "uniques": [],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "early": {
+     "dps": 731695,
+     "items": 11,
+     "uniques": [],
+     "boss": 324300,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "mid": {
+     "dps": 3195650,
+     "items": 12,
+     "uniques": [],
+     "boss": 1464668,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 2485799,
+     "items": 14,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 2593127,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    }
+   },
+   "setups": [
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Crossbow Shot + Blazing Critical, Ammo Conservation III, Double Barrel III, Stoicism II, Concoct II",
+    "Herald of Ash + "
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Fresh Clip II",
+    "Rapid Attacks II"
+   ],
+   "total_dps": 2485799,
+   "boss_dps": 2593127,
+   "skills": 8,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Gemling Legionnaire build": {
+   "prompt": "Gemling Legionnaire build",
+   "read_as": [
+    "Ascendancy: Gemling Legionnaire (Mercenary)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Rapid Shot",
+   "ascendancy": "Gemling Legionnaire",
+   "weapon": "Crossbow",
+   "search_seconds": 2195,
+   "fails": [
+    "slow: 86 minutes"
+   ],
+   "seconds": 5134,
+   "stages": {
+    "act1": {
+     "dps": 588,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Blazing Critical",
+      "Multishot II"
+     ]
+    },
+    "act2": {
+     "dps": 3219,
+     "items": 9,
+     "uniques": [
+      "Goldrim, Felt Cap",
+      "Wake of Destruction, Secured Leggings"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 17776,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "interludes": {
+     "dps": 71717,
+     "items": 9,
+     "uniques": [],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Fire Attunement",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "early": {
+     "dps": 736756,
+     "items": 11,
+     "uniques": [],
+     "boss": 334181,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "mid": {
+     "dps": 3974993,
+     "items": 12,
+     "uniques": [],
+     "boss": 1921352,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 2614553,
+     "items": 14,
+     "uniques": [
+      "The Coming Calamity, Heroic Armour",
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 2889705,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fresh Clip II",
+      "Rapid Attacks II"
+     ]
+    }
+   },
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Crossbow Shot + Blazing Critical, Ammo Conservation III, Double Barrel III, Stoicism II, Concoct II",
+    "Herald of Ash + "
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Fresh Clip II",
+    "Rapid Attacks II"
+   ],
+   "total_dps": 2614553,
+   "boss_dps": 2889705,
+   "skills": 9,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
   "Martial Artist build": {
    "prompt": "Martial Artist build",
    "read_as": [
@@ -460,11 +2726,11 @@
    "skill": "Flicker Strike",
    "ascendancy": "Martial Artist",
    "weapon": "Staff",
-   "search_seconds": 1103,
+   "search_seconds": 1715,
    "fails": [
-    "slow: 44 minutes"
+    "slow: 65 minutes"
    ],
-   "seconds": 2646,
+   "seconds": 3873,
    "stages": {
     "act1": {
      "dps": 685,
@@ -552,13 +2818,13 @@
      ]
     },
     "end": {
-     "dps": 1135989,
+     "dps": 1120939,
      "items": 15,
      "uniques": [
       "Perfidy, Knight Armour",
       "Mageblood, Utility Belt"
      ],
-     "boss": 2082521,
+     "boss": 2077227,
      "skill": null,
      "supports": [
       "Bleed IV",
@@ -582,9 +2848,566 @@
     "Heavy Swing",
     "Hourglass"
    ],
-   "total_dps": 1135989,
-   "boss_dps": 2082521,
+   "total_dps": 1120939,
+   "boss_dps": 2077227,
    "skills": 7,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Invoker build": {
+   "prompt": "Invoker build",
+   "read_as": [
+    "Ascendancy: Invoker (Monk)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Flicker Strike",
+   "ascendancy": "Invoker",
+   "weapon": "Staff",
+   "search_seconds": 1604,
+   "fails": [
+    "slow: 58 minutes"
+   ],
+   "seconds": 3485,
+   "stages": {
+    "act1": {
+     "dps": 685,
+     "items": 9,
+     "uniques": [
+      "Erian's Cobble, Guarded Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Expanse"
+     ]
+    },
+    "act2": {
+     "dps": 3653,
+     "items": 9,
+     "uniques": [
+      "Mask of the Sanguimancer, Face Mask",
+      "Wake of Destruction, Secured Leggings"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Hourglass",
+      "Lightning Attunement",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 9807,
+     "items": 9,
+     "uniques": [
+      "Goldrim, Felt Cap",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Hourglass",
+      "Magnified Area II"
+     ]
+    },
+    "interludes": {
+     "dps": 36046,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Hourglass",
+      "Magnified Area II"
+     ]
+    },
+    "early": {
+     "dps": 415126,
+     "items": 11,
+     "uniques": [],
+     "boss": 232569,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Hourglass"
+     ]
+    },
+    "mid": {
+     "dps": 3069275,
+     "items": 11,
+     "uniques": [],
+     "boss": 1742265,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Hourglass",
+      "Overextend"
+     ]
+    },
+    "end": {
+     "dps": 2753894,
+     "items": 13,
+     "uniques": [
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 2416908,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Hourglass",
+      "Magnified Area II"
+     ]
+    }
+   },
+   "setups": [
+    "Wind Dancer + Uhtred's Exodus",
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Cannibalism II, Clarity II, Compressed Duration II",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Time of Need + Second Wind III, Cooldown Recovery II"
+   ],
+   "main_supports": [
+    "Close Combat II",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Hourglass",
+    "Magnified Area II"
+   ],
+   "total_dps": 2753894,
+   "boss_dps": 2416908,
+   "skills": 9,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Acolyte of Chayula build": {
+   "prompt": "Acolyte of Chayula build",
+   "read_as": [
+    "Ascendancy: Acolyte of Chayula (Monk)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Flicker Strike",
+   "ascendancy": "Acolyte of Chayula",
+   "weapon": "Staff",
+   "search_seconds": 1577,
+   "fails": [
+    "slow: 66 minutes"
+   ],
+   "seconds": 3933,
+   "stages": {
+    "act1": {
+     "dps": 685,
+     "items": 9,
+     "uniques": [
+      "Erian's Cobble, Guarded Helm",
+      "Blackbraid, Fur Plate"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Expanse"
+     ]
+    },
+    "act2": {
+     "dps": 848,
+     "items": 9,
+     "uniques": [
+      "The Blood Thorn, Wrapped Quarterstaff",
+      "Mask of the Sanguimancer, Face Mask"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Brutality III",
+      "Heavy Swing",
+      "Hourglass"
+     ]
+    },
+    "act34": {
+     "dps": 10695,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Hourglass",
+      "Lightning Attunement"
+     ]
+    },
+    "interludes": {
+     "dps": 36902,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Hourglass",
+      "Lightning Attunement"
+     ]
+    },
+    "early": {
+     "dps": 330355,
+     "items": 11,
+     "uniques": [],
+     "boss": 187478,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Hourglass"
+     ]
+    },
+    "mid": {
+     "dps": 2768334,
+     "items": 12,
+     "uniques": [],
+     "boss": 1530871,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Excise",
+      "Overextend"
+     ]
+    },
+    "end": {
+     "dps": 1904115,
+     "items": 14,
+     "uniques": [
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 3407016,
+     "skill": null,
+     "supports": [
+      "Atalui's Bloodletting",
+      "Bleed IV",
+      "Close Combat II",
+      "Hourglass",
+      "Magnified Area II"
+     ]
+    }
+   },
+   "setups": [
+    "Wind Dancer + Uhtred's Exodus",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II, Clarity I",
+    "Time of Need + Second Wind III, Cooldown Recovery II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II"
+   ],
+   "main_supports": [
+    "Atalui's Bloodletting",
+    "Bleed IV",
+    "Close Combat II",
+    "Hourglass",
+    "Magnified Area II"
+   ],
+   "total_dps": 1904115,
+   "boss_dps": 3407016,
+   "skills": 10,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Oracle build": {
+   "prompt": "Oracle build",
+   "read_as": [
+    "Ascendancy: Oracle (Druid)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Flame Breath",
+   "ascendancy": "Oracle",
+   "weapon": "Talisman",
+   "search_seconds": 1780,
+   "fails": [
+    "slow: 55 minutes"
+   ],
+   "seconds": 3290,
+   "stages": {
+    "act1": {
+     "dps": 720,
+     "items": 9,
+     "uniques": [
+      "Amor Mandragora, Changeling Talisman",
+      "Erian's Cobble, Guarded Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "act2": {
+     "dps": 3250,
+     "items": 9,
+     "uniques": [
+      "Hysseg's Claw, Familial Talisman",
+      "Greymake, Brimmed Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fire Attunement"
+     ]
+    },
+    "act34": {
+     "dps": 19394,
+     "items": 9,
+     "uniques": [
+      "Goldrim, Felt Cap"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Fire Attunement"
+     ]
+    },
+    "interludes": {
+     "dps": 68351,
+     "items": 9,
+     "uniques": [
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "early": {
+     "dps": 755539,
+     "items": 12,
+     "uniques": [],
+     "boss": 414670,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "mid": {
+     "dps": 2429842,
+     "items": 12,
+     "uniques": [],
+     "boss": 1368969,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 4348206,
+     "items": 13,
+     "uniques": [
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 6385726,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Magnified Area II",
+      "Overextend"
+     ]
+    }
+   },
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Moment of Vulnerability + Blazing Critical, Astral Projection, Second Wind III, Cooldown Recovery II, Uhtred's Rite",
+    "Align Fate + Second Wind III, Cooldown Recovery II, Murderous Intent, Olroth's Conviction, Cannibalism II"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Magnified Area II",
+    "Overextend"
+   ],
+   "total_dps": 4348206,
+   "boss_dps": 6385726,
+   "skills": 6,
+   "boss_skill": null,
+   "weapon_sets": false,
+   "triggers": [],
+   "focus": {},
+   "off_theme": []
+  },
+  "Shaman build": {
+   "prompt": "Shaman build",
+   "read_as": [
+    "Ascendancy: Shaman (Druid)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Flame Breath",
+   "ascendancy": "Shaman",
+   "weapon": "Talisman",
+   "search_seconds": 1495,
+   "fails": [
+    "only 4 skills at endgame",
+    "slow: 45 minutes"
+   ],
+   "seconds": 2711,
+   "stages": {
+    "act1": {
+     "dps": 720,
+     "items": 9,
+     "uniques": [
+      "Amor Mandragora, Changeling Talisman",
+      "Erian's Cobble, Guarded Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "act2": {
+     "dps": 4164,
+     "items": 9,
+     "uniques": [
+      "Hysseg's Claw, Familial Talisman",
+      "Greymake, Brimmed Helm"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Rapid Attacks II"
+     ]
+    },
+    "act34": {
+     "dps": 28007,
+     "items": 9,
+     "uniques": [
+      "The Flesh Poppet, Vicious Talisman",
+      "Goldrim, Felt Cap",
+      "Perfidy, Knight Armour"
+     ],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "interludes": {
+     "dps": 90598,
+     "items": 9,
+     "uniques": [],
+     "boss": 0,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "early": {
+     "dps": 541472,
+     "items": 11,
+     "uniques": [],
+     "boss": 304930,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus"
+     ]
+    },
+    "mid": {
+     "dps": 1813354,
+     "items": 12,
+     "uniques": [],
+     "boss": 1029653,
+     "skill": null,
+     "supports": [
+      "Close Combat II",
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Rapid Attacks II"
+     ]
+    },
+    "end": {
+     "dps": 3042570,
+     "items": 12,
+     "uniques": [
+      "Mageblood, Utility Belt"
+     ],
+     "boss": 3845360,
+     "skill": null,
+     "supports": [
+      "Deliberation",
+      "Elemental Armament II",
+      "Elemental Focus",
+      "Magnified Area II",
+      "Overextend"
+     ]
+    }
+   },
+   "setups": [
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Lightning Warp + Dialla's Desire, Efficiency II, Rapid Casting II, Zenith II, Remnant Potency III"
+   ],
+   "main_supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Magnified Area II",
+    "Overextend"
+   ],
+   "total_dps": 3042570,
+   "boss_dps": 3845360,
+   "skills": 4,
    "boss_skill": null,
    "weapon_sets": false,
    "triggers": [],
@@ -592,5 +3415,5 @@
    "off_theme": []
   }
  },
- "updated": "2026-12-04 07:15"
+ "updated": "2026-12-06 07:10"
 }
