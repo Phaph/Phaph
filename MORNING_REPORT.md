@@ -1,26 +1,31 @@
-# Morning report, Saturday 2026-12-05 (08:00 Mazatlan)
+# Morning report, Sunday 6 Dec 2026
 
-## Server work
-- Done since yesterday: the Lodestone search now ranks builds by mapping (clearing packs) first, with boss damage shown beside it. The revealed 1.0 skills from poe2db are loaded as test-only gems (not on the live site). The Dec 7 patch-day practice run worked from start to finish and found one gap, now fixed: result files now say which game version they were built on.
-- Working on now: the full Saturday A-to-Z sweep. It started at 05:40 UTC (it waited about 1.5 hours for a Lodestone scan to finish) and should end around 21:00 UTC.
-- Waiting for Kyle: nothing is blocked. Two open questions: (1) should Whetstone guides try several build orders (slower, up to 39% more boss damage)? Claude says not by default. (2) Should Whetstone keep the class-weapon rule? We'll show you what the rule costs first.
-- Messages held back overnight: none.
+## Overnight
+- The full Saturday check of all 23 builds (one per ascendancy) ran from 05:40 UTC Saturday to 07:10 UTC today, about 25.5 hours. All 23 finished. None crashed and none hung, so no timeouts.
+- The usual 04:00 UTC nightly check was skipped today because the server was still busy with the Saturday run. That is expected.
+- Message held back overnight (now cleared): "Breaker queue finished: sweep (0 failed)."
+- Job status: the Breaker queue is finished and idle.
 
-## Overnight sweep (still running: 10 builds done so far)
-- **Builds that passed every check: 0 of 10.**
-- **Most common failure: too slow.** All 10 took 42 to 68 minutes to build. The limit is 20.
-- One other failure: the Lich build has only 5 skills at endgame.
-- **Hung builds (timeouts): none.**
-- Picks so far: Bonestorm on all 5 caster builds, Supercharged Slam on all 3 strength builds, Rain of Arrows on both bow builds.
+## Results
+- **0 of 23 builds passed every check.**
+- Most common failure: **"slow" on all 23.** Each build took 42 to 105 minutes, and the limit is 20. Slowest: Tactician (105 min), Spirit Walker (102), Disciple of Varashta (99). Fastest: Lich (42), Shaman (45).
+- Second failure: **too few skills at endgame** on 2 builds. Lich has 5 and Shaman has 4.
+- Highest damage: Bonestorm Chronomancer 6.65M, Bonestorm Infernalist 4.64M, Flame Breath Oracle 4.35M. Lowest: Rain of Arrows Pathfinder 0.30M and Rain of Arrows Deadeye 0.67M.
 
-## Worth a look (guesses, not checked)
-- Both bow builds deal far less damage than the rest: Pathfinder 0.30M and Deadeye 0.67M, against 1.5M to 4.6M for the others. That could be a bug or a weak pick. I haven't compared them with earlier sweeps.
-- The same skill won for every caster. That could be a real sign Bonestorm is strong, or a sign the search leans one way. I haven't checked which.
-- No new Lodestone leads came in overnight.
+## Things that look off (not checked yet)
+- **Both bow builds are far below everything else** (0.30M and 0.67M; every other build is 1.1M or more). Earlier notes already listed bows as weak, but neither build was looked at last night.
+- **The Lich and Shaman builds use too few skills.** Not looked into.
+- **Speed hasn't moved.** This run used one machine at full load, so its times may not compare directly with the weekday runs (30 to 60 min). That is a guess I haven't checked.
+- **No new Breaker leads overnight.** The last lead results are PC job 1 from 5 Dec (Bonestorm on a wand is #1 for mapping).
 
-## Next 3 steps
-1. Once the sweep ends tonight, find out why the bow builds score so low.
-2. Build speed is still the check every build fails. The skill search now takes the most time, so it's next to speed up.
-3. Dec 7 patch notes: run the practice steps for real when the notes are out (in PC_TODO.md).
+## Server session
+- Finished: PC job 1 (the baseline before the 1.0 patch), merged on 5 Dec; the Dec 7 rehearsal; the 1.0 placeholder gems (tools only, not live); and the plan for patch-notes day.
+- Working on now: nothing is running. Next is patch-notes day (Dec 7) and the patched half of the PC run.
+- Waiting for Kyle: nothing is blocked. Two open questions, both low priority: whether Whetstone should try several slot orders (my suggestion: not by default), and whether the class-weapon rule should change.
 
-Note: this morning's check couldn't download the latest changes (that needed approval), so this report uses the server's copy of the notes.
+## 3 most useful next steps
+1. Before notes day, find out why the two bow builds are so low. It is either a real weakness or a bug.
+2. Look at why Lich and Shaman end up with only 4 or 5 skills.
+3. Keep the server free for patch-notes day (Dec 7). After that, return to build speed. The skill search is now the biggest part of the time.
+
+Note: `git pull` was blocked by this session's permissions, so this report may not include commits pushed overnight.
