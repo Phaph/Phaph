@@ -841,7 +841,45 @@
    "search_seconds": 534
   },
   "One Hand Sword": {
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Fragments Of The Past",
+     "ascendancy": "Invoker",
+     "score": 142030,
+     "spec": {
+      "name": "Fragments Of The Past Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Fragments Of The Past",
+      "weapon_type": "One Hand Sword",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Voltaic Barrier",
+     "ascendancy": "Invoker",
+     "score": 46723,
+     "spec": {
+      "name": "Voltaic Barrier Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Voltaic Barrier",
+      "weapon_type": "One Hand Sword",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Fragments Of The Past",
+      "boss_weapon_type": "One Hand Sword",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 547,
+   "same_as": {
+    "Fragments Of The Past | Invoker": "Dagger",
+    "Voltaic Barrier | Invoker": "Dagger"
+   }
   }
  },
  "patch_file": null,
