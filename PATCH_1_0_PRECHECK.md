@@ -97,6 +97,21 @@ Claims from GGG interviews as summarised on poe2db (Version_1.0.0), not patch no
 - Bleed lasts 8 s; traps count as attacks and can leech.
 1.0 gems page lists ~20 skill gems and ~21 supports we have not captured (Guillotine, Summon Squire, the four Standards, Arcane Parry, Demon Magus, Open Wound I/II, Vampirism, Overchannel, ...). Duelist and Shadow pages: text unchanged from 12-04.
 
+## Gemini reveals read (Kyle's Gemini search, 2026-12-06), only what we didn't have
+Checked against our capture: every skill number Gemini quotes (Ethereal Knives, Blade Conduit, Rending Dash, ...) matches
+data/reveal_1_0 to the digit. New to us, all from third-party sites (mostly PoeCaddy, Nov 30), one source each,
+not checked by Claude, not official notes:
+- **Fire / Cold / Lightning Penetration supports merged into one omni-elemental penetration gem.** Hits leads that use
+  Fire Penetration I (Leopold's Applause build). Numbers unknown: check on notes day.
+- **Chain no longer reduces the first hit's damage**; supports deal spell or attack damage to match the skill they support.
+- **Brutality Support completely reworked** (no text given).
+- **Withering Disintegration** (new keystone): "Withered you inflict also increases Chaos Hit Damage Taken, You deal no
+  Damage over Time" (Maxroll, Nov 07); so plain Wither would scale DoT only.
+- **Blood Mage skills Sanguine Tides and Dominate** (a curse that turns enemies into minions); Corrupted Blood rework:
+  affected enemies take double damage, which consumes it.
+- **Gem levels unchanged in 1.0** (rumour: NeverSink on X via Reddit, Nov 24; not in an official post).
+Source doc: Kyle's Google Doc 1rbMvm5GyIZJC2d6jwBbYt3YjwsuLMWTJ0WCY3SThgAc.
+
 ## Overpowered candidates from the reveals (2026-12-05, hand math from tooltips, nothing modelled)
 Read as "where to look on notes day", not predictions. Numbers are the shown gem level; the tree, ascendancies (only
 Knight's nodes are shown), support numbers and stack caps are mostly unknown.
