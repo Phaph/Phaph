@@ -1000,6 +1000,47 @@
     "Fragments Of The Past | Invoker": "Dagger",
     "Voltaic Barrier | Invoker": "Dagger"
    }
+  },
+  "Two Hand Axe": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Fragments Of The Past",
+     "ascendancy": "Invoker",
+     "score": 124387,
+     "spec": {
+      "name": "Fragments Of The Past Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Fragments Of The Past",
+      "weapon_type": "Two Hand Axe",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Voltaic Barrier",
+     "ascendancy": "Invoker",
+     "score": 76374,
+     "spec": {
+      "name": "Voltaic Barrier Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Voltaic Barrier",
+      "weapon_type": "Two Hand Axe",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Fragments Of The Past",
+      "boss_weapon_type": "Two Hand Axe",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 463,
+   "same_as": {
+    "Fragments Of The Past | Invoker": "Dagger",
+    "Voltaic Barrier | Invoker": "Dagger"
+   }
   }
  },
  "patch_file": null,
