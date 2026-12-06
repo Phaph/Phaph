@@ -811,6 +811,17 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Infernalist ladder check (task 34): blocked on the same thing from the server.
 74. [x] (DONE 01:20 UTC 12-03: same 152 round-1 builds scored on v0.15.0 / + 0_5_0.json / v0.17.0 (tools/patch_dps.py): 129 of 149 unmoved both sides, 4 match to the percent, 1 right way too small (Oil Barrage), 0 false, 15 missed (6 PoB calc code only, rest PoB modelling or unstated numbers); Minion Pact II needed a minion from v0.16.0 on (134 builds, -26% everywhere until removed). BREAKER.md, data/breaker/patch_practice/0_5_0/.) (added 2026-12-03 00:35 UTC, roadmap week 3: "scan the patched game -> compare with what really happened"; task 66's 'Not done: DPS') Damage grade of the blind 0.5.0 changes file: condition_scan run --base-only (new: round-1 builds, no conditions, no tree) on PoB v0.15.0, v0.15.0 + 0_5_0.json, v0.17.0, same engine code; condition_scan grade sorts each skill: match / right way / wrong way / missed / false. Running: ~/pd74.sh -> ~/pd74/{before,patched,real}.json, grade.txt. Then: write the result in BREAKER.md (Patch-notes practice), copy the three scans to data/breaker/patch_practice/.
 
+75. [ ] (added 12-06 from Kyle's Gemini search 'expected broken in 1.0'; one-source claims, not checked) Calibration: the
+   community's top 0.5 builds vs our search. Gemini: Oil Grenade + Flameblast (+ Tornado) Gemling Legionnaire was the most
+   played 0.5.x build ("16.5% of day-3 ladder"), Ice Shot Deadeye 7.1%, Disciple of Varashta djinn minions, Twister
+   Gemling (spear). Our finalists_1205 top 2 per weapon: Crossbow = Rapid Shot / Armour Piercing Rounds Deadeye, Spear =
+   Fangs of Frost / Glacial Lance: neither meta build made it. (a) PC job: full Uber builds of Flameblast + Oil Grenade
+   Gemling (Crossbow) and Twister Gemling (Spear), best of 3 orders, vs our weapon #1; (b) if far below, find why (grenade
+   / tornado / Gemling quality maths PoB or our search misses) before trusting the ranking on 1.0. Popularity isn't DPS
+   (no-unique gear, ease), so a gap alone isn't a bug. Also from the same doc, to look at in PoB only: Calgyra's Arc +
+   Attrition parry stacking claimed "107% more damage for 6 s" on weapon swap (Reddit, May 2026), and a Sorcery Ward
+   re-equip snapshot (a game bug, not PoB-testable). Source: Kyle's Google Doc 1aF-SdU0R_KhEPrE9pPt5l27d7sVcLRH3s1AZpldJtFA.
+
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.

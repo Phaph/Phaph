@@ -56,6 +56,10 @@ server session reviews and merges); never start the app or the tunnel; nothing p
    b. If time is left: `python tools/weapon_finalists.py run --top 2 --workers 6 --orders 3 --out data/breaker/finalists_1205.json`
       (resumable; stop when Kyle is back, push what's done).
    No PATCH_FILE, no REVEAL_GEMS. Commit and push after each lead or weapon, so a stop loses little.
+   DONE 12-05 19:44 (merged 3654b7f).
+2. **(queued 12-06, any PC day before notes) Calibration builds, NIGHT_TASKS task 75 (a):** Flameblast + Oil Grenade
+   Gemling Legionnaire (Crossbow) and Twister Gemling Legionnaire (Spear), full Uber builds, best of 3 orders, unpatched,
+   compared with finalists_1205's #1 on the same weapon. The server session writes the exact specs before it starts.
 
 ---
 
