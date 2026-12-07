@@ -1,7 +1,112 @@
 {
  "patch": "1.0 tree / ascendancy / player part (notes-day writer agent, 2026-12-08), from engine/data/patches/notes_tree.md: poe2db's English translation of the Tencent notes, not GGG's English notes. Names new in 1.0 are translations: entries with '_reading' map a translated name to PoB's node by its old values.",
- "_not_expressed": "CRIT: the notes name NO crit node. 'With a few exceptions, increases to Critical Hit Chance have been removed or replaced on the Passive Skill Tree' is a blanket line with no node names or new values: not written (crit_tree_whatif.py is the worst-case stand-in). PLAYER MECHANICS (no changes-file key for game constants; only gem / unique / base / passive exist): Corrupted Blood rework; Poison base duration 3 s was 2 s; Critical Weakness (+1% flat crit, 8 s, 10 stacks); Armour Break / Fully Broken Armour duration 15 s; Fully Broken Armour 25% increased Physical Damage taken was 20%; Sundered Armour 25% more was 20%; Impale max 20 stacks was 60, Impale explosion on Poisoned, Impale removal rule; Freeze / Pin consumed several times; Withered 5% increased Damage over Time taken was Chaos; Jagged Ground 4 s and 40% reduced Movement Speed; Archon of Undeath (25% more Damage to Undead Minions, 100% increased command CDR); Combo decay 6 s; dual wield attack speed / triggered attack weapon rules; animation-driven movement; Power 1 was 5; Companion revive 15 s; Charm Slots 6 was 3. BLANKET TREE LINES WITHOUT NODE NAMES OR NEW VALUES: chance to Poison removed from tree / corrupted bases / jewels; chance to Blind / Daze removed and replaced; chance to Impale removed; Armour Break sources removed; increased maximum Endurance / Frenzy / Power Charge sources removed (the three +2 notables Endurance, Fervour, Overflowing Power ARE written as +1); the +1 max charge notables (Lust for Power, Grit, Prize of the Hunt, The Power Within, Frenetic, Guts, Strength of the Deep, Gift of the Plains, Savagery) get 'increased values for the other stats' with no numbers: left as they are; Flask Charges per second 'mostly 0.25 was 0.1' (only the named notables Arcane Alchemy, Staunching, Hale Traveller written; The Ancient Serpent, Arcane Mixtures, Waters of Life keep 0.1); flask-effect bonuses now fixed duration; Life Recovery from Flasks 'approximately 2 times' (only the 10% small passives written as 20%; the 15% smalls, 'Life and Mana' smalls and notables left); Mana Flask smalls 'mostly 25%' (10% Mana-only smalls written; 'Life and Mana' smalls left); new Impale / Blind / Daze / Stun options. CONDITION WINDOW ONLY: 'Recently' -> 'in the past 8 seconds' (Arcane Mixtures; Critical Damage Bonus if consumed a Power Charge; Armour if consumed an Endurance Charge; and the condition part of Flashfire / Ursine Fury): PoB does not parse the new wording and treats both as one on/off condition, so the 'Recently' wording is kept. NOT TARGETABLE: 'The first two Small Passives at the Monk start now grant 10% increased Attack Damage was 4% increased Skill Speed': 8 small nodes named 'Skill Speed' have 4%, the loader patches by name, not node id. NOT IN POB / TRANSLATED NAME WITH NO MATCH: Invigorating Vitality (+5% Skill Speed, +20% Flask Effect Duration); Rallying Stand rework; Primal Sting keystone (Oracle, The Unseen Path) 50% chance / 30% Magnitude. RULES / VALUES NOT ON THE NODE TEXT: Forced Outcome 50% less Critical Damage Bonus per failed crit was 30% (internal to Inevitable Critical Hits); Obsessive Rituals Sorcery Ward cap 5,000 was 32,000 (in the skill, not the node); Whoever Pays Best (twice maximum Glory; banner limit now default); Unwavering Stance rework (35% Heavy Stun while Sprinting, Sprinting bonuses halved); Hellhounds no longer Companions + new Command skill. REWORKS / NEW / REMOVED ASCENDANCY NODES AND KEYSTONES (wait for PoB 1.0): Infernalist Pyromantic Pact rework (new skill + 5% of Damage as extra Fire), Loyal Pack, Vassal of Kosis, Infernal Pact (Beidat / Ghorr / Kosis), removed Bringer of Flame, Grinning Immolation, Seething Body; Blood Mage Blood Dominion, Blood Barbs (Exsanguinate), Tide of Blood (Blood Vessel), removed Gore Spike; Acolyte of Chayula Order of the Guardians, Shared Teachings, Unravelling multiple choice, removed Inner Turmoil; new keystones Emergency Aid, Withering Collapse, Indomitable Will, Embrace the Night; all added Passive Skill groups (Duelist, Shadow, Huntress, Breach, Shard, Totem, Physical Spell / Pin, Mana Flask, Flask, Decay, Recoup Speed, Ignite); free tree reset. NO TITAN, DEADEYE, LICH, INVOKER OR GEMLING LEGIONNAIRE LINES are in the notes' tree / ascendancy part.",
+ "_not_expressed": "CRIT: the notes name NO crit node. 'With a few exceptions, increases to Critical Hit Chance have been removed or replaced on the Passive Skill Tree' is a blanket line with no node names or new values: not written (crit_tree_whatif.py is the worst-case stand-in). PLAYER MECHANICS (no changes-file key for game constants; only gem / unique / base / passive exist): Corrupted Blood rework; Poison base duration 3 s was 2 s; Critical Weakness (+1% flat crit, 8 s, 10 stacks); Armour Break / Fully Broken Armour duration 15 s; Fully Broken Armour 25% increased Physical Damage taken was 20%; Sundered Armour 25% more was 20%; Impale max 20 stacks was 60, Impale explosion on Poisoned, Impale removal rule; Freeze / Pin consumed several times; Withered 5% increased Damage over Time taken was Chaos; Jagged Ground 4 s and 40% reduced Movement Speed; Archon of Undeath (25% more Damage to Undead Minions, 100% increased command CDR); Combo decay 6 s; dual wield attack speed / triggered attack weapon rules; animation-driven movement; Power 1 was 5; Companion revive 15 s; Charm Slots 6 was 3. BLANKET TREE LINES WITHOUT NODE NAMES OR NEW VALUES: chance to Poison removed from tree / corrupted bases / jewels; chance to Blind / Daze removed and replaced; chance to Impale removed; Armour Break sources removed; increased maximum Endurance / Frenzy / Power Charge sources removed (the three +2 notables Endurance, Fervour, Overflowing Power ARE written as +1); the +1 max charge notables (Lust for Power, Grit, Prize of the Hunt, The Power Within, Frenetic, Guts, Strength of the Deep, Gift of the Plains, Savagery) get 'increased values for the other stats' with no numbers: left as they are; Flask Charges per second 'mostly 0.25 was 0.1' (only the named notables Arcane Alchemy, Staunching, Hale Traveller written; The Ancient Serpent, Arcane Mixtures, Waters of Life keep 0.1); flask-effect bonuses now fixed duration; Life Recovery from Flasks 'approximately 2 times' (only the 10% small passives written as 20%; the 15% smalls, 'Life and Mana' smalls and notables left); Mana Flask smalls 'mostly 25%' (10% Mana-only smalls written; 'Life and Mana' smalls left); new Impale / Blind / Daze / Stun options. CONDITION WINDOW ONLY: 'Recently' -> 'in the past 8 seconds' (Arcane Mixtures; Critical Damage Bonus if consumed a Power Charge; Armour if consumed an Endurance Charge; and the condition part of Flashfire / Ursine Fury): PoB does not parse the new wording and treats both as one on/off condition, so the 'Recently' wording is kept. NOT TARGETABLE: 'The first two Small Passives at the Monk start now grant 10% increased Attack Damage was 4% increased Skill Speed': 8 small nodes named 'Skill Speed' have 4%, the loader patches by name, not node id. NOT IN POB / TRANSLATED NAME WITH NO MATCH: Invigorating Vitality (+5% Skill Speed, +20% Flask Effect Duration); Rallying Stand rework; Primal Sting keystone (Oracle, The Unseen Path) 50% chance / 30% Magnitude. RULES / VALUES NOT ON THE NODE TEXT: Forced Outcome 50% less Critical Damage Bonus per failed crit was 30% (internal to Inevitable Critical Hits); Obsessive Rituals Sorcery Ward cap 5,000 was 32,000 (in the skill, not the node); Whoever Pays Best (twice maximum Glory; banner limit now default); Unwavering Stance rework (35% Heavy Stun while Sprinting, Sprinting bonuses halved); Hellhounds no longer Companions + new Command skill. REWORKS / NEW / REMOVED ASCENDANCY NODES AND KEYSTONES (wait for PoB 1.0): Infernalist Pyromantic Pact rework (new skill + 5% of Damage as extra Fire), Loyal Pack, Vassal of Kosis, Infernal Pact (Beidat / Ghorr / Kosis), removed Bringer of Flame, Grinning Immolation, Seething Body; Blood Mage Blood Dominion, Blood Barbs (Exsanguinate), Tide of Blood (Blood Vessel), removed Gore Spike; Acolyte of Chayula Order of the Guardians, Shared Teachings, Unravelling multiple choice, removed Inner Turmoil; new keystones Emergency Aid, Withering Collapse, Indomitable Will, Embrace the Night; all added Passive Skill groups (Duelist, Shadow, Huntress, Breach, Shard, Totem, Physical Spell / Pin, Mana Flask, Flask, Decay, Recoup Speed, Ignite); free tree reset. NO TITAN, DEADEYE, LICH, INVOKER OR GEMLING LEGIONNAIRE LINES are in the notes' tree / ascendancy part. [checker 12-07 fixes, applied by the server session] Now expressed: Bringer of Flame, Grinning Immolation, Seething Body, Gore Spike, Inner Turmoil blanked; Pyromantic Pact's 5% extra fire (its granted skill still not expressed). Honed Instincts kept as Attack Speed.",
  "changes": [
+  {
+   "passive": "Bringer of Flame",
+   "replace": [
+    [
+     "All Damage from you and Allies in your Presence",
+     ""
+    ],
+    [
+     "contributes to Flammability and Ignite Magnitudes",
+     ""
+    ]
+   ],
+   "note": "Removed the Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills.",
+   "_reading": "Node removed in 1.0: its lines are blanked so the optimiser gets nothing from it (the empty node may still be taken)."
+  },
+  {
+   "passive": "Grinning Immolation",
+   "replace": [
+    [
+     "Become Ignited when you deal a Critical Hit, taking 15% of your maximum Life and Energy Shield as Fire Damage per second",
+     ""
+    ],
+    [
+     "50% more Critical Damage Bonus",
+     ""
+    ]
+   ],
+   "note": "Removed the Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills.",
+   "_reading": "Node removed in 1.0: its lines are blanked so the optimiser gets nothing from it (the empty node may still be taken)."
+  },
+  {
+   "passive": "Seething Body",
+   "replace": [
+    [
+     "Gain Elemental Archon when you cast a Spell while on High Infernal Flame",
+     ""
+    ],
+    [
+     "Elemental Archon does not expire while on High Infernal Flame",
+     ""
+    ],
+    [
+     "Lose Elemental Archon on reaching maximum Infernal Flame",
+     ""
+    ]
+   ],
+   "note": "Removed the Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills.",
+   "_reading": "Node removed in 1.0: its lines are blanked so the optimiser gets nothing from it (the empty node may still be taken)."
+  },
+  {
+   "passive": "Gore Spike",
+   "replace": [
+    [
+     "1% increased Critical Damage Bonus per 50 current Life",
+     ""
+    ]
+   ],
+   "note": "Removed the Gore Spike Ascendancy Passive Skill.",
+   "_reading": "Node removed in 1.0: its lines are blanked so the optimiser gets nothing from it (the empty node may still be taken)."
+  },
+  {
+   "passive": "Inner Turmoil",
+   "replace": [
+    [
+     "Gain 1 Volatility on inflicting an Elemental Ailment",
+     ""
+    ],
+    [
+     "Take no Damage from Volatility",
+     ""
+    ]
+   ],
+   "note": "Removed the Inner Turmoil Ascendancy Passive Skill.",
+   "_reading": "Node removed in 1.0: its lines are blanked so the optimiser gets nothing from it (the empty node may still be taken)."
+  },
+  {
+   "passive": "Pyromantic Pact",
+   "replace": [
+    [
+     "Maximum Mana is replaced by twice as much Maximum Infernal Flame",
+     ""
+    ],
+    [
+     "Gain Infernal Flame instead of spending Mana for Skill costs",
+     ""
+    ],
+    [
+     "Take maximum Life and Energy Shield as Fire Damage when Infernal Flame reaches maximum",
+     ""
+    ],
+    [
+     "Lose all Infernal Flame on reaching maximum Infernal Flame",
+     ""
+    ],
+    [
+     "25% of Infernal Flame lost per second if none was gained in the past 2 seconds",
+     ""
+    ]
+   ],
+   "add": [
+    "Gain 5% of Damage as Extra Fire Damage"
+   ],
+   "note": "The Pyromantic Pact Ascendancy Passive Skill has been reworked. It now grants the Pyromantic Pact Skill and causes you to gain 5% of Damage as extra Fire Damage. This Skill causes your non-Channelling Spells to cost additional Mana based on your maximum Mana, and deal extra Fire Damage based on your current Mana. Both effects are doubled while on High Mana.",
+   "_reading": "Old Infernal Flame lines removed, the 5% extra fire added; the granted Pyromantic Pact skill (mana-based extra fire) is not expressed."
+  },
   {
    "passive": "Beidat's Gaze",
    "replace": [
@@ -227,11 +332,11 @@
     ],
     [
      "8% increased Attack Speed",
-     "6% increased Skill Speed"
+     "6% increased Attack Speed"
     ]
    ],
    "note": "The Honed Instincts Notable now grants 6% increased Skill Speed was 8% and 10% increased Projectile Speed was 8%.",
-   "_reading": "PoB has 8% increased Attack Speed where the note says was 8% Skill Speed"
+   "_reading": "PoB has 8% increased Attack Speed where the note says 'was 8% Skill Speed' (translation?); kept as Attack Speed (checker)."
   },
   {
    "passive": "Lightning Quick",
