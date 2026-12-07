@@ -1,0 +1,509 @@
+{
+ "patch": "1.0 tree / ascendancy / player part (notes-day writer agent, 2026-12-08), from engine/data/patches/notes_tree.md: poe2db's English translation of the Tencent notes, not GGG's English notes. Names new in 1.0 are translations: entries with '_reading' map a translated name to PoB's node by its old values.",
+ "_not_expressed": "CRIT: the notes name NO crit node. 'With a few exceptions, increases to Critical Hit Chance have been removed or replaced on the Passive Skill Tree' is a blanket line with no node names or new values: not written (crit_tree_whatif.py is the worst-case stand-in). PLAYER MECHANICS (no changes-file key for game constants; only gem / unique / base / passive exist): Corrupted Blood rework; Poison base duration 3 s was 2 s; Critical Weakness (+1% flat crit, 8 s, 10 stacks); Armour Break / Fully Broken Armour duration 15 s; Fully Broken Armour 25% increased Physical Damage taken was 20%; Sundered Armour 25% more was 20%; Impale max 20 stacks was 60, Impale explosion on Poisoned, Impale removal rule; Freeze / Pin consumed several times; Withered 5% increased Damage over Time taken was Chaos; Jagged Ground 4 s and 40% reduced Movement Speed; Archon of Undeath (25% more Damage to Undead Minions, 100% increased command CDR); Combo decay 6 s; dual wield attack speed / triggered attack weapon rules; animation-driven movement; Power 1 was 5; Companion revive 15 s; Charm Slots 6 was 3. BLANKET TREE LINES WITHOUT NODE NAMES OR NEW VALUES: chance to Poison removed from tree / corrupted bases / jewels; chance to Blind / Daze removed and replaced; chance to Impale removed; Armour Break sources removed; increased maximum Endurance / Frenzy / Power Charge sources removed (the three +2 notables Endurance, Fervour, Overflowing Power ARE written as +1); the +1 max charge notables (Lust for Power, Grit, Prize of the Hunt, The Power Within, Frenetic, Guts, Strength of the Deep, Gift of the Plains, Savagery) get 'increased values for the other stats' with no numbers: left as they are; Flask Charges per second 'mostly 0.25 was 0.1' (only the named notables Arcane Alchemy, Staunching, Hale Traveller written; The Ancient Serpent, Arcane Mixtures, Waters of Life keep 0.1); flask-effect bonuses now fixed duration; Life Recovery from Flasks 'approximately 2 times' (only the 10% small passives written as 20%; the 15% smalls, 'Life and Mana' smalls and notables left); Mana Flask smalls 'mostly 25%' (10% Mana-only smalls written; 'Life and Mana' smalls left); new Impale / Blind / Daze / Stun options. CONDITION WINDOW ONLY: 'Recently' -> 'in the past 8 seconds' (Arcane Mixtures; Critical Damage Bonus if consumed a Power Charge; Armour if consumed an Endurance Charge; and the condition part of Flashfire / Ursine Fury): PoB does not parse the new wording and treats both as one on/off condition, so the 'Recently' wording is kept. NOT TARGETABLE: 'The first two Small Passives at the Monk start now grant 10% increased Attack Damage was 4% increased Skill Speed': 8 small nodes named 'Skill Speed' have 4%, the loader patches by name, not node id. NOT IN POB / TRANSLATED NAME WITH NO MATCH: Invigorating Vitality (+5% Skill Speed, +20% Flask Effect Duration); Rallying Stand rework; Primal Sting keystone (Oracle, The Unseen Path) 50% chance / 30% Magnitude. RULES / VALUES NOT ON THE NODE TEXT: Forced Outcome 50% less Critical Damage Bonus per failed crit was 30% (internal to Inevitable Critical Hits); Obsessive Rituals Sorcery Ward cap 5,000 was 32,000 (in the skill, not the node); Whoever Pays Best (twice maximum Glory; banner limit now default); Unwavering Stance rework (35% Heavy Stun while Sprinting, Sprinting bonuses halved); Hellhounds no longer Companions + new Command skill. REWORKS / NEW / REMOVED ASCENDANCY NODES AND KEYSTONES (wait for PoB 1.0): Infernalist Pyromantic Pact rework (new skill + 5% of Damage as extra Fire), Loyal Pack, Vassal of Kosis, Infernal Pact (Beidat / Ghorr / Kosis), removed Bringer of Flame, Grinning Immolation, Seething Body; Blood Mage Blood Dominion, Blood Barbs (Exsanguinate), Tide of Blood (Blood Vessel), removed Gore Spike; Acolyte of Chayula Order of the Guardians, Shared Teachings, Unravelling multiple choice, removed Inner Turmoil; new keystones Emergency Aid, Withering Collapse, Indomitable Will, Embrace the Night; all added Passive Skill groups (Duelist, Shadow, Huntress, Breach, Shard, Totem, Physical Spell / Pin, Mana Flask, Flask, Decay, Recoup Speed, Ignite); free tree reset. NO TITAN, DEADEYE, LICH, INVOKER OR GEMLING LEGIONNAIRE LINES are in the notes' tree / ascendancy part.",
+ "changes": [
+  {
+   "passive": "Beidat's Gaze",
+   "replace": [
+    [
+     "Reserves 25% of Life",
+     "Reserves 33% of Life"
+    ]
+   ],
+   "note": "The Beidat's Gaze, Beidat's Hand and Beidat's Will Ascendancy Passive Skills now each Reserve 33% of maximum Life was 25%."
+  },
+  {
+   "passive": "Beidat's Hand",
+   "replace": [
+    [
+     "Reserves 25% of Life",
+     "Reserves 33% of Life"
+    ]
+   ],
+   "note": "The Beidat's Gaze, Beidat's Hand and Beidat's Will Ascendancy Passive Skills now each Reserve 33% of maximum Life was 25%."
+  },
+  {
+   "passive": "Beidat's Will",
+   "replace": [
+    [
+     "Reserves 25% of Life",
+     "Reserves 33% of Life"
+    ]
+   ],
+   "note": "The Beidat's Gaze, Beidat's Hand and Beidat's Will Ascendancy Passive Skills now each Reserve 33% of maximum Life was 25%."
+  },
+  {
+   "passive": "Altered Flesh",
+   "replace": [
+    [
+     "20% of Physical Damage taken as Chaos Damage",
+     "15% of Physical Damage taken as Fire Damage"
+    ]
+   ],
+   "note": "The Altered Flesh Ascendancy Passive Skill now causes 15% of Physical Damage taken to be taken as Fire Damage was 20% of Physical Damage taken as Chaos Damage."
+  },
+  {
+   "passive": "Chayula's Gift",
+   "add": [
+    "20% of Physical Damage taken as Chaos Damage"
+   ],
+   "note": "The Chayula's Gift Ascendancy Passive Skill now also causes 20% of Physical Damage taken to be taken as Chaos Damage."
+  },
+  {
+   "passive": "Harmony Within",
+   "add": [
+    "50% increased Cost Efficiency of Skills used by Totems"
+   ],
+   "note": "The Harmony Within Ascendancy Passive Skill now also grants 50% increased Cost Efficiency to Skills used by Totems."
+  },
+  {
+   "passive": "Endurance",
+   "replace": [
+    [
+     "+2 to Maximum Endurance Charges",
+     "+1 to Maximum Endurance Charges"
+    ]
+   ],
+   "note": "Removed sources of increased maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree, retaining only the Notables that previously granted +2 to maximum of a type of Charge. These Notables now grant +1 to maximum of the corresponding Charge type.",
+   "_reading": "named by content: the only notables with +2 to maximum Endurance Charges"
+  },
+  {
+   "passive": "Fervour",
+   "replace": [
+    [
+     "+2 to Maximum Frenzy Charges",
+     "+1 to Maximum Frenzy Charges"
+    ]
+   ],
+   "note": "Removed sources of increased maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree, retaining only the Notables that previously granted +2 to maximum of a type of Charge. These Notables now grant +1 to maximum of the corresponding Charge type.",
+   "_reading": "named by content: the only notable with +2 to maximum Frenzy Charges"
+  },
+  {
+   "passive": "Overflowing Power",
+   "replace": [
+    [
+     "+2 to Maximum Power Charges",
+     "+1 to Maximum Power Charges"
+    ]
+   ],
+   "note": "Removed sources of increased maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree, retaining only the Notables that previously granted +2 to maximum of a type of Charge. These Notables now grant +1 to maximum of the corresponding Charge type.",
+   "_reading": "named by content: the only notable with +2 to maximum Power Charges"
+  },
+  {
+   "passive": "Acceleration",
+   "replace": [
+    [
+     "10% increased Skill Speed",
+     "6% increased Skill Speed"
+    ]
+   ],
+   "note": "The Quickening Notable now grants 6% increased Skill Speed was 10%.",
+   "_reading": "'Quickening' not in PoB; translated name; Acceleration is the only notable with plain 10% increased Skill Speed"
+  },
+  {
+   "passive": "Arcane Alchemy",
+   "replace": [
+    [
+     "Mana Flasks gain 0.1 charges per Second",
+     "Mana Flasks gain 0.25 charges per Second"
+    ]
+   ],
+   "note": "The Arcane Alchemy Notable now grants 0.25 Mana Flask Charges per second was 0.1."
+  },
+  {
+   "passive": "Battle Fever",
+   "replace": [
+    [
+     "5% increased Skill Speed",
+     "4% increased Skill Speed"
+    ]
+   ],
+   "note": "The Battle Fervour Notable now grants 4% increased Skill Speed was 5%.",
+   "_reading": "'Battle Fervour' not in PoB; translated name; Battle Fever has 5% increased Skill Speed"
+  },
+  {
+   "passive": "Bond of the Viper",
+   "replace": [
+    [
+     "Companions have a 40% chance to Poison on Hit",
+     "Companions have a 10% chance to Poison on Hit"
+    ]
+   ],
+   "add": [
+    "16% increased Magnitude of Poison you inflict"
+   ],
+   "note": "The Viper's Pact Notable now grants Companions a 10% chance to Poison on Hit was 40%, and grants 16% increased Magnitude of Poison you inflict.",
+   "_reading": "'Viper's Pact' not in PoB; translated name; Bond of the Viper has Companions 40% chance to Poison. Its 16% increased Skill Effect Duration kept (note does not say it was removed)"
+  },
+  {
+   "passive": "Dominion",
+   "replace": [
+    [
+     "50% reduced effect of Archon Buffs on you",
+     "65% less effect of Archon Buffs on you"
+    ]
+   ],
+   "note": "The Dominion Notable now causes Archon Buffs on you to have 65% less effect was 50% reduced effect."
+  },
+  {
+   "passive": "Electrotherapy",
+   "replace": [
+    [
+     "5% increased Skill Speed",
+     "20% increased Electrocute Duration"
+    ]
+   ],
+   "note": "The Electrotherapy Notable now grants 20% increased Electrocution duration, and no longer grants 5% increased Skill Speed."
+  },
+  {
+   "passive": "Flare",
+   "replace": [
+    [
+     "Gain 2% of Damage as Extra Fire Damage per Endurance Charge consumed Recently",
+     "Gain 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge Recently"
+    ]
+   ],
+   "note": "The Flashfire Notable now grants 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% per Endurance Charge consumed Recently. The surrounding Small Passives now grant 18% increased Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% increased Fire Damage per Endurance Charge consumed Recently.",
+   "_reading": "'Flashfire' not in PoB; translated name; Flare is the only notable with Extra Fire Damage per Endurance Charge consumed. PoB has 2% where the note says was 3%. 'in the past 8 seconds' written as 'Recently': PoB does not parse the new wording"
+  },
+  {
+   "passive": "Fire Damage when consuming an Endurance Charge",
+   "replace": [
+    [
+     "3% increased Fire Damage per Endurance Charge consumed Recently",
+     "18% increased Fire Damage if you've consumed an Endurance Charge Recently"
+    ]
+   ],
+   "note": "The Flashfire Notable now grants 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% per Endurance Charge consumed Recently. The surrounding Small Passives now grant 18% increased Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% increased Fire Damage per Endurance Charge consumed Recently.",
+   "_reading": "the surrounding Small Passives (second half of the note). 'in the past 8 seconds' written as 'Recently': PoB does not parse the new wording"
+  },
+  {
+   "passive": "The Frenzied Bear",
+   "replace": [
+    [
+     "30% increased Damage if you've consumed a Frenzy Charge Recently",
+     "25% increased Damage if you've consumed a Frenzy Charge Recently"
+    ],
+    [
+     "10% increased Skill Speed if you've consumed a Frenzy Charge Recently",
+     "5% increased Skill Speed if you've consumed a Frenzy Charge Recently"
+    ]
+   ],
+   "note": "The Ursine Fury Notable now grants 25% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds was 30% if you've consumed a Frenzy Charge Recently, and 5% increased Skill Speed was 10% if you've consumed a Frenzy Charge Recently.",
+   "_reading": "'Ursine Fury' not in PoB; translated name; matched by both old values. Skill Speed read as still conditional (the note's 'was 10% if you've consumed a Frenzy Charge Recently'). 'in the past 8 seconds' written as 'Recently': PoB does not parse the new wording"
+  },
+  {
+   "passive": "Hale Traveller",
+   "replace": [
+    [
+     "Life Flasks gain 0.1 charges per Second",
+     "Life Flasks gain 0.25 charges per Second"
+    ]
+   ],
+   "note": "The Hardy Traveller Notable now grants 0.25 Life Flask Charges per second was 0.1, and 25% increased Life Flask Charges gained was 20%.",
+   "_reading": "'Hardy Traveller' not in PoB; translated name; Hale Traveller has 0.1 Life Flask charges. The '25% increased Life Flask Charges gained was 20%' half is not written: PoB's node has 20% increased Life Recovery from Flasks, not Charges gained"
+  },
+  {
+   "passive": "Heavy Drinker",
+   "replace": [
+    [
+     "Life Flasks applied to you grant Guard for 4 seconds equal to 8% of the Life Recovery per Second they apply",
+     "Life Flasks used on you grant Guard equal to 8% of the Flask's Life Recovery for 4 seconds"
+    ],
+    [
+     "20% increased Life Recovery from Flasks",
+     "30% increased Life Recovery from Flasks"
+    ]
+   ],
+   "note": "The Deep Gulps Notable now causes Life Flasks used on you to grant Guard equal to 8% of the Flask's Life Recovery for 4 seconds was 8% of Life Recovery per second. It also now grants 30% increased Life Recovery from Flasks was 20%.",
+   "_reading": "'Deep Gulps' not in PoB; translated name; matched by both old values"
+  },
+  {
+   "passive": "Honed Instincts",
+   "replace": [
+    [
+     "8% increased Projectile Speed",
+     "10% increased Projectile Speed"
+    ],
+    [
+     "8% increased Attack Speed",
+     "6% increased Skill Speed"
+    ]
+   ],
+   "note": "The Honed Instincts Notable now grants 6% increased Skill Speed was 8% and 10% increased Projectile Speed was 8%.",
+   "_reading": "PoB has 8% increased Attack Speed where the note says was 8% Skill Speed"
+  },
+  {
+   "passive": "Lightning Quick",
+   "replace": [
+    [
+     "8% increased Attack and Cast Speed with Lightning Skills",
+     "6% increased Attack and Cast Speed with Lightning Skills"
+    ]
+   ],
+   "note": "The Lightning Quick Notable now grants 6% increased Attack and Cast Speed with Lightning Skills was 8%."
+  },
+  {
+   "passive": "Overwhelm",
+   "replace": [
+    [
+     "40% increased Damage with Two Handed Weapons",
+     "25% increased Damage with Two Handed Weapons"
+    ],
+    [
+     "5% reduced Attack Speed",
+     ""
+    ]
+   ],
+   "note": "The Overwhelm Notable now grants 25% increased Damage with Two-Handed Weapons was 40%, and no longer has 5% reduced Attack Speed."
+  },
+  {
+   "passive": "Refills",
+   "replace": [
+    [
+     "Life Flasks gain 0.15 charges per Second",
+     "Life Flasks gain 0.33 charges per Second"
+    ]
+   ],
+   "note": "The Bottled Notable now grants 0.33 Life Flask Charges per second was 0.15.",
+   "_reading": "'Bottled' not in PoB; translated name; Refills is the only node with 0.15 Life Flask charges per second"
+  },
+  {
+   "passive": "Return to Nature",
+   "replace": [
+    [
+     "Overgrown Plant Skills Break 50% increased Armour",
+     "25% increased Damage if you've killed Recently"
+    ]
+   ],
+   "add": [
+    "20% increased Skill Effect Duration for Plant Skills"
+   ],
+   "note": "The Return to Nature Notable now grants 25% increased Damage if you've killed Recently, and 20% increased Skill Effect Duration for Plant Skills was 50% increased Armour Break inflicted by Overgrown Plant Skills."
+  },
+  {
+   "passive": "Spirit of the Wolf",
+   "replace": [
+    [
+     "8% increased Skill Speed while Shapeshifted",
+     "6% increased Skill Speed while Shapeshifted"
+    ]
+   ],
+   "note": "The Spirit Of The Wolf Notable now grants 6% increased Skill Speed while Shapeshifted was 8%."
+  },
+  {
+   "passive": "Split the Earth",
+   "replace": [
+    [
+     "10% chance for Mace Slam Skills you use yourself to cause an additional Aftershock",
+     "20% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"
+    ],
+    [
+     "Strike Skills you use yourself with Maces have 10% chance to deal Splash Damage",
+     ""
+    ]
+   ],
+   "note": "The Rending Earth Notable now grants Mace Slam Skills you use yourself a 20% chance to cause an additional Aftershock was 10%, and no longer grants Mace Strike Skills a 10% chance to deal Splash Damage.",
+   "_reading": "'Rending Earth' not in PoB; translated name; matched by both old lines"
+  },
+  {
+   "passive": "Staunching",
+   "replace": [
+    [
+     "Life Flasks gain 0.1 charges per Second",
+     "Life Flasks gain 0.25 charges per Second"
+    ]
+   ],
+   "note": "The Staunching Notable now grants 0.25 Life Flask Charges per second was 0.1."
+  },
+  {
+   "passive": "Swift Claw",
+   "replace": [
+    [
+     "10% increased Skill Speed while Shapeshifted",
+     "8% increased Skill Speed while Shapeshifted"
+    ]
+   ],
+   "note": "The Swift Claw Notable now grants 8% increased Skill Speed while Shapeshifted was 10%."
+  },
+  {
+   "passive": "Symbol of Defiance",
+   "replace": [
+    [
+     "Banner Skills have 30% increased Area of Effect",
+     "When you place a Banner, recover 8% of maximum Life and 8% of maximum Mana"
+    ],
+    [
+     "Banner Skills have 30% increased Duration",
+     ""
+    ]
+   ],
+   "note": "The Symbol of Defiance Notable has been reworked. When you place a Banner, recover 8% of maximum Life and 8% of maximum Mana."
+  },
+  {
+   "passive": "Wellspring",
+   "replace": [
+    [
+     "30% increased Mana Recovery from Flasks",
+     "40% increased Mana Recovery from Flasks"
+    ],
+    [
+     "8% increased Attack and Cast Speed during Effect of any Mana Flask",
+     "30% of Mana Recovery from Flasks also applies to Life"
+    ]
+   ],
+   "note": "The Wellspring Notable has been reworked. It now grants 40% increased Mana Recovery from Flasks, and 30% of Mana Recovery from Flasks also applies to Life."
+  },
+  {
+   "passive": "Attack Speed and Companion Attack Speed",
+   "replace": [
+    [
+     "Companions have 6% increased Attack Speed",
+     "Companions have 3% increased Attack Speed"
+    ]
+   ],
+   "note": "Small Passives that grant both Attack Speed and Companion Attack Speed now grant 3% increased Attack Speed to Companions was 6%."
+  },
+  {
+   "passive": "Companion Attack Speed",
+   "replace": [
+    [
+     "Companions have 10% increased Attack Speed",
+     "Companions have 5% increased Attack Speed"
+    ]
+   ],
+   "note": "Small Passives that grant Companion Attack Speed now grant 5% increased Attack Speed to Companions was 10%."
+  },
+  {
+   "passive": "Spear Damage",
+   "replace": [
+    [
+     "10% increased Damage with Spears",
+     "12% increased Damage with Spears"
+    ]
+   ],
+   "note": "Small Passives that grant Spear Damage now grant 12% increased Spear Damage was 10%."
+  },
+  {
+   "passive": "Chaos Damage",
+   "replace": [
+    [
+     "7% increased Chaos Damage",
+     "13% increased Chaos Damage"
+    ]
+   ],
+   "note": "Small Passives that increase Chaos Damage now grant 13% was 7%.",
+   "_reading": "only the 7% 'Chaos Damage' smalls; the 5/10/11/20/21% ones are left"
+  },
+  {
+   "passive": "Life Recoup",
+   "replace": [
+    [
+     "3% of Damage taken Recouped as Life",
+     "4% of Damage taken Recouped as Life"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid area of the Passive Skill Tree. Small Passives that grant Recoup now provide 4% was 3%.",
+   "_reading": "read as every 3% Recoup small passive on the tree (the sentence sits in a Druid-area line; scope not certain)"
+  },
+  {
+   "passive": "Mana Recoup",
+   "replace": [
+    [
+     "3% of Damage taken Recouped as Mana",
+     "4% of Damage taken Recouped as Mana"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid area of the Passive Skill Tree. Small Passives that grant Recoup now provide 4% was 3%.",
+   "_reading": "read as every 3% Recoup small passive on the tree (the sentence sits in a Druid-area line; scope not certain)"
+  },
+  {
+   "passive": "Energy Shield Recoup",
+   "replace": [
+    [
+     "3% of Elemental Damage taken Recouped as Energy Shield",
+     "4% of Elemental Damage taken Recouped as Energy Shield"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid area of the Passive Skill Tree. Small Passives that grant Recoup now provide 4% was 3%.",
+   "_reading": "read as every 3% Recoup small passive on the tree (the sentence sits in a Druid-area line; scope not certain)"
+  },
+  {
+   "passive": "Physical Damage and Life Recoup",
+   "replace": [
+    [
+     "3% of Physical Damage taken Recouped as Life",
+     "4% of Physical Damage taken Recouped as Life"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid area of the Passive Skill Tree. Small Passives that grant Recoup now provide 4% was 3%.",
+   "_reading": "read as every 3% Recoup small passive on the tree (the sentence sits in a Druid-area line; scope not certain)"
+  },
+  {
+   "passive": "Mana Flasks",
+   "replace": [
+    [
+     "10% increased Mana Recovery from Flasks",
+     "25% increased Mana Recovery from Flasks"
+    ]
+   ],
+   "note": "The values of Small Passives that grant Mana Flask Recovery rate have been increased to approximately 2.5 times their previous values, and are now mostly 25% was 10%.",
+   "_reading": "the 10% Mana-only flask smalls; 'Life and Mana' flask smalls left"
+  },
+  {
+   "passive": "Mana Flask Recovery",
+   "replace": [
+    [
+     "10% increased Mana Recovery from Flasks",
+     "25% increased Mana Recovery from Flasks"
+    ]
+   ],
+   "note": "The values of Small Passives that grant Mana Flask Recovery rate have been increased to approximately 2.5 times their previous values, and are now mostly 25% was 10%.",
+   "_reading": "the 10% Mana-only flask smalls; 'Life and Mana' flask smalls left"
+  },
+  {
+   "passive": "Life Flasks",
+   "replace": [
+    [
+     "10% increased Life Recovery from Flasks",
+     "20% increased Life Recovery from Flasks"
+    ]
+   ],
+   "note": "The values of Passive Skills that increase Life Recovery from Flasks have been increased to approximately 2 times their previous values, and are now mostly 20% was 10%.",
+   "_reading": "only the 10% small passives (note: 'mostly 20% was 10%'); 15% and notables left"
+  },
+  {
+   "passive": "Life Flask Recovery",
+   "replace": [
+    [
+     "10% increased Life Recovery from Flasks",
+     "20% increased Life Recovery from Flasks"
+    ]
+   ],
+   "note": "The values of Passive Skills that increase Life Recovery from Flasks have been increased to approximately 2 times their previous values, and are now mostly 20% was 10%.",
+   "_reading": "only the 10% small passives (note: 'mostly 20% was 10%'); 15% and notables left"
+  },
+  {
+   "passive": "Life Flask Charge Generation",
+   "replace": [
+    [
+     "10% increased Life Recovery from Flasks",
+     "20% increased Life Recovery from Flasks"
+    ]
+   ],
+   "note": "The values of Passive Skills that increase Life Recovery from Flasks have been increased to approximately 2 times their previous values, and are now mostly 20% was 10%.",
+   "_reading": "only the 10% small passives (note: 'mostly 20% was 10%'); 15% and notables left"
+  },
+  {
+   "passive": "Life Flask Charges",
+   "replace": [
+    [
+     "10% increased Life Recovery from Flasks",
+     "20% increased Life Recovery from Flasks"
+    ]
+   ],
+   "note": "The values of Passive Skills that increase Life Recovery from Flasks have been increased to approximately 2 times their previous values, and are now mostly 20% was 10%.",
+   "_reading": "only the 10% small passives (note: 'mostly 20% was 10%'); 15% and notables left"
+  }
+ ]
+}

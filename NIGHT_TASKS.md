@@ -9,7 +9,7 @@
 - **12-07 23:30 UTC NOTES ARE IN (found by the server, not via Kyle):** poe2db.tw/us/Version_1.0.0 now has the full 1.0.0 notes,
   translated from the Tencent (China) notes (not GGG's English). Saved + split: engine/data/patches/1_0_notes.md, notes_{gems,items,tree,other}.md
   (9ac4ed5). Kyle pinged (asked: go on, or wait for GGG's English?). 3 writer agents started 23:30 (-> 1_0_gems/items/tree.json,
-  not committed by them). Next: checker agent, merge to 1_0.json, validate, commit, PC Dec 7 run. Main session reads notes_other.md.
+  not committed by them). Writers done ~23:45: 1_0_gems.json 127 entries (216 note lines not expressed), 1_0_items.json 102, 1_0_tree.json 45, each 0 fail; notes name NO crit nodes (blanket line only). notes_other read -> 1_0_other_not_expressed.txt. Checker agent running. Next: fix its finds, merge to 1_0.json (gems, items, tree), validate, commit, PC Dec 7 run.
 - 12-07 23:10 UTC: PC job 2 specs done (task 75 (a), calibration_75.json); job 2 sent to PC worker [ebc238] 23:20 (no reply yet;
   told to yield to the notes run). PC watcher hardened: ~/routines/pc_watch.sh, cron every 10 min, pings on any
   done/finished/failed/stopped wording in ~/pc_jobs/*.status or 75+ min quiet (quiet hours -> pending.txt; log ~/routines/pc_watch.log).

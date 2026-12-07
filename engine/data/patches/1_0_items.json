@@ -1,0 +1,847 @@
+{
+ "patch": "1.0 items (uniques, bases) from poe2db's translation of the Tencent notes, fetched 2026-12-07; written 2026-12-08",
+ "_not_expressed": "NOT IN POB (new or renamed in 1.0, or the poe2db translation names a base PoB spells differently; checked against PoB's unique list and data.itemBases): Polar Eye (+60 Spirit, Werewolf Pack), Ezomyr's Glory (Stun Threshold, 15-25% AoE), The Wasted Hours (12% Skill Speed on Full Mana, Idle Hands), bases Cross Spear, Runesmith's Marching Mace, Meteor Hammer, Runic Meteor Hammer, Advanced Warpick, Advanced Spiked Club, Advanced Slim Mace, Advanced/Expert Felled Greatclub, Advanced/Expert Studded Greatclub, Advanced Forge Maul, Forged Maul, Advanced/Expert Oak Greathammer, Arc Quarterstaff, Advanced Long Quarterstaff, Waxed Quarterstaff, Advanced Crescent Quarterstaff, Advanced/Expert Gothic Quarterstaff, Thundering, Twin Spirit, Fortified, Advanced Bombard, Advanced Dyad, Advanced Sturdy, Expert Dyad Crossbows, Warlord Plate, Raven Mantle, Arcane Garb, Reaper's Visage, Garish Vest, Doom Garb, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Calamity Club, Sacred Staff, Layered Buckler, Voltaic Talisman (the 'Advanced'/'Expert' names are likely the Tencent names for PoB's mid/high tier bases, not mapped: a guess). OLD VALUE DOES NOT MATCH POB (left out, likely a translation name mix-up): Helix Spear crit (PoB 5, note 'was 7'; its attack speed is applied), Smithing Hammer in the 'Smithing Hammers, Construct Hammers...' line (PoB 1.45, note 'was 1.4'; the other Smithing Hammer line, 1.45 -> 1.4, is applied), Graceful Quarterstaff (PoB 1.4, note 'was 1.5'), Tense Crossbow level (PoB has none, note 'was 4'), Massive Greathammer level (PoB 77, note 'was 65'), Ceremonial Robe level (PoB 62, note 'was 65'). NO CHANGES-FILE KIND (loader takes gem / base armour-weapon-req-flask-charm / passive / unique only): all rune and socketable lines (Body, Desert, Glacial, Iron, Mind, Stone, Tempest runes on wands/staves/armour/martial weapons, Saqawal's Rune of the Sky, every Legacy-of rune, Celestial and Swift Alloy, Liberation/Acrobatics, Illusion, Fox Idol); all explicit affix tier changes (martial-weapon crit mods to local increased, 'of Unmaking', body armour T1 life, amulet spell damage, ring elemental/chaos damage, cast speed on jewellery/wands/foci/staves, quiver projectile speed and bow damage, crit damage off gloves / crit chance on gloves, Cremating/Entombing/Electrocuting off quivers, of Amanamu, the 18 new weapon suffixes); jewel and Time-Lost jewel mods (Loosed, Gouging, keystone life regen, new mods, bleed/blind/daze/incision/crit removal, attack speed for all weapons), Liquid Despair/Fear/Sorrow/Contempt emotions; base implicit changes (Dyad/Gemini/Twin Spirit rain projectile, Construct/Bleak/Desolate extra bolt, Piercing/Elegant pierce, Blackfire ignite magnitude and 6-36 fire damage, Trarthan Cannon grenade cooldown, Spiked Club range, Plated/Marching/Crown aftershock, Brigand/Marauding armour break, Morning Star sunder, Construct/Fortified Hammer jagged ground, Jade/Akoyan Club glory, Serrated/Toxic Quivers, belt 1-2 charm slots); the wand desecrated prefix swap (Magnitude of Bleeding -> 74-89% Damage over Time); shield class split and Round Shield Parry. NO NUMBER PER BASE: base damage changes of many martial weapons ('too many to list'), two-handers 1.3x one-handers, two-hand added-damage explicits ~9% lower. RULES POB CAN'T EXPRESS (no matching mod wording in PoB's parser or unique text; partial number changes of the same item are in 'changes' where possible): Atziri's Acuity mutated mod swap (mutations not in PoB's unique text); Birth of Fury Firewalker skill, +40-60 Armour, 25% of Armour applies to Fire, no Flammability; Blackflame Withered fire hits only (no number; PoB line kept); Blood Price rework (Attacks gain added Physical equal to 25-33% of Life Cost has no PoB wording, so the whole rework is left out); Candlemaker Chandler's Flame skill; Corona leech vs Ignited enemies and fire leech; Coward's Legacy Cursed with Despair and always on Low Life; Doedre's Tenure +0.1 total Spell Cast Time (PoB's parser has no added cast time, old reduced-cast-speed line kept); Empire's Grasp Sundered Armour on knockback; Gloomform double Evasion while Sprinting and Shadow Illusion; Headhunter corrupted enchant; Infinite Pursuit hazard crit lines and Bone Spear Thicket; Keeper of the Arc Runic Surge (time-varying); Killjoy base type change to Buckled Wraps; Kingsguard -> Biting Gale rework and rename (Deflection on Endurance Charge); Knight-errant Valour rework; Melting Maelstrom one instance; Myris Uxor Executioner buff (no number for the damage vs Low Life); Obern's Bastion of Light; Quatl's Molt Venomous Serpent; Sentry ignite 10% faster per recent ignite; The Taming 25-50% ground chances; Thunderstep Thunderous Impact; Tidebreaker Plummeting Anchor; Venopuncture Shatter on bleeding kill; Flux / Fracturing Orb / Genesis Tree crafting rules; Against the Darkness 'Keystones' wording (PoB says Notable; only the number is changed). NO NUMBER: Runemaster base types of Ab Aeterno / All Alone / Sine Aequo buffed; jewel radius 30% reduced (no PoB radius entry in this format); 7 new Aldur runes; 16 + 14 new jewel mods. DESCRIPTION ONLY: Raven's Flock, Desecrated mods can't be Split, Omen of Sinistral/Dextral Crystallisation, crafted+fractured visuals, Legacy of Powerful Foe rename, Legacy of Kingsguard retired.",
+ "changes": [
+  {
+   "unique": "Runeseeker's Call",
+   "replace": [
+    [
+     "200% increased effect of Socketed Runes",
+     "100% increased effect of Socketed Runes"
+    ]
+   ],
+   "note": "The Runeseeker's Call Unique Wand now has 100% increased effect of Socketed Runes was 200%."
+  },
+  {
+   "unique": "Nightscale",
+   "replace": [
+    [
+     "{range:0.5}(30-50)% increased Critical Hit Chance",
+     "{range:0.5}(30-40)% increased Critical Hit Chance"
+    ]
+   ],
+   "note": "The Nightscale Unique Gauntlets now have 30–40% increased Critical Hit Chance was 30–50%. If you really want to, Divine Orbs can be used on existing items to update the values."
+  },
+  {
+   "unique": "The Ordained",
+   "replace": [
+    [
+     "+(5-8)% to Critical Hit Chance",
+     "+(3-7)% to Critical Hit Chance"
+    ]
+   ],
+   "note": "The Ordained Unique Spear now has +3–7% to base Critical Hit Chance was +5–8%."
+  },
+  {
+   "unique": "Tangletongue",
+   "replace": [
+    [
+     "{variant:2}{range:0.5}+(5-8)% to Critical Hit Chance",
+     "{variant:2}{range:0.5}+(4-6)% to Critical Hit Chance"
+    ]
+   ],
+   "note": "The Tangletongue Unique Spear now has +4–6% to Critical Hit Chance was +5–8%."
+  },
+  {
+   "unique": "Seed of Cataclysm",
+   "replace": [
+    [
+     "{tags:caster}(30-50)% increased Critical Hit Chance for Spells",
+     "{tags:caster}(25-40)% increased Critical Hit Chance for Spells"
+    ]
+   ],
+   "note": "The Seed of Cataclysm Unique Ring now has 25–40% increased Critical Hit Chance for Spells was 30–50%. Divine Orbs can be used on existing items to update the values."
+  },
+  {
+   "base": "Akoyan Spear",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 7.5
+   },
+   "note": "Helix Spears and Akoyan Spears now have 1.55 Attacks per Second was 1.6, and 7.5% base Critical Hit Chance was 7%."
+  },
+  {
+   "base": "Barbarous Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3,
+    "CritChanceBase": 13
+   },
+   "note": "Barbarous Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%."
+  },
+  {
+   "base": "Sinister Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3,
+    "CritChanceBase": 13
+   },
+   "note": "Sinister Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%."
+  },
+  {
+   "base": "Gothic Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3,
+    "CritChanceBase": 13
+   },
+   "note": "Gothic Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%."
+  },
+  {
+   "base": "Elegant Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 8.5
+   },
+   "note": "Elegant Crossbows now have 1.55 Attacks per Second was 1.65 and 8.5% Critical Hit Chance was 5%."
+  },
+  {
+   "base": "Piercing Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 8.5
+   },
+   "note": "Piercing Crossbows now have 1.55 Attacks per Second was 1.65 and 8.5% Critical Hit Chance was 5%."
+  },
+  {
+   "unique": "Ab Aeterno",
+   "replace": [
+    [
+     "{range:0.5}(15-30)% increased Movement Speed",
+     "30% increased Movement Speed"
+    ]
+   ],
+   "note": "Ab Aeterno Unique Boots now grant 30% increased Movement Speed was 15–30%. Divine Orbs can be used on existing versions to update the values."
+  },
+  {
+   "unique": "Birth of Fury",
+   "replace": [
+    [
+     "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to 10% of your maximum Life",
+     ""
+    ]
+   ],
+   "note": "Birth of Fury Unique Boots no longer cause you to leave Ignited Ground while moving, and instead grant the Firewalker Skill. When activated, you stride forward in the glory of Ngamahu, leaving Ignited Ground with every step. Ignites inflicted by this Skill can spread. The Boots now also grant +40–60 Armour, 25% of Armour also applies to Fire damage, and you cannot be inflicted with Flammability. These changes do not affect existing versions."
+  },
+  {
+   "unique": "Candlemaker",
+   "replace": [
+    [
+     "{variant:2}{range:0.5}(20-40)% increased Fire Damage",
+     "{variant:2}{range:0.5}(30-50)% increased Fire Damage"
+    ]
+   ],
+   "note": "The Candlemaker Unique Gauntlets now grant 30–50% increased Fire damage was 20–40%, and grant the Chandler's Flame Skill. This Skill sprays a torrent of flames from your hands, Igniting enemies in front of you. The flames grow stronger the longer you Channel. If a Fire Infusion is available, it is consumed to greatly increase the area and inflict Exposure. Divine Orbs can be used on existing items to update the Fire damage values."
+  },
+  {
+   "unique": "Corona of the Red Sun",
+   "replace": [
+    [
+     "{range:0.5}+(100-150) to Accuracy Rating",
+     "{range:0.5}(40-60)% increased Armour"
+    ]
+   ],
+   "note": "Corona of the Red Sun Unique Helmet no longer grants Accuracy Rating. It now grants 40–60% increased Armour and 5–15% of Physical Attack damage against Ignited enemies Leeched as Life, and Life Leech now recovers based on both Fire and Physical damage. These changes do not affect existing items."
+  },
+  {
+   "unique": "Coward's Legacy",
+   "add": [
+    "5% increased Movement Speed"
+   ],
+   "note": "Coward's Legacy Unique Belt now grants 5% increased Movement Speed, you are Cursed with Despair, and you are always considered to be on Low Life was only while on 75% of maximum Life or below. These changes do not affect existing items."
+  },
+  {
+   "unique": "Edyrn's Tusks",
+   "replace": [
+    [
+     "{variant:2}50% chance to inflict Bleeding on Hit",
+     ""
+    ]
+   ],
+   "note": "Edyrn's Tusks Unique Body Armour no longer grants a 50% chance to inflict Bleeding on Hit. Existing items are unaffected."
+  },
+  {
+   "unique": "Empire's Grasp",
+   "replace": [
+    [
+     "{range:0.5}(10-20)% increased Global Physical Damage",
+     ""
+    ]
+   ],
+   "note": "Empire's Grasp Unique Gloves no longer grant 10–20% increased Global Physical damage. Knocking Back enemies with Fully Broken Armour now inflicts Sundered Armour. This change does not affect existing items."
+  },
+  {
+   "unique": "Foxshade",
+   "replace": [
+    [
+     "10% increased Movement Speed when on Full Life",
+     "20% increased Movement Speed when on Full Life"
+    ],
+    [
+     "{range:0.5}+(50-70) to Evasion Rating",
+     "{range:0.5}+(80-120) to Evasion Rating"
+    ]
+   ],
+   "note": "Foxshade Unique Body Armour now grants 20% increased Movement Speed while on Full Life was 10%, and +80–120 to Evasion Rating was +50–70. Divine Orbs can be used on existing items to update these values."
+  },
+  {
+   "unique": "Gloomform",
+   "replace": [
+    [
+     "{range:0.5}(100-150)% increased Evasion Rating",
+     "{range:0.5}(100-150)% increased Evasion and Energy Shield"
+    ]
+   ],
+   "note": "Gloomform Unique Body Armour now grants 100–150% increased Evasion and Energy Shield was 100–150% increased Evasion Rating. This change affects existing versions. It now also doubles Evasion Rating while Sprinting and grants the Shadow Illusion Skill. While the Skill is active, each Dodge Roll creates a short-lived Shade. Shades created this way have 1 Life and explode if destroyed by an enemy Hit. Being Hit while Sprinting also triggers the same explosion."
+  },
+  {
+   "unique": "Headhunter",
+   "replace": [
+    [
+     "{range:0.5}+(20-40) to Strength",
+     "{range:0.5}+(10-20) to Strength"
+    ],
+    [
+     "{range:0.5}+(20-40) to Dexterity",
+     "{range:0.5}+(10-20) to Dexterity"
+    ]
+   ],
+   "note": "Headhunter Unique Heavy Belt now grants +10–20 to Strength was +20–40 and +10–20 to Dexterity was +20–40. Using Divine Orbs on existing items may make the values worse. Corrupting Headhunter now has a chance to grant a special Corrupted Enchantment that replaces a specific Leech modifier with another specific modifier."
+  },
+  {
+   "unique": "Icefang Orbit",
+   "replace": [
+    [
+     "(10-20)% chance to Poison on Hit",
+     ""
+    ],
+    [
+     "(15-25)% increased Magnitude of Poison you inflict",
+     "(25-35)% increased Magnitude of Poison you inflict"
+    ]
+   ],
+   "note": "Icefang Orbit Unique Ring no longer grants a 10–20% chance to Poison on Hit, and instead grants 25–35% increased Magnitude of Poison you inflict. Divine Orbs can be used on existing items to update the Poison Magnitude values."
+  },
+  {
+   "unique": "The Infinite Pursuit",
+   "replace": [
+    [
+     "\n10% increased Movement Speed",
+     "\n15% increased Movement Speed"
+    ],
+    [
+     "{range:0.5}(80-100)% increased Chance to be afflicted by Ailments when Hit",
+     ""
+    ],
+    [
+     "{variant:2}25% increased Movement Speed while affected by an Ailment",
+     ""
+    ]
+   ],
+   "note": "The Infinite Pursuit Unique Boots now have 10–20% increased Critical Hit Chance for Hazards and 50% increased Critical Damage Bonus for Hazards, and grant the Bone Spear Thicket Skill. Stomp the ground to cause a field of Bone Spears to burst from the ground in front of you. The Bone Spears last for a duration and explode when touched by an enemy, dealing damage and inflicting Maim and Impale. The Boots no longer have increased chance to be inflicted with Ailments when Hit, nor 25% increased Movement Speed while affected by an Ailment. They now have 15% increased Movement Speed was 10%. Divine Orbs can be used on existing items to update the Movement Speed value."
+  },
+  {
+   "unique": "Killjoy",
+   "replace": [
+    [
+     "LevelReq: 16",
+     "LevelReq: 45"
+    ],
+    [
+     "{range:0.5}(30-60)% increased Evasion and Energy Shield",
+     "{range:0.5}(70-100)% increased Evasion and Energy Shield"
+    ],
+    [
+     "{range:0.5}+(30-50) to maximum Life",
+     "{range:0.5}+(60-90) to maximum Life"
+    ]
+   ],
+   "add": [
+    "{range:0.5}Gain (25-35) Life per enemy killed"
+   ],
+   "note": "The Killjoy Unique Gloves now use the Buckled Wraps base type, now have a level requirement of 45 was 16, and grant 25–35 Life per enemy killed. These changes do not affect existing items. They now have 70–100% increased Evasion Rating and Energy Shield was 30–60%, and +60–90 to maximum Life was +30–50. Divine Orbs can be used on existing items to get these new values."
+  },
+  {
+   "unique": "Quatl's Molt",
+   "replace": [
+    [
+     "{range:0.5}+(17-23)% to Chaos Resistance",
+     "{range:0.5}+(17-31)% to Chaos Resistance"
+    ]
+   ],
+   "note": "Quatl's Molt Unique Body Armour now grants the Venomous Serpent Skill. While the Skill is active, venom is stored during Sprinting. When the Sprint ends, the Skill is triggered, releasing the stored venom to deal damage to surrounding enemies and inflict Corrupting Poison. It also now has +17–31% to Chaos Resistance was +17–31%. Divine Orbs can be used on existing items to attempt to roll a higher Chaos Resistance value, but they cannot grant the new Skill."
+  },
+  {
+   "unique": "Redemption",
+   "replace": [
+    [
+     "Gain 1 Explosive Rhythm every (2-3) times you use a Grenade Skill",
+     "Gain 1 Explosive Rhythm every (1-2) times you use a Grenade Skill"
+    ]
+   ],
+   "note": "The Redemption Unique Crossbow now grants 1 stack of Explosive Rhythm every 1–2 Grenade Skills used was every 2–3 Grenade Skills. Divine Orbs can be used on existing items to update the values."
+  },
+  {
+   "unique": "The Sentry",
+   "replace": [
+    [
+     "{variant:2}+(30-50) to Accuracy Rating",
+     ""
+    ],
+    [
+     "+20% to Fire Resistance",
+     "+(20-30)% to Fire Resistance"
+    ]
+   ],
+   "note": "The Sentry Unique Quarterstaff no longer grants Accuracy. It now causes your Ignites to deal Damage 10% faster for each Ignite you've inflicted Recently, up to a maximum of 200% faster. Existing items are not affected by these changes. It also now has +20–30% to Fire Resistance was 20%; Divine Orbs can be used on existing items to update this value."
+  },
+  {
+   "unique": "Thunderstep",
+   "replace": [
+    [
+     "{range:0.5}(40-60)% increased Evasion Rating",
+     "{range:0.5}(80-100)% increased Evasion Rating"
+    ],
+    [
+     "{variant:2}{range:0.5}(10-20)% increased Movement Speed",
+     "{variant:2}{range:0.5}(15-25)% increased Movement Speed"
+    ]
+   ],
+   "add": [
+    "{range:0.5}+(10-15) to Dexterity"
+   ],
+   "note": "The Thunderstep Unique Boots have been reworked and can be obtained again. They now have 80–100% increased Evasion Rating, 15–25% increased Movement Speed, +10–15 to Dexterity, +30–50% to Lightning Resistance, and grant the Thunderous Impact Skill. Thunderous Impact is triggered when you land after using a Leap Skill. Thunderous Impact slams the ground with the power of thunder, dealing Attack Damage that is not based on your equipped weapon and leaving Shocked Ground in the area. Existing items are not affected by these changes."
+  },
+  {
+   "unique": "Tidebreaker",
+   "replace": [
+    [
+     "{range:0.5}(120-150)% increased Physical Damage",
+     "{range:0.5}(140-180)% increased Physical Damage"
+    ]
+   ],
+   "note": "The Tidebreaker Unique Mace now has 140–180% increased Physical Damage was 120–150%. Divine Orbs can be used on existing items to update the values. It also now grants the Plummeting Anchor Skill. After you Heavy Stun a Rare or Unique enemy, the Sea King will help you call down a giant anchor. After a short delay, the anchor falls onto the target and Slams the ground, dealing massive damage and Crushing enemies."
+  },
+  {
+   "unique": "The Unborn Lich",
+   "replace": [
+    [
+     "{variant:10}{desecrated}(20-30)% chance to inflict Bleeding on Hit",
+     "{variant:10}{desecrated}(40-50)% increased Pin Buildup"
+    ]
+   ],
+   "note": "The Desecrated prefix on The Unborn Lich Unique Staff no longer grants 20–30% chance to inflict Bleeding on Hit, and instead grants 40–50% increased Pin buildup."
+  },
+  {
+   "unique": "Venopuncture",
+   "replace": [
+    [
+     "(10-20)% chance to inflict Bleeding on Hit",
+     ""
+    ]
+   ],
+   "note": "The Venopuncture Unique Ring no longer grants 10–20% chance to inflict Bleeding on Hit, and instead causes Bleeding enemies you kill with Hits to Shatter. Existing items are not affected."
+  },
+  {
+   "unique": "Against the Darkness",
+   "replace": [
+    [
+     "Notable Passive Skills in Radius also grant +(8-12) to Spirit",
+     "Notable Passive Skills in Radius also grant +(6-8) to Spirit"
+    ]
+   ],
+   "note": "The relevant modifier on the Against the Darkness Unique Jewel now causes Keystones in radius to also grant +6–8 to Spirit was +8–12."
+  },
+  {
+   "base": "Winged Spear",
+   "weapon": {
+    "AttackRateBase": 1.6
+   },
+   "note": "Winged Spears, Runic Winged Spears and Soaring Spears now have 1.6 Attacks per Second was 1.7."
+  },
+  {
+   "base": "Runeforged Winged Spear",
+   "weapon": {
+    "AttackRateBase": 1.6
+   },
+   "note": "Winged Spears, Runic Winged Spears and Soaring Spears now have 1.6 Attacks per Second was 1.7."
+  },
+  {
+   "base": "Soaring Spear",
+   "weapon": {
+    "AttackRateBase": 1.6
+   },
+   "note": "Winged Spears, Runic Winged Spears and Soaring Spears now have 1.6 Attacks per Second was 1.7."
+  },
+  {
+   "base": "War Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spears, Runic War Spears, Swift Spears, Flying Spears and Cross Spears now have 1.55 Attacks per Second was 1.6."
+  },
+  {
+   "base": "Runeforged War Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spears, Runic War Spears, Swift Spears, Flying Spears and Cross Spears now have 1.55 Attacks per Second was 1.6."
+  },
+  {
+   "base": "Swift Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spears, Runic War Spears, Swift Spears, Flying Spears and Cross Spears now have 1.55 Attacks per Second was 1.6."
+  },
+  {
+   "base": "Flying Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spears, Runic War Spears, Swift Spears, Flying Spears and Cross Spears now have 1.55 Attacks per Second was 1.6."
+  },
+  {
+   "base": "Helix Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Helix Spears and Akoyan Spears now have 1.55 Attacks per Second was 1.6, and 7.5% base Critical Hit Chance was 7%."
+  },
+  {
+   "base": "Construct Hammer",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Smithing Hammers, Construct Hammers and Fortified Hammers now have 1.3 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Fortified Hammer",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Smithing Hammers, Construct Hammers and Fortified Hammers now have 1.3 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Plated Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Maces, Marching Maces, Runesmith's Marching Maces and Crown Maces now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Marching Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Maces, Marching Maces, Runesmith's Marching Maces and Crown Maces now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Crown Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Maces, Marching Maces, Runesmith's Marching Maces and Crown Maces now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Warpick",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Warpick, Advanced Warpick, Warpick and Strife Pick now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Strife Pick",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Warpick, Advanced Warpick, Warpick and Strife Pick now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Smithing Hammer",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Spiked Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Brigand Mace",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Jade Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Calescent Hammer",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Molten Hammer",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Marauding Mace",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Akoyan Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45."
+  },
+  {
+   "base": "Slim Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Advanced Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per Second was 1.55."
+  },
+  {
+   "base": "Flared Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Advanced Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per Second was 1.55."
+  },
+  {
+   "base": "Flanged Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Advanced Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per Second was 1.55."
+  },
+  {
+   "base": "Felled Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.2
+   },
+   "note": "Felled Greatclub, Advanced Felled Greatclub and Expert Felled Greatclub now have 1.2 Attacks per Second was 1.1."
+  },
+  {
+   "base": "Studded Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.15
+   },
+   "note": "Studded Greatclub, Advanced Studded Greatclub and Expert Studded Greatclub now have 1.15 Attacks per Second was 1.1."
+  },
+  {
+   "base": "Forge Maul",
+   "weapon": {
+    "AttackRateBase": 1.1
+   },
+   "note": "Forge Maul, Advanced Forge Maul, Forged Maul and Anvil Maul now have 1.1 Attacks per Second was 1.05."
+  },
+  {
+   "base": "Anvil Maul",
+   "weapon": {
+    "AttackRateBase": 1.1
+   },
+   "note": "Forge Maul, Advanced Forge Maul, Forged Maul and Anvil Maul now have 1.1 Attacks per Second was 1.05."
+  },
+  {
+   "base": "Oak Greathammer",
+   "weapon": {
+    "AttackRateBase": 1.05
+   },
+   "note": "Oak Greathammer, Advanced Oak Greathammer, Expert Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per Second was 1."
+  },
+  {
+   "base": "Ironwood Greathammer",
+   "weapon": {
+    "AttackRateBase": 1.05
+   },
+   "note": "Oak Greathammer, Advanced Oak Greathammer, Expert Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per Second was 1."
+  },
+  {
+   "base": "Massive Greathammer",
+   "weapon": {
+    "AttackRateBase": 1
+   },
+   "note": "Massive Greathammer now has 1 Attack per Second was 1.1."
+  },
+  {
+   "base": "Hefty Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.25
+   },
+   "note": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per Second was 1.3."
+  },
+  {
+   "base": "Skullcrusher Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.25
+   },
+   "note": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per Second was 1.3."
+  },
+  {
+   "base": "Barrier Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Guardian Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Aegis Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Long Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Bolting Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Steelpoint Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Slicing Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Bladed Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Striking Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Razor Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4."
+  },
+  {
+   "base": "Crescent Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Graceful Quarterstaff, Waxed Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Advanced Crescent Quarterstaff now have 1.4 Attacks per Second was 1.5."
+  },
+  {
+   "base": "Lunar Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Graceful Quarterstaff, Waxed Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Advanced Crescent Quarterstaff now have 1.4 Attacks per Second was 1.5."
+  },
+  {
+   "base": "Dreaming Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Graceful Quarterstaff, Waxed Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Advanced Crescent Quarterstaff now have 1.4 Attacks per Second was 1.5."
+  },
+  {
+   "base": "Alloy Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.65
+   },
+   "note": "Alloy Crossbows now have 1.65 Attacks per Second was 1.7."
+  },
+  {
+   "base": "Blackfire Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.5
+   },
+   "note": "Blackfire Crossbows now have 1.5 Attacks per Second was 1.6."
+  },
+  {
+   "base": "Bleak Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 1.0
+   },
+   "note": "Bleak Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.00 second Reload Time was 0.8 seconds."
+  },
+  {
+   "base": "Bombard Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Bombard Crossbows now have 1.55 Attacks per Second was 1.65."
+  },
+  {
+   "base": "Construct Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Construct Crossbows now have 1.55 Attacks per Second was 1.6."
+  },
+  {
+   "base": "Dyad Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 0.8
+   },
+   "note": "Dyad Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds."
+  },
+  {
+   "base": "Desolate Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 1.0
+   },
+   "note": "Desolate Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.00 second Reload Time was 0.8 seconds."
+  },
+  {
+   "base": "Engraved Crossbow",
+   "weapon": {
+    "ReloadTimeBase": 0.6
+   },
+   "note": "Engraved Crossbows now have a 0.6 second Reload Time was 0.8 seconds."
+  },
+  {
+   "base": "Painted Crossbow",
+   "weapon": {
+    "ReloadTimeBase": 0.6
+   },
+   "note": "Painted Crossbows now have a 0.6 second Reload Time was 0.8 seconds."
+  },
+  {
+   "base": "Siege Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Siege Crossbows now have 1.55 Attacks per Second was 1.65."
+  },
+  {
+   "base": "Stout Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Stout Crossbows now have 1.45 Attacks per Second was 1.55."
+  },
+  {
+   "base": "Sturdy Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Sturdy Crossbows now have 1.45 Attacks per Second was 1.55."
+  },
+  {
+   "base": "Gemini Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 0.8
+   },
+   "note": "Gemini Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds."
+  },
+  {
+   "base": "Varnished Crossbow",
+   "weapon": {
+    "ReloadTimeBase": 0.6
+   },
+   "note": "Varnished Crossbows now have a 0.6 second Reload Time was 0.8 seconds."
+  },
+  {
+   "base": "Blacksteel Tower Shield",
+   "req": {
+    "level": 61
+   },
+   "note": "The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Dueling Wand",
+   "req": {
+    "level": 61
+   },
+   "note": "The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Engraved Bracers",
+   "req": {
+    "level": 61
+   },
+   "note": "The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Heavy Bow",
+   "req": {
+    "level": 61
+   },
+   "note": "The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Utility Wraps",
+   "req": {
+    "level": 61
+   },
+   "note": "The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Wyrm Quarterstaff",
+   "req": {
+    "level": 61
+   },
+   "note": "The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Execratus Hammer",
+   "req": {
+    "level": 57
+   },
+   "note": "The Execrator Hammer Base Type now has a Level Requirement of 57 was 55."
+  },
+  {
+   "base": "Paralysing Staff",
+   "req": {
+    "level": 54
+   },
+   "note": "The Paralysing Staff Base Type now has a Level Requirement of 54 was 52."
+  }
+ ]
+}
