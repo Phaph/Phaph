@@ -1,4 +1,11 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-07 22:15 UTC (NOTES DAY, read first):** 1.0 notes expected ~23:00 UTC (3 pm Pacific, Kyle's guess) at
+  https://pathofexile2.com/community/patch-notes . The server can't read it (JS-only page; forum 403, Reddit 403,
+  poe2db no 1.0 page): Kyle messages "notes are out", then the PC worker (session "PC worker [ebc238]", started 12-07
+  ~22:00 UTC, Chrome tools on) fetches the text in Chrome into the repo, then PATCH_1_0_PRECHECK.md "Notes day" plan.
+  PC worker never answered the 12-07 readiness test (maybe held for Kyle's OK): fallback = Kyle pastes the notes.
+  Keepalive fixed 12-07 (idle = screen text unchanged; tmux window_activity had blocked every nudge since 12-05 21:30 UTC).
+  Before the notes: read the 12-05 Saturday sweep, write PC job 2 specs (task 75), harden the PC watcher.
 - 12-05 (late): 31 more 1.0 gems captured (91 pages); overpowered candidates + reveal ranking in PATCH_1_0_PRECHECK.md; Dec 7 PC run plan in PC_TODO.md.
 - **2026-11-30 19:40: no keepalive-sized task left.** Open tasks: 29 (no game data), 34 / 53 (PC, ladder), 56 / 57 (Kyle), 66 (big-patch
   notes practice: roadmap week 3, starts 12-02; heavy usage, needs a session with spare usage). Checked PC_TODO.md and the roadmap:
