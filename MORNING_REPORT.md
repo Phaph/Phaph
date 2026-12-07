@@ -1,31 +1,31 @@
-# Morning report, Sunday 6 Dec 2026
+# Morning report, Monday 2026-12-07
 
-## Overnight
-- The full Saturday check of all 23 builds (one per ascendancy) ran from 05:40 UTC Saturday to 07:10 UTC today, about 25.5 hours. All 23 finished. None crashed and none hung, so no timeouts.
-- The usual 04:00 UTC nightly check was skipped today because the server was still busy with the Saturday run. That is expected.
-- Message held back overnight (now cleared): "Breaker queue finished: sweep (0 failed)."
-- Job status: the Breaker queue is finished and idle.
-
-## Results
-- **0 of 23 builds passed every check.**
-- Most common failure: **"slow" on all 23.** Each build took 42 to 105 minutes, and the limit is 20. Slowest: Tactician (105 min), Spirit Walker (102), Disciple of Varashta (99). Fastest: Lich (42), Shaman (45).
-- Second failure: **too few skills at endgame** on 2 builds. Lich has 5 and Shaman has 4.
-- Highest damage: Bonestorm Chronomancer 6.65M, Bonestorm Infernalist 4.64M, Flame Breath Oracle 4.35M. Lowest: Rain of Arrows Pathfinder 0.30M and Rain of Arrows Deadeye 0.67M.
-
-## Things that look off (not checked yet)
-- **Both bow builds are far below everything else** (0.30M and 0.67M; every other build is 1.1M or more). Earlier notes already listed bows as weak, but neither build was looked at last night.
-- **The Lich and Shaman builds use too few skills.** Not looked into.
-- **Speed hasn't moved.** This run used one machine at full load, so its times may not compare directly with the weekday runs (30 to 60 min). That is a guess I haven't checked.
-- **No new Breaker leads overnight.** The last lead results are PC job 1 from 5 Dec (Bonestorm on a wand is #1 for mapping).
+Note: this check-in could not run `git pull` (blocked by its permissions), so it read the copy already on the server.
 
 ## Server session
-- Finished: PC job 1 (the baseline before the 1.0 patch), merged on 5 Dec; the Dec 7 rehearsal; the 1.0 placeholder gems (tools only, not live); and the plan for patch-notes day.
-- Working on now: nothing is running. Next is patch-notes day (Dec 7) and the patched half of the PC run.
-- Waiting for Kyle: nothing is blocked. Two open questions, both low priority: whether Whetstone should try several slot orders (my suggestion: not by default), and whether the class-weapon rule should change.
+- Last entries in the task list (12-05 and 12-06): the Dec 7 test run was rehearsed and works, the unpatched starting point for
+  patch day was built on the PC (job 1, done 12-06), and task 75 was added (check our search against the community's top 0.5 builds).
+- Next up: the PC's patch-notes run for 1.0 (its second half, the patched game), as planned in PC_TODO.md.
+- Still open: 29 (freeze numbers, needs 1.0 game files), 34 and 53 (need the PC / a browser), 56 (yours), 75 (a PC job).
+- Waiting for you: nothing blocking. Two old questions stay open: whether Whetstone guides should try several gear orders
+  (Claude says not by default), and whether Whetstone should keep its class-weapon rule.
+
+## Held-back messages
+- 09:05 UTC: "Breaker queue finished: sweep (0 failed)." The queue's status says the same.
+
+## Nightly sweep (5 builds, finished 08:05 UTC)
+- 5 of 5 finished, 0 crashed, 0 hung. 0 of 5 passed every check: all 5 are too slow (36 to 71 minutes; the limit is 20).
+  Being too slow is the only failure, as on every night.
+- Same 5 builds as on 12-02 (Blood Mage, Titan, Disciple, Witchhunter, Oracle). Same skills and the same top damage
+  (2.03M, 3.21M, 4.29M, 2.49M, 4.35M), so nothing changed in what gets built.
+- But each build took 14-20% longer than on 12-02 (3004 vs 2502 s, 2368 vs 2086, 4276 vs 3654, 2815 vs 2445, 2169 vs 1812).
+  Not looked into. A guess, not checked: the server was busier, or something added since 12-02 costs time.
+- Witchhunter's endgame number (2.49M) is again below its middle stage (3.20M), but its boss damage rises (1.46M to 2.59M),
+  so it trades clearing speed for boss damage, which is by design. Every build's boss damage goes up at the last stage.
+- Mageblood is worn at the last stage in 5 of 5 builds; Megalomaniac in 2.
+- No bugs or new Lodestone leads tonight.
 
 ## 3 most useful next steps
-1. Before notes day, find out why the two bow builds are so low. It is either a real weakness or a bug.
-2. Look at why Lich and Shaman end up with only 4 or 5 skills.
-3. Keep the server free for patch-notes day (Dec 7). After that, return to build speed. The skill search is now the biggest part of the time.
-
-Note: `git pull` was blocked by this session's permissions, so this report may not include commits pushed overnight.
+1. Run the patched half of the Dec 7 PC job once the 1.0 notes are out (PC_TODO.md).
+2. Find out why tonight's builds were 14-20% slower than on 12-02 with the same results.
+3. Task 75 on the PC: build the community's top 0.5 builds and compare them with our top picks.
