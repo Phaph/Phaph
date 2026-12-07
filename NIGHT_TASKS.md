@@ -6,6 +6,9 @@
   PC worker never answered the 12-07 readiness test (maybe held for Kyle's OK): fallback = Kyle pastes the notes.
   Keepalive fixed 12-07 (idle = screen text unchanged; tmux window_activity had blocked every nudge since 12-05 21:30 UTC).
   Before the notes: read the 12-05 Saturday sweep, write PC job 2 specs (task 75), harden the PC watcher.
+- **12-08 ~00:15 UTC, KYLE: do nothing with the Chinese (Tencent) notes; wait for GGG's official English notes.** The Tencent-based
+  files are parked in engine/data/patches/tencent_draft_unused/ (do not use); PC worker told to cancel the patched run (job 2 may run).
+  On official notes: redo the notes-day plan from scratch on them.
 - **12-07 23:30 UTC NOTES ARE IN (found by the server, not via Kyle):** poe2db.tw/us/Version_1.0.0 now has the full 1.0.0 notes,
   translated from the Tencent (China) notes (not GGG's English). Saved + split: engine/data/patches/1_0_notes.md, notes_{gems,items,tree,other}.md
   (9ac4ed5). Kyle pinged (asked: go on, or wait for GGG's English?). 3 writer agents started 23:30 (-> 1_0_gems/items/tree.json,
