@@ -6,7 +6,17 @@
   PC worker never answered the 12-07 readiness test (maybe held for Kyle's OK): fallback = Kyle pastes the notes.
   Keepalive fixed 12-07 (idle = screen text unchanged; tmux window_activity had blocked every nudge since 12-05 21:30 UTC).
   Before the notes: read the 12-05 Saturday sweep, write PC job 2 specs (task 75), harden the PC watcher.
-- 12-07 23:10 UTC: PC job 2 specs done (task 75 (a), calibration_75.json). Still open before notes: read the 12-05 Saturday sweep, harden the PC watcher.
+- 12-07 23:10 UTC: PC job 2 specs done (task 75 (a), calibration_75.json); job 2 sent to PC worker [ebc238] 23:20 (no reply yet;
+  told to yield to the notes run). PC watcher hardened: ~/routines/pc_watch.sh, cron every 10 min, pings on any
+  done/finished/failed/stopped wording in ~/pc_jobs/*.status or 75+ min quiet (quiet hours -> pending.txt; log ~/routines/pc_watch.log).
+  First run sent 2 stale pings (job 1 done, 12-07 sweep finished) before its state existed.
+  12-05 Saturday sweep read (24db008, 23 builds, one at a time, 05:40 12-05 -> 07:10 12-06): 23 of 23 finished, 0 errors,
+  all 'slow' (42-105 min). New fails: Lich 'only 5 skills at endgame' (11-29: none), Shaman 'only 4' (11-29: 5); not looked into.
+  Uber boss dps >= Mid boss in 23 of 23; Uber total < Mid total in 5 (Witchhunter, Gemling, Martial Artist, Invoker, Acolyte):
+  the by-design boss trade. Mageblood at Uber in 20 of 23. Same skill as 11-29 in 19 (Earthquake -> Slam x3, -> Rapid Shot x1).
+  Total build time 25.4 h, same as 11-29's 25.4 h, while weekday sweeps showed -27 to -46% per build: the same builds took
+  far longer on 12-05 than on their weekday nights (Witchhunter 2445 s 12-02 vs 4526 s; Gemling 3203 s 12-03 vs 5134 s,
+  identical dps). Guess, not checked: the reveal-rank container and the Dec 7 rehearsal (2 cpus) ran beside it on 12-05 (8 cores).
 - 12-05 (late): 31 more 1.0 gems captured (91 pages); overpowered candidates + reveal ranking in PATCH_1_0_PRECHECK.md; Dec 7 PC run plan in PC_TODO.md.
 - **2026-11-30 19:40: no keepalive-sized task left.** Open tasks: 29 (no game data), 34 / 53 (PC, ladder), 56 / 57 (Kyle), 66 (big-patch
   notes practice: roadmap week 3, starts 12-02; heavy usage, needs a session with spare usage). Checked PC_TODO.md and the roadmap:
