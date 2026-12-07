@@ -1,0 +1,124 @@
+<!-- Source: https://poe2db.tw/us/Version_1.0.0 , fetched 2026-12-07 23:04 UTC by the Whetstone server session (curl, HTML stripped to text). poe2db says: translated from the Tencent (China) patch notes; names new in 1.0 are translations and may differ from GGG's English wording. Format: 'new value was old value'. Not GGG's English notes. -->
+
+## Player Changes
+- Reworked Corrupted Blood. This debuff now causes the target to lose additional Life when taking damage. By default, Corrupted Blood on players and monsters can build up to a maximum of half of their maximum Life. When Life is lost from damage, an equal amount of Corrupted Blood is removed, doubling that Life loss. If the Life lost exceeds the amount of Corrupted Blood that can be removed, the excess is not doubled. Overflowing Life Recovery harmlessly removes Corrupted Blood. Hits that inflict Corrupted Blood cannot also remove Corrupted Blood.
+- The base duration of Poison is now 3 seconds was 2 seconds.
+- The Passive Skill Tree, Corrupted base type modifiers and Jewels no longer grant chance to Poison.
+- The maximum number of Charm Slots is now 6 was 3.
+- The Critical Weakness debuff now grants +1% to Critical Hit Chance was +1% to base Critical Hit Chance, so it is no longer affected by the Hit's percentage Critical Hit Chance modifiers. The default duration is now 8 seconds was 4 seconds, and it now stacks up to 10 times was 20.
+- The base duration of Armour Break and Fully Broken Armour on enemies is now 15 seconds was 12 seconds.
+- Fully Broken Armour now causes the target to take 25% increased Physical Damage was 20%.
+- Sundered Armour now causes the target to take 25% more Physical Damage was 20%.
+- Impale is now easier to inflict, and new options for improving Impale have been added to the Passive Skill Tree. The default maximum number of Impale stacks is now 20 was 60.
+- Removing Impale from a Poisoned target now causes an explosion, dealing secondary Physical Damage equal to the Impale's stored damage to that target and all other targets within 1.5 metres. This damage is not affected by any damage modifiers.
+- Hits that can inflict Impale now can never remove Impale. The Dreadfist Unique Gauntlets no longer have the "Critical Hits cannot remove Impale" modifier, as their "Critical Hits inflict Impale" modifier now prevents Critical Hits from removing Impale.
+- Freeze or Pin on enemies can now be Consumed multiple times before the Immobilised state ends. By default, Freeze or Pin can be Consumed once on Normal and Magic enemies, twice on Rare enemies, and 3 times on Unique monsters. Enemies only gain the corresponding immunity once the Consume limit has been reached and the debuff has been fully removed. There are other ways to increase the number of times these effects can be Consumed.
+- The Withered debuff now causes the target to take 5% increased Damage over Time was 5% increased Chaos Damage taken, stacking up to 10 times.
+- Jagged Ground now has a base duration of 4 seconds. Active Skill descriptions have been updated accordingly. Support Gems and other sources that use the 4 second base duration now only state the conditions under which they create Jagged Ground.
+- Jagged Ground now applies 40% reduced Movement Speed to enemies within it by default.
+- The Archon of Undeath buff now grants 25% more Damage to Undead Minions was applied to all Minions and 100% increased Cooldown Recovery Rate for Command Skills of Undead Minions was 200% more Cooldown Recovery Rate for Command Skills. It still grants 100% more maximum number of Minions summoned by Temporary Minion Skills.
+- Combo now always starts to decay after 6 seconds; previously this was set individually by each Skill Gem and Support Gem.
+- While Dual Wielding, attacks that hit with both weapons at once now always use the average Attack Speed of both weapons. Previously this was handled differently by different Skills. Skills that alternate weapons with each use still use the Attack Speed of the weapon used for that use.
+- While Dual Wielding, attacks Triggered by Hits with a weapon now always use that weapon's damage. Other Triggered attacks now always alternate between both weapons.
+- Reworked animation-driven movement in player Skills, such as stepping forward to Hit enemies or leaping into the air to slam. The specific changes are as follows:
+- If the movement occurs at the start of the Skill and is in roughly the same direction the player was moving before using the Skill, the movement distance is now increased by the player's Movement Speed modifiers. Previously, many of these Skills would cause your character to abruptly lose momentum when used while moving quickly, which this change prevents. Movement Speed has the greatest effect on movement distance at the start of the Skill, then gradually decreases as the Skill progresses, with the exact amount varying by Skill.
+- Movement distance is now shortened as Skill speed increases. This reduces situations where repeatedly using certain attacks with large built-in movement at high Attack Speed was faster than running. Many Melee Attacks already used this rule and did not need further adjustment.
+- Movement can now path around obstacles to some extent in situations where it previously couldn't, reducing cases where your character gets stuck on small pieces of terrain or other enemies.
+- None of the above changes apply to dashes, teleports, large leaps, or other cases where movement is a main component of the Skill itself. Most of these Skills could already path around obstacles.
+- In the few cases where a player's Power is used, players now have 1 Power was 5.
+- Companions now have their own Revive timer and Revive after 15 seconds. Non-Companion Minions still Revive after 7.5 seconds.
+## Ascendancy Changes
+### Oracle
+- The Harmony Within Ascendancy Passive Skill now also grants 50% increased Cost Efficiency to Skills used by Totems.
+- Inevitable Critical Hits granted by the Forced Outcome Keystone now have 50% less Critical Damage Bonus for each time you failed to Critically Hit was 30%.
+- The Primal Sting Keystone revealed by The Unseen Path now gives you a 50% chance to Poison enemies that are not Poisoned was 30%, and Poisons inflicted on non-Poisoned targets have 30% increased Magnitude was 80%.
+### Tactician
+- The Whoever Pays Best Ascendancy Passive Skill now allows Skills to store up to twice their maximum Glory. This Passive's previous effect of removing the limit on the number of Banners you can place is now a default mechanic.
+### Witchhunter
+- The barrier of the Sorcery Ward Skill granted by the Obsessive Rituals Ascendancy Passive Skill can now take Elemental Damage equal to 30% of the sum of your Armour and Evasion Rating, up to a maximum of 5,000 was 32,000.
+### Blood Mage
+- Added a new Ascendancy Passive Skill, Blood Dominion, which grants the Domination Skill. After a short delay, it Curses all targets in an area, and Cursed monsters are summoned under your control for a short duration when defeated.
+- The Blood Barbs Ascendancy Passive Skill has been reworked and now grants the Exsanguinate Skill. This Skill turns your blood into chaining tendrils of blood that spray out in a cone in front of you. Enemies hit by the tendrils take Physical Damage and have Corrupted Blood inflicted on them.
+- The Tide of Blood Ascendancy Passive Skill has been reworked. It now requires the Vitality Siphon Passive Skill to be allocated first, and grants the Blood Vessel Skill. While active, this Skill stores blood equal to a portion of the Life you recover from Leech. When used, it violently sprays out the stored blood, damaging nearby enemies over a short duration.
+- Removed the Gore Spike Ascendancy Passive Skill.
+### Infernalist
+- The Pyromantic Pact Ascendancy Passive Skill has been reworked. It now grants the Pyromantic Pact Skill and causes you to gain 5% of Damage as extra Fire Damage. This Skill causes your non-Channelling Spells to cost additional Mana based on your maximum Mana, and deal extra Fire Damage based on your current Mana. Both effects are doubled while on High Mana.
+- Hellhounds summoned by the Loyal Hellhound Ascendancy Passive Skill are no longer considered Companions, and now have a Command Skill that causes them to charge at a target and explode, dealing Fire Damage.
+- Added a new Ascendancy Passive Skill, Loyal Pack, which causes you to summon 2 additional Hellhounds. Loyal Hellhound must be allocated before this Passive can be allocated.
+- Added a new Ascendancy Passive Skill, Vassal of Kosis, which grants the Demon Magus Skill. This Skill summons a Reviving Demon Magus, which casts the Spells socketed in it.
+- Added a new multiple-choice Ascendancy Passive Skill, Infernal Pact. Pact Skills consume a percentage of a resource to apply a buff to you and Allies in an area. The options are as follows:
+- Grants the Pact of Beidat Skill. Forms a Pact that continuously drains your Mana while active. When cast, Sacrifices all of your Undead Minions to grant you Beidat's Tithe. You and Allies within the Pact's area deal more Spell Damage and recover Mana on Kill.
+- Grants the Pact of Ghorr Skill. Forms a Pact that continuously drains your Life while active, and spawns a swarm of Withering Flies every few seconds. You and Allies within the Pact's area deal more Damage over Time and recover Life on Kill.
+- Grants the Pact of Kosis Skill. Forms a Pact that continuously drains your Energy Shield and interrupts its Recharge while active. You and Allies within the Pact's area have more Minion Damage and recover Energy Shield on Kill. Whenever any Ally within the Pact's area gets a Kill, all Allied Minions within the area gain 1 Soul.
+- The Beidat's Gaze, Beidat's Hand and Beidat's Will Ascendancy Passive Skills now each Reserve 33% of maximum Life was 25%.
+- The Altered Flesh Ascendancy Passive Skill now causes 15% of Physical Damage taken to be taken as Fire Damage was 20% of Physical Damage taken as Chaos Damage.
+- Removed the Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills.
+### Acolyte of Chayula
+- Added a new Ascendancy Passive Skill, Order of the Guardians, which grants the Flamekeeper Companion. The Flamekeeper attacks using the Quarterstaff socketed in this Skill.
+- Added a new Ascendancy Passive Skill, Shared Teachings, which grants the Way of the Dreamer skill. This skill lets you take the place of the Flamekeeper and detonate the body you leave behind. Melee Hits from you and the Flamekeeper grant each other Flame-Forged, with each stack causing Attacks to gain Extra Chaos Damage.
+- The Unravelling Ascendancy Passive Skill now requires Waking Dream to be allocated first, and is now a multiple-choice Passive with 4 options. One option retains the original effect of Unravelling, while the other 3 options are as follows:
+- Your Chaos Damage also contributes to Freeze buildup.
+- Your Chaos Damage also contributes to Flammability and Ignite Magnitude.
+- Your Chaos Damage also contributes to Shock Chance.
+- The Chayula's Gift Ascendancy Passive Skill now also causes 20% of Physical Damage taken to be taken as Chaos Damage.
+- Removed the Inner Turmoil Ascendancy Passive Skill.
+## Passive Skill Tree Changes
+- As the Passive Skill Tree changes involve a large number of additions, removals and modifications, a free Passive Skill Tree reset has been provided to existing characters.
+- Added a new Keystone, Emergency Aid, to the southeast of the Duelist and Mercenary starting area. When your Companions are on Low Life, they use your Life Flasks.
+- Added a new Keystone, Withering Collapse, to the northeast of the Witch and Sorceress starting area. Withered you inflict also causes targets to take increased Chaos Damage from Hits. You cannot deal Damage over Time.
+- Added a new Keystone, Indomitable Will, to the northwest of the Witch and Sorceress starting area. Modifiers that increase Stun Threshold or Ailment Threshold by a percentage of maximum Energy Shield instead increase them by the same percentage of maximum Mana.
+- Added a new Keystone, Embrace the Night, to the northeast of the Shadow and Monk starting area. You have no Spirit, a base maximum Nightguard of 100, and +10 to maximum Nightguard per level. When you take damage, a corresponding amount is first Reserved from your Nightguard, and only the remaining damage is taken from your Life or Energy Shield. Nightguard Reservation lasts 5 seconds.
+- Added 140 new Duelist-themed Passive Skills to the Duelist and Mercenary area of the Passive Skill Tree.
+- Added 166 new Shadow-themed Passive Skills to the Shadow and Monk area of the Passive Skill Tree.
+- Added 31 new Huntress-themed Passive Skills to the Huntress and Ranger area of the Passive Skill Tree.
+- Added 22 new Breach-themed Passive Skills to the Warrior area of the Passive Skill Tree.
+- Added 20 new Passive Skills to the Passive Skill Tree that synergise with Shard skills.
+- Added 37 new Totem Passive Skills to the Warrior and Druid area of the Passive Skill Tree.
+- Added 23 new Passive Skills related to Physical Spells and Pin to the Witch and Sorceress area of the Passive Skill Tree.
+- Added 23 new Mana Flask Passive Skills to the Witch and Sorceress area of the Passive Skill Tree.
+- Added 35 new Flask Passive Skills to the Huntress and Ranger area of the Passive Skill Tree.
+- Added 12 new Decay Passive Skills to the Witch and Sorceress area of the Passive Skill Tree.
+- Added 5 new Recoup Speed Passive Skills to the Druid area of the Passive Skill Tree. Small Passives that grant Recoup now provide 4% was 3%.
+- Added 8 new Passive Skills related to Ignite speed and Fire Damage to the Mercenary area of the Passive Skill Tree.
+- Reworked the Unwavering Stance Keystone. You cannot be Light Stunned. Hits taken while Sprinting build up 35% of a Heavy Stun, rather than Heavy Stunning you outright. Sprinting bonuses are halved.
+- Passive Skills that previously granted bonuses during Flask Effect now instead grant bonuses for a fixed duration. When using a Flask, you usually want to refill your Life or Mana as quickly as possible to get back into the fight. Previously, the Flask Effect would be removed once the resource was full, meaning that empowering your Flasks could sometimes actually shorten the duration of the additional bonuses. Now, the bonuses last for a fixed duration, so you can get their full benefit even when investing in Flask Passive Skills.
+- The values of Small Passives that grant Mana Flask Recovery rate have been increased to approximately 2.5 times their previous values, and are now mostly 25% was 10%.
+- The values of Passive Skills that increase Life Recovery from Flasks have been increased to approximately 2 times their previous values, and are now mostly 20% was 10%.
+- The values of Passive Skills that grant Flask Charges per second have been increased to approximately 2.5 times their previous values, and are now mostly 0.25 Charges per second was 0.1.
+- Chance to Blind and chance to Daze have been removed from the Passive Skill Tree, and replaced with damage or other modifiers related to Blind, Daze and Stun.
+- Chance to Impale has been removed from the Passive Skill Tree.
+- Removed sources of Armour Break from the Passive Skill Tree.
+- With a few exceptions, increases to Critical Hit Chance have been removed or replaced on the Passive Skill Tree.
+- Removed sources of increased maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree, retaining only the Notables that previously granted +2 to maximum of a type of Charge. These Notables now grant +1 to maximum of the corresponding Charge type.
+- Notables that previously granted +1 to maximum of a type of Charge now instead have increased values for the other stats they are paired with.
+- The Quickening Notable now grants 6% increased Skill Speed was 10%.
+- The Arcane Alchemy Notable now grants 0.25 Mana Flask Charges per second was 0.1.
+- The Arcane Mixtures Notable now grants 10% increased Cast Speed if you've used a Mana Flask in the past 8 seconds was if you've used a Mana Flask Recently.
+- The Battle Fervour Notable now grants 4% increased Skill Speed was 5%.
+- The Viper's Pact Notable now grants Companions a 10% chance to Poison on Hit was 40%, and grants 16% increased Magnitude of Poison you inflict.
+- The Dominion Notable now causes Archon Buffs on you to have 65% less effect was 50% reduced effect.
+- The Electrotherapy Notable now grants 20% increased Electrocution duration, and no longer grants 5% increased Skill Speed.
+- The Flashfire Notable now grants 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% per Endurance Charge consumed Recently. The surrounding Small Passives now grant 18% increased Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% increased Fire Damage per Endurance Charge consumed Recently.
+- The Ursine Fury Notable now grants 25% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds was 30% if you've consumed a Frenzy Charge Recently, and 5% increased Skill Speed was 10% if you've consumed a Frenzy Charge Recently.
+- The Hardy Traveller Notable now grants 0.25 Life Flask Charges per second was 0.1, and 25% increased Life Flask Charges gained was 20%.
+- The Deep Gulps Notable now causes Life Flasks used on you to grant Guard equal to 8% of the Flask's Life Recovery for 4 seconds was 8% of Life Recovery per second. It also now grants 30% increased Life Recovery from Flasks was 20%.
+- The Honed Instincts Notable now grants 6% increased Skill Speed was 8% and 10% increased Projectile Speed was 8%.
+- The Lightning Quick Notable now grants 6% increased Attack and Cast Speed with Lightning Skills was 8%.
+- The Overwhelm Notable now grants 25% increased Damage with Two-Handed Weapons was 40%, and no longer has 5% reduced Attack Speed.
+- The Bottled Notable now grants 0.33 Life Flask Charges per second was 0.15.
+- The Rallying Stand Notable has been reworked. It now removes all Damaging Ailments from you when you place a Banner, and grants 15% increased Aura Magnitude for Banner Skills.
+- The Invigorating Vitality Notable now also grants 5% increased Skill Speed and 20% increased Flask Effect Duration.
+- The Return to Nature Notable now grants 25% increased Damage if you've killed Recently, and 20% increased Skill Effect Duration for Plant Skills was 50% increased Armour Break inflicted by Overgrown Plant Skills.
+- The Spirit Of The Wolf Notable now grants 6% increased Skill Speed while Shapeshifted was 8%.
+- The Rending Earth Notable now grants Mace Slam Skills you use yourself a 20% chance to cause an additional Aftershock was 10%, and no longer grants Mace Strike Skills a 10% chance to deal Splash Damage.
+- The Staunching Notable now grants 0.25 Life Flask Charges per second was 0.1.
+- The Swift Claw Notable now grants 8% increased Skill Speed while Shapeshifted was 10%.
+- The Symbol of Defiance Notable has been reworked. When you place a Banner, recover 8% of maximum Life and 8% of maximum Mana.
+- The Wellspring Notable has been reworked. It now grants 40% increased Mana Recovery from Flasks, and 30% of Mana Recovery from Flasks also applies to Life.
+- Passive Skills that previously increased Critical Damage Bonus if you've consumed a Power Charge Recently now instead apply if you've consumed a Power Charge in the past 8 seconds.
+- Passive Skills that previously increased Armour if you've consumed an Endurance Charge Recently now instead apply if you've consumed an Endurance Charge in the past 8 seconds.
+- The first two Small Passives at the Monk start now grant 10% increased Attack Damage was 4% increased Skill Speed.
+- Small Passives that grant both Attack Speed and Companion Attack Speed now grant 3% increased Attack Speed to Companions was 6%.
+- Small Passives that grant Companion Attack Speed now grant 5% increased Attack Speed to Companions was 10%.
+- Small Passives that grant Spear Damage now grant 12% increased Spear Damage was 10%.
+- Small Passives that increase Chaos Damage now grant 13% was 7%.

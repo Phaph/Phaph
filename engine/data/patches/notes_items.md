@@ -1,0 +1,199 @@
+<!-- Source: https://poe2db.tw/us/Version_1.0.0 , fetched 2026-12-07 23:04 UTC by the Whetstone server session (curl, HTML stripped to text). poe2db says: translated from the Tencent (China) patch notes; names new in 1.0 are translations and may differ from GGG's English wording. Format: 'new value was old value'. Not GGG's English notes. -->
+
+## Unique Item Changes
+- The Runemaster base types for Ab Aeterno, All Alone and Sine Aequo have all been buffed.
+- Ab Aeterno Unique Boots now grant 30% increased Movement Speed was 15–30%. Divine Orbs can be used on existing versions to update the values.
+- The Polar Eye Unique Helmet now also grants the Werewolf Pack Skill. Activating this Skill summons a pack of Werewolf companions. The Werewolves explode on death, dealing Cold damage, and can be empowered by Lunar Blessing. The Helmet now also has the unique modifier Pack Leader, and grants +60 Spirit was +100. Divine Orbs can be used on existing items to update them to the lower Spirit value, but the other changes will not apply to existing items.
+- Atziri's Acuity Unique Gauntlets can no longer roll the Mutated modifier "chance to inflict Bleeding on Hit". The replacement modifier grants 30–50% increased Magnitude of Bleeding you inflict.
+- Birth of Fury Unique Boots no longer cause you to leave Ignited Ground while moving, and instead grant the Firewalker Skill. When activated, you stride forward in the glory of Ngamahu, leaving Ignited Ground with every step. Ignites inflicted by this Skill can spread. The Boots now also grant +40–60 Armour, 25% of Armour also applies to Fire damage, and you cannot be inflicted with Flammability. These changes do not affect existing versions.
+- Blackflame Unique Ring: Withered you inflict now also increases Fire Hit damage taken by enemies was increased all Fire damage taken.
+- Blood Price Unique Helmet has been reworked. It now grants 80–100% increased Armour and +180–220 to maximum Life. Enemies in your Presence have at least 10% of their Life Reserved. Attacks gain Added Physical damage equal to 25–33% of their Life Cost, and you have Blood Magic. Existing versions of this Unique are unaffected.
+- The Candlemaker Unique Gauntlets now grant 30–50% increased Fire damage was 20–40%, and grant the Chandler's Flame Skill. This Skill sprays a torrent of flames from your hands, Igniting enemies in front of you. The flames grow stronger the longer you Channel. If a Fire Infusion is available, it is consumed to greatly increase the area and inflict Exposure. Divine Orbs can be used on existing items to update the Fire damage values.
+- Corona of the Red Sun Unique Helmet no longer grants Accuracy Rating. It now grants 40–60% increased Armour and 5–15% of Physical Attack damage against Ignited enemies Leeched as Life, and Life Leech now recovers based on both Fire and Physical damage. These changes do not affect existing items.
+- Coward's Legacy Unique Belt now grants 5% increased Movement Speed, you are Cursed with Despair, and you are always considered to be on Low Life was only while on 75% of maximum Life or below. These changes do not affect existing items.
+- Doedre's Tenure Unique Gauntlets now grant +0.1 to total Spell Cast Time was 15–25% reduced Cast Speed. Existing versions are unaffected.
+- Edyrn's Tusks Unique Body Armour no longer grants a 50% chance to inflict Bleeding on Hit. Existing items are unaffected.
+- Empire's Grasp Unique Gloves no longer grant 10–20% increased Global Physical damage. Knocking Back enemies with Fully Broken Armour now inflicts Sundered Armour. This change does not affect existing items.
+- Ezomyr's Glory Unique Helmet now grants +100–160 to Stun Threshold and 15–25% increased Area of Effect was 10–20%. Divine Orbs can be used on existing items to update the Area of Effect values.
+- Foxshade Unique Body Armour now grants 20% increased Movement Speed while on Full Life was 10%, and +80–120 to Evasion Rating was +50–70. Divine Orbs can be used on existing items to update these values.
+- Gloomform Unique Body Armour now grants 100–150% increased Evasion and Energy Shield was 100–150% increased Evasion Rating. This change affects existing versions. It now also doubles Evasion Rating while Sprinting and grants the Shadow Illusion Skill. While the Skill is active, each Dodge Roll creates a short-lived Shade. Shades created this way have 1 Life and explode if destroyed by an enemy Hit. Being Hit while Sprinting also triggers the same explosion.
+- Headhunter Unique Heavy Belt now grants +10–20 to Strength was +20–40 and +10–20 to Dexterity was +20–40. Using Divine Orbs on existing items may make the values worse. Corrupting Headhunter now has a chance to grant a special Corrupted Enchantment that replaces a specific Leech modifier with another specific modifier.
+- Icefang Orbit Unique Ring no longer grants a 10–20% chance to Poison on Hit, and instead grants 25–35% increased Magnitude of Poison you inflict. Divine Orbs can be used on existing items to update the Poison Magnitude values.
+- The Wasted Hours Unique Gauntlets now have 12% increased Skill Speed while on Full Mana, no longer have 25% increased Attack Speed while on Full Mana, and now grant the Idle Hands Skill. While the Skill is active, your hands act of their own accord, periodically creating a Puppet of you that casts one of your Spells from your first active weapon set. Each time the Puppet casts a different Spell, you gain a stack of a Buff that grants increased Skill Speed. The Puppet can only cast damaging Spells you are able to cast, which must be non-Channelling, non-Buff and have no Cooldown.
+- The Infinite Pursuit Unique Boots now have 10–20% increased Critical Hit Chance for Hazards and 50% increased Critical Damage Bonus for Hazards, and grant the Bone Spear Thicket Skill. Stomp the ground to cause a field of Bone Spears to burst from the ground in front of you. The Bone Spears last for a duration and explode when touched by an enemy, dealing damage and inflicting Maim and Impale. The Boots no longer have increased chance to be inflicted with Ailments when Hit, nor 25% increased Movement Speed while affected by an Ailment. They now have 15% increased Movement Speed was 10%. Divine Orbs can be used on existing items to update the Movement Speed value.
+- Removed the alternating every 5 seconds 40% less Damage taken from Hits or 40% less Damage taken effect from the Keeper of the Arc Unique Helmet. It now grants Runic Surge, which causes you to take 40% less Damage from Hits, with this reduction gradually decreasing to 10% over a duration before increasing back to 40%. It also causes you to take 10% less Damage over Time, with this reduction gradually increasing to 40% over 10 seconds before decreasing again.
+- The Killjoy Unique Gloves now use the Buckled Wraps base type, now have a level requirement of 45 was 16, and grant 25–35 Life per enemy killed. These changes do not affect existing items. They now have 70–100% increased Evasion Rating and Energy Shield was 30–60%, and +60–90 to maximum Life was +30–50. Divine Orbs can be used on existing items to get these new values.
+- The Kingsguard Unique Body Armour has been reworked and renamed to Biting Gale. It now has 70–100% increased Armour, +60–80 to maximum Life and +10–15% to all Elemental Resistances. While you have an Endurance Charge, all Hits against you are Deflected. 10% reduced amount of Damage prevented by Deflection. Lose 1 Endurance Charge when you take Damage from a Deflected Hit.
+- The Knight-errant Unique Boots no longer grant Iron Reflexes. You now gain 1 Valour per metre you move. Valour replaces Rage, and each point grants 1% more Armour and Evasion, up to a maximum of 40% more. They also now grant the following effects, alternating every 5 seconds:
+- 100% increased Armour.
+- 100% increased Evasion Rating.
+- +30–50 to Stun Threshold and Ailment Threshold.
+- The Melting Maelstrom Unique Flask can now only have one instance of its Flask Effect active at a time was unlimited.
+- The Myris Uxor Unique Helmet now grants the Executioner Buff, which grants 100% increased Culling Strike Threshold and increased Damage against enemies on Low Life. The Helmet no longer directly grants 100% increased Culling Strike Threshold. This change does not affect existing items.
+- The Nightscale Unique Gauntlets now have 30–40% increased Critical Hit Chance was 30–50%. If you really want to, Divine Orbs can be used on existing items to update the values.
+- The Obern's Bastion Unique Boots now also grant the Bastion of Light Skill. While stationary, Bastion of Light begins to charge. Once fully charged, it creates Consecrated Ground beneath you and grants you the Bastion of Light Buff, which provides Life Regeneration, Movement Speed, immunity to Elemental Ailments and immunity to Light Stun.
+- The Ordained Unique Spear now has +3–7% to base Critical Hit Chance was +5–8%.
+- Quatl's Molt Unique Body Armour now grants the Venomous Serpent Skill. While the Skill is active, venom is stored during Sprinting. When the Sprint ends, the Skill is triggered, releasing the stored venom to deal damage to surrounding enemies and inflict Corrupting Poison. It also now has +17–31% to Chaos Resistance was +17–31%. Divine Orbs can be used on existing items to attempt to roll a higher Chaos Resistance value, but they cannot grant the new Skill.
+- The description of The Raven's Flock Unique Staff now states the number of Ravens that can join the flock.
+- The Redemption Unique Crossbow now grants 1 stack of Explosive Rhythm every 1–2 Grenade Skills used was every 2–3 Grenade Skills. Divine Orbs can be used on existing items to update the values.
+- The Runeseeker's Call Unique Wand now has 100% increased effect of Socketed Runes was 200%.
+- The Seed of Cataclysm Unique Ring now has 25–40% increased Critical Hit Chance for Spells was 30–50%. Divine Orbs can be used on existing items to update the values.
+- The Sentry Unique Quarterstaff no longer grants Accuracy. It now causes your Ignites to deal Damage 10% faster for each Ignite you've inflicted Recently, up to a maximum of 200% faster. Existing items are not affected by these changes. It also now has +20–30% to Fire Resistance was 20%; Divine Orbs can be used on existing items to update this value.
+- Removed the effect that causes Wind Skills which can be Empowered by Elemental Ground Surfaces to count as being Empowered by Ignited, Shocked and Chilled Ground simultaneously from The Taming Unique Ring. These Wind Skills now have:
+- 25–50% chance to count as being Empowered by Ignited Ground,
+- 25–50% chance to count as being Empowered by Shocked Ground,
+- 25–50% chance to count as being Empowered by Chilled Ground.
+- The Tangletongue Unique Spear now has +4–6% to Critical Hit Chance was +5–8%.
+- The Thunderstep Unique Boots have been reworked and can be obtained again. They now have 80–100% increased Evasion Rating, 15–25% increased Movement Speed, +10–15 to Dexterity, +30–50% to Lightning Resistance, and grant the Thunderous Impact Skill. Thunderous Impact is triggered when you land after using a Leap Skill. Thunderous Impact slams the ground with the power of thunder, dealing Attack Damage that is not based on your equipped weapon and leaving Shocked Ground in the area. Existing items are not affected by these changes.
+- The Tidebreaker Unique Mace now has 140–180% increased Physical Damage was 120–150%. Divine Orbs can be used on existing items to update the values. It also now grants the Plummeting Anchor Skill. After you Heavy Stun a Rare or Unique enemy, the Sea King will help you call down a giant anchor. After a short delay, the anchor falls onto the target and Slams the ground, dealing massive damage and Crushing enemies.
+- The Desecrated prefix on The Unborn Lich Unique Staff no longer grants 20–30% chance to inflict Bleeding on Hit, and instead grants 40–50% increased Pin buildup.
+- The Venopuncture Unique Ring no longer grants 10–20% chance to inflict Bleeding on Hit, and instead causes Bleeding enemies you kill with Hits to Shatter. Existing items are not affected.
+## Item Changes
+- Celestial Alloy, when used on Martial Weapons, now grants 5–8% increased Critical Hit Chance was 5–8% increased Attack Speed.
+- Swift Alloy, when used on Belts, no longer grants 0.75–1 Flask Charges gained per second.
+- Chilling Flux, Blazing Flux, Crackling Flux and Void Flux now each convert 1 random modifier to the corresponding type, and can no longer create multiple modifiers of the same type.
+- Fracturing Orbs can now only be used on Rare items with at least 4 modifiers that can be Split was only required at least 4 modifiers.
+- The description of Desecrated Modifiers now states that they cannot be Split.
+- Runes created through Aldur's Legacies can no longer be socketed into the Unique item of the same name that provided the Rune.
+- Added 7 new Runes to Aldur's Legacies.
+- The Legacy of Bristleboar Rune no longer grants 10 Rage when you take a Critical Hit. Each point of Rage now also grants 1 Life Regeneration per second.
+- The Legacy of Rulebreaker Rune now causes 20% of Hit Damage taken to bypass Energy Shield while you are below half Energy Shield was 25%.
+- The Legacy of Ascetic's Tread Rune now grants 66% reduced Slow Potency of Debuffs on you was your speed was Unaffected by Slows.
+- The Legacy of Hoghunt Rune now grants +3% to Critical Hit Chance was +5%.
+- The Legacy of Runeseeker's Call Rune now grants 65% increased effect of Socketed Runes on Wands was 75%.
+- The Legacy of Kingsguard Rune has been retired. Existing items are not affected.
+- The Legacy of the Smiling Knight Rune now grants Critical Hits 50% chance to Aggravate Bleeding was 100%. Its Bonded Modifier now grants 15% increased Critical Hit Chance was 20%.
+- Removed the 50% chance to inflict Bleeding on Hit and 50% reduced Slow Potency on you effects from the Legacy of Edyrn's Tusks Rune. It now instead grants +120–160 to Physical Thorns Damage.
+- The Legacy of the Blood Thorn Rune now Adds 10–17 Physical Damage was 4–8, and no longer causes Hits to inflict Bleeding. Its Bonded Modifier now grants +5% to Thorns Critical Hit Chance was 10% increased Magnitude of Bleeding you inflict.
+- The Legacy of the Powerful Foe Rune has been renamed to Legacy of the Runefather's Eye.
+- The Bonded Modifier of the Legacy of the Bloom of Malice Rune now grants +10 to Strength was Attacks have 20% chance to inflict Bleeding.
+- The Acrobatics Rune has been renamed to Liberation Rune. When socketed in a weapon, it now grants +1 Charm Slot.
+- The descriptions of Omen of Sinistral Crystallisation and Omen of Dextral Crystallisation now state that they also apply to Alloys. This is a description-only change.
+- The Body Rune, when socketed in Martial Weapons, now Leeches 5/6/7/8% of Physical Damage as Life was 3/4/5/6%. When socketed in Wands or Staves, it grants +30/45/60/75 to maximum Energy Shield was +30/40/50/60. When socketed in Armour, it grants +30/60/75/90 to maximum Life was +30/45/60/75.
+- The Desert Rune, when socketed in Wands or Staves, now grants 12/14/16/18% of Damage as Extra Fire Damage was 6/8/10/12%.
+- The Glacial Rune, when socketed in Wands or Staves, now grants 12/14/16/18% of Damage as Extra Cold Damage was 6/8/10/12%.
+- The Iron Rune, when socketed in Wands or Staves, now grants 25/40/50/60% increased Spell Damage was 20/25/30/35%.
+- The Bonded Modifier of the Iron Rune on Wands or Staves now grants 15% increased Immobilisation buildup was Break Armour equal to 12% of Physical Damage dealt on Critical Hit with Spells.
+- The Mind Rune, when socketed in Martial Weapons, now Leeches 5/6/7/8% of Physical Damage as Mana was 2/3/4/5%.
+- The Stone Rune, when socketed in Armour, now grants +50/80/110/140 to Stun and Ailment Threshold was only +50/75/100/125 to Stun Threshold.
+- The Tempest Rune, when socketed in Wands or Staves, now grants you 12/14/16/18% of Damage as Extra Lightning Damage was 6/8/10/12%.
+- Saqawal's Rune of the Sky, when socketed in Wands or Staves, now grants 7% of Damage as Extra Damage of each Element was 5%.
+- The Illusion Rune can no longer be obtained.
+- The Fox Idol, when socketed in Body Armours, no longer grants the effect of its own Bonded Modifier.
+- Shields are now divided into three item classes: Tower Shields, Crest Shields and Round Shields. These three classes and Bucklers all still count as Shields. Existing items have been updated to their respective new classes.
+- Round Shields now grant Parry was granted Raise Shield.
+- Adjusted the Attack Speed, Critical Hit Chance and base damage of many Martial Weapons. The Attack Speed and Critical Hit Chance changes are listed below. There are too many base damage changes to list individually. All weapons that had their Attack Speed adjusted also had their base damage adjusted.
+- Two-Handed Martial Weapons now deal approximately 1.3 times the damage of One-Handed Martial Weapons was approximately 1.4 times. This affects Quarterstaves, Two Hand Maces and Crossbows.
+- Explicit modifiers that add Physical and Elemental Damage on Two-Handed weapons have also had their values reduced by approximately 9%.
+- Winged Spears, Runic Winged Spears and Soaring Spears now have 1.6 Attacks per Second was 1.7.
+- War Spears, Runic War Spears, Swift Spears, Flying Spears and Cross Spears now have 1.55 Attacks per Second was 1.6.
+- Helix Spears and Akoyan Spears now have 1.55 Attacks per Second was 1.6, and 7.5% base Critical Hit Chance was 7%.
+- Smithing Hammers, Construct Hammers and Fortified Hammers now have 1.3 Attacks per Second was 1.4.
+- Plated Maces, Marching Maces, Runesmith's Marching Maces and Crown Maces now have 1.35 Attacks per Second was 1.4.
+- Meteor Hammers and Runic Meteor Hammers now have 1.35 Attacks per Second was 1.45.
+- Warpick, Advanced Warpick, Warpick and Strife Pick now have 1.4 Attacks per Second was 1.45.
+- Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45.
+- Advanced Spiked Club now has 1.4 Attacks per Second was 1.5.
+- Slim Mace, Advanced Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per Second was 1.55.
+- Felled Greatclub, Advanced Felled Greatclub and Expert Felled Greatclub now have 1.2 Attacks per Second was 1.1.
+- Studded Greatclub, Advanced Studded Greatclub and Expert Studded Greatclub now have 1.15 Attacks per Second was 1.1.
+- Forge Maul, Advanced Forge Maul, Forged Maul and Anvil Maul now have 1.1 Attacks per Second was 1.05.
+- Oak Greathammer, Advanced Oak Greathammer, Expert Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per Second was 1.
+- Massive Greathammer now has 1 Attack per Second was 1.1.
+- Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per Second was 1.3.
+- Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per Second was 1.4.
+- Barbarous Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4.
+- Crescent Quarterstaff, Graceful Quarterstaff, Waxed Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Advanced Crescent Quarterstaff now have 1.4 Attacks per Second was 1.5.
+- Sinister Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Gothic Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Advanced Gothic Quarterstaff now has 13% base Critical Hit Chance was 12%.
+- The implicit modifier on Dyad Crossbows, Gemini Crossbows and Twin Spirit Crossbows now causes Rain skills to fire 1 additional Projectile was loaded 1 additional bolt. This change does not affect existing items.
+- Construct Crossbows, Bleak Crossbows and Desolate Crossbows now have an implicit modifier causing them to load 1 additional bolt. This change does not affect existing items.
+- The implicit modifier on Piercing Crossbows and Elegant Crossbows now causes bolts to Pierce 1 additional target was 20–30% chance to Pierce an Enemy. This change does not affect existing items.
+- The implicit modifier on Blackfire Crossbows now grants 30–40% increased Magnitude of Ignite, and the weapon now deals 6–36 Fire Damage. Existing Blackfire Crossbows are unaffected.
+- Trarthan Cannon Crossbows now also have an implicit modifier granting 15–25% increased Cooldown Recovery Rate for Grenade Skills. This change does not affect existing items.
+- Alloy Crossbows now have 1.65 Attacks per Second was 1.7.
+- Blackfire Crossbows now have 1.5 Attacks per Second was 1.6.
+- Bleak Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.00 second Reload Time was 0.8 seconds.
+- Bombard Crossbows now have 1.55 Attacks per Second was 1.65.
+- Thundering Crossbows now have 1.55 Attacks per Second was 1.65.
+- Construct Crossbows now have 1.55 Attacks per Second was 1.6.
+- Dyad Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds.
+- Desolate Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.00 second Reload Time was 0.8 seconds.
+- Elegant Crossbows now have 1.55 Attacks per Second was 1.65 and 8.5% Critical Hit Chance was 5%.
+- Engraved Crossbows now have a 0.6 second Reload Time was 0.8 seconds.
+- Twin Spirit Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.1 second Reload Time was 0.8 seconds.
+- Painted Crossbows now have a 0.6 second Reload Time was 0.8 seconds.
+- Piercing Crossbows now have 1.55 Attacks per Second was 1.65 and 8.5% Critical Hit Chance was 5%.
+- Fortified Crossbows now have 1.45 Attacks per Second was 1.55.
+- Advanced Bombard Crossbows now have 1.6 Attacks per Second was 1.65 and a 0.65 second Reload Time was 0.6 seconds.
+- Advanced Dyad Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds.
+- Advanced Sturdy Crossbows now have 5% Critical Hit Chance was 7%.
+- Expert Dyad Crossbows now have 1.55 Attacks per Second was 1.6, a 0.5 second Reload Time was 0.75 seconds and 10% Critical Hit Chance was 7%.
+- Siege Crossbows now have 1.55 Attacks per Second was 1.65.
+- Stout Crossbows now have 1.45 Attacks per Second was 1.55.
+- Sturdy Crossbows now have 1.45 Attacks per Second was 1.55.
+- Gemini Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds.
+- Varnished Crossbows now have a 0.6 second Reload Time was 0.8 seconds.
+- The Tense Crossbow Base Type now has a Level Requirement of 5 was 4.
+- The Warlord Plate, Raven Mantle and Arcane Garb Base Types now have a Level Requirement of 67 was 68.
+- The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff.
+- The Sacred Staff Base Type now has a Level Requirement of 58 was 56.
+- The Execrator Hammer Base Type now has a Level Requirement of 57 was 55.
+- The Paralysing Staff Base Type now has a Level Requirement of 54 was 52.
+- The Layered Buckler and Voltaic Talisman Base Types now have a Level Requirement of 45 was 46.
+- Expert Gothic Quarterstaff now has 1.5 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Added 18 new suffixes that can roll on weapons.
+- Spiked Club and Advanced Spiked Club now have an implicit modifier granting 25% increased Melee Strike Range with this weapon. Existing items are unaffected.
+- Plated Mace, Marching Mace, Expert Marching Mace and Crown Mace now have an implicit modifier granting Empowered Slams a 20–25% chance to cause an Aftershock. Existing items are unaffected.
+- Brigand Mace now has an implicit modifier causing Hits to Break 15–25 Armour. Existing items are unaffected.
+- Marauding Mace now has an implicit modifier causing Hits to Break 150–250 Armour. Existing items are unaffected.
+- Morning Star now has an implicit modifier granting a 15–20% chance to inflict Sundered Armour when Hitting Enemies with Fully Broken Armour. Existing items are unaffected.
+- The implicit modifier on Construct Hammer and Fortified Hammer now grants Slam Skills a 25% chance to create Jagged Ground was 40% chance to Daze on Hit. Existing items are unaffected.
+- The implicit modifier on Jade Club and Akoyan Club now grants 1 Glory when you kill an Enemy was Always Hits. Existing items are unaffected.
+- Critical Hit Chance modifiers on Martial Weapons now grant increased local Critical Hit Chance for the weapon, with the tier 1 value being 57–66% increased was +4.41–5% to Critical Hit Chance. Lower tiers have been adjusted accordingly. Existing items are unaffected.
+- The "of Unmaking" modifier now grants 35–40% increased Critical Hit Chance was 35–38%. Using a Divine Orb on existing items can roll the better values.
+- Critical Damage Bonus modifiers can no longer roll on Gloves.
+- Critical Hit Chance modifiers can now roll on Gloves.
+- The tier 1 maximum Life modifier on Body Armours now grants +225–250 was +200–214. Lower tiers have been adjusted accordingly.
+- Added 16 new Jewel modifiers related to the Duelist, Shadow and Warrior.
+- Added 14 new Time-Lost Jewel modifiers related to the Duelist, Shadow and Warrior.
+- All Jewels that affect Passive Skills in a radius now have 30% reduced radius. This change also affects Unique and existing items.
+- The relevant modifier on the Against the Darkness Unique Jewel now causes Keystones in radius to also grant +6–8 to Spirit was +8–12.
+- Concentrated Liquid Despair now grants increased Magnitude of Ailments when used on Emeralds was Critical Hit Chance for Attacks.
+- Concentrated Liquid Despair now grants increased Skill Effect Duration when used on Sapphires was Critical Hit Chance for Spells.
+- Ancient Concentrated Liquid Despair now grants increased Magnitude of Ailments when used on Emeralds was Critical Hit Chance for Attacks.
+- Ancient Concentrated Liquid Despair now grants increased Skill Effect Duration when used on Sapphires was Critical Hit Chance for Spells.
+- Concentrated Liquid Fear now grants Critical Damage Bonus on all Jewels was Warcry Speed, Critical Damage Bonus for Attacks or Critical Damage Bonus for Spells.
+- Ancient Concentrated Liquid Fear now grants Critical Damage Bonus on all Jewels was Warcry Speed, Critical Damage Bonus for Attacks or Critical Damage Bonus for Spells.
+- Ancient Potent Liquid Sorrow, when used on any Time-Lost Jewel, now upgrades its radius to Large, but causes Small Passives in radius to have 25% reduced effect was had no reduction.
+- The +1 Prefix Modifier allowed and +1 Suffix Modifier allowed granted to Jewels by Potent Liquid Contempt and Ancient Liquid Contempt are now considered Fractured Modifiers.
+- The "Loosed" Time-Lost Jewel modifier now grants 1–2% increased Damage with Crossbow Attacks was 2–3%.
+- The "Gouging" Time-Lost Jewel modifier now grants 1–2% increased Damage with Bow Attacks was 2–3%.
+- The Time-Lost Jewel modifier that causes Keystones in radius to also grant Regeneration of a percentage of maximum Life per second now grants 0.1–0.15% was 0.03–0.07%.
+- Modifiers granting a chance to inflict Bleeding on Hit can no longer appear on Jewels, Radius Jewels, Corruption outcomes on Maces, or Desecration outcomes.
+- Modifiers granting a chance to Blind, Daze or inflict Incision on Hit can no longer appear on Jewels.
+- Attack Speed modifiers on Jewels now apply to all weapon types. Attack Speed modifiers that only apply to specific weapon types no longer appear.
+- Critical Hit Chance modifiers no longer appear on Jewels.
+- The Desecrated prefix on Wands "27–38% increased Magnitude of Bleeding you inflict" has been replaced with "74–89% increased Damage over Time".
+- Serrated Quivers no longer have an implicit modifier granting Attacks a 20–30% chance to inflict Bleeding, and instead have an implicit modifier granting Attack Hits a 15–20% chance to Maim Enemies. Existing items are unaffected.
+- Desecrated modifiers granting Attack Hits a chance to inflict Incision can no longer appear.
+- The implicit modifier on Belts now grants +1–2 Charm Slots was +1–3.
+- The tier 1 increased Spell Damage modifier on Amulets now grants 39–45% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Fire Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Cold Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Lightning Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Chaos Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Cast Speed modifier on Jewellery now grants 21–24% was 25–28%. Lower tiers have been adjusted accordingly.
+- The tier 1 modifier for increased Cast Speed on Wands and Foci now grants 28–30% was 33–35%. Lower tiers have been adjusted accordingly.
+- The tier 1 modifier for increased Cast Speed on Staves now grants 43–48% was 50–52%. Lower tiers have been adjusted accordingly.
+- The Cremating modifier, which adds Fire Damage to Attacks, can no longer appear on Quivers.
+- The Entombing modifier, which adds Cold Damage to Attacks, can no longer appear on Quivers.
+- The Electrocuting modifier, which adds Lightning Damage to Attacks, can no longer appear on Quivers.
+- The tier 1 modifier for increased Projectile Speed on Quivers now grants 36–40% was 42–46%. Lower tiers have been adjusted accordingly.
+- The tier 1 modifier for increased Damage with Bow Skills on Quivers now grants 41–45% was 51–58%. Lower tiers have been adjusted accordingly.
+- The implicit modifier on Toxic Quivers now grants 15–25% increased Magnitude of Poison you inflict was 20–30% chance to Poison on Hit with Attacks.
+- The of Amanamu modifier on Gloves, which grants a chance to Daze on Hit, can no longer appear.
+- Mourning Amulets, Portent Amulets, Vacant Amulets and Corona Amulets generated through the Genesis Tree are no longer always Normal rarity.
+- Item modifiers that are both crafted and Fractured are now visually easier to distinguish.

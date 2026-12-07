@@ -1,0 +1,348 @@
+<!-- Source: https://poe2db.tw/us/Version_1.0.0 , fetched 2026-12-07 23:04 UTC by the Whetstone server session (curl, HTML stripped to text). poe2db says: translated from the Tencent (China) patch notes; names new in 1.0 are translations and may differ from GGG's English wording. Format: 'new value was old value'. Not GGG's English notes. -->
+
+# 1.0.0 Content Update — Path of Exile 2 Full Release
+Translated from the Tencent (China) patch notes. Names that already exist in the game use their official English names; names new in 1.0 have no official English yet and are translated, so they may differ from GGG's final wording.
+Balance changes: new value was old valueShow/hide old values
+## Contents
+- 1.0.0 Content Update — Path of Exile 2 Full Release
+- New Content and Features
+- Conquerors of Wraeclast League
+- Endgame Changes
+- League Mechanic Changes
+- General Changes and Improvements
+- Player Changes
+- Ascendancy Changes
+- Passive Skill Tree Changes
+- Skill Changes
+- Support Gem Changes
+- Unique Item Changes
+- Item Changes
+- Monster Changes
+- Quest Changes
+- User Interface Changes
+- Microtransaction Changes
+- Bug Fixes
+## 1.0.0 Content Update — Path of Exile 2 Full Release
+### The Complete Six-Act Campaign
+- The full release adds Acts 5 and 6, bringing the story of Path of Exile 2 to its conclusion. Return to a catastrophe-ravaged Oriath, carve your way through, and put an end to the threat of the Twilight Order and the Beast once and for all!
+- Acts 5 and 6 contain over 24 different areas to explore, each with its own unique discoveries.
+- Face 18 new Unique Bosses and take on over 20 new Elite Rare Monster encounters.
+## New Content and Features
+- Added a new playable class: the Duelist.
+- Added a new playable class: the Shadow.
+- Added two new Ascendancy Classes for the Duelist: the Knight and the Master-at-Arms.
+- Added two new Ascendancy Classes for the Shadow: the Assassin and the Infiltrator.
+- Added over 40 new Sword Base Types.
+- Added over 20 new Dagger Base Types.
+- Added over 20 new Trap Base Types.
+- Added over 120 other new Base Types.
+- Added a new Socketable: Soul Core of Vizoma.
+- Added a new Unique: Call of the Abyss.
+- Added a new Unique: Aegis Aurora.
+- Added a new Unique: Agnerod.
+- Added a new Unique: Ancestral Commander.
+- Added a new Unique: Ashwalker.
+- Added a new Unique: Belmond's Bandolier.
+- Added a new Unique: Belmond's Bane.
+- Added a new Unique: Bluetongue.
+- Added a new Unique: Bonemelt.
+- Added a new Unique: Conqueror's Edict.
+- Added a new Unique: Crimson Cradle.
+- Added a new Unique: Daresso's Hoodie.
+- Added a new Unique: Deathknell.
+- Added a new Unique: Death's Hand.
+- Added a new Unique: Domhan's Grudge.
+- Added a new Unique: Dreadroar.
+- Added a new Unique: Duskblight.
+- Added a new Unique: Edge of Convergence.
+- Added a new Unique: Elysium.
+- Added a new Unique: Ervig's Bane.
+- Added a new Unique: Feast of Decay.
+- Added a new Unique: Fell Shadow.
+- Added a new Unique: Fidelio.
+- Added a new Unique: Fidelio.
+- Added a new Unique: Gatebreaker.
+- Added a new Unique: Greenfang.
+- Added a new Unique: Hand of the Lord.
+- Added a new Unique: Hand of the Black Wail.
+- Added a new Unique: Harmless.
+- Added a new Unique: Hinekora's Will.
+- Added a new Unique: Into Exile.
+- Added a new Unique: Kaom's Steady Stride.
+- Added a new Unique: Keeper's Offering.
+- Added a new Unique: Loyal Edge.
+- Added a new Unique: Moonhowl.
+- Added a new Unique: Nightstep.
+- Added a new Unique: Oro's Sacrifice.
+- Added a new Unique: Penitence.
+- Added a new Unique: Reach of Night.
+- Added a new Unique: Redblade.
+- Added a new Unique: Regal Reins.
+- Added a new Unique: Requiem.
+- Added a new Unique: Riptide Hunter.
+- Added a new Unique: Sapping Rod.
+- Added a new Unique: Screaming Captive.
+- Added a new Unique: Seven-League Step.
+- Added a new Unique: Shattered Moon.
+- Added a new Unique: Shiverblade.
+- Added a new Unique: Siegebreaker.
+- Added a new Unique: Sorei's Radiance.
+- Added a new Unique: Sorrowveil.
+- Added a new Unique: Spikehail.
+- Added a new Unique: Stalwart Hymn.
+- Added a new Unique: The Celestial Embrace.
+- Added a new Unique: The Flame of Hope.
+- Added a new Unique: The Hallowed Reign.
+- Added a new Unique: The Honoured Dead.
+- Added a new Unique: The Leviathan.
+- Added a new Unique: The Long River.
+- Added a new Unique: The Sands of Time.
+- Added a new Unique: The Thaumaturge's String.
+- Added a new Unique: The Wanderer.
+- Added a new Unique: The Watcher in Darkness.
+- Added a new Unique: Willowflame Greaves.
+- Added a new Unique: Windripper.
+- Added a new Unique: Winter's Bite.
+- Added a new Unique: Zaradi's Fury.
+- Added a new Skill: Arcane Parry.
+- Added a new Skill: Blade of Thunder.
+- Added a new Skill: Blade of Night.
+- Added a new Skill: Blade Blast.
+- Added a new Skill: Blade Vortex.
+- Added a new Skill: Blind Fury.
+- Added a new Skill: Bloodsoaked Blade.
+- Added a new Skill: Charged Slash.
+- Added a new Skill: Cloak of Darkness.
+- Added a new Skill: Cluster Trap.
+- Added a new Skill: Cobra Lash.
+- Added a new Skill: Concussive Trap.
+- Added a new Skill: Contingency Plan.
+- Added a new Skill: Cyclone.
+- Added a new Skill: Detonate.
+- Added a new Skill: Duplicity.
+- Added a new Skill: Earthrend.
+- Added a new Skill: Echoing Strike.
+- Added a new Skill: Eclipse.
+- Added a new Skill: Electrocution Trap.
+- Added a new Skill: Engage.
+- Added a new Skill: Ethereal Knives.
+- Added a new Skill: Exsanguinate.
+- Added a new Skill: Fire Trap.
+- Added a new Skill: Freezing Trap.
+- Added a new Skill: Gladiator's Prowess.
+- Added a new Skill: Grim Bargain.
+- Added a new Skill: Haemorrhage.
+- Added a new Skill: Intimidate.
+- Added a new Skill: Lacerate.
+- Added a new Skill: Molten Forge.
+- Added a new Skill: Null Trap.
+- Added a new Skill: Perforate.
+- Added a new Skill: Pestilent Volley.
+- Added a new Skill: Poison Trap.
+- Added a new Skill: Rain of Steel.
+- Added a new Skill: Rending Dash.
+- Added a new Skill: Sand Scour.
+- Added a new Skill: Sand Surge.
+- Added a new Skill: Scavenge.
+- Added a new Skill: Seething Metal.
+- Added a new Skill: Shadow Assault.
+- Added a new Skill: Shadow Extraction.
+- Added a new Skill: Shock and Awe.
+- Added a new Skill: Smoke Cloak.
+- Added a new Skill: Slicing Winds.
+- Added a new Skill: Soul Extraction.
+- Added a new Skill: Viper Strike.
+- Added a new Skill: Whirling Blades.
+- Added a new Skill: Whispers of the Damned.
+- Added a new Skill: Worldcutter.
+- Added a new Lineage Support Gem: Blacktongue's Lesson.
+- Added a new Lineage Support Gem: Wolfbane.
+- Added a new Lineage Support Gem: Siri's Lure.
+- Added a new Lineage Support Gem: Innocence's Ambition.
+- Added a new Lineage Support Gem: Lanra's Hurricane.
+- Added a new Lineage Support Gem: Meginord's Hubris.
+- Added a new Lineage Support Gem: Ngamahu's Flame.
+- Added a new Lineage Support Gem: Sevira's Devotion.
+- Added a new Lineage Support Gem: Sevira's Malice.
+- Added a new Lineage Support Gem: Shiras' Thirst.
+- Added a new Lineage Support Gem: Sorei's Wrath.
+- Added a new Lineage Support Gem: Verdant Lure.
+- Added a new Support Gem: Abundant Remnants I.
+- Added a new Support Gem: Abundant Remnants II.
+- Added a new Support Gem: Amplify.
+- Added a new Support Gem: Ancestral Advantage.
+- Added a new Support Gem: Ancestral Inferno.
+- Added a new Support Gem: Armour Implosion.
+- Added a new Support Gem: Atmospheric Mana.
+- Added a new Support Gem: Blade Burst.
+- Added a new Support Gem: Blood Harvest.
+- Added a new Support Gem: Bloodvigour.
+- Added a new Support Gem: Breaking Pin.
+- Added a new Support Gem: Cleaving Stance.
+- Added a new Support Gem: Cold Inhibitor.
+- Added a new Support Gem: Combust.
+- Added a new Support Gem: Concealment.
+- Added a new Support Gem: Corrode.
+- Added a new Support Gem: Defensive Stance.
+- Added a new Support Gem: Dismember I.
+- Added a new Support Gem: Dismember II.
+- Added a new Support Gem: Durability II.
+- Added a new Support Gem: Elemental Penetration.
+- Added a new Support Gem: Eroding Sands.
+- Added a new Support Gem: Enhanced Totems.
+- Added a new Support Gem: Excise.
+- Added a new Support Gem: Explosive Retreat.
+- Added a new Support Gem: Fire Inhibitor.
+- Added a new Support Gem: Font of Rage.
+- Added a new Support Gem: From the Frozen Edge.
+- Added a new Support Gem: Galvanic Blades I.
+- Added a new Support Gem: Galvanic Blades II.
+- Added a new Support Gem: Glorious Slaughter.
+- Added a new Support Gem: Gouge.
+- Added a new Support Gem: Lightning Rod.
+- Added a new Support Gem: Swelling Storm.
+- Added a new Support Gem: Impending Doom.
+- Added a new Support Gem: Impaling Blades I.
+- Added a new Support Gem: Impaling Blades II.
+- Added a new Support Gem: Impaling Blades III.
+- Added a new Support Gem: Infernal Empowerment.
+- Added a new Support Gem: Infusion Inhibitor.
+- Added a new Support Gem: Lightning Inhibitor.
+- Added a new Support Gem: Lunar Barrage.
+- Added a new Support Gem: Multitrap.
+- Added a new Support Gem: Open Wounds.
+- Added a new Support Gem: Open Wounds II.
+- Added a new Support Gem: Overloaded Channelling.
+- Added a new Support Gem: Paramount Fury.
+- Added a new Support Gem: Pin.
+- Added a new Support Gem: Preset Fuse.
+- Added a new Support Gem: Prolonged Electrocution.
+- Added a new Support Gem: Puppet Master I.
+- Added a new Support Gem: Puppet Master II.
+- Added a new Support Gem: Quench.
+- Added a new Support Gem: Rescue.
+- Added a new Support Gem: Resilient Shroud I.
+- Added a new Support Gem: Resilient Shroud II.
+- Added a new Support Gem: Sandstorm.
+- Added a new Support Gem: Searing Flame III.
+- Added a new Support Gem: Sharpened Blade.
+- Added a new Support Gem: Shattering Parry.
+- Added a new Support Gem: Easy Target.
+- Added a new Support Gem: Spectral Fusillade.
+- Added a new Support Gem: Spectral Twinshot.
+- Added a new Support Gem: Splintering Ice.
+- Added a new Support Gem: Staggering Ground.
+- Added a new Support Gem: Vampirism.
+- Added a new Support Gem: Volatile Shroud.
+- Added a new Support Gem: Windblade.
+- With the full release, character creation will be closed in the Early Access realm. You will still be able to access all characters created and items obtained during Early Access. You are also welcome to play in the new Conquerors of Wraeclast League or in Standard.
+- Added a Death Recap screen.
+- You can now switch between the mouse-and-keyboard UI and the controller UI in-game.
+- In two-player local co-op, both players can now use their own Path of Exile accounts.
+- Added macOS support for both the standalone and Steam clients of Path of Exile 2.
+- Added Turkish language support for Path of Exile 2.
+- Added support for Advanced Shader Delivery (ASD) on DirectX 12.
+- Continued improvements to audio, art, visual effects and environments.
+## Conquerors of Wraeclast League
+- In the Conquerors of Wraeclast challenge league, join Warrick and his mercenary army to conquer Wraeclast!
+- Explore a new endgame storyline and stop the ancient Blood Lord from awakening. Free new allies, uncover enemy fortifications, deploy troops on the battlefield and lead your army to victory.
+- Recruit battle-hardened soldiers to grow your ranks and take on the enemy forces. Each unit type has its own strengths and weaknesses, so choose your deployments carefully. Once battle begins, cut your way into the enemy's back lines and take out the toughest foes to help your troops win the fight!
+- Small caches of supplies are hidden throughout the areas of the Campaign. Defeat the monsters guarding them and bring the supplies back to Warrick to plan your next move.
+- As you progress through the Campaign, you'll discover over 70 new points of interest where you can recruit troops and take on unique missions.
+- Once you reach the Endgame, work with Warrick to establish strongholds for your growing army. You can join any one of three factions. Each faction's fortresses have their own distinct style, as well as unique troops available for recruitment.
+- Capture castles and search their vaults. Alongside piles of gold and useful items, you'll often find a new crafting material used to reforge equipment. Reforging replaces modifiers you don't want with random Fractured modifiers. These modifiers remain locked on the item even if you craft on it further.
+- Conquerors of Wraeclast also introduces a new real-time Endgame system. You can delegate progress through the Atlas to the commanders under your command.
+- Assign troops and Waystones to a commander and they'll send their army to sweep through maps and bring back rewards.
+- In addition, all players who have completed the Endgame storyline can take part in a new server-wide activity.
+- Work together with other players in your faction to conquer Wraeclast! There are over 100 castles to attack over the course of the league. Taking castles from other factions grants a variety of benefits, such as increased Item Rarity, and access to special maps with lucrative reward modifiers. Any castle held by your faction can be used as a starting point for exploring the Atlas.
+- The new Conquerors of Wraeclast challenge league brings the first challenges to Path of Exile 2. Complete 2, 4, 6 and 8 challenges to earn each piece of the Oathsworn Guard Armour Set. These challenge rewards are only obtainable in this league.
+- Starting from your first challenge, each challenge you complete earns you a piece of the Conquerors of Wraeclast Totem decoration, which you can display in your hideout. The totem pole permanently records the number of challenges you completed this league.
+- 1.0.0 will launch Standard, Hardcore and Solo Self-Found versions of the Conquerors of Wraeclast challenge league. These versions share the same core mechanics and items, and Private Leagues can also be created based on them.
+- The Conquerors of Wraeclast Hardcore league is linked to its corresponding Standard league. When a character dies in the Hardcore league, it can be moved to the Conquerors of Wraeclast Standard league to continue playing.
+## Endgame Changes
+- Defeating a League mechanic's Pinnacle Boss now grants 3 Passive Points for its respective Atlas Passive Tree was 6. Expedition is not affected by this change.
+- Reduced the chance for League content to appear randomly, to smooth the transition from the Campaign into the Endgame. This change no longer applies once you are using Waystones together with Tablets.
+- The drop chance of the following Boss fragments is no longer affected by Tablet modifiers that increase the number of Waystones found in the Area. Waystone Drop Chance modifiers on the Waystone itself can still increase the drop chance of these fragments: Ancient Crisis Fragment, Faded Crisis Fragment, Weathered Crisis Fragment, Origin Cradle and Origin Spark.
+- The following Maps can now be failed. If you die in them, you will not be able to attempt them again: The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls and The Matriarch Halls.
+- Ancient Modifiers no longer appear in City Biomes.
+- Doryani's Atlas option Damming the River now also causes Spirit-Influenced monsters to drop items with 15% increased Rarity.
+- Doryani's Atlas option Aged Corruption now also gives you a 13% chance to Corrupt an additional time when Corrupting Essences. Updated the description of Essence Corruption sources to clarify that it is the Essence itself that is Corrupted, to distinguish the bonus for Corrupted Monsters from Aged Corruption.
+- Doryani's Atlas option Head of the Serpent now reads "Players cannot Revive in Pinnacle Boss encounters" was "Pinnacle Bosses can Revive once". This is a text-only change.
+- Reworked the Atlas Passives that release Spirits to make their descriptions clearer. Each upgrade now grants a corresponding bonus. If the release succeeds, that Spirit will be spawned. The release chance is still shared between the Spirits possessing the monster.
+- The Atlas Passive option in Sacred Sap that causes "Monsters Possessed by Sacred Spirits to be Possessed by an additional random Spirit" now also causes these monsters to have 20% reduced chance to release Spirits on death.
+## League Mechanic Changes
+- The increase to Item Rarity granted to Normal monsters by Rune modifiers is now one third of its previous value, and the increase granted to Magic monsters is now half of its previous value.
+- The Grand Mirror and Maps with permanent Delirium now reduce the number of Delirium Tablets dropped. Previously, it was too easy to maintain a supply of these Tablets in these Areas without using Delirium Tablets.
+- Omens in Amanamu's Void now have a chance to drop was 100%.
+## General Changes and Improvements
+- After freeing the Hooded One from the Tree of Souls, you can now summon Una directly to the Grim Tangle, without needing to return to Clearfell first.
+- Opening the Gemcutting menu for a Skill now defaults to the type of Martial Weapon you currently have equipped. Behaviour is unchanged when using a non-Martial Weapon or when unarmed.
+- When a Skill tab is selected, crafting a higher tier Support Gem will now attempt to upgrade the corresponding socketed Gem in place.
+- Reworked the popup that shows which Skills can be Supported when hovering over a Support Gem to make it easier to read. When a Gem grants multiple Skills, the popup now also more clearly explains which of them it can Support.
+- If you are unable to log into your Hideout, you can now hold Shift while selecting your character to log directly into town.
+- The Reforging Bench has been renamed to the Master Smith's Bench.
+- Updated the available upscaling modes:
+- AMD FSR has been updated to version 4.1, with version 3.1.6 used for non-AMD graphics cards.
+- NVIDIA DLSS has been updated to version 4.5.
+- Intel XeSS has been updated to version 3.0.
+- Added support for Intel XeLL as an alternative to NVIDIA Reflex.
+- Updated the loading screen art for several Areas.
+- Updated the visual effects for the Mana Siphoner Rare monster modifier.
+- Improved the sound that plays when your Energy Shield is depleted.
+- Removed the "Close Range" wording; relevant descriptions now state 2 metres directly. The actual functionality is unchanged.
+## Monster Changes
+- The base duration of Bleeding on monsters is now 8 seconds was 5 seconds. Players and Minions are not affected by this change.
+- Rattlecage, the Earthbreaker in The Trial of the Sekhemas now drops an Uncut Spirit Gem the first time it is defeated.
+- Mighty Silverfist, when tamed as a Beast, now has 15% base Critical Hit Chance was 25%, and no longer has additional Critical Damage Bonus.
+- Zekoa, the Headcrusher, when tamed as a Beast, now has 15% base Critical Hit Chance was 25%, and no longer has additional Critical Damage Bonus.
+- Quadrilla Sergeants, when tamed as a Beast, now have 15% base Critical Hit Chance was 25%, and no longer have additional Critical Damage Bonus.
+- The Spark skill used by some monsters, such as Powered Zealots, when summoned as Spectres, can now hit flying enemies.
+## Quest Changes
+- As the Interludes have been removed, the following quests have been retired: Recruit the Ezomytes, Recruit the Maraketh, Recruit the Vaal, Clearing the Way, Howling Winds and The Siege of Oriath.
+- The Finding the Forge quest in Act 1 is now started by Renly after the Hooded One has been healed in Clearfell. Previously, it required freeing the Hooded One from the Tree of Souls.
+## User Interface Changes
+- In the Skills menu, hovering over the icon of a usable skill now displays the same tooltip as hovering over that skill on the skill bar. Hovering over gems works as before.
+- Skills granted by Support Gems can now be selected in the skill information panel to view their damage and other stats.
+- You now need to hold the Advanced Description key (Alt by default) to interact with keywords on Strongbox name labels in the world.
+- You can now right-click the Atlas Passive notification on the UI to dismiss it.
+- When using currency repeatedly, stacks are now consumed one at a time, in the reverse order they entered your inventory. The next stack is only used once the current stack is depleted. Previously, it would take from each stack in turn.
+- Improved the quick search function of the in-game Trade Market by disabling filters that are rarely needed.
+- When opening the in-game Trade Market panel, the cursor now automatically focuses on the item search box. Pressing Enter in the Trade Market panel will also perform a search.
+- Search filters in the Trade Market interface can now be enabled or disabled.
+- The Camera Rotation Effects, Skill Panel Effect Notifications, Show Flask Buffs and Runic Ward Screen Space Effects options are now all enabled by default, and their toggles have been removed.
+- To reduce UI clutter, labels on Essence monsters with more than 5 Essences now summarise any beyond the fifth as "...and X other Essences".
+- Added an option to the mouse and keyboard UI to split the Life globe, displaying Life and Energy Shield separately.
+- Added a new input setting that allows you to change the keybind for Pin Tooltip.
+- When using a controller, mouse and keyboard-specific settings are now hidden in the Options menu. Controller-specific settings are likewise hidden when using mouse and keyboard.
+- Waystone tooltips now display the monster level of the destination area.
+- Player Phantasms and other ghostly copies no longer display minimap icons.
+- The controller interfaces for Passives, Inventory, Character, Skills, Trade Market and Currency Exchange now support mouse input.
+- Support Gem tooltips now indicate whether they can support the support-granted skill effects you currently have equipped.
+- The controller "Cast on Self" targeting mode is now based on the direction your character is facing, rather than the direction your character is moving.
+- Made further adjustments to skill targeting options when using a controller.
+- Updated the Challenges panel in controller mode.
+- Added an option in controller mode to disable the character preview in full-screen menus.
+- Added a "Swarm Mode" to the Minion interface in controller mode.
+- Added a "Compact Mode" to the Party interface in controller mode.
+- Added a split-screen Trade Market interface for local co-op players.
+- Updated the visual effects for Desecrated Breach modifiers.
+- Adjusted the font and colour saturation of chat box text.
+## Microtransaction Changes
+- All remaining Footprint Effect microtransactions can now be used in Path of Exile 2.
+- The ExileCon 2023 Hideout microtransaction can now be used in Path of Exile 2.
+- The Shockburst Rounds microtransaction has been renamed to Galvanic Rounds and now applies to the Galvanic Rounds Skill Gem, to reflect the changes to the Skill Gems.
+- The Galvanic Rounds microtransaction has been renamed to Shockburst Shards and now applies to the Shockburst Shards Skill Gem.
+## Bug Fixes
+- Fixed a bug where the Skipping Stone Support Gem did not correctly inherit the level of its main gem.
+- Fixed a bug where the shards from Shockburst Shards was named Galvanic Shards did not actually merge on enemies, despite the description stating they would.
+- Fixed a bug where some skills that are neither Attacks nor Spells were not affected by Skill Speed modifiers.
+- Fixed a bug where the costs of the following Channelling Attacks were not affected by Attack Speed modifiers: Gathering Storm, Perfect Strike, Shield Charge and Oil Barrage.
+- Fixed a bug where a skill's base Attack Speed was incorrectly applied to the Mana cost per second of Channelling skills.
+- Fixed a bug where the Acolyte of Chayula's Ascendancy skill Void Illusion was not affected by Area Damage modifiers.
+- Fixed a bug where the minimum empowerment value of Azmeri Spirit caused released Spirits to gain additional empowerment. This value is now only used to ensure Spirits reach the corresponding minimum level of empowerment.
+- Fixed a bug where Hits from Voltaic Barrier could not be Evaded.
+- Fixed a bug where Magma Barrier and Fortifying Cry were not considered Shield skills.
+- Fixed a bug where the Sorcery Ward skill granted by the Witchhunter's Obsessive Rituals Ascendancy Passive Skill would, in rare cases, fail to update its maximum Barrier capacity.
+We sincerely hope you enjoy the full launch of Path of Exile 2. Thank you for your continued support!
+ Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
+

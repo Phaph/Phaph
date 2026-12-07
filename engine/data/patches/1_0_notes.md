@@ -1,0 +1,996 @@
+<!-- Source: https://poe2db.tw/us/Version_1.0.0 , fetched 2026-12-07 23:04 UTC by the Whetstone server session (curl, HTML stripped to text). poe2db says: translated from the Tencent (China) patch notes; names new in 1.0 are translations and may differ from GGG's English wording. Format: 'new value was old value'. Not GGG's English notes. -->
+
+# 1.0.0 Content Update — Path of Exile 2 Full Release
+Translated from the Tencent (China) patch notes. Names that already exist in the game use their official English names; names new in 1.0 have no official English yet and are translated, so they may differ from GGG's final wording.
+Balance changes: new value was old valueShow/hide old values
+## Contents
+- 1.0.0 Content Update — Path of Exile 2 Full Release
+- New Content and Features
+- Conquerors of Wraeclast League
+- Endgame Changes
+- League Mechanic Changes
+- General Changes and Improvements
+- Player Changes
+- Ascendancy Changes
+- Passive Skill Tree Changes
+- Skill Changes
+- Support Gem Changes
+- Unique Item Changes
+- Item Changes
+- Monster Changes
+- Quest Changes
+- User Interface Changes
+- Microtransaction Changes
+- Bug Fixes
+## 1.0.0 Content Update — Path of Exile 2 Full Release
+### The Complete Six-Act Campaign
+- The full release adds Acts 5 and 6, bringing the story of Path of Exile 2 to its conclusion. Return to a catastrophe-ravaged Oriath, carve your way through, and put an end to the threat of the Twilight Order and the Beast once and for all!
+- Acts 5 and 6 contain over 24 different areas to explore, each with its own unique discoveries.
+- Face 18 new Unique Bosses and take on over 20 new Elite Rare Monster encounters.
+## New Content and Features
+- Added a new playable class: the Duelist.
+- Added a new playable class: the Shadow.
+- Added two new Ascendancy Classes for the Duelist: the Knight and the Master-at-Arms.
+- Added two new Ascendancy Classes for the Shadow: the Assassin and the Infiltrator.
+- Added over 40 new Sword Base Types.
+- Added over 20 new Dagger Base Types.
+- Added over 20 new Trap Base Types.
+- Added over 120 other new Base Types.
+- Added a new Socketable: Soul Core of Vizoma.
+- Added a new Unique: Call of the Abyss.
+- Added a new Unique: Aegis Aurora.
+- Added a new Unique: Agnerod.
+- Added a new Unique: Ancestral Commander.
+- Added a new Unique: Ashwalker.
+- Added a new Unique: Belmond's Bandolier.
+- Added a new Unique: Belmond's Bane.
+- Added a new Unique: Bluetongue.
+- Added a new Unique: Bonemelt.
+- Added a new Unique: Conqueror's Edict.
+- Added a new Unique: Crimson Cradle.
+- Added a new Unique: Daresso's Hoodie.
+- Added a new Unique: Deathknell.
+- Added a new Unique: Death's Hand.
+- Added a new Unique: Domhan's Grudge.
+- Added a new Unique: Dreadroar.
+- Added a new Unique: Duskblight.
+- Added a new Unique: Edge of Convergence.
+- Added a new Unique: Elysium.
+- Added a new Unique: Ervig's Bane.
+- Added a new Unique: Feast of Decay.
+- Added a new Unique: Fell Shadow.
+- Added a new Unique: Fidelio.
+- Added a new Unique: Fidelio.
+- Added a new Unique: Gatebreaker.
+- Added a new Unique: Greenfang.
+- Added a new Unique: Hand of the Lord.
+- Added a new Unique: Hand of the Black Wail.
+- Added a new Unique: Harmless.
+- Added a new Unique: Hinekora's Will.
+- Added a new Unique: Into Exile.
+- Added a new Unique: Kaom's Steady Stride.
+- Added a new Unique: Keeper's Offering.
+- Added a new Unique: Loyal Edge.
+- Added a new Unique: Moonhowl.
+- Added a new Unique: Nightstep.
+- Added a new Unique: Oro's Sacrifice.
+- Added a new Unique: Penitence.
+- Added a new Unique: Reach of Night.
+- Added a new Unique: Redblade.
+- Added a new Unique: Regal Reins.
+- Added a new Unique: Requiem.
+- Added a new Unique: Riptide Hunter.
+- Added a new Unique: Sapping Rod.
+- Added a new Unique: Screaming Captive.
+- Added a new Unique: Seven-League Step.
+- Added a new Unique: Shattered Moon.
+- Added a new Unique: Shiverblade.
+- Added a new Unique: Siegebreaker.
+- Added a new Unique: Sorei's Radiance.
+- Added a new Unique: Sorrowveil.
+- Added a new Unique: Spikehail.
+- Added a new Unique: Stalwart Hymn.
+- Added a new Unique: The Celestial Embrace.
+- Added a new Unique: The Flame of Hope.
+- Added a new Unique: The Hallowed Reign.
+- Added a new Unique: The Honoured Dead.
+- Added a new Unique: The Leviathan.
+- Added a new Unique: The Long River.
+- Added a new Unique: The Sands of Time.
+- Added a new Unique: The Thaumaturge's String.
+- Added a new Unique: The Wanderer.
+- Added a new Unique: The Watcher in Darkness.
+- Added a new Unique: Willowflame Greaves.
+- Added a new Unique: Windripper.
+- Added a new Unique: Winter's Bite.
+- Added a new Unique: Zaradi's Fury.
+- Added a new Skill: Arcane Parry.
+- Added a new Skill: Blade of Thunder.
+- Added a new Skill: Blade of Night.
+- Added a new Skill: Blade Blast.
+- Added a new Skill: Blade Vortex.
+- Added a new Skill: Blind Fury.
+- Added a new Skill: Bloodsoaked Blade.
+- Added a new Skill: Charged Slash.
+- Added a new Skill: Cloak of Darkness.
+- Added a new Skill: Cluster Trap.
+- Added a new Skill: Cobra Lash.
+- Added a new Skill: Concussive Trap.
+- Added a new Skill: Contingency Plan.
+- Added a new Skill: Cyclone.
+- Added a new Skill: Detonate.
+- Added a new Skill: Duplicity.
+- Added a new Skill: Earthrend.
+- Added a new Skill: Echoing Strike.
+- Added a new Skill: Eclipse.
+- Added a new Skill: Electrocution Trap.
+- Added a new Skill: Engage.
+- Added a new Skill: Ethereal Knives.
+- Added a new Skill: Exsanguinate.
+- Added a new Skill: Fire Trap.
+- Added a new Skill: Freezing Trap.
+- Added a new Skill: Gladiator's Prowess.
+- Added a new Skill: Grim Bargain.
+- Added a new Skill: Haemorrhage.
+- Added a new Skill: Intimidate.
+- Added a new Skill: Lacerate.
+- Added a new Skill: Molten Forge.
+- Added a new Skill: Null Trap.
+- Added a new Skill: Perforate.
+- Added a new Skill: Pestilent Volley.
+- Added a new Skill: Poison Trap.
+- Added a new Skill: Rain of Steel.
+- Added a new Skill: Rending Dash.
+- Added a new Skill: Sand Scour.
+- Added a new Skill: Sand Surge.
+- Added a new Skill: Scavenge.
+- Added a new Skill: Seething Metal.
+- Added a new Skill: Shadow Assault.
+- Added a new Skill: Shadow Extraction.
+- Added a new Skill: Shock and Awe.
+- Added a new Skill: Smoke Cloak.
+- Added a new Skill: Slicing Winds.
+- Added a new Skill: Soul Extraction.
+- Added a new Skill: Viper Strike.
+- Added a new Skill: Whirling Blades.
+- Added a new Skill: Whispers of the Damned.
+- Added a new Skill: Worldcutter.
+- Added a new Lineage Support Gem: Blacktongue's Lesson.
+- Added a new Lineage Support Gem: Wolfbane.
+- Added a new Lineage Support Gem: Siri's Lure.
+- Added a new Lineage Support Gem: Innocence's Ambition.
+- Added a new Lineage Support Gem: Lanra's Hurricane.
+- Added a new Lineage Support Gem: Meginord's Hubris.
+- Added a new Lineage Support Gem: Ngamahu's Flame.
+- Added a new Lineage Support Gem: Sevira's Devotion.
+- Added a new Lineage Support Gem: Sevira's Malice.
+- Added a new Lineage Support Gem: Shiras' Thirst.
+- Added a new Lineage Support Gem: Sorei's Wrath.
+- Added a new Lineage Support Gem: Verdant Lure.
+- Added a new Support Gem: Abundant Remnants I.
+- Added a new Support Gem: Abundant Remnants II.
+- Added a new Support Gem: Amplify.
+- Added a new Support Gem: Ancestral Advantage.
+- Added a new Support Gem: Ancestral Inferno.
+- Added a new Support Gem: Armour Implosion.
+- Added a new Support Gem: Atmospheric Mana.
+- Added a new Support Gem: Blade Burst.
+- Added a new Support Gem: Blood Harvest.
+- Added a new Support Gem: Bloodvigour.
+- Added a new Support Gem: Breaking Pin.
+- Added a new Support Gem: Cleaving Stance.
+- Added a new Support Gem: Cold Inhibitor.
+- Added a new Support Gem: Combust.
+- Added a new Support Gem: Concealment.
+- Added a new Support Gem: Corrode.
+- Added a new Support Gem: Defensive Stance.
+- Added a new Support Gem: Dismember I.
+- Added a new Support Gem: Dismember II.
+- Added a new Support Gem: Durability II.
+- Added a new Support Gem: Elemental Penetration.
+- Added a new Support Gem: Eroding Sands.
+- Added a new Support Gem: Enhanced Totems.
+- Added a new Support Gem: Excise.
+- Added a new Support Gem: Explosive Retreat.
+- Added a new Support Gem: Fire Inhibitor.
+- Added a new Support Gem: Font of Rage.
+- Added a new Support Gem: From the Frozen Edge.
+- Added a new Support Gem: Galvanic Blades I.
+- Added a new Support Gem: Galvanic Blades II.
+- Added a new Support Gem: Glorious Slaughter.
+- Added a new Support Gem: Gouge.
+- Added a new Support Gem: Lightning Rod.
+- Added a new Support Gem: Swelling Storm.
+- Added a new Support Gem: Impending Doom.
+- Added a new Support Gem: Impaling Blades I.
+- Added a new Support Gem: Impaling Blades II.
+- Added a new Support Gem: Impaling Blades III.
+- Added a new Support Gem: Infernal Empowerment.
+- Added a new Support Gem: Infusion Inhibitor.
+- Added a new Support Gem: Lightning Inhibitor.
+- Added a new Support Gem: Lunar Barrage.
+- Added a new Support Gem: Multitrap.
+- Added a new Support Gem: Open Wounds.
+- Added a new Support Gem: Open Wounds II.
+- Added a new Support Gem: Overloaded Channelling.
+- Added a new Support Gem: Paramount Fury.
+- Added a new Support Gem: Pin.
+- Added a new Support Gem: Preset Fuse.
+- Added a new Support Gem: Prolonged Electrocution.
+- Added a new Support Gem: Puppet Master I.
+- Added a new Support Gem: Puppet Master II.
+- Added a new Support Gem: Quench.
+- Added a new Support Gem: Rescue.
+- Added a new Support Gem: Resilient Shroud I.
+- Added a new Support Gem: Resilient Shroud II.
+- Added a new Support Gem: Sandstorm.
+- Added a new Support Gem: Searing Flame III.
+- Added a new Support Gem: Sharpened Blade.
+- Added a new Support Gem: Shattering Parry.
+- Added a new Support Gem: Easy Target.
+- Added a new Support Gem: Spectral Fusillade.
+- Added a new Support Gem: Spectral Twinshot.
+- Added a new Support Gem: Splintering Ice.
+- Added a new Support Gem: Staggering Ground.
+- Added a new Support Gem: Vampirism.
+- Added a new Support Gem: Volatile Shroud.
+- Added a new Support Gem: Windblade.
+- With the full release, character creation will be closed in the Early Access realm. You will still be able to access all characters created and items obtained during Early Access. You are also welcome to play in the new Conquerors of Wraeclast League or in Standard.
+- Added a Death Recap screen.
+- You can now switch between the mouse-and-keyboard UI and the controller UI in-game.
+- In two-player local co-op, both players can now use their own Path of Exile accounts.
+- Added macOS support for both the standalone and Steam clients of Path of Exile 2.
+- Added Turkish language support for Path of Exile 2.
+- Added support for Advanced Shader Delivery (ASD) on DirectX 12.
+- Continued improvements to audio, art, visual effects and environments.
+## Conquerors of Wraeclast League
+- In the Conquerors of Wraeclast challenge league, join Warrick and his mercenary army to conquer Wraeclast!
+- Explore a new endgame storyline and stop the ancient Blood Lord from awakening. Free new allies, uncover enemy fortifications, deploy troops on the battlefield and lead your army to victory.
+- Recruit battle-hardened soldiers to grow your ranks and take on the enemy forces. Each unit type has its own strengths and weaknesses, so choose your deployments carefully. Once battle begins, cut your way into the enemy's back lines and take out the toughest foes to help your troops win the fight!
+- Small caches of supplies are hidden throughout the areas of the Campaign. Defeat the monsters guarding them and bring the supplies back to Warrick to plan your next move.
+- As you progress through the Campaign, you'll discover over 70 new points of interest where you can recruit troops and take on unique missions.
+- Once you reach the Endgame, work with Warrick to establish strongholds for your growing army. You can join any one of three factions. Each faction's fortresses have their own distinct style, as well as unique troops available for recruitment.
+- Capture castles and search their vaults. Alongside piles of gold and useful items, you'll often find a new crafting material used to reforge equipment. Reforging replaces modifiers you don't want with random Fractured modifiers. These modifiers remain locked on the item even if you craft on it further.
+- Conquerors of Wraeclast also introduces a new real-time Endgame system. You can delegate progress through the Atlas to the commanders under your command.
+- Assign troops and Waystones to a commander and they'll send their army to sweep through maps and bring back rewards.
+- In addition, all players who have completed the Endgame storyline can take part in a new server-wide activity.
+- Work together with other players in your faction to conquer Wraeclast! There are over 100 castles to attack over the course of the league. Taking castles from other factions grants a variety of benefits, such as increased Item Rarity, and access to special maps with lucrative reward modifiers. Any castle held by your faction can be used as a starting point for exploring the Atlas.
+- The new Conquerors of Wraeclast challenge league brings the first challenges to Path of Exile 2. Complete 2, 4, 6 and 8 challenges to earn each piece of the Oathsworn Guard Armour Set. These challenge rewards are only obtainable in this league.
+- Starting from your first challenge, each challenge you complete earns you a piece of the Conquerors of Wraeclast Totem decoration, which you can display in your hideout. The totem pole permanently records the number of challenges you completed this league.
+- 1.0.0 will launch Standard, Hardcore and Solo Self-Found versions of the Conquerors of Wraeclast challenge league. These versions share the same core mechanics and items, and Private Leagues can also be created based on them.
+- The Conquerors of Wraeclast Hardcore league is linked to its corresponding Standard league. When a character dies in the Hardcore league, it can be moved to the Conquerors of Wraeclast Standard league to continue playing.
+## Endgame Changes
+- Defeating a League mechanic's Pinnacle Boss now grants 3 Passive Points for its respective Atlas Passive Tree was 6. Expedition is not affected by this change.
+- Reduced the chance for League content to appear randomly, to smooth the transition from the Campaign into the Endgame. This change no longer applies once you are using Waystones together with Tablets.
+- The drop chance of the following Boss fragments is no longer affected by Tablet modifiers that increase the number of Waystones found in the Area. Waystone Drop Chance modifiers on the Waystone itself can still increase the drop chance of these fragments: Ancient Crisis Fragment, Faded Crisis Fragment, Weathered Crisis Fragment, Origin Cradle and Origin Spark.
+- The following Maps can now be failed. If you die in them, you will not be able to attempt them again: The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls and The Matriarch Halls.
+- Ancient Modifiers no longer appear in City Biomes.
+- Doryani's Atlas option Damming the River now also causes Spirit-Influenced monsters to drop items with 15% increased Rarity.
+- Doryani's Atlas option Aged Corruption now also gives you a 13% chance to Corrupt an additional time when Corrupting Essences. Updated the description of Essence Corruption sources to clarify that it is the Essence itself that is Corrupted, to distinguish the bonus for Corrupted Monsters from Aged Corruption.
+- Doryani's Atlas option Head of the Serpent now reads "Players cannot Revive in Pinnacle Boss encounters" was "Pinnacle Bosses can Revive once". This is a text-only change.
+- Reworked the Atlas Passives that release Spirits to make their descriptions clearer. Each upgrade now grants a corresponding bonus. If the release succeeds, that Spirit will be spawned. The release chance is still shared between the Spirits possessing the monster.
+- The Atlas Passive option in Sacred Sap that causes "Monsters Possessed by Sacred Spirits to be Possessed by an additional random Spirit" now also causes these monsters to have 20% reduced chance to release Spirits on death.
+## League Mechanic Changes
+- The increase to Item Rarity granted to Normal monsters by Rune modifiers is now one third of its previous value, and the increase granted to Magic monsters is now half of its previous value.
+- The Grand Mirror and Maps with permanent Delirium now reduce the number of Delirium Tablets dropped. Previously, it was too easy to maintain a supply of these Tablets in these Areas without using Delirium Tablets.
+- Omens in Amanamu's Void now have a chance to drop was 100%.
+## General Changes and Improvements
+- After freeing the Hooded One from the Tree of Souls, you can now summon Una directly to the Grim Tangle, without needing to return to Clearfell first.
+- Opening the Gemcutting menu for a Skill now defaults to the type of Martial Weapon you currently have equipped. Behaviour is unchanged when using a non-Martial Weapon or when unarmed.
+- When a Skill tab is selected, crafting a higher tier Support Gem will now attempt to upgrade the corresponding socketed Gem in place.
+- Reworked the popup that shows which Skills can be Supported when hovering over a Support Gem to make it easier to read. When a Gem grants multiple Skills, the popup now also more clearly explains which of them it can Support.
+- If you are unable to log into your Hideout, you can now hold Shift while selecting your character to log directly into town.
+- The Reforging Bench has been renamed to the Master Smith's Bench.
+- Updated the available upscaling modes:
+- AMD FSR has been updated to version 4.1, with version 3.1.6 used for non-AMD graphics cards.
+- NVIDIA DLSS has been updated to version 4.5.
+- Intel XeSS has been updated to version 3.0.
+- Added support for Intel XeLL as an alternative to NVIDIA Reflex.
+- Updated the loading screen art for several Areas.
+- Updated the visual effects for the Mana Siphoner Rare monster modifier.
+- Improved the sound that plays when your Energy Shield is depleted.
+- Removed the "Close Range" wording; relevant descriptions now state 2 metres directly. The actual functionality is unchanged.
+## Player Changes
+- Reworked Corrupted Blood. This debuff now causes the target to lose additional Life when taking damage. By default, Corrupted Blood on players and monsters can build up to a maximum of half of their maximum Life. When Life is lost from damage, an equal amount of Corrupted Blood is removed, doubling that Life loss. If the Life lost exceeds the amount of Corrupted Blood that can be removed, the excess is not doubled. Overflowing Life Recovery harmlessly removes Corrupted Blood. Hits that inflict Corrupted Blood cannot also remove Corrupted Blood.
+- The base duration of Poison is now 3 seconds was 2 seconds.
+- The Passive Skill Tree, Corrupted base type modifiers and Jewels no longer grant chance to Poison.
+- The maximum number of Charm Slots is now 6 was 3.
+- The Critical Weakness debuff now grants +1% to Critical Hit Chance was +1% to base Critical Hit Chance, so it is no longer affected by the Hit's percentage Critical Hit Chance modifiers. The default duration is now 8 seconds was 4 seconds, and it now stacks up to 10 times was 20.
+- The base duration of Armour Break and Fully Broken Armour on enemies is now 15 seconds was 12 seconds.
+- Fully Broken Armour now causes the target to take 25% increased Physical Damage was 20%.
+- Sundered Armour now causes the target to take 25% more Physical Damage was 20%.
+- Impale is now easier to inflict, and new options for improving Impale have been added to the Passive Skill Tree. The default maximum number of Impale stacks is now 20 was 60.
+- Removing Impale from a Poisoned target now causes an explosion, dealing secondary Physical Damage equal to the Impale's stored damage to that target and all other targets within 1.5 metres. This damage is not affected by any damage modifiers.
+- Hits that can inflict Impale now can never remove Impale. The Dreadfist Unique Gauntlets no longer have the "Critical Hits cannot remove Impale" modifier, as their "Critical Hits inflict Impale" modifier now prevents Critical Hits from removing Impale.
+- Freeze or Pin on enemies can now be Consumed multiple times before the Immobilised state ends. By default, Freeze or Pin can be Consumed once on Normal and Magic enemies, twice on Rare enemies, and 3 times on Unique monsters. Enemies only gain the corresponding immunity once the Consume limit has been reached and the debuff has been fully removed. There are other ways to increase the number of times these effects can be Consumed.
+- The Withered debuff now causes the target to take 5% increased Damage over Time was 5% increased Chaos Damage taken, stacking up to 10 times.
+- Jagged Ground now has a base duration of 4 seconds. Active Skill descriptions have been updated accordingly. Support Gems and other sources that use the 4 second base duration now only state the conditions under which they create Jagged Ground.
+- Jagged Ground now applies 40% reduced Movement Speed to enemies within it by default.
+- The Archon of Undeath buff now grants 25% more Damage to Undead Minions was applied to all Minions and 100% increased Cooldown Recovery Rate for Command Skills of Undead Minions was 200% more Cooldown Recovery Rate for Command Skills. It still grants 100% more maximum number of Minions summoned by Temporary Minion Skills.
+- Combo now always starts to decay after 6 seconds; previously this was set individually by each Skill Gem and Support Gem.
+- While Dual Wielding, attacks that hit with both weapons at once now always use the average Attack Speed of both weapons. Previously this was handled differently by different Skills. Skills that alternate weapons with each use still use the Attack Speed of the weapon used for that use.
+- While Dual Wielding, attacks Triggered by Hits with a weapon now always use that weapon's damage. Other Triggered attacks now always alternate between both weapons.
+- Reworked animation-driven movement in player Skills, such as stepping forward to Hit enemies or leaping into the air to slam. The specific changes are as follows:
+- If the movement occurs at the start of the Skill and is in roughly the same direction the player was moving before using the Skill, the movement distance is now increased by the player's Movement Speed modifiers. Previously, many of these Skills would cause your character to abruptly lose momentum when used while moving quickly, which this change prevents. Movement Speed has the greatest effect on movement distance at the start of the Skill, then gradually decreases as the Skill progresses, with the exact amount varying by Skill.
+- Movement distance is now shortened as Skill speed increases. This reduces situations where repeatedly using certain attacks with large built-in movement at high Attack Speed was faster than running. Many Melee Attacks already used this rule and did not need further adjustment.
+- Movement can now path around obstacles to some extent in situations where it previously couldn't, reducing cases where your character gets stuck on small pieces of terrain or other enemies.
+- None of the above changes apply to dashes, teleports, large leaps, or other cases where movement is a main component of the Skill itself. Most of these Skills could already path around obstacles.
+- In the few cases where a player's Power is used, players now have 1 Power was 5.
+- Companions now have their own Revive timer and Revive after 15 seconds. Non-Companion Minions still Revive after 7.5 seconds.
+## Ascendancy Changes
+### Oracle
+- The Harmony Within Ascendancy Passive Skill now also grants 50% increased Cost Efficiency to Skills used by Totems.
+- Inevitable Critical Hits granted by the Forced Outcome Keystone now have 50% less Critical Damage Bonus for each time you failed to Critically Hit was 30%.
+- The Primal Sting Keystone revealed by The Unseen Path now gives you a 50% chance to Poison enemies that are not Poisoned was 30%, and Poisons inflicted on non-Poisoned targets have 30% increased Magnitude was 80%.
+### Tactician
+- The Whoever Pays Best Ascendancy Passive Skill now allows Skills to store up to twice their maximum Glory. This Passive's previous effect of removing the limit on the number of Banners you can place is now a default mechanic.
+### Witchhunter
+- The barrier of the Sorcery Ward Skill granted by the Obsessive Rituals Ascendancy Passive Skill can now take Elemental Damage equal to 30% of the sum of your Armour and Evasion Rating, up to a maximum of 5,000 was 32,000.
+### Blood Mage
+- Added a new Ascendancy Passive Skill, Blood Dominion, which grants the Domination Skill. After a short delay, it Curses all targets in an area, and Cursed monsters are summoned under your control for a short duration when defeated.
+- The Blood Barbs Ascendancy Passive Skill has been reworked and now grants the Exsanguinate Skill. This Skill turns your blood into chaining tendrils of blood that spray out in a cone in front of you. Enemies hit by the tendrils take Physical Damage and have Corrupted Blood inflicted on them.
+- The Tide of Blood Ascendancy Passive Skill has been reworked. It now requires the Vitality Siphon Passive Skill to be allocated first, and grants the Blood Vessel Skill. While active, this Skill stores blood equal to a portion of the Life you recover from Leech. When used, it violently sprays out the stored blood, damaging nearby enemies over a short duration.
+- Removed the Gore Spike Ascendancy Passive Skill.
+### Infernalist
+- The Pyromantic Pact Ascendancy Passive Skill has been reworked. It now grants the Pyromantic Pact Skill and causes you to gain 5% of Damage as extra Fire Damage. This Skill causes your non-Channelling Spells to cost additional Mana based on your maximum Mana, and deal extra Fire Damage based on your current Mana. Both effects are doubled while on High Mana.
+- Hellhounds summoned by the Loyal Hellhound Ascendancy Passive Skill are no longer considered Companions, and now have a Command Skill that causes them to charge at a target and explode, dealing Fire Damage.
+- Added a new Ascendancy Passive Skill, Loyal Pack, which causes you to summon 2 additional Hellhounds. Loyal Hellhound must be allocated before this Passive can be allocated.
+- Added a new Ascendancy Passive Skill, Vassal of Kosis, which grants the Demon Magus Skill. This Skill summons a Reviving Demon Magus, which casts the Spells socketed in it.
+- Added a new multiple-choice Ascendancy Passive Skill, Infernal Pact. Pact Skills consume a percentage of a resource to apply a buff to you and Allies in an area. The options are as follows:
+- Grants the Pact of Beidat Skill. Forms a Pact that continuously drains your Mana while active. When cast, Sacrifices all of your Undead Minions to grant you Beidat's Tithe. You and Allies within the Pact's area deal more Spell Damage and recover Mana on Kill.
+- Grants the Pact of Ghorr Skill. Forms a Pact that continuously drains your Life while active, and spawns a swarm of Withering Flies every few seconds. You and Allies within the Pact's area deal more Damage over Time and recover Life on Kill.
+- Grants the Pact of Kosis Skill. Forms a Pact that continuously drains your Energy Shield and interrupts its Recharge while active. You and Allies within the Pact's area have more Minion Damage and recover Energy Shield on Kill. Whenever any Ally within the Pact's area gets a Kill, all Allied Minions within the area gain 1 Soul.
+- The Beidat's Gaze, Beidat's Hand and Beidat's Will Ascendancy Passive Skills now each Reserve 33% of maximum Life was 25%.
+- The Altered Flesh Ascendancy Passive Skill now causes 15% of Physical Damage taken to be taken as Fire Damage was 20% of Physical Damage taken as Chaos Damage.
+- Removed the Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills.
+### Acolyte of Chayula
+- Added a new Ascendancy Passive Skill, Order of the Guardians, which grants the Flamekeeper Companion. The Flamekeeper attacks using the Quarterstaff socketed in this Skill.
+- Added a new Ascendancy Passive Skill, Shared Teachings, which grants the Way of the Dreamer skill. This skill lets you take the place of the Flamekeeper and detonate the body you leave behind. Melee Hits from you and the Flamekeeper grant each other Flame-Forged, with each stack causing Attacks to gain Extra Chaos Damage.
+- The Unravelling Ascendancy Passive Skill now requires Waking Dream to be allocated first, and is now a multiple-choice Passive with 4 options. One option retains the original effect of Unravelling, while the other 3 options are as follows:
+- Your Chaos Damage also contributes to Freeze buildup.
+- Your Chaos Damage also contributes to Flammability and Ignite Magnitude.
+- Your Chaos Damage also contributes to Shock Chance.
+- The Chayula's Gift Ascendancy Passive Skill now also causes 20% of Physical Damage taken to be taken as Chaos Damage.
+- Removed the Inner Turmoil Ascendancy Passive Skill.
+## Passive Skill Tree Changes
+- As the Passive Skill Tree changes involve a large number of additions, removals and modifications, a free Passive Skill Tree reset has been provided to existing characters.
+- Added a new Keystone, Emergency Aid, to the southeast of the Duelist and Mercenary starting area. When your Companions are on Low Life, they use your Life Flasks.
+- Added a new Keystone, Withering Collapse, to the northeast of the Witch and Sorceress starting area. Withered you inflict also causes targets to take increased Chaos Damage from Hits. You cannot deal Damage over Time.
+- Added a new Keystone, Indomitable Will, to the northwest of the Witch and Sorceress starting area. Modifiers that increase Stun Threshold or Ailment Threshold by a percentage of maximum Energy Shield instead increase them by the same percentage of maximum Mana.
+- Added a new Keystone, Embrace the Night, to the northeast of the Shadow and Monk starting area. You have no Spirit, a base maximum Nightguard of 100, and +10 to maximum Nightguard per level. When you take damage, a corresponding amount is first Reserved from your Nightguard, and only the remaining damage is taken from your Life or Energy Shield. Nightguard Reservation lasts 5 seconds.
+- Added 140 new Duelist-themed Passive Skills to the Duelist and Mercenary area of the Passive Skill Tree.
+- Added 166 new Shadow-themed Passive Skills to the Shadow and Monk area of the Passive Skill Tree.
+- Added 31 new Huntress-themed Passive Skills to the Huntress and Ranger area of the Passive Skill Tree.
+- Added 22 new Breach-themed Passive Skills to the Warrior area of the Passive Skill Tree.
+- Added 20 new Passive Skills to the Passive Skill Tree that synergise with Shard skills.
+- Added 37 new Totem Passive Skills to the Warrior and Druid area of the Passive Skill Tree.
+- Added 23 new Passive Skills related to Physical Spells and Pin to the Witch and Sorceress area of the Passive Skill Tree.
+- Added 23 new Mana Flask Passive Skills to the Witch and Sorceress area of the Passive Skill Tree.
+- Added 35 new Flask Passive Skills to the Huntress and Ranger area of the Passive Skill Tree.
+- Added 12 new Decay Passive Skills to the Witch and Sorceress area of the Passive Skill Tree.
+- Added 5 new Recoup Speed Passive Skills to the Druid area of the Passive Skill Tree. Small Passives that grant Recoup now provide 4% was 3%.
+- Added 8 new Passive Skills related to Ignite speed and Fire Damage to the Mercenary area of the Passive Skill Tree.
+- Reworked the Unwavering Stance Keystone. You cannot be Light Stunned. Hits taken while Sprinting build up 35% of a Heavy Stun, rather than Heavy Stunning you outright. Sprinting bonuses are halved.
+- Passive Skills that previously granted bonuses during Flask Effect now instead grant bonuses for a fixed duration. When using a Flask, you usually want to refill your Life or Mana as quickly as possible to get back into the fight. Previously, the Flask Effect would be removed once the resource was full, meaning that empowering your Flasks could sometimes actually shorten the duration of the additional bonuses. Now, the bonuses last for a fixed duration, so you can get their full benefit even when investing in Flask Passive Skills.
+- The values of Small Passives that grant Mana Flask Recovery rate have been increased to approximately 2.5 times their previous values, and are now mostly 25% was 10%.
+- The values of Passive Skills that increase Life Recovery from Flasks have been increased to approximately 2 times their previous values, and are now mostly 20% was 10%.
+- The values of Passive Skills that grant Flask Charges per second have been increased to approximately 2.5 times their previous values, and are now mostly 0.25 Charges per second was 0.1.
+- Chance to Blind and chance to Daze have been removed from the Passive Skill Tree, and replaced with damage or other modifiers related to Blind, Daze and Stun.
+- Chance to Impale has been removed from the Passive Skill Tree.
+- Removed sources of Armour Break from the Passive Skill Tree.
+- With a few exceptions, increases to Critical Hit Chance have been removed or replaced on the Passive Skill Tree.
+- Removed sources of increased maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree, retaining only the Notables that previously granted +2 to maximum of a type of Charge. These Notables now grant +1 to maximum of the corresponding Charge type.
+- Notables that previously granted +1 to maximum of a type of Charge now instead have increased values for the other stats they are paired with.
+- The Quickening Notable now grants 6% increased Skill Speed was 10%.
+- The Arcane Alchemy Notable now grants 0.25 Mana Flask Charges per second was 0.1.
+- The Arcane Mixtures Notable now grants 10% increased Cast Speed if you've used a Mana Flask in the past 8 seconds was if you've used a Mana Flask Recently.
+- The Battle Fervour Notable now grants 4% increased Skill Speed was 5%.
+- The Viper's Pact Notable now grants Companions a 10% chance to Poison on Hit was 40%, and grants 16% increased Magnitude of Poison you inflict.
+- The Dominion Notable now causes Archon Buffs on you to have 65% less effect was 50% reduced effect.
+- The Electrotherapy Notable now grants 20% increased Electrocution duration, and no longer grants 5% increased Skill Speed.
+- The Flashfire Notable now grants 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% per Endurance Charge consumed Recently. The surrounding Small Passives now grant 18% increased Fire Damage if you've consumed an Endurance Charge in the past 8 seconds was 3% increased Fire Damage per Endurance Charge consumed Recently.
+- The Ursine Fury Notable now grants 25% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds was 30% if you've consumed a Frenzy Charge Recently, and 5% increased Skill Speed was 10% if you've consumed a Frenzy Charge Recently.
+- The Hardy Traveller Notable now grants 0.25 Life Flask Charges per second was 0.1, and 25% increased Life Flask Charges gained was 20%.
+- The Deep Gulps Notable now causes Life Flasks used on you to grant Guard equal to 8% of the Flask's Life Recovery for 4 seconds was 8% of Life Recovery per second. It also now grants 30% increased Life Recovery from Flasks was 20%.
+- The Honed Instincts Notable now grants 6% increased Skill Speed was 8% and 10% increased Projectile Speed was 8%.
+- The Lightning Quick Notable now grants 6% increased Attack and Cast Speed with Lightning Skills was 8%.
+- The Overwhelm Notable now grants 25% increased Damage with Two-Handed Weapons was 40%, and no longer has 5% reduced Attack Speed.
+- The Bottled Notable now grants 0.33 Life Flask Charges per second was 0.15.
+- The Rallying Stand Notable has been reworked. It now removes all Damaging Ailments from you when you place a Banner, and grants 15% increased Aura Magnitude for Banner Skills.
+- The Invigorating Vitality Notable now also grants 5% increased Skill Speed and 20% increased Flask Effect Duration.
+- The Return to Nature Notable now grants 25% increased Damage if you've killed Recently, and 20% increased Skill Effect Duration for Plant Skills was 50% increased Armour Break inflicted by Overgrown Plant Skills.
+- The Spirit Of The Wolf Notable now grants 6% increased Skill Speed while Shapeshifted was 8%.
+- The Rending Earth Notable now grants Mace Slam Skills you use yourself a 20% chance to cause an additional Aftershock was 10%, and no longer grants Mace Strike Skills a 10% chance to deal Splash Damage.
+- The Staunching Notable now grants 0.25 Life Flask Charges per second was 0.1.
+- The Swift Claw Notable now grants 8% increased Skill Speed while Shapeshifted was 10%.
+- The Symbol of Defiance Notable has been reworked. When you place a Banner, recover 8% of maximum Life and 8% of maximum Mana.
+- The Wellspring Notable has been reworked. It now grants 40% increased Mana Recovery from Flasks, and 30% of Mana Recovery from Flasks also applies to Life.
+- Passive Skills that previously increased Critical Damage Bonus if you've consumed a Power Charge Recently now instead apply if you've consumed a Power Charge in the past 8 seconds.
+- Passive Skills that previously increased Armour if you've consumed an Endurance Charge Recently now instead apply if you've consumed an Endurance Charge in the past 8 seconds.
+- The first two Small Passives at the Monk start now grant 10% increased Attack Damage was 4% increased Skill Speed.
+- Small Passives that grant both Attack Speed and Companion Attack Speed now grant 3% increased Attack Speed to Companions was 6%.
+- Small Passives that grant Companion Attack Speed now grant 5% increased Attack Speed to Companions was 10%.
+- Small Passives that grant Spear Damage now grant 12% increased Spear Damage was 10%.
+- Small Passives that increase Chaos Damage now grant 13% was 7%.
+## Skill Changes
+- Reworked Crossbow Skills to make combinations between skills feel better, strengthen the synergy between Grenades and bolts, and make using bolts more worthwhile.
+- Crossbow Ammunition Skills that are not currently active now also reload according to their own reload times.
+- Crossbows now consume 1 Cooldown Use for each Grenade fired. Additional Grenades are now fired in rapid succession, rather than simultaneously.
+- Gas clouds no longer detonate when touching Ignited enemies.
+- Banner Skills no longer share a global limit; instead, you can have up to 1 of each type of Banner. They now require 100 Glory to use was 200, and Banners generate half as much Glory per Hit. Banner Skills now have a duration of 10 seconds at all gem levels was 6–9.8 seconds at levels 4–20. Banner Aura radius is now 4.5–6.1 metres at gem levels 4–20 was 6 metres at all levels. Banner Skills generate 50% less Glory from attacking Unique Monsters.
+- Many Mace Skills have had their Attack Speed penalties removed, and instead use Added Attack Time that scales with Attack Speed. These skills are generally faster when using Two Hand Maces, and similar or slightly faster when using One Hand Maces.
+- Ancestrally Boosted Strikes now summon 2 Ancestors. Ancestors summoned by each skill have improved behaviour, and will generally hit the same target as you. Ancestors' damage counts as damage dealt by you personally, but they deal 50% less damage.
+- Channelling Strike Skills can now be Ancestrally Boosted. The Ancestral Spirits will channel for the same duration as the player. For Sustained Skills, the channel duration cannot exceed the duration the skill can be sustained.
+- The player must now pay the skill cost each time a Totem uses a skill.
+- Totems and other objects that use skills on your behalf now use your skill cooldowns, rather than having their own. These objects can also consume your Charges or Infusions for the relevant skills.
+- Quality on Persistent Minion Skill Gems now also applies to skills the Minions use when commanded. Previously, Quality only affected the Persistent Skill the player used to summon the Minion.
+- Parry and Raise Shield now have inherent gem level progression from levels 1–20 was only level 1. This change does not affect existing items.
+- When levelling up Minion Skills, the description now clearly indicates that the base stats of the corresponding Minions will be improved.
+- Ancestral Warrior Totem: No longer costs Mana to place.
+- Armour Breaker: Now has 100% of base Attack Speed was 80%, with 0.15 seconds of Added Attack Time. Now has 30% more Attack Speed while Dual Wielding was 40%, and no longer grants +0.2 metres to Melee Strike Range. Quality now grants 0–20% more Armour Break inflicted was 0–20% increased.
+- The Archon of Chayula skill granted by the Ascendancy Passive Skill of the same name now has the Sustained tag.
+- Boneshatter: Now has 100% of base Attack Speed was 60%, with 0.45 seconds of Added Attack Time. No longer grants +0.2 metres to Melee Strike Range.
+- Forge Hammer: Now has 100% of base Attack Speed was 70%, with 0.3 seconds of Added Attack Time.
+- Sunder: Now carries your momentum if used while moving.
+- Artillery Ballista: Bolts now deal 29–52% of base Attack Damage at gem levels 7–20 was 24–40%. Ballistas now have 35% less Life.
+- Bone Offering: The explosion is now correctly affected by Area of Effect modifiers.
+- Boneshatter: Now grants Endurance Charges when Stunning enemies. Grants 1 for Stunning a Normal or Magic Monster, 2 for Stunning a Rare Monster, and 3 for Stunning a Unique Monster.
+- Charge Regulation: At gem levels 14–20, having a Power Charge now grants 27–30% increased Critical Hit Chance was 24–26% more, and having a Frenzy Charge now grants 18–19% increased Attack Speed was 24–25%.
+- Cluster Grenade: Now consumes 5 Heat was 15.
+- Corrupting Cry: Has been reworked to fit the new Corrupted Blood mechanic. Now inflicts 21–1033 Corrupted Blood, scaling with the gem level of the main gem. Inflicts 50% more Corrupted Blood against Unique enemies.
+- Cull The Weak: Now strikes an additional target when successfully Culling an enemy.
+- Dark Effigy: Now has 70% reduced Mana Cost.
+- Detonating Arrow: Now has 20% reduced base Mana Cost.
+- Earthquake: Removed the effect that caused the Jagged Ground it creates to have 100% increased effect. The delay before the Jagged Ground erupts is now a Detonation Time, rather than being based on Skill Effect Duration. Can now create Jagged Ground on top of existing Jagged Ground. Now has 100% of base Attack Speed was 75%, with 0.2 seconds of added attack time.
+- Earthshatter: Now has 100% of base Attack Speed was 80%, with 0.1 seconds of added attack time. Now steps forward when attacking, similar to Volcanic Fissure.
+- Elemental Sundering: Ice Pulses originating from Unique enemies no longer deal 50% more damage.
+- Essence Drain: Now deals 7.8–454.8 Chaos Damage per second at gem levels 1–20 was 9.2–443.5.
+- Explosive Grenade: Now consumes 5 Heat was 15.
+- Explosive Shot: Now causes an explosion when hitting an Ignited enemy, dealing damage around that enemy equal to a percentage of its Ignite damage per second. This skill can no longer inflict Ignite itself.
+- Ferocious Roar: Now inflicts approximately 30% less Armour Break per Empowered Hit.
+- Fragmentation Rounds: Explosions originating from Unique enemies no longer deal 50% more Hit damage.
+- Fury of the Mountain: Now has 25% reduced base Mana Cost.
+- Galvanic Shards has been renamed to Shockburst Shards. Now causes a damaging pulse when hitting a Shocked enemy, with the more damage multiplier and Area of Effect increasing based on the number of shards that hit. This skill can no longer inflict Shock, build up Electrocution, or Chain. Is now a level 9 skill was level 5.
+- Gas Arrow: At gem levels 7–20, the explosion now deals 307–876% of Attack Damage was 147–281%, and the Poison cloud now deals 273–779% of Attack Damage was 115–218%.
+- Gas Grenade: Now has a base radius of 1.8 metres at all gem levels was 1.4–2 metres. Cooldown uses now scale with gem level, up to 6 at gem level 20 was 3 at all levels. The Poison cloud now expands faster, and its Area of Effect also scales with gem level. At gem levels 5–20, the explosion now deals 261–735% of Attack Damage was 218–612%, and the Poison cloud now deals 232–779% of Attack Damage was 218–612%.
+- Glacial Cascade: Now deals 250% more damage when consuming Freeze on an enemy was 250% more against non-Unique enemies and 425% more against Unique enemies.
+- His Grave Command, granted by The Unborn Lich Unique Staff: The Soul Crystals it creates now grant Undead Minions bound to them more damage based on the number of Undead Minions you control. Monsters bound to the created Soul Crystals now correctly count as Undead Minions.
+- Hammer of the Gods: The hammer's fall time is no longer affected by Duration modifiers.
+- Herald of Ash: At gem levels 4–20, now treats 30–49% of Overkill damage as Fire Damage for the purpose of inflicting Ignite. Previously, the Ignite inflicted dealt Fire Damage per second equal to 17.67–23% of Overkill damage. The core functionality of the support is unchanged; this change fixes several issues that prevented the Ignite from working correctly.
+- Herald of Blood: At gem levels 4–20, now causes Bleeding you inflict to have 10–29% increased Magnitude, and no longer grants a 43–59% chance to Aggravate Bleeding.
+- High Velocity Rounds: Riven Armour now has the same duration as Armour Break (15 seconds), and its duration is refreshed when reapplied.
+- Ice-Tipped Arrows: Ice Fragments can now only be triggered once per enemy per use of the skill.
+- Incendiary Shot: Now consumes 5 Heat was 15.
+- Infernal Cry: Combust now deals Attack Damage based on weapon damage. Deals 61–181% of Attack Damage at gem levels 3–20 was dealt base Fire Attack Damage.
+- Killing Palm: At gem levels 1–20, can now dash to and strike 2–4 additional valid targets. Previously, the additional dashes unintentionally had no limit and could hit a large number of enemies in succession.
+- Leylines: At gem levels 1–20, you now deal 10–29% more damage while standing on the Leylines was only applied to Spell damage.
+- Magma Barrier: The description now states that Cooldown Recovery Rate modifiers also apply to the Infusion time; this is a description-only change. The charge time is now a recurring interval that can be affected by Cooldown modifiers, and it now takes 4 seconds to become fully Infused was 8 seconds.
+- Mantra of Destruction: Is now considered a Spell.
+- Mirage Archer has been renamed to Projected Mirage.
+- Mirror of Refraction, granted by the Atziri's Rule Unique Staff, can no longer trigger additional Projectiles when the mirror shatters.
+- Mist Raven, granted by The Auspex Unique Body Armour: Now more consistently prioritises enemies that can be Culled.
+- Molten Blast: Now has 100% of base Attack Speed was 75%, with 0.2 seconds of added attack time. When this skill inflicts Ignite, it also inflicts Armour Break equal to 50% of the Ignite damage.
+- Mortar Cannon: Its cooldown is now equal to the cooldown of the socketed Grenade skill. Now has a duration of 12 seconds was 8 seconds and 35% less Life. Both the placement cost and the Mana Cost of supported Grenade skills are now 50% less. Fixed an issue where the Mortar Cannon description stated a limit of 1, while the actual default limit was 2.
+- Overwhelming Presence: At gem levels 8–20, enemies in your Presence now have 18–24% less Elemental Ailment Threshold and 19–25% less Stun Threshold. Previously both were reduced.
+- Pinnacle of Power, granted by the Adonia's Ego Unique Wand: Removed the effect that granted 5 seconds of buff duration per Power Charge consumed. The buff now has a base duration of 12 seconds.
+- Plague Bearer: Now continuously stores Poison damage based on the Magnitude of Poisons you have inflicted that are still affecting targets. Damage dealt by Plague Bearer is no longer affected by damage modifiers, as it is based on Poison damage that has already been modified once. Now stores 6% of expected Poison damage was 4%. At gem levels 4–20, the storage limit is now 296–22886 was 197–15257.
+- Plasma Blast: To prevent accidental cancellation, the skill can no longer be cancelled once it reaches 90% charge. The skill will continue charging to 100% and then fire the bolt.
+- Rapid Shot: Can now continue firing after reaching maximum Heat, and no longer stops firing due to overheating.
+- Refutation: Can no longer be obtained.
+- Remnants of Kalguur: Now has a 50% chance to create a Remnant when Immobilising an enemy was only triggered when Stunning an enemy. The Quality bonus granted by the Gemling Legionnaire's Advanced Thaumaturgy now also correctly applies.
+- Righteous Descent, granted by The Ordained Unique Spear, can now be correctly supported by Support Gems that benefit Leap skills.
+- Shockburst Rounds: Renamed to Galvanic Rounds. Removed the restriction preventing it from inflicting Shock. Now releases a Chaining lightning beam when hitting an enemy. Deals 30–190% of Attack Damage at gem levels 1–20 was 10–36%, and has 400% more chance to Shock. The lightning beam deals the same damage as the Projectile and can Chain twice. Is now a level 5 skill was level 11.
+- Shockwave Totem: Now has 70% reduced Mana Cost.
+- Siege Ballista: At gem levels 9–20, the bombardment now deals 54–87% of Attack Damage was 44–66%, and the explosion now deals 108–174% of Attack Damage was 88–132%. Now has a duration of 12 seconds was 8 seconds and 35% less Life.
+- Snipe: No longer breaks Stealth before being released. Now has 50% reduced base Mana Cost. At gem levels 3–20, the Ice Burst explosion now deals 484–2337% of Attack Damage was 764–3067%, and explosions originating from Unique enemies no longer deal 33–70% more Hit damage.
+- Snap: Explosions originating from Unique enemies no longer deal 50% more Hit damage.
+- Soaring Midnight, granted by the Darkness Enthroned Unique Shield: Now has a base cost of 0, so it can be affected by base cost modifiers from other sources. Embrace of the Fallen Sky is unaffected.
+- Stormblast Bolts: Can now be hit and detonated by arcing shots, such as when Galvanic Rounds Chains to the bolts. At gem levels 9–20, the explosion now deals 267–632% of Attack Damage was 222–470%. Deals 30% more damage when detonated by a Detonator skill. Is now a level 11 skill was level 9.
+- The Stars Answer, granted by The Runeseeker's Call Unique Wand: Small stars now have a base Critical Hit Chance of 11% was 8%, and large stars now have 14% was 12%. Small stars now deal 245–368 Physical Damage and 245–368 Cold Damage at gem level 20 was 240–361 for both, but scale less per skill level. Large stars now deal 394–592 Physical Damage and 394–592 Cold Damage at gem level 20 was 361–451 for both, but scale less per skill level. Small stars now have a base Area of Effect radius of 1 metre was 0.8 metres, and large stars now have 1.7 metres was 1.4 metres.
+- Tornado: Now deals 50% more Physical Damage at all gem levels.
+- Toxic Domain: At gem levels 13–20, Pustule explosions now deal 82–110% of Attack Damage was 84–119%. Also adjusted the scaling of Pustule explosions when levelling up. Previously, as gem level increased, the Poison damage required to make Pustules detonate faster also increased, which could cause players to avoid levelling Toxic Domain so that Pustules wouldn't detonate too slowly. This can still happen, but has been greatly improved.
+- Toxic Growth: At gem levels 5–20, Pustule explosions now deal 45–93% of Attack Damage was 46–100%. Also adjusted the scaling of Pustule explosions when levelling up. Previously, as gem level increased, the Poison damage required to make Pustules detonate faster also increased, which could cause players to avoid levelling Toxic Growth so that Pustules wouldn't detonate too slowly. This can still happen, but has been greatly improved.
+- Twister: Now deals 65–171% of Attack Damage at gem levels 1–20 was 80–232%.
+- Volcanic Fissure: Now has 100% of base Attack Speed was 80%, with 0.15 seconds of added attack time.
+- Whirling Assault: Quality now grants 30% more Stun buildup was 20% increased Attack Speed.
+- The additional Quality effects granted to the following skills by the Gemling Legionnaire's Advanced Thaumaturgy Ascendancy Passive Skill have been updated:
+- Ancestral Warrior Totem: 6% increased Attack Speed per active Totem was 50% increased Totem Life.
+- Arctic Armour: 5% increased Armour per stage was 20%.
+- Ball Lightning: +10% chance to fire 8 additional Projectiles in a ring was 30% less Projectile Speed.
+- Berserk: +5 to maximum Rage was +8.
+- Bone Cage: 20% more Area of Effect was 40% more Magnitude of Bleeding inflicted.
+- Boneshatter: 20% more Area of Effect was +2 metres to radius.
+- Bonestorm: 60% more Impale Magnitude was 20% chance to not remove Charges on use.
+- Briarpatch: 20% more Area of Effect was +0.6 metres to radius.
+- Conductive Runes: 20% more Area of Effect was +0.6 metres to radius.
+- Contagion: 20% more Area of Effect was 50%.
+- Cluster Grenade: Gain 10% of Damage as Extra Cold Damage and 10% of Damage as Extra Lightning Damage was 40% reduced Detonation Time.
+- Despair: 20% more Area of Effect was 50% reduced Mana Cost.
+- Detonate Living: 20% more Area of Effect was +0.4 metres to radius.
+- Ember Fusillade: 40% less Duration and 20% less Damage was 40% reduced Duration and 20% less Cast Speed.
+- Enfeeble: 20% more Area of Effect was 50% reduced Mana Cost.
+- Explosive Spear: Gain 25% of Damage as Extra Fire Damage was 20% chance to not remove Charges on use.
+- Falling Thunder: 20% increased Magnitude of Shock inflicted was 20% chance to not consume Charges.
+- Flameblast: 10% more Magnitude of Damaging Ailments per stage was 40%.
+- Flicker Strike: 30% more Damage against enemies on Full Life was 20% chance to not remove Charges on use.
+- Freezing Mark: The Buff now grants +10% to Damage gained as Extra Cold Damage was 50% reduced Mana Cost.
+- Frostbolt: +10% chance to fire 8 additional Projectiles in a circle was 40% more Projectile Speed.
+- Frost Wall: 100% increased Life of Ice Crystals was 400%.
+- Frostflame Nova: The Damage bonus against Frozen enemies is now 40% was 20%.
+- Fury of the Mountain: +3 to maximum number of Fissures was 20% more Attack Speed.
+- Glacial Bolt: 20% more Area of Effect was +1 metre to radius.
+- Glacial Cascade: 20% more Area of Effect was 20% more Attack Speed.
+- Glacial Lance: Gain 25% of Damage as Extra Cold Damage was 20% chance to not remove Charges on use.
+- Hailstorm Rounds: 40% more Freeze Duration was Penetrates 60% Cold Resistance.
+- Hand of Chayula: Gain 20% of Damage as Extra Chaos Damage was 50% reduced Mana Cost.
+- Hammer of the Gods: 25% chance to not consume Glory was 50%.
+- Herald of Blood: The Buff now grants 20% increased Physical Damage was 15%.
+- Ice Nova: 20% chance to not consume Infusions was 40%.
+- Infernal Cry: 20% more Area of Effect was +3 metres to radius.
+- Leylines: 20% more Area of Effect was +1 metre to radius.
+- Lightning Rod: +2 to maximum number of Lightning Rods was 20% more Attack Speed.
+- Lightning Conduit: Releases 2 additional Lightning bolts if there are Shocked enemies in the target area was 4.
+- Lightning Warp: 20% more Cast Speed was 40%.
+- Lunar Assault: 40% more Freeze Duration was Penetrates 20% Cold Resistance.
+- Oil Barrage: Gain 25% of Damage as Extra Lightning Damage was 20% chance to not remove Charges on use.
+- Perfect Strike: 30% more Damage against Heavy Stunned enemies was 40% more Attack Speed.
+- Rapid Shot: 20% more Attack Speed was +30 to maximum Heat.
+- Sunder: Hits against targets with Fully Broken Armour inflict Sundered Armour, causing them to take 10% increased Physical Damage was 20% more Attack Speed.
+- Shockchain Arrow: 5% more Projectile Damage for each remaining Chain was 20% more Attack Speed.
+- Skyfall: 40% increased Damage against Frozen enemies was 20%.
+- Spark: Fires 3 additional Projectiles was 4.
+- Spearfield: +20 to maximum number of active Spears was 20% more Attack Speed.
+- Spiral Volley: 20% chance for the effects of consuming Charges to be doubled was 30%.
+- Storm Wave: 20% more Area of Effect was +4 metres to radius.
+- Supercharged Slam: 100% more Stun buildup was 300%.
+- Twister: 20% more Duration was 20% more Projectile Speed.
+- Thunderous Leap: 20% chance to cause Aftershocks was 40%.
+- Unearth: Minions have 30% more Attack Speed was 50%.
+- Voltaic Mark: The Buff now grants +10% to Damage gained as Extra Lightning Damage was 50% reduced Mana Cost.
+- Vulnerability: 20% more Area of Effect was 50% reduced Mana Cost.
+- Walking Calamity: 25% chance to not consume Glory was 50%.
+- Whirlwind Lance: Elemental Whirlwinds grant +15% to Damage gained as Extra Damage of the corresponding Element was 50%.
+- Whirling Slash: Elemental Whirlwinds grant +15% to Damage gained as Extra Damage of the corresponding Element was 20% more Attack Speed.
+- Wind Dancer: 40% more Damage per stage was 50%.
+## Support Gem Changes
+- Support Gems with Triggered effects that previously only dealt Attack or Spell Damage can now support both Attacks and Spells, and deal Damage matching the type of the Supported Skill. Existing Support Gems affected by this are: Accelerated Growth, Accelerated Growth II, Catalysing Elements, Electromagnetism, Fan The Flames I, Fan The Flames II, Mana Flare, Living Lightning I, Living Lightning II and Static Shocks.
+- Support Gems no longer assume that Attacks will Hit enemies. As a result, Attacks that cannot Hit enemies (currently including Hollow Form and throwing Traps) will no longer be supported by many Support Gems. Where applicable, these gems can still support Skills socketed in Hollow Form, or Skills triggered by Traps. This change primarily addresses the issue of Support Gems being socketable into Skills they could not actually support in a way that dealt damage. For example, Merciless Criticals could previously be socketed into Hollow Form but had no actual effect. Many Support Gems that support Attacks have had their descriptions updated accordingly.
+- Accelerated Growth I: The Triggered explosion now deals 3–5 Physical Damage at level 1, scaling up to 150–225 at level 20 was 4–6 at level 1 and 111–167 at level 20.
+- Accelerated Growth II has been renamed to Malignant Growth. The Triggered explosion no longer Blinds enemies, now has an explosion radius of 2.5 metres was 1.8 metres, and explodes after 3 seconds was 1.2 seconds. Now deals 5–7 Physical Damage at level 1, scaling up to 225–338 at level 20 was 4–6 at level 1 and 111–167 at level 20.
+- Acrimony: Now has a 120% Cost Multiplier was 100%. Enemies affected by non-Ailment Damage over Time from Supported Skills have 100% reduced Life Regeneration Rate was 50%. Supported Skills deal 20% more non-Ailment Damage over Time.
+- Admixture: Can no longer be obtained.
+- Armour Break I, II and III: Can no longer be obtained. Existing gems now provide the same effect as Break Endurance and have been moved into the same Support Gem lineage.
+- Armour Demolisher I and Armour Demolisher II now support Skills that can Hit.
+- Armour Explosion: Now scales with the level of the Active Gem. The explosion now deals 75–365% of Attack Damage at levels 1–20 was 30% of Default Attack Damage. The explosion radius is now 1.6 metres was 1.4 metres.
+- Atziri's Allure: Removed the 20% less Curse Effect on Supported Skills.
+- Behead I: When Supported Strike Skills kill Rare Monsters, you gain one of that Monster's Modifiers for 30 seconds was 20 seconds.
+- Bhatair's Vengeance: Now supports Skills you use yourself or Trigger was only supported Skills you use yourself.
+- Biting Frost I: Removed the 20% more Damage dealt by Supported Skills against Frozen Unique enemies.
+- Biting Frost II: Removed the 20% more Damage dealt by Supported Skills against Frozen Unique enemies.
+- Bleed I, Bleed II, Bleed III and Bleed IV can no longer be obtained.
+- Blind I: Has been renamed to Ambush. Supported Skills now inflict Blind when Hitting enemies on Full Life was Hitting any enemy.
+- Blind II: Has been renamed to Blind Efficacy. Removed Blinding enemies on Hit with Supported Skills. Blind inflicted by Supported Skills now has 40% increased Effect was 20%.
+- Blindside: Can no longer be obtained.
+- Bounty: Has been reworked. Killing an enemy with a Supported Skill grants 5 Charges each to your Life Flasks, Mana Flasks and Charms. 4 seconds after the kill, grants a further 10 Charges to each.
+- Bounty II: Can no longer be obtained.
+- Brambleslam: Removed the rule that the Triggered Skill deals Attack Damage equal to 35% of Default Attack Damage. Now scales with the level of the Supported Skill, dealing 50–109% of Weapon Damage at level 20.
+- Forked Fissures: Can no longer be obtained.
+- Break Endurance: Has been re-enabled. When Supported Skills Fully Break an enemy's Armour, you have 10% chance per point of Energy the enemy has to gain an Endurance Charge. This chance can Surpass 100%.
+- Break Posture: Can now be obtained again.
+- Brittle Armour: Fully Broken Armour inflicted by Supported Skills now also causes the target to take increased Cold Hit Damage.
+- Brutality I: Now Gain 25% of Damage as Extra Physical Damage, and deals 50% less Elemental Damage was 25% more Physical Damage, and could not deal Elemental or Chaos Damage.
+- Brutality II: Now Gain 30% of Damage as Extra Physical Damage, and deals 50% less Elemental Damage was 30% more Physical Damage, and could not deal Elemental or Chaos Damage.
+- Brutality III has been renamed to Brute Force. Removed the 20% chance for Hits with Supported Skills to ignore enemy Physical Damage Reduction.
+- Brutus' Brain: Can no longer be obtained.
+- Caltrops: Removed the rule that the Triggered Skill deals Attack Damage equal to 75% of Default Attack Damage. Now scales with the level of the Supported Skill, dealing 75–234% of Weapon Damage at level 20.
+- Catha's Brilliance: Can no longer be obtained.
+- Catharsis: Can no longer be obtained. Existing copies of this gem will be removed upon login.
+- Cold Penetration: Can no longer be obtained. Existing gems have been converted into the new Elemental Penetration Support Gem.
+- Combo Finisher I: Supported Skills lose Combo if they have not gained Combo in the past 6 seconds was 4 seconds, deal 40% more Damage was 25%, and require 5 Combo to use was 3.
+- Combo Finisher II: Supported Skills lose Combo if they have not gained Combo in the past 8 seconds was 6 seconds, and deal 50% more Damage was 40%.
+- Commiserate: Can no longer be obtained.
+- Controlled Destruction: Supported Spells deal 30% more Hit Damage was 25%.
+- Cooldown Recovery I: Supported Skills have 30% increased Cooldown Recovery Rate was 25%.
+- Cooldown Recovery II: Supported Skills have 40% increased Cooldown Recovery Rate was 30%.
+- Corrosion: Now inflicts Armour Break equal to 30% of Poison Damage was 80%.
+- Crater: The Triggered Skill no longer deals a fixed amount of Attack Damage equal to 35% of Default Attack Damage, and instead scales with the level of the Supported Skill, dealing 50–109% of Weapon Damage at level 20. The fissure now lasts 10 seconds was 6 seconds.
+- Crazed Minions: Supported Minions deal 40% more Damage if they have Revived Recently was 30%. Now has a 100% Cost Multiplier was 115%.
+- Crescendo II: Non-Final Strikes of Attacks made with Supported Skills now have 25% increased Attack Speed was 15% more.
+- Crescendo III: Has been renamed to Ancestral Crescendo.
+- Culmination I and Culmination II now support Skills you use yourself.
+- Deadly Resolve: Now deals 90–438% of Attack Damage at gem levels 1–20 was 90–367%.
+- Decaying Hex: Desecrated Decay now applies a non-damaging Debuff that continuously inflicts Decay was dealt Chaos Damage over Time.
+- Delayed Reaction: Now grants Hazards that previously had no Duration a Base Duration of 2 seconds.
+- Derange: Removed the additional Energy Shield Cost equal to your Intelligence on Supported Skills, and the 8% more non-Ailment Damage over Time per 100 Intelligence. Supported Skills now additionally Cost Energy Shield equal to 100% of their Mana Cost, and deal 30% more non-Ailment Damage over Time. Can now also support Channelling Skills.
+- Double Barrel I and Double Barrel III now have a 100% Cost Multiplier was 110%.
+- Double Barrel II: Now has a 100% Cost Multiplier was 110%. Removed the effect that automatically reloaded when the supported Skill Heavy Stuns an enemy, and also removed the 20% less Reload Speed.
+- Dreamer's Knell: Removed the rule that the Triggered Skill's Attack Damage is equal to 40% of your Default Attack's damage. It now scales with the supported Skill's level instead, dealing 40–125% of Weapon Damage at level 20.
+- Electrocution: Removed the restriction that supported Skills cannot inflict Shock.
+- Embitter: Now has a 100% Cost Multiplier was 120%.
+- Empowered Spark I has been renamed to Charged Spark. Generating a Power Charge with the supported Skill now grants a Buff causing your next 3 Spells cast to Trigger Charged Spark was Empowered your next 3 Attacks. Can no longer consume Cold Infusions to infuse Charged Spark.
+- Empowered Spark II has been renamed to Arctic Spark and has been reworked. Generating a Power Charge with the supported Skill now grants a Buff causing your next 3 Spells cast to Trigger Arctic Spark.
+- Encroaching Ground: Now grants 10% more Radius per second, up to a maximum of 50% more was 20% increased Area of Effect per second, up to a maximum of 100% increased.
+- Enduring Impact I has been reworked. When the supported Skill Heavy Stuns an enemy, you have +10% chance to gain an Endurance Charge per Power of that enemy. This chance can Surpass 100%.
+- Enduring Impact II has been reworked. When the supported Skill Heavy Stuns an enemy, you have +15% chance to gain an Endurance Charge per Power of that enemy. This chance can Surpass 100%.
+- Eonyr's Thunder: The Triggered Electrical Outburst explosion no longer has a Cooldown, and no longer scales with the main Gem's level. Its description now states that it cannot apply Electrocute buildup, which was not previously explicitly stated. It now deals Lightning Damage equal to 15% of the Corpse's maximum Life was 5–14%, and the explosion now has a 2 metre radius was 1.5–2.1 metres.
+- Eternal Flame I: Removed the 25% less Flammability Magnitude. Now grants 75% increased Ignite Duration on enemies was 100%.
+- Eternal Flame III has been renamed to Conflagration, and is no longer part of the same Support Gem lineage as Eternal Flame.
+- Excise: Can no longer be obtained.
+- Exploit Weakness: Now has a 120% Cost Multiplier was 130%.
+- Fan The Flames: Now has 10 Cooldown uses was 5, and gains 1 Cooldown use every 0.2 seconds was every 0.5 seconds.
+- Feeding Frenzy II: Minions summoned by the supported Skill deal 35% more Damage was 30% and take 30% more Damage was 15%.
+- Fire Penetration: Can no longer be obtained. Existing Gems have been converted to the new Elemental Penetration Support Gem.
+- Fist of War III: Attacks with the supported Skill are Ancestrally Boosted at most once every 10 seconds was every 14 seconds.
+- Fortress II: Removed the 20% less Area of Effect for the supported Skill.
+- Frenzied Riposte: Now causes the supported Skill to be unable to inflict the Parried Debuff.
+- Fresh Clip I has been renamed to Fresh Clip. Supported Crossbow Skills deal 1% more Damage for each bolt Reloaded in the past 8 seconds was in the past 6 seconds.
+- Fresh Clip II has been renamed to Rapid Clip. Supported Crossbow Skills deal 2% more Damage for each bolt Reloaded in the past 4 seconds was 1% more Damage for each bolt Reloaded in the past 8 seconds.
+- Frostfire: Now Consumes all consumable Freezes on enemies to grant 25% more Ignite Damage, plus an additional 25% more Ignite Damage for each Freeze Consumed.
+- Frozen Spite: Can now support any Skill that can Hit enemies was only supported Attacks.
+- Gambleshot: Removed the 15% less Projectile Damage for the supported Skill. Now has a 120% Cost Multiplier was 100%.
+- Garukhan's Resolve: Now belongs to the Combo Finisher group. The supported Skill now requires 12 Combo to use.
+- Haemocrystals: No longer causes the supported Skill to Consume Bleeding. Instead, Hitting a Bleeding enemy Triggers the crystal-creating Skill. It is now considered a Shard Skill, and the Triggered Haemocrystals function according to Shard rules. Base radius is now 1.5 metres was 1.0 metre.
+- Harmonic Remnants I: Remnants created by the supported Skill now have 40% increased pickup range was 35%.
+- Harmonic Remnants II: Remnants created by the supported Skill now have 60% increased pickup range was 35%, and no longer grant a 20% chance for the supported Skill to create an additional Remnant.
+- Heightened Charges: Benefits gained from the supported Skill consuming Charges now have a 25% chance to be doubled was 20%.
+- Holy Descent: The supported Skill now creates Consecrated Ground lasting 8 seconds on landing was 4 seconds.
+- Ice Bite I: Can now support Skills you use yourself or Trigger was only supported Skills you use yourself. When the supported Skill Freezes an enemy, you gain 25% of Damage as extra Cold Damage for 6 seconds was 5 seconds. Freezing a Unique enemy grants 50% more Buff Duration.
+- Ice Bite II: Can now support Skills you use yourself or Trigger was only supported Skills you use yourself. Freezing a Unique enemy grants 50% more Buff Duration.
+- Ignite I: The supported Skill has 30% more Flammability Magnitude was 100%, and Ignites it inflicts deal Damage 20% faster.
+- Ignite II: The supported Skill has 40% more Flammability Magnitude was 150%, and Ignites it inflicts deal Damage 25% faster.
+- Ignite III: The supported Skill has 50% more Flammability Magnitude was 200%, and Ignites it inflicts deal Damage 30% faster was 15%.
+- Impending Doom: Now Triggers Doom Blast when a target Cursed by the supported Skill is killed was Triggered when the supported Skill's Curse expired.
+- Incision: Can no longer be obtained.
+- Pitiless Critical I: Can no longer be obtained.
+- Pitiless Critical II: Can no longer be obtained.
+- Infernal Legion III: Can now be obtained again. Minions summoned by the supported Skill take Fire Damage per second equal to 20% of their maximum Life. They Ignite enemies within 2 metres as though dealing Base Fire Damage equal to 15% of their maximum Life.
+- Inhibitor has been reworked and renamed to Charge Inhibitor. It can now support any Skill you use yourself or Trigger. While you have Charges, the supported Skill deals more Damage, but cannot Consume Charges.
+- Innervate: When you Shock or Electrocute an enemy with the supported Skill, you now gain 25% of Damage as extra Lightning Damage for 5 seconds was took effect when killing Shocked enemies.
+- Jagged Ground I: Base Duration is now 8 seconds was 4 seconds.
+- Jagged Ground II has been renamed to Fractured Ground.
+- Lightning Penetration: Can no longer be obtained. Existing Gems have been converted to the new Elemental Penetration Support Gem.
+- Long Fuse I and Long Fuse II: Removed the restriction that Grenades fired by the supported Skill cannot explode until their Detonation Time has elapsed. Grenades can now be detonated early for a Damage bonus.
+- Mana Flare: Now only supports Skills you use yourself.
+- Mark for Death: Enemies Marked by the supported Skill now take 30% increased Armour Break was Hits against them Broke Armour equal to 10% of the Hit's Physical Damage.
+- Mark for Death II: Enemies Marked by the supported Skill now take 40% increased Armour Break was Hits against them Broke Armour equal to 15% of the Hit's Physical Damage.
+- Medved's Felling has been reworked. Costs 1% of maximum Life per 5 Rage; while the Cost can be paid, the supported Skill gains the Medved's Felling effect: Melee Hits grant Rage equal to 20% of your maximum Rage, and you have 5% increased Attack Speed per 5 Rage.
+- Morgana's Tempest: Removed the 35% less Damage dealt by the supported Skill.
+- Muster: Removed the 7% more Damage for supported Minions per type of Reviving Minion you have summoned. Now grants supported Undead Minions 7% more Damage per type of Reviving Undead Minion you have summoned.
+- Mysticism I: Has been reworked. While the supported Skill is active, you gain Mysticism if your Energy Shield is full. This Buff grants 15% more Spell Damage and converts Mana Costs to Energy Shield Costs.
+- Mysticism II: Has been reworked. While the supported Skill is active, you gain Mysticism if your Energy Shield is full. While the supported Skill is active, Mysticism has 35% increased effect.
+- Nova Projectiles II: Has been renamed to Projectile Burst, and now has a 4 second Cooldown was 8 seconds.
+- Olroth's Conviction: The supported Skill now has +500 Runic Ward Cost was an additional Runic Ward Cost equal to 100% of its Life and Mana Costs.
+- Overcharge has been renamed to Overamplify.
+- Overreach: Can no longer be obtained.
+- Perfection: The Perfection Buff now stacks up to 3 times was 4, with each stack granting 8% more Damage was 5%.
+- Persistent Ground I: Is now a Tier 3 Support Gem was Tier 2.
+- Persistent Ground II: Is now a Tier 5 Support Gem was Tier 3.
+- Persistent Ground III: Can no longer be obtained.
+- Pin I: Has been renamed to Pin.
+- Pin II: Can no longer be obtained.
+- Pin III: Can no longer be obtained.
+- Pinpoint Critical: Can no longer be obtained.
+- Poison I, II and III: Can no longer be obtained.
+- Poison Spores: Pustule explosions now deal 38–110% of Attack Damage at gem levels 1–20 was 38–119%. Cooldown is now 1 second was 0.1 seconds. Also adjusted the scaling of the Pustule explosion when levelling up. Previously, as the gem level increased, the Poison Damage required to make Pustules detonate faster also increased, which could lead players to avoid levelling this Support Gem so that detonation wasn't too slow. This can still happen, but has been greatly improved.
+- Potent Exposure: 30% increased Exposure Effect was 20%.
+- Practical Magic I: When the supported Skill Heavy Stuns an enemy, you gain 15% more Spell Damage for 8 seconds was increased Spell Damage.
+- Practical Magic II: Can no longer be obtained.
+- Practiced Combo: Now has a 50% chance to gain an additional Combo on Hit was 40%.
+- Profanity II has been renamed to Pervasive Profanity.
+- Projectile Acceleration I: The supported Skill now has 40% increased Projectile Speed was 40% more.
+- Projectile Acceleration II has been renamed to Phasing. Removed the 40% more Projectile Speed and the 40% chance for Projectiles to Pierce enemies for the supported Skill. It now grants 40% increased Projectile Speed, and its Projectiles do not collide with enemies within 6 metres.
+- Projectile Acceleration III: Can no longer be obtained.
+- Projectile Deceleration I: Has been renamed to Heavy Projectiles I. Now also causes Projectiles from the supported Skill to deal 10% more Damage.
+- Projectile Deceleration II: Has been renamed to Heavy Projectiles II. Now also causes Projectiles from the supported Skill to deal 15% more Damage.
+- Punch Through: Now inflicts Easy Target with 15% Magnitude was 3% Magnitude per metre of expected Knockback distance.
+- Pursuit III: The supported Skill deals 35% more Melee Damage if you've Hit and Damaged an enemy with a Projectile Attack Recently. Removed the 30% more Melee Damage if the same condition was met in the past 2 seconds.
+- Raging Cry: Now belongs to the Wrathful Cry group.
+- Rakiata's Flow: Now only supports Empowered Spells or Attacks was supported any Skill that can Hit.
+- Rapid Attacks II: Now grants 20% increased Attack Speed was 25%.
+- Rapid Attacks III: Can no longer be obtained.
+- Rapid Casting III has been renamed to Fluctuating Rapid Casting.
+- Ratha's Assault: Has been removed from the Rapid Attacks category, and can now be used alongside Rapid Attacks Support Gems. Removed the 10% increased Attack Speed.
+- Rearm I: Is now a Tier 1 Support Gem was Tier 3. When a Hazard is Triggered, it has a 25% chance to be re-armed, which can Surpass 100% was a 20% chance.
+- Rearm II: Hazards now have a 35% chance to Rearm after being triggered was 30%. This chance can Surpass 100%.
+- Refraction III has been renamed to Subjugation. Enemies within the radius of Supported Banners now suffer 2% Elemental Exposure per 1,000 Armour you have, up to a maximum of 50%. Removed the effect where Supported Banners applied Refraction Breakdown to enemies within their radius, which inflicted 2% Elemental Exposure per 1,000 Armour you have, up to a maximum of 80%. The Elemental Exposure cap has been lowered, but the mechanic is otherwise unchanged.
+- Remnant Potency I: Now grants 25% increased Remnant effect was 20%. Is now a Level 3 Support Gem was Level 2.
+- Remnant Potency II has been renamed to Remnant Resonance. Remnants now have 40% increased effect after 5 seconds was 30% increased effect after 4 seconds. Is now a Level 5 Support Gem was Level 3.
+- Remnant Potency III can no longer be obtained.
+- Rending Apex can no longer be obtained.
+- Retaliate I has been reworked. Supported Skills now deal 35% more Attack damage while you have Stun buildup was up to 40% more Attack damage, scaling with your Stun bar.
+- Retaliate II has been reworked. Supported Skills now deal 40% more Attack damage while you have Stun buildup was up to 40% more Attack damage, scaling with your Stun bar.
+- Retreat III: Supported Skills now deal 35% more Projectile damage if you've dealt a Melee Hit to an enemy Recently was 30% more if this condition was met in the past 2 seconds.
+- Ricochet I: Projectiles from Supported Skills now have a 75% chance to Chain an additional time from terrain was 40%. Now has a 120% Cost Multiplier was 100%.
+- Ricochet II: Projectiles from Supported Skills now have a 100% chance to Chain an additional time from terrain was 50%. Now has a 120% Cost Multiplier was 100%.
+- Rip: Picking up Remnants created this way now grants 10% increased Life Regeneration rate for 8 seconds was 5 seconds, up to a maximum of 100%.
+- Rising Tempest: The description now states that Supported Skills deal 12% more Elemental damage for each Elemental type of Skill you've used in the past 8 seconds. It previously stated 12% more for each different Elemental type of Skill used Recently. The time window has been doubled, but the mechanic is otherwise unchanged.
+- Searing Flame I: Supported Skills now deal 10% less Hit damage was 25% less and now inflict Ignites with 50% more Magnitude was 75% more.
+- Searing Flame II: Supported Skills now deal 20% less Hit damage was 30% less and now inflict Ignites with 75% more Magnitude was 100% more.
+- Second Wind I, II and III: The description now states that they can Support non-Instant Skills used by you. It previously listed that they could not Support Unleash, Instant, Triggered, or Minion Skills. This is a description-only change.
+- Selfless Remnants is now a Level 5 Support Gem was Level 2.
+- Spectral Volley: Removed the 60% less damage for Supported Skills when not fired from Spectral Projectiles. Supported Skills now deal 20% less damage when fired from Spectral Projectiles was 20% more.
+- Splinter Totem I: Removed the 10% less Skill Speed and 20% less maximum Life per split for Totems created by Supported Skills.
+- Splinter Totem II: Removed the 7% less Skill Speed and 15% less maximum Life per split for Totems created by Supported Skills.
+- Skittering Stone I: Skittering Stone Minions now last for 20 seconds was 10 seconds. Each Stone Construct created by Supported Skills now triggers Skittering Stones when it shatters was after killing 5 enemies. Improved Minion behaviour so they target enemies more reliably.
+- Skittering Stone II: Each Stone Construct created by Supported Skills now triggers Skittering Stones when it shatters was after killing 5 enemies. Now creates 1 Skittering Stone was 2. Minion behaviour has also been improved so they target enemies more reliably.
+- Stoicism I: Now grants 4% more damage per second was 1%.
+- Stoicism II: Now grants 5% more damage per second was 2%.
+- Stormfire: Ignites on targets Shocked by Supported Skills now deal 25% of their Fire damage as extra Lightning damage was 20%.
+- Streamlined Rounds: Now has 50% less damage was 60% and 30% less Reload Speed was 50%.
+- Stun III has been renamed to Relentless Stun.
+- Styrn's Mountain: Now grants 25% more Stun Threshold against Heavy Stuns while using Supported Skills was 50%.
+- Supercritical: Supported Skills now have 75% increased Critical Damage Bonus was 100%.
+- Swift Affliction I and Swift Affliction II: In addition to their existing effects, now also grant 30% more Magnitude of Damaging Ailments.
+- Swift Affliction III has been renamed to Sudden Torment.
+- Tasalio's Rhythm: Each stack of Rhythm now grants Supported Skills 15% more damage was 10% and reduces the Perfect Timing window by 50% per stack was 30%. Now stacks up to 3 times was 5.
+- Thrill of the Kill has been renamed to Thrill of the Kill I. Now grants 25% of damage as Lightning damage was only applied to Attacks.
+- Thrill of the Kill II: Now grants 25% of damage as Lightning damage was only applied to Attacks.
+- Tireless: Can now Support Skills that Empower a specific number of uses of other Skills was only supported Warcries.
+- Uhtred's Constellation can no longer Support Triggered Gems. Now has a 150% Cost Multiplier was 100%.
+- Uhtred's Rite: Supported Skills deal 20% more damage if you've used a Life Flask in the past 8 seconds. You have 20% increased Mana Cost Efficiency if you've used a Mana Flask in the past 8 seconds. These effects were previously granted while the respective Flask was active.
+- Upheaval II has been renamed to Seismic Upheaval.
+- Upwelling I and Upwelling II can no longer be obtained.
+- Urgent Totems III can no longer be obtained.
+- Uul-Netol's Embrace: Now inflicts Armour Break equal to 5% of Chaos damage dealt by Supported Skills was 20%.
+- Vanguard I: Now scales with the level of the main Gem. Grants 5–100 Guard when you Stun an enemy was 2 Guard per 10 Strength and 15–300 Guard when you Heavy Stun an enemy was 4 Guard per 10 Strength.
+- Vanguard II: Now scales with the level of the main Gem. Grants 5–100 Guard when you Stun an enemy was 2 Guard per 10 Strength and 15–400 Guard when you Heavy Stun an enemy was 6 Guard per 10 Strength.
+- Volatility can no longer be obtained. Existing items will be deleted on login.
+- Volcanic Eruption: Removed the rule that the Triggered Skill's Attack damage was equal to 20% of normal Attack damage. It now scales with the level of the Supported Skill instead, dealing 20–62% of Weapon damage at level 20.
+- Volt: Now gains 4 Voltaic Charge per metre moved, up to a maximum of 40 was 2 per metre, up to a maximum of 30. Chains an additional time for every 40 Voltaic Charge.
+- Vorana's Siege: Now deals 25% more Hit damage against Isolated targets was 20%.
+- Wardbound Minions: Removed the Repeating tag and added the Cold tag.
+- Window of Opportunity II: Now grants 45% more damage when released with Perfect Timing was 35%. Removed the effect that granted Deflection Rating equal to 15% of Evasion Rating for 8 seconds.
+- Withering Touch: Removed the 25% less damage dealt by Supported Skills.
+- Xibaqua's Rending: The explosion now deals base Fire damage equal to 10% of the Corpse's maximum Life was 6% and now has a 2 metre radius was 1.5 metres.
+## Unique Item Changes
+- The Runemaster base types for Ab Aeterno, All Alone and Sine Aequo have all been buffed.
+- Ab Aeterno Unique Boots now grant 30% increased Movement Speed was 15–30%. Divine Orbs can be used on existing versions to update the values.
+- The Polar Eye Unique Helmet now also grants the Werewolf Pack Skill. Activating this Skill summons a pack of Werewolf companions. The Werewolves explode on death, dealing Cold damage, and can be empowered by Lunar Blessing. The Helmet now also has the unique modifier Pack Leader, and grants +60 Spirit was +100. Divine Orbs can be used on existing items to update them to the lower Spirit value, but the other changes will not apply to existing items.
+- Atziri's Acuity Unique Gauntlets can no longer roll the Mutated modifier "chance to inflict Bleeding on Hit". The replacement modifier grants 30–50% increased Magnitude of Bleeding you inflict.
+- Birth of Fury Unique Boots no longer cause you to leave Ignited Ground while moving, and instead grant the Firewalker Skill. When activated, you stride forward in the glory of Ngamahu, leaving Ignited Ground with every step. Ignites inflicted by this Skill can spread. The Boots now also grant +40–60 Armour, 25% of Armour also applies to Fire damage, and you cannot be inflicted with Flammability. These changes do not affect existing versions.
+- Blackflame Unique Ring: Withered you inflict now also increases Fire Hit damage taken by enemies was increased all Fire damage taken.
+- Blood Price Unique Helmet has been reworked. It now grants 80–100% increased Armour and +180–220 to maximum Life. Enemies in your Presence have at least 10% of their Life Reserved. Attacks gain Added Physical damage equal to 25–33% of their Life Cost, and you have Blood Magic. Existing versions of this Unique are unaffected.
+- The Candlemaker Unique Gauntlets now grant 30–50% increased Fire damage was 20–40%, and grant the Chandler's Flame Skill. This Skill sprays a torrent of flames from your hands, Igniting enemies in front of you. The flames grow stronger the longer you Channel. If a Fire Infusion is available, it is consumed to greatly increase the area and inflict Exposure. Divine Orbs can be used on existing items to update the Fire damage values.
+- Corona of the Red Sun Unique Helmet no longer grants Accuracy Rating. It now grants 40–60% increased Armour and 5–15% of Physical Attack damage against Ignited enemies Leeched as Life, and Life Leech now recovers based on both Fire and Physical damage. These changes do not affect existing items.
+- Coward's Legacy Unique Belt now grants 5% increased Movement Speed, you are Cursed with Despair, and you are always considered to be on Low Life was only while on 75% of maximum Life or below. These changes do not affect existing items.
+- Doedre's Tenure Unique Gauntlets now grant +0.1 to total Spell Cast Time was 15–25% reduced Cast Speed. Existing versions are unaffected.
+- Edyrn's Tusks Unique Body Armour no longer grants a 50% chance to inflict Bleeding on Hit. Existing items are unaffected.
+- Empire's Grasp Unique Gloves no longer grant 10–20% increased Global Physical damage. Knocking Back enemies with Fully Broken Armour now inflicts Sundered Armour. This change does not affect existing items.
+- Ezomyr's Glory Unique Helmet now grants +100–160 to Stun Threshold and 15–25% increased Area of Effect was 10–20%. Divine Orbs can be used on existing items to update the Area of Effect values.
+- Foxshade Unique Body Armour now grants 20% increased Movement Speed while on Full Life was 10%, and +80–120 to Evasion Rating was +50–70. Divine Orbs can be used on existing items to update these values.
+- Gloomform Unique Body Armour now grants 100–150% increased Evasion and Energy Shield was 100–150% increased Evasion Rating. This change affects existing versions. It now also doubles Evasion Rating while Sprinting and grants the Shadow Illusion Skill. While the Skill is active, each Dodge Roll creates a short-lived Shade. Shades created this way have 1 Life and explode if destroyed by an enemy Hit. Being Hit while Sprinting also triggers the same explosion.
+- Headhunter Unique Heavy Belt now grants +10–20 to Strength was +20–40 and +10–20 to Dexterity was +20–40. Using Divine Orbs on existing items may make the values worse. Corrupting Headhunter now has a chance to grant a special Corrupted Enchantment that replaces a specific Leech modifier with another specific modifier.
+- Icefang Orbit Unique Ring no longer grants a 10–20% chance to Poison on Hit, and instead grants 25–35% increased Magnitude of Poison you inflict. Divine Orbs can be used on existing items to update the Poison Magnitude values.
+- The Wasted Hours Unique Gauntlets now have 12% increased Skill Speed while on Full Mana, no longer have 25% increased Attack Speed while on Full Mana, and now grant the Idle Hands Skill. While the Skill is active, your hands act of their own accord, periodically creating a Puppet of you that casts one of your Spells from your first active weapon set. Each time the Puppet casts a different Spell, you gain a stack of a Buff that grants increased Skill Speed. The Puppet can only cast damaging Spells you are able to cast, which must be non-Channelling, non-Buff and have no Cooldown.
+- The Infinite Pursuit Unique Boots now have 10–20% increased Critical Hit Chance for Hazards and 50% increased Critical Damage Bonus for Hazards, and grant the Bone Spear Thicket Skill. Stomp the ground to cause a field of Bone Spears to burst from the ground in front of you. The Bone Spears last for a duration and explode when touched by an enemy, dealing damage and inflicting Maim and Impale. The Boots no longer have increased chance to be inflicted with Ailments when Hit, nor 25% increased Movement Speed while affected by an Ailment. They now have 15% increased Movement Speed was 10%. Divine Orbs can be used on existing items to update the Movement Speed value.
+- Removed the alternating every 5 seconds 40% less Damage taken from Hits or 40% less Damage taken effect from the Keeper of the Arc Unique Helmet. It now grants Runic Surge, which causes you to take 40% less Damage from Hits, with this reduction gradually decreasing to 10% over a duration before increasing back to 40%. It also causes you to take 10% less Damage over Time, with this reduction gradually increasing to 40% over 10 seconds before decreasing again.
+- The Killjoy Unique Gloves now use the Buckled Wraps base type, now have a level requirement of 45 was 16, and grant 25–35 Life per enemy killed. These changes do not affect existing items. They now have 70–100% increased Evasion Rating and Energy Shield was 30–60%, and +60–90 to maximum Life was +30–50. Divine Orbs can be used on existing items to get these new values.
+- The Kingsguard Unique Body Armour has been reworked and renamed to Biting Gale. It now has 70–100% increased Armour, +60–80 to maximum Life and +10–15% to all Elemental Resistances. While you have an Endurance Charge, all Hits against you are Deflected. 10% reduced amount of Damage prevented by Deflection. Lose 1 Endurance Charge when you take Damage from a Deflected Hit.
+- The Knight-errant Unique Boots no longer grant Iron Reflexes. You now gain 1 Valour per metre you move. Valour replaces Rage, and each point grants 1% more Armour and Evasion, up to a maximum of 40% more. They also now grant the following effects, alternating every 5 seconds:
+- 100% increased Armour.
+- 100% increased Evasion Rating.
+- +30–50 to Stun Threshold and Ailment Threshold.
+- The Melting Maelstrom Unique Flask can now only have one instance of its Flask Effect active at a time was unlimited.
+- The Myris Uxor Unique Helmet now grants the Executioner Buff, which grants 100% increased Culling Strike Threshold and increased Damage against enemies on Low Life. The Helmet no longer directly grants 100% increased Culling Strike Threshold. This change does not affect existing items.
+- The Nightscale Unique Gauntlets now have 30–40% increased Critical Hit Chance was 30–50%. If you really want to, Divine Orbs can be used on existing items to update the values.
+- The Obern's Bastion Unique Boots now also grant the Bastion of Light Skill. While stationary, Bastion of Light begins to charge. Once fully charged, it creates Consecrated Ground beneath you and grants you the Bastion of Light Buff, which provides Life Regeneration, Movement Speed, immunity to Elemental Ailments and immunity to Light Stun.
+- The Ordained Unique Spear now has +3–7% to base Critical Hit Chance was +5–8%.
+- Quatl's Molt Unique Body Armour now grants the Venomous Serpent Skill. While the Skill is active, venom is stored during Sprinting. When the Sprint ends, the Skill is triggered, releasing the stored venom to deal damage to surrounding enemies and inflict Corrupting Poison. It also now has +17–31% to Chaos Resistance was +17–31%. Divine Orbs can be used on existing items to attempt to roll a higher Chaos Resistance value, but they cannot grant the new Skill.
+- The description of The Raven's Flock Unique Staff now states the number of Ravens that can join the flock.
+- The Redemption Unique Crossbow now grants 1 stack of Explosive Rhythm every 1–2 Grenade Skills used was every 2–3 Grenade Skills. Divine Orbs can be used on existing items to update the values.
+- The Runeseeker's Call Unique Wand now has 100% increased effect of Socketed Runes was 200%.
+- The Seed of Cataclysm Unique Ring now has 25–40% increased Critical Hit Chance for Spells was 30–50%. Divine Orbs can be used on existing items to update the values.
+- The Sentry Unique Quarterstaff no longer grants Accuracy. It now causes your Ignites to deal Damage 10% faster for each Ignite you've inflicted Recently, up to a maximum of 200% faster. Existing items are not affected by these changes. It also now has +20–30% to Fire Resistance was 20%; Divine Orbs can be used on existing items to update this value.
+- Removed the effect that causes Wind Skills which can be Empowered by Elemental Ground Surfaces to count as being Empowered by Ignited, Shocked and Chilled Ground simultaneously from The Taming Unique Ring. These Wind Skills now have:
+- 25–50% chance to count as being Empowered by Ignited Ground,
+- 25–50% chance to count as being Empowered by Shocked Ground,
+- 25–50% chance to count as being Empowered by Chilled Ground.
+- The Tangletongue Unique Spear now has +4–6% to Critical Hit Chance was +5–8%.
+- The Thunderstep Unique Boots have been reworked and can be obtained again. They now have 80–100% increased Evasion Rating, 15–25% increased Movement Speed, +10–15 to Dexterity, +30–50% to Lightning Resistance, and grant the Thunderous Impact Skill. Thunderous Impact is triggered when you land after using a Leap Skill. Thunderous Impact slams the ground with the power of thunder, dealing Attack Damage that is not based on your equipped weapon and leaving Shocked Ground in the area. Existing items are not affected by these changes.
+- The Tidebreaker Unique Mace now has 140–180% increased Physical Damage was 120–150%. Divine Orbs can be used on existing items to update the values. It also now grants the Plummeting Anchor Skill. After you Heavy Stun a Rare or Unique enemy, the Sea King will help you call down a giant anchor. After a short delay, the anchor falls onto the target and Slams the ground, dealing massive damage and Crushing enemies.
+- The Desecrated prefix on The Unborn Lich Unique Staff no longer grants 20–30% chance to inflict Bleeding on Hit, and instead grants 40–50% increased Pin buildup.
+- The Venopuncture Unique Ring no longer grants 10–20% chance to inflict Bleeding on Hit, and instead causes Bleeding enemies you kill with Hits to Shatter. Existing items are not affected.
+## Item Changes
+- Celestial Alloy, when used on Martial Weapons, now grants 5–8% increased Critical Hit Chance was 5–8% increased Attack Speed.
+- Swift Alloy, when used on Belts, no longer grants 0.75–1 Flask Charges gained per second.
+- Chilling Flux, Blazing Flux, Crackling Flux and Void Flux now each convert 1 random modifier to the corresponding type, and can no longer create multiple modifiers of the same type.
+- Fracturing Orbs can now only be used on Rare items with at least 4 modifiers that can be Split was only required at least 4 modifiers.
+- The description of Desecrated Modifiers now states that they cannot be Split.
+- Runes created through Aldur's Legacies can no longer be socketed into the Unique item of the same name that provided the Rune.
+- Added 7 new Runes to Aldur's Legacies.
+- The Legacy of Bristleboar Rune no longer grants 10 Rage when you take a Critical Hit. Each point of Rage now also grants 1 Life Regeneration per second.
+- The Legacy of Rulebreaker Rune now causes 20% of Hit Damage taken to bypass Energy Shield while you are below half Energy Shield was 25%.
+- The Legacy of Ascetic's Tread Rune now grants 66% reduced Slow Potency of Debuffs on you was your speed was Unaffected by Slows.
+- The Legacy of Hoghunt Rune now grants +3% to Critical Hit Chance was +5%.
+- The Legacy of Runeseeker's Call Rune now grants 65% increased effect of Socketed Runes on Wands was 75%.
+- The Legacy of Kingsguard Rune has been retired. Existing items are not affected.
+- The Legacy of the Smiling Knight Rune now grants Critical Hits 50% chance to Aggravate Bleeding was 100%. Its Bonded Modifier now grants 15% increased Critical Hit Chance was 20%.
+- Removed the 50% chance to inflict Bleeding on Hit and 50% reduced Slow Potency on you effects from the Legacy of Edyrn's Tusks Rune. It now instead grants +120–160 to Physical Thorns Damage.
+- The Legacy of the Blood Thorn Rune now Adds 10–17 Physical Damage was 4–8, and no longer causes Hits to inflict Bleeding. Its Bonded Modifier now grants +5% to Thorns Critical Hit Chance was 10% increased Magnitude of Bleeding you inflict.
+- The Legacy of the Powerful Foe Rune has been renamed to Legacy of the Runefather's Eye.
+- The Bonded Modifier of the Legacy of the Bloom of Malice Rune now grants +10 to Strength was Attacks have 20% chance to inflict Bleeding.
+- The Acrobatics Rune has been renamed to Liberation Rune. When socketed in a weapon, it now grants +1 Charm Slot.
+- The descriptions of Omen of Sinistral Crystallisation and Omen of Dextral Crystallisation now state that they also apply to Alloys. This is a description-only change.
+- The Body Rune, when socketed in Martial Weapons, now Leeches 5/6/7/8% of Physical Damage as Life was 3/4/5/6%. When socketed in Wands or Staves, it grants +30/45/60/75 to maximum Energy Shield was +30/40/50/60. When socketed in Armour, it grants +30/60/75/90 to maximum Life was +30/45/60/75.
+- The Desert Rune, when socketed in Wands or Staves, now grants 12/14/16/18% of Damage as Extra Fire Damage was 6/8/10/12%.
+- The Glacial Rune, when socketed in Wands or Staves, now grants 12/14/16/18% of Damage as Extra Cold Damage was 6/8/10/12%.
+- The Iron Rune, when socketed in Wands or Staves, now grants 25/40/50/60% increased Spell Damage was 20/25/30/35%.
+- The Bonded Modifier of the Iron Rune on Wands or Staves now grants 15% increased Immobilisation buildup was Break Armour equal to 12% of Physical Damage dealt on Critical Hit with Spells.
+- The Mind Rune, when socketed in Martial Weapons, now Leeches 5/6/7/8% of Physical Damage as Mana was 2/3/4/5%.
+- The Stone Rune, when socketed in Armour, now grants +50/80/110/140 to Stun and Ailment Threshold was only +50/75/100/125 to Stun Threshold.
+- The Tempest Rune, when socketed in Wands or Staves, now grants you 12/14/16/18% of Damage as Extra Lightning Damage was 6/8/10/12%.
+- Saqawal's Rune of the Sky, when socketed in Wands or Staves, now grants 7% of Damage as Extra Damage of each Element was 5%.
+- The Illusion Rune can no longer be obtained.
+- The Fox Idol, when socketed in Body Armours, no longer grants the effect of its own Bonded Modifier.
+- Shields are now divided into three item classes: Tower Shields, Crest Shields and Round Shields. These three classes and Bucklers all still count as Shields. Existing items have been updated to their respective new classes.
+- Round Shields now grant Parry was granted Raise Shield.
+- Adjusted the Attack Speed, Critical Hit Chance and base damage of many Martial Weapons. The Attack Speed and Critical Hit Chance changes are listed below. There are too many base damage changes to list individually. All weapons that had their Attack Speed adjusted also had their base damage adjusted.
+- Two-Handed Martial Weapons now deal approximately 1.3 times the damage of One-Handed Martial Weapons was approximately 1.4 times. This affects Quarterstaves, Two Hand Maces and Crossbows.
+- Explicit modifiers that add Physical and Elemental Damage on Two-Handed weapons have also had their values reduced by approximately 9%.
+- Winged Spears, Runic Winged Spears and Soaring Spears now have 1.6 Attacks per Second was 1.7.
+- War Spears, Runic War Spears, Swift Spears, Flying Spears and Cross Spears now have 1.55 Attacks per Second was 1.6.
+- Helix Spears and Akoyan Spears now have 1.55 Attacks per Second was 1.6, and 7.5% base Critical Hit Chance was 7%.
+- Smithing Hammers, Construct Hammers and Fortified Hammers now have 1.3 Attacks per Second was 1.4.
+- Plated Maces, Marching Maces, Runesmith's Marching Maces and Crown Maces now have 1.35 Attacks per Second was 1.4.
+- Meteor Hammers and Runic Meteor Hammers now have 1.35 Attacks per Second was 1.45.
+- Warpick, Advanced Warpick, Warpick and Strife Pick now have 1.4 Attacks per Second was 1.45.
+- Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Brigand Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per Second was 1.45.
+- Advanced Spiked Club now has 1.4 Attacks per Second was 1.5.
+- Slim Mace, Advanced Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per Second was 1.55.
+- Felled Greatclub, Advanced Felled Greatclub and Expert Felled Greatclub now have 1.2 Attacks per Second was 1.1.
+- Studded Greatclub, Advanced Studded Greatclub and Expert Studded Greatclub now have 1.15 Attacks per Second was 1.1.
+- Forge Maul, Advanced Forge Maul, Forged Maul and Anvil Maul now have 1.1 Attacks per Second was 1.05.
+- Oak Greathammer, Advanced Oak Greathammer, Expert Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per Second was 1.
+- Massive Greathammer now has 1 Attack per Second was 1.1.
+- Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per Second was 1.3.
+- Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per Second was 1.4.
+- Barbarous Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Long Quarterstaff, Bolting Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arc Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Advanced Long Quarterstaff now have 1.35 Attacks per Second was 1.4.
+- Crescent Quarterstaff, Graceful Quarterstaff, Waxed Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Advanced Crescent Quarterstaff now have 1.4 Attacks per Second was 1.5.
+- Sinister Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Gothic Quarterstaff now has 1.3 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Advanced Gothic Quarterstaff now has 13% base Critical Hit Chance was 12%.
+- The implicit modifier on Dyad Crossbows, Gemini Crossbows and Twin Spirit Crossbows now causes Rain skills to fire 1 additional Projectile was loaded 1 additional bolt. This change does not affect existing items.
+- Construct Crossbows, Bleak Crossbows and Desolate Crossbows now have an implicit modifier causing them to load 1 additional bolt. This change does not affect existing items.
+- The implicit modifier on Piercing Crossbows and Elegant Crossbows now causes bolts to Pierce 1 additional target was 20–30% chance to Pierce an Enemy. This change does not affect existing items.
+- The implicit modifier on Blackfire Crossbows now grants 30–40% increased Magnitude of Ignite, and the weapon now deals 6–36 Fire Damage. Existing Blackfire Crossbows are unaffected.
+- Trarthan Cannon Crossbows now also have an implicit modifier granting 15–25% increased Cooldown Recovery Rate for Grenade Skills. This change does not affect existing items.
+- Alloy Crossbows now have 1.65 Attacks per Second was 1.7.
+- Blackfire Crossbows now have 1.5 Attacks per Second was 1.6.
+- Bleak Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.00 second Reload Time was 0.8 seconds.
+- Bombard Crossbows now have 1.55 Attacks per Second was 1.65.
+- Thundering Crossbows now have 1.55 Attacks per Second was 1.65.
+- Construct Crossbows now have 1.55 Attacks per Second was 1.6.
+- Dyad Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds.
+- Desolate Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.00 second Reload Time was 0.8 seconds.
+- Elegant Crossbows now have 1.55 Attacks per Second was 1.65 and 8.5% Critical Hit Chance was 5%.
+- Engraved Crossbows now have a 0.6 second Reload Time was 0.8 seconds.
+- Twin Spirit Crossbows now have 1.55 Attacks per Second was 1.6 and a 1.1 second Reload Time was 0.8 seconds.
+- Painted Crossbows now have a 0.6 second Reload Time was 0.8 seconds.
+- Piercing Crossbows now have 1.55 Attacks per Second was 1.65 and 8.5% Critical Hit Chance was 5%.
+- Fortified Crossbows now have 1.45 Attacks per Second was 1.55.
+- Advanced Bombard Crossbows now have 1.6 Attacks per Second was 1.65 and a 0.65 second Reload Time was 0.6 seconds.
+- Advanced Dyad Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds.
+- Advanced Sturdy Crossbows now have 5% Critical Hit Chance was 7%.
+- Expert Dyad Crossbows now have 1.55 Attacks per Second was 1.6, a 0.5 second Reload Time was 0.75 seconds and 10% Critical Hit Chance was 7%.
+- Siege Crossbows now have 1.55 Attacks per Second was 1.65.
+- Stout Crossbows now have 1.45 Attacks per Second was 1.55.
+- Sturdy Crossbows now have 1.45 Attacks per Second was 1.55.
+- Gemini Crossbows now have 1.55 Attacks per Second was 1.6 and a 0.8 second Reload Time was 1.1 seconds.
+- Varnished Crossbows now have a 0.6 second Reload Time was 0.8 seconds.
+- The Tense Crossbow Base Type now has a Level Requirement of 5 was 4.
+- The Warlord Plate, Raven Mantle and Arcane Garb Base Types now have a Level Requirement of 67 was 68.
+- The following Base Types now have a Level Requirement of 61 was 65: Blacksteel Tower Shield, Reaper's Visage, Dueling Wand, Engraved Bracers, Garish Vest, Massive Greathammer, Doom Garb, Heavy Bow, Spiral Spear, Valiant Armour, Warlock Crown, Opulent Gauntlets, Ceremonial Robe, Calamity Club, Utility Wraps and Wyrm Quarterstaff.
+- The Sacred Staff Base Type now has a Level Requirement of 58 was 56.
+- The Execrator Hammer Base Type now has a Level Requirement of 57 was 55.
+- The Paralysing Staff Base Type now has a Level Requirement of 54 was 52.
+- The Layered Buckler and Voltaic Talisman Base Types now have a Level Requirement of 45 was 46.
+- Expert Gothic Quarterstaff now has 1.5 Attacks per Second was 1.4 and 13% base Critical Hit Chance was 12%.
+- Added 18 new suffixes that can roll on weapons.
+- Spiked Club and Advanced Spiked Club now have an implicit modifier granting 25% increased Melee Strike Range with this weapon. Existing items are unaffected.
+- Plated Mace, Marching Mace, Expert Marching Mace and Crown Mace now have an implicit modifier granting Empowered Slams a 20–25% chance to cause an Aftershock. Existing items are unaffected.
+- Brigand Mace now has an implicit modifier causing Hits to Break 15–25 Armour. Existing items are unaffected.
+- Marauding Mace now has an implicit modifier causing Hits to Break 150–250 Armour. Existing items are unaffected.
+- Morning Star now has an implicit modifier granting a 15–20% chance to inflict Sundered Armour when Hitting Enemies with Fully Broken Armour. Existing items are unaffected.
+- The implicit modifier on Construct Hammer and Fortified Hammer now grants Slam Skills a 25% chance to create Jagged Ground was 40% chance to Daze on Hit. Existing items are unaffected.
+- The implicit modifier on Jade Club and Akoyan Club now grants 1 Glory when you kill an Enemy was Always Hits. Existing items are unaffected.
+- Critical Hit Chance modifiers on Martial Weapons now grant increased local Critical Hit Chance for the weapon, with the tier 1 value being 57–66% increased was +4.41–5% to Critical Hit Chance. Lower tiers have been adjusted accordingly. Existing items are unaffected.
+- The "of Unmaking" modifier now grants 35–40% increased Critical Hit Chance was 35–38%. Using a Divine Orb on existing items can roll the better values.
+- Critical Damage Bonus modifiers can no longer roll on Gloves.
+- Critical Hit Chance modifiers can now roll on Gloves.
+- The tier 1 maximum Life modifier on Body Armours now grants +225–250 was +200–214. Lower tiers have been adjusted accordingly.
+- Added 16 new Jewel modifiers related to the Duelist, Shadow and Warrior.
+- Added 14 new Time-Lost Jewel modifiers related to the Duelist, Shadow and Warrior.
+- All Jewels that affect Passive Skills in a radius now have 30% reduced radius. This change also affects Unique and existing items.
+- The relevant modifier on the Against the Darkness Unique Jewel now causes Keystones in radius to also grant +6–8 to Spirit was +8–12.
+- Concentrated Liquid Despair now grants increased Magnitude of Ailments when used on Emeralds was Critical Hit Chance for Attacks.
+- Concentrated Liquid Despair now grants increased Skill Effect Duration when used on Sapphires was Critical Hit Chance for Spells.
+- Ancient Concentrated Liquid Despair now grants increased Magnitude of Ailments when used on Emeralds was Critical Hit Chance for Attacks.
+- Ancient Concentrated Liquid Despair now grants increased Skill Effect Duration when used on Sapphires was Critical Hit Chance for Spells.
+- Concentrated Liquid Fear now grants Critical Damage Bonus on all Jewels was Warcry Speed, Critical Damage Bonus for Attacks or Critical Damage Bonus for Spells.
+- Ancient Concentrated Liquid Fear now grants Critical Damage Bonus on all Jewels was Warcry Speed, Critical Damage Bonus for Attacks or Critical Damage Bonus for Spells.
+- Ancient Potent Liquid Sorrow, when used on any Time-Lost Jewel, now upgrades its radius to Large, but causes Small Passives in radius to have 25% reduced effect was had no reduction.
+- The +1 Prefix Modifier allowed and +1 Suffix Modifier allowed granted to Jewels by Potent Liquid Contempt and Ancient Liquid Contempt are now considered Fractured Modifiers.
+- The "Loosed" Time-Lost Jewel modifier now grants 1–2% increased Damage with Crossbow Attacks was 2–3%.
+- The "Gouging" Time-Lost Jewel modifier now grants 1–2% increased Damage with Bow Attacks was 2–3%.
+- The Time-Lost Jewel modifier that causes Keystones in radius to also grant Regeneration of a percentage of maximum Life per second now grants 0.1–0.15% was 0.03–0.07%.
+- Modifiers granting a chance to inflict Bleeding on Hit can no longer appear on Jewels, Radius Jewels, Corruption outcomes on Maces, or Desecration outcomes.
+- Modifiers granting a chance to Blind, Daze or inflict Incision on Hit can no longer appear on Jewels.
+- Attack Speed modifiers on Jewels now apply to all weapon types. Attack Speed modifiers that only apply to specific weapon types no longer appear.
+- Critical Hit Chance modifiers no longer appear on Jewels.
+- The Desecrated prefix on Wands "27–38% increased Magnitude of Bleeding you inflict" has been replaced with "74–89% increased Damage over Time".
+- Serrated Quivers no longer have an implicit modifier granting Attacks a 20–30% chance to inflict Bleeding, and instead have an implicit modifier granting Attack Hits a 15–20% chance to Maim Enemies. Existing items are unaffected.
+- Desecrated modifiers granting Attack Hits a chance to inflict Incision can no longer appear.
+- The implicit modifier on Belts now grants +1–2 Charm Slots was +1–3.
+- The tier 1 increased Spell Damage modifier on Amulets now grants 39–45% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Fire Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Cold Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Lightning Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Chaos Damage modifier on Rings now grants 35–40% was 27–30%. Lower tiers have been adjusted accordingly.
+- The tier 1 increased Cast Speed modifier on Jewellery now grants 21–24% was 25–28%. Lower tiers have been adjusted accordingly.
+- The tier 1 modifier for increased Cast Speed on Wands and Foci now grants 28–30% was 33–35%. Lower tiers have been adjusted accordingly.
+- The tier 1 modifier for increased Cast Speed on Staves now grants 43–48% was 50–52%. Lower tiers have been adjusted accordingly.
+- The Cremating modifier, which adds Fire Damage to Attacks, can no longer appear on Quivers.
+- The Entombing modifier, which adds Cold Damage to Attacks, can no longer appear on Quivers.
+- The Electrocuting modifier, which adds Lightning Damage to Attacks, can no longer appear on Quivers.
+- The tier 1 modifier for increased Projectile Speed on Quivers now grants 36–40% was 42–46%. Lower tiers have been adjusted accordingly.
+- The tier 1 modifier for increased Damage with Bow Skills on Quivers now grants 41–45% was 51–58%. Lower tiers have been adjusted accordingly.
+- The implicit modifier on Toxic Quivers now grants 15–25% increased Magnitude of Poison you inflict was 20–30% chance to Poison on Hit with Attacks.
+- The of Amanamu modifier on Gloves, which grants a chance to Daze on Hit, can no longer appear.
+- Mourning Amulets, Portent Amulets, Vacant Amulets and Corona Amulets generated through the Genesis Tree are no longer always Normal rarity.
+- Item modifiers that are both crafted and Fractured are now visually easier to distinguish.
+## Monster Changes
+- The base duration of Bleeding on monsters is now 8 seconds was 5 seconds. Players and Minions are not affected by this change.
+- Rattlecage, the Earthbreaker in The Trial of the Sekhemas now drops an Uncut Spirit Gem the first time it is defeated.
+- Mighty Silverfist, when tamed as a Beast, now has 15% base Critical Hit Chance was 25%, and no longer has additional Critical Damage Bonus.
+- Zekoa, the Headcrusher, when tamed as a Beast, now has 15% base Critical Hit Chance was 25%, and no longer has additional Critical Damage Bonus.
+- Quadrilla Sergeants, when tamed as a Beast, now have 15% base Critical Hit Chance was 25%, and no longer have additional Critical Damage Bonus.
+- The Spark skill used by some monsters, such as Powered Zealots, when summoned as Spectres, can now hit flying enemies.
+## Quest Changes
+- As the Interludes have been removed, the following quests have been retired: Recruit the Ezomytes, Recruit the Maraketh, Recruit the Vaal, Clearing the Way, Howling Winds and The Siege of Oriath.
+- The Finding the Forge quest in Act 1 is now started by Renly after the Hooded One has been healed in Clearfell. Previously, it required freeing the Hooded One from the Tree of Souls.
+## User Interface Changes
+- In the Skills menu, hovering over the icon of a usable skill now displays the same tooltip as hovering over that skill on the skill bar. Hovering over gems works as before.
+- Skills granted by Support Gems can now be selected in the skill information panel to view their damage and other stats.
+- You now need to hold the Advanced Description key (Alt by default) to interact with keywords on Strongbox name labels in the world.
+- You can now right-click the Atlas Passive notification on the UI to dismiss it.
+- When using currency repeatedly, stacks are now consumed one at a time, in the reverse order they entered your inventory. The next stack is only used once the current stack is depleted. Previously, it would take from each stack in turn.
+- Improved the quick search function of the in-game Trade Market by disabling filters that are rarely needed.
+- When opening the in-game Trade Market panel, the cursor now automatically focuses on the item search box. Pressing Enter in the Trade Market panel will also perform a search.
+- Search filters in the Trade Market interface can now be enabled or disabled.
+- The Camera Rotation Effects, Skill Panel Effect Notifications, Show Flask Buffs and Runic Ward Screen Space Effects options are now all enabled by default, and their toggles have been removed.
+- To reduce UI clutter, labels on Essence monsters with more than 5 Essences now summarise any beyond the fifth as "...and X other Essences".
+- Added an option to the mouse and keyboard UI to split the Life globe, displaying Life and Energy Shield separately.
+- Added a new input setting that allows you to change the keybind for Pin Tooltip.
+- When using a controller, mouse and keyboard-specific settings are now hidden in the Options menu. Controller-specific settings are likewise hidden when using mouse and keyboard.
+- Waystone tooltips now display the monster level of the destination area.
+- Player Phantasms and other ghostly copies no longer display minimap icons.
+- The controller interfaces for Passives, Inventory, Character, Skills, Trade Market and Currency Exchange now support mouse input.
+- Support Gem tooltips now indicate whether they can support the support-granted skill effects you currently have equipped.
+- The controller "Cast on Self" targeting mode is now based on the direction your character is facing, rather than the direction your character is moving.
+- Made further adjustments to skill targeting options when using a controller.
+- Updated the Challenges panel in controller mode.
+- Added an option in controller mode to disable the character preview in full-screen menus.
+- Added a "Swarm Mode" to the Minion interface in controller mode.
+- Added a "Compact Mode" to the Party interface in controller mode.
+- Added a split-screen Trade Market interface for local co-op players.
+- Updated the visual effects for Desecrated Breach modifiers.
+- Adjusted the font and colour saturation of chat box text.
+## Microtransaction Changes
+- All remaining Footprint Effect microtransactions can now be used in Path of Exile 2.
+- The ExileCon 2023 Hideout microtransaction can now be used in Path of Exile 2.
+- The Shockburst Rounds microtransaction has been renamed to Galvanic Rounds and now applies to the Galvanic Rounds Skill Gem, to reflect the changes to the Skill Gems.
+- The Galvanic Rounds microtransaction has been renamed to Shockburst Shards and now applies to the Shockburst Shards Skill Gem.
+## Bug Fixes
+- Fixed a bug where the Skipping Stone Support Gem did not correctly inherit the level of its main gem.
+- Fixed a bug where the shards from Shockburst Shards was named Galvanic Shards did not actually merge on enemies, despite the description stating they would.
+- Fixed a bug where some skills that are neither Attacks nor Spells were not affected by Skill Speed modifiers.
+- Fixed a bug where the costs of the following Channelling Attacks were not affected by Attack Speed modifiers: Gathering Storm, Perfect Strike, Shield Charge and Oil Barrage.
+- Fixed a bug where a skill's base Attack Speed was incorrectly applied to the Mana cost per second of Channelling skills.
+- Fixed a bug where the Acolyte of Chayula's Ascendancy skill Void Illusion was not affected by Area Damage modifiers.
+- Fixed a bug where the minimum empowerment value of Azmeri Spirit caused released Spirits to gain additional empowerment. This value is now only used to ensure Spirits reach the corresponding minimum level of empowerment.
+- Fixed a bug where Hits from Voltaic Barrier could not be Evaded.
+- Fixed a bug where Magma Barrier and Fortifying Cry were not considered Shield skills.
+- Fixed a bug where the Sorcery Ward skill granted by the Witchhunter's Obsessive Rituals Ascendancy Passive Skill would, in rare cases, fail to update its maximum Barrier capacity.
+We sincerely hope you enjoy the full launch of Path of Exile 2. Thank you for your continued support!
+ Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted.
