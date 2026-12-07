@@ -59,7 +59,13 @@ server session reviews and merges); never start the app or the tunnel; nothing p
    DONE 12-05 19:44 (merged 3654b7f).
 2. **(queued 12-06, any PC day before notes) Calibration builds, NIGHT_TASKS task 75 (a):** Flameblast + Oil Grenade
    Gemling Legionnaire (Crossbow) and Twister Gemling Legionnaire (Spear), full Uber builds, best of 3 orders, unpatched,
-   compared with finalists_1205's #1 on the same weapon. The server session writes the exact specs before it starts.
+   compared with finalists_1205's #1 on the same weapon. Specs written 12-07 23:10 UTC: `engine/data/breaker/calibration_75.json`
+   (Flameblast + Oil Grenade helper vs Rapid Shot Deadeye; Twister + Whirling Slash helper vs Fangs of Frost Invoker). Branch
+   `pc-<date>`, job database as in job 1. Run (in engine/):
+   `python tools/lead_builds.py run --leads data/breaker/calibration_75.json --jobs jobs_copy.sqlite3 --orders 3 --workers 6 --out data/breaker/calibration_75`,
+   then `python tools/lead_builds.py report data/breaker/calibration_75 > data/breaker/calibration_75.txt`. No PATCH_FILE,
+   no REVEAL_GEMS. 4 full Uber builds x 3 orders; time (guess): ~3-4 h. Commit + push after each build. Patch-notes work
+   (the Dec 7 run below) goes first if both are waiting.
 
 ---
 

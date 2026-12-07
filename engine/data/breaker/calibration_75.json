@@ -1,0 +1,19 @@
+{
+ "_about": "NIGHT_TASKS task 75 (a), PC job 2: the community's top 0.5 builds (Kyle's Gemini search 12-06, one source, not checked) as full Uber builds, best of 3 orders, unpatched, vs finalists_1205's #1 on the same weapon (Rapid Shot Deadeye 9,140,633 clear / 7,231,461 boss; Fangs of Frost Invoker 1,413,412 / 1,413,268). Helpers in with_skills go in the build alone, unsupported: whether PoB counts Oil Grenade's oil ground for Flameblast, or Whirling Slash's whirlwinds for Twister, is not checked (read the build's sources). Gemini's '+ Tornado' left out (no weapon or gem named). Run: python tools/lead_builds.py run --leads data/breaker/calibration_75.json --jobs jobs_copy.sqlite3 --orders 3 --workers 6 --out data/breaker/calibration_75",
+ "leads": [
+  {"name": "Flameblast + Oil Grenade (Gemling Legionnaire, Crossbow)",
+   "build": {
+    "spec": {"name": "Flameblast Gemling", "class": "Mercenary", "ascendancy": "Gemling Legionnaire", "skill": "Flameblast",
+             "weapon_type": "Crossbow", "with_skills": ["Oil Grenade"], "support_slots": 5},
+    "vs_spec": {"name": "Rapid Shot Deadeye", "class": "Ranger", "ascendancy": "Deadeye", "skill": "Rapid Shot",
+                "weapon_type": "Crossbow", "support_slots": 5},
+    "stages": ["end"]}},
+  {"name": "Twister (Gemling Legionnaire, Spear)",
+   "build": {
+    "spec": {"name": "Twister Gemling", "class": "Mercenary", "ascendancy": "Gemling Legionnaire", "skill": "Twister",
+             "weapon_type": "Spear", "with_skills": ["Whirling Slash"], "support_slots": 5},
+    "vs_spec": {"name": "Fangs of Frost Invoker", "class": "Monk", "ascendancy": "Invoker", "skill": "Fangs of Frost",
+                "weapon_type": "Spear", "support_slots": 5},
+    "stages": ["end"]}}
+ ]
+}

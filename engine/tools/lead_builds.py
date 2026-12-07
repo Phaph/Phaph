@@ -11,6 +11,7 @@ stage was the first baseline, but it ran on an older engine: each lead is also b
 engine (baseline.now), and the report compares with that.
 
   python tools/lead_builds.py run --jobs /data/jobs.sqlite3 [--out data/breaker/lead_builds] [--only "Leopold"] [--orders 3] [--workers 3]
+      [--leads FILE]   (default data/breaker/leads.json; same format, e.g. data/breaker/calibration_75.json)
   python tools/lead_builds.py report data/breaker/lead_builds
 """
 from __future__ import annotations
@@ -34,10 +35,10 @@ def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")[:60]
 
 
-def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1) -> None:
+def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1, leads_file: Path = LEADS) -> None:
     from path_luck import best_of
     out.mkdir(parents=True, exist_ok=True)
-    leads = [l for l in json.loads(LEADS.read_text(encoding="utf-8"))["leads"] if l.get("build")]
+    leads = [l for l in json.loads(leads_file.read_text(encoding="utf-8"))["leads"] if l.get("build")]
     if only:
         leads = [l for l in leads if only.lower() in l["name"].lower()]
     con = sqlite3.connect(db)
@@ -139,7 +140,8 @@ if __name__ == "__main__":
         run(a[a.index("--jobs") + 1], Path(a[a.index("--out") + 1]) if "--out" in a else OUT,
             a[a.index("--only") + 1] if "--only" in a else None,
             int(a[a.index("--orders") + 1]) if "--orders" in a else 3,
-            int(a[a.index("--workers") + 1]) if "--workers" in a else 1)
+            int(a[a.index("--workers") + 1]) if "--workers" in a else 1,
+            Path(a[a.index("--leads") + 1]) if "--leads" in a else LEADS)
     elif a and a[0] == "report":
         print(report(Path(a[1]) if len(a) > 1 else OUT))
     else:

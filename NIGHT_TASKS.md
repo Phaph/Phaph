@@ -6,6 +6,7 @@
   PC worker never answered the 12-07 readiness test (maybe held for Kyle's OK): fallback = Kyle pastes the notes.
   Keepalive fixed 12-07 (idle = screen text unchanged; tmux window_activity had blocked every nudge since 12-05 21:30 UTC).
   Before the notes: read the 12-05 Saturday sweep, write PC job 2 specs (task 75), harden the PC watcher.
+- 12-07 23:10 UTC: PC job 2 specs done (task 75 (a), calibration_75.json). Still open before notes: read the 12-05 Saturday sweep, harden the PC watcher.
 - 12-05 (late): 31 more 1.0 gems captured (91 pages); overpowered candidates + reveal ranking in PATCH_1_0_PRECHECK.md; Dec 7 PC run plan in PC_TODO.md.
 - **2026-11-30 19:40: no keepalive-sized task left.** Open tasks: 29 (no game data), 34 / 53 (PC, ladder), 56 / 57 (Kyle), 66 (big-patch
   notes practice: roadmap week 3, starts 12-02; heavy usage, needs a session with spare usage). Checked PC_TODO.md and the roadmap:
@@ -818,7 +819,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Infernalist ladder check (task 34): blocked on the same thing from the server.
 74. [x] (DONE 01:20 UTC 12-03: same 152 round-1 builds scored on v0.15.0 / + 0_5_0.json / v0.17.0 (tools/patch_dps.py): 129 of 149 unmoved both sides, 4 match to the percent, 1 right way too small (Oil Barrage), 0 false, 15 missed (6 PoB calc code only, rest PoB modelling or unstated numbers); Minion Pact II needed a minion from v0.16.0 on (134 builds, -26% everywhere until removed). BREAKER.md, data/breaker/patch_practice/0_5_0/.) (added 2026-12-03 00:35 UTC, roadmap week 3: "scan the patched game -> compare with what really happened"; task 66's 'Not done: DPS') Damage grade of the blind 0.5.0 changes file: condition_scan run --base-only (new: round-1 builds, no conditions, no tree) on PoB v0.15.0, v0.15.0 + 0_5_0.json, v0.17.0, same engine code; condition_scan grade sorts each skill: match / right way / wrong way / missed / false. Running: ~/pd74.sh -> ~/pd74/{before,patched,real}.json, grade.txt. Then: write the result in BREAKER.md (Patch-notes practice), copy the three scans to data/breaker/patch_practice/.
 
-75. [ ] (added 12-06 from Kyle's Gemini search 'expected broken in 1.0'; one-source claims, not checked) Calibration: the
+75. [ ] (12-07 23:10 UTC: (a)'s specs written: data/breaker/calibration_75.json, PC_TODO job 2 has the run line; lead_builds.py takes --leads FILE. Waiting on a PC day.) (added 12-06 from Kyle's Gemini search 'expected broken in 1.0'; one-source claims, not checked) Calibration: the
    community's top 0.5 builds vs our search. Gemini: Oil Grenade + Flameblast (+ Tornado) Gemling Legionnaire was the most
    played 0.5.x build ("16.5% of day-3 ladder"), Ice Shot Deadeye 7.1%, Disciple of Varashta djinn minions, Twister
    Gemling (spear). Our finalists_1205 top 2 per weapon: Crossbow = Rapid Shot / Armour Piercing Rounds Deadeye, Spear =
