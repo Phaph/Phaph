@@ -1,0 +1,36 @@
+{
+ "pob_version": "0.23.1",
+ "results": {
+  "crossbow crit bleed build": {
+   "prompt": "crossbow crit bleed build",
+   "read_as": [
+    "Focus: Critical hits (crit chance)",
+    "Ailment: bleed",
+    "Weapon: Crossbow"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Flash Grenade",
+   "ascendancy": "Gemling Legionnaire",
+   "weapon": "Crossbow",
+   "seconds": 1034,
+   "setups": [
+    "Wind Dancer + Clarity I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Time of Need + Second Wind III, Cooldown Recovery II",
+    "Sniper's Mark + Uhtred's Exodus"
+   ],
+   "ailment": "bleed",
+   "ailment_share": 0.94,
+   "focus": {
+    "crit": {
+     "value": 41.3,
+     "target": 40
+    }
+   },
+   "total_dps": 512005,
+   "off_theme": []
+  }
+ },
+ "updated": "2026-12-08 21:18"
+}
