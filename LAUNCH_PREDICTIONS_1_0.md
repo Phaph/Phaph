@@ -1,0 +1,58 @@
+# PoE 2 1.0 launch predictions (draft, written overnight 12-08 for Kyle)
+
+Everything here is an **estimate**: pre-1.0 Path of Building plus our changes file from GGG's official notes
+(engine/data/patches/1_0.json, 375 changes). The new passive tree, new classes / ascendancies and new gems are NOT in it,
+and notes without numbers were left out. "Clear" = mapping score, "boss" = pinnacle boss DPS. Full builds are best of 3
+slot orders, so the order luck is in them (one order can differ by 50%+).
+
+## 1. Who wins and loses (full builds, unpatched 12-05 vs patched 12-07, PC)
+
+| Build | Clear before -> after | Boss before -> after | Verdict |
+|---|---|---|---|
+| Comet Infernalist (Staff) | 6.13M -> 9.63M | 6.58M -> 14.32M | **Big winner** (boss x2.2) |
+| Comet Lich | 3.40M -> 7.62M | 6.36M -> 11.36M | **Big winner** |
+| Bonestorm Lich (full channel) | 11.81M -> 13.55M | 7.61M -> 8.73M | Still #1 for clear; loses bossing to Comet |
+| Supercharged Slam Titan | 3.61M -> 4.69M | 4.78M -> 6.94M | Winner |
+| Leopold's Applause build | 1.93M -> 2.12M | 1.74M -> 1.86M | Holds its lead (1.8x its baseline) |
+| Earthquake Titan (1H Mace) | 8.79M -> 4.81M | 8.64M -> 4.68M | **Loser** (about half) |
+| Skyfall Infernalist (Wand) | 9.91M -> 5.04M | 11.65M -> 7.15M | **Loser**: was 1.6x Comet, now 0.5x |
+| Wind Serpent's Fury Amazon | 2.74M -> 1.22M | 1.67M -> 1.63M | Loser on clear |
+| Rain of Arrows Deadeye | 4.46M -> 4.20M | 3.69M -> 1.68M | Boss halves |
+
+Why Comet wins (checked in PoB): Comet loses its flat +1 s cast time and gets a 2.4 s base cast time instead. With no
+cast speed it is slower (2.4 s vs 2.0 s), but every bit of cast speed now scales the whole cast: at +100% cast speed one
+Comet takes 1.2 s instead of 1.5 s, and the more cast speed, the bigger the gain. Skyfall got the same change, but its
+build lost more elsewhere (Infernalist's Bringer of Flame is removed in 1.0; not separated line by line).
+
+## 2. Broken-build theories (from the PC's patch scan, FINDINGS.md on branch pc-dec7)
+
+1. **Flameblast, cooldown removed.** It used to fire one full blast per 10 s cooldown; now you can blast as fast as you
+   channel. Our first scan said +3279%, which was a PoB quirk (fixed 12-08). After the fix, one test build went from
+   33,558 to 47,468 DPS (+41%) without being re-optimised. Full builds running tonight (section 4).
+2. **Eye of Winter, Lightning Conduit, Snap: cooldowns removed too.** Scan: +186%, +159%, +97% even with their damage
+   nerfs. Full builds for two of them tonight.
+3. **Galvanic Rounds (was Shockburst Rounds):** +424% in the scan from the damage numbers alone; its new chaining beams
+   and 400% more shock chance aren't modelled, so the real gain should be higher (estimate).
+4. **Coward's Legacy + Pain Attunement:** Coward's Legacy now makes you count as on Low Life all the time, and the
+   reworked Pain Attunement gives 20% more damage for 8 s when hit on Low Life. Together: an always-on 20% more
+   damage. Not checked: whether "count as on Low Life" turns Pain Attunement on (guess: yes). PoB can't read either line.
+5. **Spell Totem:** 20% more damage per Power Charge consumed (was 10%). PoB can't calculate it.
+6. **Spiral Volley:** 60% more damage per Frenzy Charge consumed (was 30%), 2 extra chains per charge. Charge part untested.
+7. **Stone of Lazhwar + Bloodbarrier:** +5% block per 10% of max mana, and Corrupted Blood worth 200% of max life on
+   block. A high-mana block build (idea only, not built).
+
+## 3. Crit off the passive tree
+
+GGG: "Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree", no nodes named. Our
+saved builds lose 12-46% each with the tree's crit chance removed (worst case: the conditional damage GGG added
+instead isn't known). Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lose the most.
+
+## 4. Tonight's theory builds (server, patched game)
+
+Running: Flameblast Infernalist (Staff) vs Comet, Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
+Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot. Results go here when done.
+
+## Not modelled / caveats
+- New tree, new classes and ascendancies, new 1.0 gems (except a few provisional ones), notes with no numbers.
+- **The Interludes are removed in 1.0**, and our guides have an Interludes stage: a product decision for Kyle.
+- PoB 1.0 isn't out; numbers will move when it is.

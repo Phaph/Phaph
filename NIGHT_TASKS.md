@@ -871,6 +871,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        re-run on a212294 (asked 07:45). When its status says done: review, merge pc-dec7 into main (pc-* -> main merge is the
        server session's job), compare lead_builds_1_0 (patched) with lead_builds_1205 (unpatched) per lead.
        If the PC goes idle with time left, message it a next job: patched builds of FINDINGS ideas it can model.
+       07:45 UTC: PC leads DONE (10 of 10, 268 min); patched vs unpatched table is in LAUNCH_PREDICTIONS_1_0.md section 1
+       (Comet x2 boss: real, cast-time change checked in PoB; Skyfall / Earthquake / WSF lose). pc-dec7 not merged yet
+       (finalists still running).
+   (c) draft exists: LAUNCH_PREDICTIONS_1_0.md; fill section 4 from theories_1_0.txt, add the finalists top list.
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
