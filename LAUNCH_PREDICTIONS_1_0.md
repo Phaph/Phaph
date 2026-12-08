@@ -5,6 +5,16 @@ Everything here is an **estimate**: pre-1.0 Path of Building plus our changes fi
 and notes without numbers were left out. "Clear" = mapping score, "boss" = pinnacle boss DPS. Full builds are best of 3
 slot orders, so the order luck is in them (one order can differ by 50%+).
 
+## Short version (estimates, see caveats)
+- **Strongest for mapping on the patched game:** Bonestorm Infernalist / Lich (11.7-14.6M clear), then Flameblast
+  Infernalist (13.1M, one run), Rapid Shot Deadeye (10.7M) and Galvanic Rounds Deadeye (9.6M, its new effects not counted).
+- **Strongest for bosses:** Comet Infernalist (14.3M), Flameblast Infernalist (13.9M), Comet Lich (11.4M), Hammer of the
+  Gods Titan on a Two Hand Mace (10.2M).
+- **Biggest winners from the patch:** Comet (boss about x2), Flameblast (cooldown gone). **Losers:** Skyfall and
+  Earthquake (about half), Infernalist's crit-ignite builds, anything leaning on crit from the tree.
+- **Theories that did NOT work out in full builds:** Eye of Winter, Lightning Conduit (no cooldown, still weak),
+  Flameblast on Gemling Crossbow, Spiral Volley for bosses (charges likely not counted).
+
 ## 1. Who wins and loses (full builds, unpatched 12-05 vs patched 12-07, PC)
 
 | Build | Clear before -> after | Boss before -> after | Verdict |
@@ -86,7 +96,15 @@ instead isn't known). Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lo
   Stormweaver in the same run 3.51M / 1.29M: about 1/5 of Spark's clear, 1/16 of its boss. Cooldown removal doesn't
   rescue it either (scan said +186%, again from a small base). The engine picked odd supports (Living Lightning II,
   Minion Pact II next to Cold Mastery), and a boss number this far below clear is unusual; why is not checked.
-Still running on the server (12:30 UTC): Shockburst Rounds Deadeye vs Rapid Shot, then Arc Stormweaver vs Spark.
+- **Shockburst / Galvanic Rounds Deadeye (Crossbow): clear 9.61M, boss 7.62M** (orders 8.18M / 9.61M / 7.72M clear) vs
+  Rapid Shot Deadeye 10.68M / 8.46M (same numbers as the PC's): -10% clear, -10% boss. Checked: Shockburst Rounds is the
+  only skill counted in its full DPS (supports Deliberation, Elemental Armament II, Elemental Focus, Fresh Clip II,
+  Overextend), so unlike the ranking's "Shockburst" rows this is the skill itself. NOT modelled: its new chaining beams
+  and 400% more shock chance (PoB can't read them), so the real number should be higher (estimate): close behind
+  Rapid Shot on our numbers, likely level or ahead in game. The strongest theory build of the night after Flameblast.
+- **Arc Stormweaver (Staff): clear 1.71M, boss 2.25M** (orders 0.83M / 1.71M / 1.33M clear) vs Spark Stormweaver 3.51M /
+  1.29M: half of Spark's clear but 1.75x its boss damage. A bossing pick, not a mapper. Supports: Considered Casting,
+  Deliberation, Dialla's Desire, Lightning Attunement, Pinpoint Critical.
 
 ## Not modelled / caveats
 - New tree, new classes and ascendancies, new 1.0 gems (except a few provisional ones), notes with no numbers.
