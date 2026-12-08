@@ -1,4 +1,7 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-08 ~21:30 UTC:** Kyle started the PC (PC worker [901607]). Sent PC_TODO job 8 = PoB 0.24.0 rehearsal (released 12-08,
+  still 0.5 data; no 1.0 PoB yet) -> branch pc-dec8b. Review + merge when done; switching live PoB is Kyle's call.
+  Server: ~/ab75/fin.sh (task 75 (A) check, finalists_1_0_reserve.json) still running.
 - **12-08 16:10 UTC: task 76 DONE.** Next most valuable: task 75's round-1 prefilter (it cut Twister AND the direct Flameblast
   Staff build, 13.1M clear > the ranking's Staff #2). Split: (1) list which skills round 1 cuts that a full build ranks top-3,
   from finalists_1_0 vs theories_1_0 (no runs); (2) A/B a wider single-weapon prefilter (top N per weapon-skill by a
