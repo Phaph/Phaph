@@ -79,7 +79,32 @@
    "focus": {},
    "total_dps": 1571350,
    "off_theme": []
+  },
+  "cast on crit fire spells": {
+   "prompt": "cast on crit fire spells",
+   "read_as": [
+    "With: Cast on Critical",
+    "Damage: fire",
+    "Kind: spell"
+   ],
+   "unused": [],
+   "relaxed": [
+    "Cast on Critical is kept with the main spell socketed in it. How often it triggers isn't modelled yet, so the damage shown is the spell cast normally."
+   ],
+   "skill": "Snap",
+   "ascendancy": "Infernalist",
+   "weapon": "Staff",
+   "seconds": 811,
+   "setups": [
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Demon Form + Helbrym's Hide, Second Wind III, Cooldown Recovery II, Uhtred's Rite",
+    "Feast of Flesh + Corpse Conservation, Gorge, Astral Projection, Zarokh's Revolt, Expand"
+   ],
+   "focus": {},
+   "total_dps": 4418643,
+   "off_theme": []
   }
  },
- "updated": "2026-12-08 21:49"
+ "updated": "2026-12-08 22:03"
 }
