@@ -451,6 +451,7 @@ def _evaluate_once(c: Candidate, stage: Stage, req: dict, tree: bool, supports: 
             # Task 75 (A): a skill whose damage is really a helper's (Snap = 100% Bonestorm) is the same build under
             # another name; weapon_finalists skips it. One extra PoB call per round-2 build.
             try:
+                p.use_full_dps()   # after scoring: sources are empty unless Full DPS is on; the next p.new() resets it
                 src = p.dps_sources()
             except PoBError:
                 src = []
