@@ -66,7 +66,7 @@ STAGE_DEFS = {
                   res_target=45, chaos_target=-100, jewel_affixes=0, light=True),
     "act34": Stage("act34", "Acts 3–4", 45, 45, 0.4, 1, 3, uniques="common", max_uniques=3, sockets=3, points=56,
                    ascendancy_points=4, res_target=60, chaos_target=-100, jewel_affixes=0, light=True),
-    "interludes": Stage("interludes", "Interludes", 60, 62, 0.45, 1, 3, uniques="common", max_uniques=3, sockets=3, points=79,
+    "interludes": Stage("interludes", "Acts 5\u20136", 60, 62, 0.45, 1, 3, uniques="common", max_uniques=3, sockets=3, points=79,
                         ascendancy_points=4, res_target=75, chaos_target=-100, jewel_affixes=0, light=True),
     "early": Stage("early", "Early Endgame", 72, 75, 0.5, 1, 4, uniques="common", sockets=4, ascendancy_points=6,
                    jewel_affixes=2),

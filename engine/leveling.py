@@ -1,6 +1,6 @@
 """Leveling skills for the campaign stages (NIGHT_TASKS 36b, Kyle 2026-11-22).
 
-Builds are chosen for endgame; the campaign stages (Act 1, Act 2, Acts 3-4, Interludes) may level with another
+Builds are chosen for endgame; the campaign stages (Act 1, Act 2, Acts 3-4, Acts 5-6; key "interludes") may level with another
 skill, under Kyle's rules: "keep the builds close to the end result they asked for and not have them swapping
 spells every act", and "as you level up and unlock better skills of course you should swap to the better new one if
 it makes sense", "maybe 3 max? or 4?".

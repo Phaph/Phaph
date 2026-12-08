@@ -18,7 +18,7 @@ Owner: Kyle. Day-one target: PoE 2 1.0 (Dec 11, 2026). First real test case is a
 ## Decisions already made
 - Free app, not paid.
 - No budget or prices (Kyle reversed the old budget picker on 2026-11-18). Gear and uniques follow what a player realistically has at each stage (`gear.STAGE_DEFS`, `UNIQUE_ACCESS`); poe.ninja data only measures how common a unique is and is never shown. Common uniques the build can use are allowed from Act 1 on (Kyle: uniques drop all through the campaign).
-- Every build gets 7 Mobalytics-style stages: Act 1, Act 2, Acts 3-4, Interludes, Early Endgame, Mid Endgame, Uber Endgame. Act stages are light (one tree pass, no jewels, no boss setups); Uber Endgame builds for pinnacle bosses first, with best-in-slot uniques, more toughness and chaos resistance.
+- Every build gets 7 Mobalytics-style stages: Act 1, Act 2, Acts 3-4, Acts 5-6, Early Endgame, Mid Endgame, Uber Endgame. Act stages are light (one tree pass, no jewels, no boss setups); Uber Endgame builds for pinnacle bosses first, with best-in-slot uniques, more toughness and chaos resistance. (Acts 5-6 was "Interludes" until 1.0 removed them; Kyle 2026-12-08: rename. The internal stage key stays "interludes".)
 - Builds are chosen for endgame (Kyle, 2026-11-22): the skill is picked by its Uber Endgame build (players want the
   endgame build). Leveling stays close to what they asked for: swap to a better skill as new gems unlock when it
   clearly makes sense (~30%+ faster clear), same theme / element / weapon, at most 3 skills across the campaign

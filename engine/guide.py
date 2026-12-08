@@ -1,5 +1,5 @@
 """Full build guide: one build spec -> seven stages, as a player meets them:
-Act 1, Act 2, Acts 3-4, Interludes, Early Endgame, Mid Endgame, Uber Endgame (gear.STAGE_DEFS).
+Act 1, Act 2, Acts 3-4, Acts 5-6 (key "interludes"; 1.0 removed the Interludes), Early Endgame, Mid Endgame, Uber Endgame (gear.STAGE_DEFS).
 
 Each stage gets its own level, passive points, gear, support gems and passives, from what a player realistically has
 there: found rares, common uniques and few sockets in the acts, easy gear when maps start, best-in-slot uniques for the pinnacle

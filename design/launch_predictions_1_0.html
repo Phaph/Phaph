@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoE 2 1.0 Predictions</title>
+<meta name="claude:search" content="A report predicting which Path of Exile 2 builds gain or lose from the 1.0 patch, from simulated full builds. Dark stone page with before-and-after dumbbell charts for clear and boss damage, theory build bars against their baselines, and caveats. Also a patch-notes impact analysis or tier list estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a predictions report, read like a newspaper graphics page
+   IDEA a carved stone patch-note tablet from Wraeclast: dark slate, bone text, ember for gains, ash-blue for losses
+   PICTURE before/after dumbbells of boss and clear damage for the 9 tracked builds, sorted by change
+   COLOUR slate ground, bone ink, ember #e8673a for gains, frost #6fa3d6 for losses, gold #d9b45a for the one key figure
+   TYPE Cinzel (the game's carved lettering) for titles + Inter for text
+   LAYOUT title and short version across the top, the two dumbbell panels side by side under it; stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#15171b);--panel:light-dark(#ffffff,#1e2127);--ink:light-dark(#1b1d22,#ece6d8);--mute:light-dark(#5d5f66,#a8a49a);--rule:light-dark(#d8d3c7,#33363d);--up:light-dark(#c4471a,#ef7a4a);--down:light-dark(#2f6aa6,#7fb0e0);--gold:light-dark(#8a6a12,#d9b45a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;letter-spacing:-.01em;line-height:1.1;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.6vw,50px)}
+h2{font-size:clamp(22px,2.6vw,30px);margin-top:.2em}
+p{margin:.4em 0 .8em;max-width:72ch}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:light-dark(#e9e4d8,#101216);border-bottom:1px solid var(--rule)}
+.note{color:var(--mute);font-size:14px}
+.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:18px 0 6px}
+.short div{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.short b{display:block;font-size:14px;color:var(--mute);font-weight:600;margin-bottom:4px}
+.big{font-family:Cinzel,Georgia,serif;font-size:clamp(26px,3vw,36px);color:var(--gold);font-weight:700;white-space:nowrap}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.chart h3{font-size:17px;margin:0 0 10px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.2em;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--rule);font-size:14px}
+.row .nm{line-height:1.25}
+.trk{position:relative;height:18px}
+.trk .ln{position:absolute;top:8px;height:3px;border-radius:2px}
+.trk .a,.trk .b{position:absolute;top:3px;width:12px;height:12px;border-radius:50%;margin-left:-6px}
+.trk .a{background:var(--bg);border:2px solid var(--mute)}
+.ch{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.up{color:var(--up)}.dn{color:var(--down)}
+.axis{display:flex;justify-content:space-between;color:var(--mute);font-size:13px;padding-left:calc(11em + 10px);padding-right:calc(5.2em + 10px)}
+.key{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:6px 0 14px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.th{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 18px}
+.card h3{margin:0 0 2px;font-size:17px}
+.verdict{font-size:14px;font-weight:600;margin:0 0 10px}
+.bar{display:grid;grid-template-columns:4.2em minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:13px;margin:3px 0}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .f{height:12px;border-radius:2px}
+.lead{background:var(--up)}.base{background:color-mix(in srgb,var(--mute) 55%,transparent)}
+.card p{font-size:14px;color:var(--mute);margin:10px 0 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ol li,ul li{margin:.35em 0;max-width:80ch}
+.scroll{overflow-x:auto}
+.nav{display:flex;gap:18px;overflow-x:auto;font-size:14px;margin-top:14px}
+.nav a{flex:none;color:var(--ink)}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 4.6em}.row .trk{grid-column:1/-1;grid-row:2}.axis{padding:0}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute)}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<h1>Comet doubles on bosses; Skyfall and Earthquake halve</h1>
+<p>Path of Exile 2 1.0 launch predictions, built overnight on 8 Dec 2026. <b>Every number is an estimate</b>: pre-1.0 Path of Building plus our 375-line changes file from GGG's official notes. The new passive tree, new classes, ascendancies and most new gems are not in it. "Clear" is our mapping score, "boss" is pinnacle boss DPS; full builds are best of 3 slot orders (one order can differ by 50%+).</p>
+<div class="short">
+<div><b>Best for mapping</b><span class="big">14.6M</span><br>Bonestorm Infernalist (Staff). Then Bonestorm Lich 13.6M, Flameblast Infernalist 13.1M (one run), Rapid Shot Deadeye 10.7M, Galvanic Rounds Deadeye 9.6M.</div>
+<div><b>Best for bosses</b><span class="big">14.3M</span><br>Comet Infernalist. Then Flameblast Infernalist 13.9M, Comet Lich 11.4M, Hammer of the Gods Titan (Two Hand Mace) 10.2M.</div>
+<div><b>Theories that flopped</b>Eye of Winter, Lightning Conduit (cooldown gone, still weak), Flameblast on Gemling Crossbow, Spiral Volley for bosses (charges likely not counted).</div>
+</div>
+<nav class="nav"><a href="#winners">Winners and losers</a><a href="#weapons">Best per weapon</a><a href="#theories">Theory builds</a><a href="#ideas">Broken ideas</a><a href="#crit">Crit</a><a href="#caveats">Caveats</a></nav>
+</div></header>
+
+<section class="band" id="winners"><div class="wrap">
+<h2>Who wins and loses</h2>
+<p class="note">Same builds, unpatched (5 Dec) vs patched (7 Dec), full Uber builds on the PC. Sorted by boss change.</p>
+<div class="key"><span><i style="border:2px solid var(--mute)"></i>Before 1.0</span><span><i style="background:var(--up)"></i>After, gain</span><span><i style="background:var(--down)"></i>After, loss</span></div>
+<div class="duo">
+<div class="chart"><h3>Boss DPS</h3><div id="boss"></div><div class="axis"><span>0</span><span>7.5M</span><span>15M</span></div></div>
+<div class="chart"><h3>Clear (mapping)</h3><div id="clear"></div><div class="axis"><span>0</span><span>7.5M</span><span>15M</span></div></div>
+</div>
+<p style="margin-top:18px"><b>Why Comet wins</b> (checked in PoB): Comet loses its flat +1 s cast time and gets a 2.4 s base cast time instead. With no cast speed it is slower (2.4 s vs 2.0 s), but cast speed now scales the whole cast: at +100% cast speed one Comet takes 1.2 s instead of 1.5 s, and the gap grows with more. Skyfall got the same change but lost more elsewhere (Infernalist's Bringer of Flame is removed in 1.0; not separated line by line).</p>
+</div></section>
+
+<section class="band top" id="weapons"><div class="wrap">
+<h2>Best build per weapon on the patched game</h2>
+<p class="note">Weapon ranking finalists as full Uber builds, ranked by clear (PC, finalists_1_0).</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>#</th><th>Build</th><th>Clear</th><th>Boss</th><th>Note</th></tr></thead>
+<tbody id="wtab"></tbody></table></div>
+<p>Skyfall fell from #3 (12.5M unpatched) to 4.4M. Some ranking rows say "Snap" or "Shockburst Rounds" but their damage comes from a helper skill (Bonestorm, Rapid Shot), so they aren't separate builds. The direct Flameblast Staff build (13.1M clear) beats the ranking's Staff #2: the search's first round cut it, the same known weakness found with Twister (not checked for Flameblast).</p>
+<p>New 1.0 gems we could model (provisional, main hit only, so low): Whirling Blades 2.0M clear, Viper Strike 1.4M, Ethereal Knives 1.4M, Cyclone 1.1M, Sword Slash 0.6M, against Bonestorm's 11.7M. Too little is modelled to judge them: wait for PoB 1.0.</p>
+</div></section>
+
+<section class="band" id="theories"><div class="wrap">
+<h2>Theory builds: Flameblast and Galvanic Rounds are the real ones</h2>
+<p class="note">Each idea built as a full patched Uber build against the usual pick for that class and weapon, same run.</p>
+<div class="th" id="th"></div>
+</div></section>
+
+<section class="band top" id="ideas"><div class="wrap">
+<h2>Broken-build ideas from the patch scan</h2>
+<ol>
+<li><b>Flameblast, cooldown removed.</b> It fired one full blast per 10 s cooldown; now you blast as fast as you channel. The first scan's +3279% was a PoB quirk (fixed 8 Dec); after the fix a test build went 33,558 to 47,468 DPS (+41%) before re-optimising. Full build: see above.</li>
+<li><b>Eye of Winter, Lightning Conduit, Snap: cooldowns removed too.</b> Scan said +186%, +159%, +97% despite damage nerfs, but full builds of the first two stay weak: the gains came from small bases.</li>
+<li><b>Galvanic Rounds (was Shockburst Rounds):</b> +424% in the scan from damage numbers alone; its chaining beams and 400% more shock chance aren't modelled, so the real gain should be higher (estimate).</li>
+<li><b>Coward's Legacy + Pain Attunement:</b> Coward's Legacy now counts you as on Low Life all the time, and the reworked Pain Attunement gives 20% more damage for 8 s when hit on Low Life: an always-on 20% more. Not checked whether "count as on Low Life" turns Pain Attunement on (guess: yes). PoB can't read either line.</li>
+<li><b>Spell Totem:</b> 20% more damage per Power Charge consumed (was 10%). PoB can't calculate it.</li>
+<li><b>Spiral Volley:</b> 60% more damage per Frenzy Charge consumed (was 30%), 2 extra chains per charge. The charge part is untested.</li>
+<li><b>Stone of Lazhwar + Bloodbarrier:</b> +5% block per 10% of max mana, and Corrupted Blood worth 200% of max life on block. A high-mana block build (idea only, not built).</li>
+</ol>
+</div></section>
+
+<section class="band" id="crit"><div class="wrap">
+<h2>Crit off the passive tree costs crit builds 12-46%</h2>
+<p>GGG: "Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree", no nodes named. Our saved builds lose 12-46% each with the tree's crit chance removed. That is a worst case: the conditional damage GGG added instead isn't known. Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lose the most.</p>
+</div></section>
+
+<section class="band top" id="caveats"><div class="wrap">
+<h2>Not modelled</h2>
+<ul>
+<li>New passive tree, new classes and ascendancies, new 1.0 gems (except a few provisional ones), and every note without numbers.</li>
+<li>The Interludes are removed in 1.0 (Acts 5 and 6 added); our guides' Interludes stage is renamed Acts 5–6.</li>
+<li>Two Comet Infernalist runs of the same spec came out 2.4x apart (4.00M vs 9.63M clear); cause not checked, so read the Flameblast comparison loosely.</li>
+<li>PoB 1.0 isn't out; numbers will move when it is.</li>
+</ul>
+</div></section>
+
+<script>
+{
+const W=[["Comet Infernalist (Staff)",6.13,9.63,6.58,14.32],["Comet Lich",3.40,7.62,6.36,11.36],["Supercharged Slam Titan",3.61,4.69,4.78,6.94],["Bonestorm Lich",11.81,13.55,7.61,8.73],["Leopold's Applause build",1.93,2.12,1.74,1.86],["Wind Serpent's Fury Amazon",2.74,1.22,1.67,1.63],["Skyfall Infernalist (Wand)",9.91,5.04,11.65,7.15],["Earthquake Titan (1H Mace)",8.79,4.81,8.64,4.68],["Rain of Arrows Deadeye",4.46,4.20,3.69,1.68]];
+const M=15,pc=v=>Math.min(v/M*100,100);
+const dumb=(i,j)=>W.map(r=>{const a=r[i],b=r[j],up=b>=a,c=up?'var(--up)':'var(--down)',d=Math.round((b/a-1)*100);
+return `<div class="row"><span class="nm">${r[0]}</span><span class="trk"><span class="ln" style="left:${pc(Math.min(a,b))}%;width:${Math.abs(pc(b)-pc(a))}%;background:${c}"></span><span class="a" style="left:${pc(a)}%"></span><span class="b" style="left:${pc(b)}%;background:${c}"></span></span><span class="ch ${up?'up':'dn'}">${b.toFixed(1)}M ${d>0?'+':''}${d}%</span></div>`}).join('');
+document.getElementById('boss').innerHTML=dumb(3,4);
+document.getElementById('clear').innerHTML=dumb(1,2);
+const T=[["1","Bonestorm Infernalist (Staff)","14.6M","9.4M","unpatched #2 at 15.4M"],["2","Bonestorm Infernalist (Wand)","11.7M","7.5M","unpatched #1 at 19.8M: wands lose ground"],["3","Rapid Shot Deadeye (Crossbow)","10.7M","8.5M",""],["4","Flame Breath Invoker (Talisman)","5.7M","5.8M",""],["5","Hammer of the Gods Titan (One Hand Mace)","5.4M","6.1M","on a Two Hand Mace: 5.0M clear, 10.2M boss (94% from ailments)"],["6","Supercharged Slam Titan (Two Hand Mace)","4.7M","6.9M",""]];
+document.getElementById('wtab').innerHTML=T.map(r=>`<tr><td data-l="#">${r[0]}</td><td data-l="Build">${r[1]}</td><td class="n" data-l="Clear">${r[2]}</td><td class="n" data-l="Boss">${r[3]}</td><td data-l="Note">${r[4]}</td></tr>`).join('');
+const H=[
+["Flameblast Infernalist (Staff)","vs Comet Infernalist","At least Comet's level; likely above for mapping",13.13,13.90,4.00,5.88,"Same-run Comet came out low; against the PC's Comet (9.63M / 14.32M) Flameblast is 1.4x clear and about even on bosses. Orders 7.54M / 12.25M / 13.13M clear. Checked: one blast per full channel (1.05 s, 10 stages). Supports: Considered Casting, Deliberation, Dialla's Desire, Magnified Area II, Scouring Flame."],
+["Galvanic Rounds Deadeye (Crossbow)","vs Rapid Shot Deadeye","-10% on our numbers; likely level or ahead in game",9.61,7.62,10.68,8.46,"Galvanic Rounds is the only skill in its full DPS. Its chaining beams and 400% more shock chance aren't modelled, so the real number should be higher (estimate). Orders 8.18M / 9.61M / 7.72M clear."],
+["Arc Stormweaver (Staff)","vs Spark Stormweaver","A bosser: half the clear, 1.75x the boss damage",1.71,2.25,3.51,1.29,"Orders 0.83M / 1.71M / 1.33M clear. Supports: Considered Casting, Deliberation, Dialla's Desire, Lightning Attunement, Pinpoint Critical."],
+["Spiral Volley Deadeye (Bow)","vs Ice Shot Deadeye","+7% clear, -69% boss: a lower bound",3.03,0.63,2.83,2.04,"Not checked whether the build consumes Frenzy Charges at all (the new 60% more per charge); the weak boss number hints it doesn't."],
+["Flameblast Gemling (Crossbow, Oil Grenade)","vs Rapid Shot Deadeye","About 2x its unpatched 0.60M / 0.97M, still far behind",1.15,2.16,10.68,8.46,"Whether PoB counts Oil Grenade's oil ground for Flameblast is not checked."],
+["Eye of Winter Stormweaver (Staff)","vs Spark Stormweaver","Weak: 1/5 of Spark's clear, 1/16 of its boss",0.71,0.08,3.51,1.29,"Odd supports picked (Living Lightning II, Minion Pact II next to Cold Mastery); why the boss number is so low is not checked."],
+["Lightning Conduit Stormweaver (Staff)","vs Spark Stormweaver","Weak: cooldown removal doesn't rescue it",0.57,0.50,3.51,1.29,"The scan's +159% came from a small base."]];
+const S=14,bw=v=>Math.max(v/S*100,.6);
+const bar=(l,v,c)=>`<div class="bar"><span>${l}</span><span class="f ${c}" style="width:${bw(v)}%"></span><span>${v.toFixed(2)}M</span></div>`;
+document.getElementById('th').innerHTML=H.map(h=>`<div class="card"><h3>${h[0]}</h3><p class="verdict ${h[3]>=h[5]||h[4]>=h[6]?'up':'dn'}" style="margin:0 0 10px">${h[2]}</p>
+${bar('Clear',h[3],'lead')}${bar(h[1].replace('vs ','').split(' ')[0],h[5],'base')}<div style="height:6px"></div>${bar('Boss',h[4],'lead')}${bar(h[1].replace('vs ','').split(' ')[0],h[6],'base')}
+<p>Grey bars: ${h[1].replace('vs ','')}. ${h[7]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>

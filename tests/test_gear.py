@@ -14,7 +14,7 @@ def test_value_at():
 
 def test_seven_stages_in_order():
     assert list(STAGE_DEFS) == ["act1", "act2", "act34", "interludes", "early", "mid", "end"]
-    assert [make_stage(k).name for k in STAGE_DEFS] == ["Act 1", "Act 2", "Acts 3\u20134", "Interludes", "Early Endgame",
+    assert [make_stage(k).name for k in STAGE_DEFS] == ["Act 1", "Act 2", "Acts 3\u20134", "Acts 5\u20136", "Early Endgame",
                                                         "Mid Endgame", "Uber Endgame"]
     stages = [make_stage(k) for k in STAGE_DEFS]
     # Everything a player has only grows: level, item level, affixes, sockets, unique access, ascendancy points.
