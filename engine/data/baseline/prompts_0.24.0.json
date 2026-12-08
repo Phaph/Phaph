@@ -52,7 +52,34 @@
    "focus": {},
    "total_dps": 48847,
    "off_theme": []
+  },
+  "dagger bleed build": {
+   "prompt": "dagger bleed build",
+   "read_as": [
+    "Ailment: bleed",
+    "Weapon: Dagger"
+   ],
+   "unused": [],
+   "relaxed": [
+    "No build got most of its damage from bleed, so builds where bleed is a smaller part were allowed.",
+    "No bleed build worked with these choices, so bleed isn't required."
+   ],
+   "skill": "Fragments Of The Past",
+   "ascendancy": "Invoker",
+   "weapon": "Dagger",
+   "seconds": 1136,
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Herald of Ash + ",
+    "Herald of Ice + "
+   ],
+   "ailment": "bleed",
+   "ailment_share": 0.0,
+   "focus": {},
+   "total_dps": 1571350,
+   "off_theme": []
   }
  },
- "updated": "2026-12-08 21:30"
+ "updated": "2026-12-08 21:49"
 }
