@@ -5,10 +5,13 @@ Run (writes /out/crit_out2.json; committed copy: data/breaker/crit_tree_1_0.json
   docker run --rm --cpus 2 -v $PWD/engine:/app/engine_src:ro -v <outdir>:/out poe2-optimizer sh -c \
     "cp /app/engine_src/*.py /app/engine_src/runner.lua /app/engine/ && cp /app/engine_src/data/*.json /app/engine/data/ \
      && cd /app/engine && python /app/engine_src/tools/crit_tree_whatif.py"
-Adds a throwaway 'crit_nodes' handler to the container's copy of runner.lua only."""
-import glob, json, sys
+Adds a throwaway 'crit_nodes' handler to the container's copy of runner.lua only.
+With PATCH_FILE set (e.g. -e PATCH_FILE=/app/engine_src/data/patches/1_0.json), every build is loaded on the patched
+game first (re-applied after each patch_reset), so 'boss' / 'clear' are patched and '_nocrit' is patched + crit removed.
+OUT sets the output file (default /out/crit_out2.json)."""
+import glob, json, os, sys
 sys.path.insert(0, "/app/engine")
-from pob import PoB
+from pob import PoB, apply_patch_file
 from optimize import total_dps, clear_score, MODE_CONFIG
 from guide import STAT_FIELDS
 
@@ -51,6 +54,7 @@ for f in sorted(glob.glob("/app/engine_src/data/breaker/lead_builds_orders/*.jso
         if now.get("code"): jobs.append((f.split("/")[-1], d.get("vs"), "baseline", now["code"], now.get("boss_dps")))
 for fname, spec, side, code, saved in jobs:
     pob.send("patch_reset")
+    applied = apply_patch_file(pob)   # [] without PATCH_FILE
     pob.load_code(code)
     main = [g for g in pob.send("groups").get("groups", []) if g.get("main")]
     b0, m0, c0, cc0 = numbers(pob)
@@ -63,7 +67,8 @@ for fname, spec, side, code, saved in jobs:
         except Exception as e: print("patch fail", name, e, flush=True)
     b1, m1, c1, cc1 = numbers(pob)
     r = dict(file=fname, spec=spec, side=side, main=(main[0].get("gems") if main else None), saved_boss=saved, boss=round(b0), boss_nocrit=round(b1),
-             clear=round(c0), clear_nocrit=round(c1), crit=cc0, crit_nocrit=cc1, nodes=len(nodes), node_names=sorted(lines))
+             clear=round(c0), clear_nocrit=round(c1), crit=cc0, crit_nocrit=cc1, nodes=len(nodes), node_names=sorted(lines),
+             patch_file=os.environ.get("PATCH_FILE") or None, patch_lines=len(applied))
     print(json.dumps(r), flush=True); res.append(r)
 pob.send("patch_reset")
-json.dump(res, open("/out/crit_out2.json", "w"), indent=1)
+json.dump(res, open(os.environ.get("OUT") or "/out/crit_out2.json", "w"), indent=1)

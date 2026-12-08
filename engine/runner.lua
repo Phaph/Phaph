@@ -705,6 +705,25 @@ end
 -- x2.40 at 20, Supercharged Slam x1.09 at 3. Detonating Arrow is best at 1 stage in PoB (x0.72 at 4: its max-stage
 -- explosion isn't modelled), so it stays at the default. 99 = the skill's maximum (PoB caps the count at it).
 local STAGE_RULES = { Flameblast = 99, Bonestorm = 99, ["Supercharged Slam"] = 99 }
+
+-- Flameblast with no cooldown (1.0: "Cooldown removed"; patch file sets cooldown 0). PoB's Flameblast sets only
+-- channelTimeMultiplier (display), never hitTimeMultiplier, because the 10 s cooldown used to set its rate; with no
+-- cooldown PoB counted a full-stage blast every 0.25 s cast (+3279% in the 12-07 PC scan). Here a blast takes its
+-- whole channel (stages x cast time, at least the minimum channel time), as PoB does for Supercharged Slam and
+-- Detonating Arrow. The 0.6 s release animation is not counted (as for those). With a cooldown nothing changes.
+do
+	local ge = data.skills and data.skills["FlameblastPlayer"]
+	local pre = ge and ge.preDamageFunc
+	if pre then
+		ge.preDamageFunc = function(activeSkill, output, breakdown)
+			pre(activeSkill, output, breakdown)
+			local sd = activeSkill.skillData
+			if sd.channelTimeMultiplier and not sd.hitTimeMultiplier and (sd.cooldown or 0) <= 0 then
+				sd.hitTimeMultiplier = sd.channelTimeMultiplier
+			end
+		end
+	end
+end
 local function applyStageRules(group)
 	for _, gem in ipairs(group.gemList or {}) do
 		local ge = gem.gemData and gem.gemData.grantedEffect
