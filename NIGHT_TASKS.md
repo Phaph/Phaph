@@ -15,6 +15,8 @@
   07:45: PC FINDINGS item F fixed on main (a212294): Flameblast at cooldown 0 now does one blast per full channel
   (runner hitTimeMultiplier; unpatched identical; patched 439,977 -> 47,468 on the calibration build). PC worker [ebc238]
   asked to merge main after its run and re-run the Staff + Wand finalists rows (Flameblast #1 there). Not deployed.
+  ~08:00: step 2 DONE: crit_tree_1_0_patched.json + summary in PATCH_1_0_PRECHECK.md 'Step 2 done' (Skyfall vs Comet
+  1.96x -> 1.75x with tree crit gone; both Infernalists -80%+ from the patch). Next: review + merge pc-dec7 when the PC finishes.
 - **12-08 ~00:15 UTC, KYLE: do nothing with the Chinese (Tencent) notes; wait for GGG's official English notes.** The Tencent-based
   files are parked in engine/data/patches/tencent_draft_unused/ (do not use); PC worker told to cancel the patched run (job 2 may run).
   On official notes: redo the notes-day plan from scratch on them.

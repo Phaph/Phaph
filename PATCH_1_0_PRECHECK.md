@@ -61,6 +61,24 @@ crit chance from the tree). Quote these as "if the interview claim holds and the
 4. Tree rework and new classes wait for PoB 1.0.
 5. The heavy rebuilds run on Kyle's PC: PC_TODO.md, "PC run on patch-notes day (Dec 7)".
 
+## Step 2 done: crit what-if on top of the official 1_0.json (server, 12-08 ~08:00 UTC)
+The notes' tree crit line is blanket ("Removed almost all sources of increased Critical Hit chance from the Passive Skill
+Tree ... replaced with conditional damage"), no nodes or numbers, so 1_0.json leaves tree crit in. This run loads the
+22 saved lead / baseline builds on the patched game (all 375 changes), then strips every crit-chance line from their
+non-ascendancy tree nodes (the replacement conditional damage is unknown, so it's left out: a worst case). Same builds, gear,
+tree and supports as saved (nothing re-searched): ratios, not new builds. File: engine/data/breaker/crit_tree_1_0_patched.json.
+Lead vs baseline (boss, then with tree crit removed; clear in brackets):
+- Skyfall vs Comet Infernalist: 1.96x -> 1.75x (clear 2.16x -> 1.87x). Both fall hard from the patch alone (Skyfall boss
+  22.1M -> 3.06M, -86%; Comet 7.84M -> 1.56M, -80%). Likely cause, not checked line by line: 1_0.json blanks Infernalist's
+  removed Bringer of Flame / Grinning Immolation / Seething Body (Skyfall's crit-ignite came from Bringer of Flame).
+- Bonestorm vs Comet Lich: 0.99x -> 0.78x (clear 1.73x -> 1.39x).
+- Earthquake vs Earthshatter Titan: 2.16x -> 1.77x (clear 1.15x -> 0.94x); vs Supercharged Slam 0.42x -> 0.39x.
+- Rain of Arrows vs Ice Shot Deadeye: 1.55x -> 1.49x (clear 0.56x -> 0.53x).
+- Wind Serpent's Fury vs Lightning Spear Amazon: 0.86x -> 0.78x (clear 0.54x -> 0.47x); WSF itself +28% boss from the patch.
+- Fireball Blood Mage lead vs its baseline 0.66x -> 0.57x; APR Tactician 0.53x -> 0.43x; Skeletal Sniper 0.97x -> 0.95x.
+Tree crit removal alone costs -12% to -46% per build, about the same as on the unpatched game (crit_tree_1_0.json).
+Not checked: the patched lead_builds_1_0 from the PC (full re-searched builds) against these ratios.
+
 ## Notes day: who writes the changes file (agreed with Kyle 2026-12-05)
 Step 1 above is what everything waits on, so on notes day it is split across agents (Kyle OK'd this; each agent costs
 usage, so only on that day). The main session runs it:
