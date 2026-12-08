@@ -1,4 +1,13 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-08 ~22:10 UTC, Kyle: Lodestone visuals on the site, linked from home, indexable; main visual = the engine working live
+  (server + PC: research, search, build, compare, tests, numbers).** Built, committed 6c8ed3f, NOT PUSHED (push deploys the page,
+  which needs the API endpoint live first): /lodestone/live (api/app.py) fed by engine/tools/live_snapshot.py (cron every
+  minute on the host -> docker cp /data/live.json; scrubs the owner's name / paths); 1.0 charts from
+  api/static/lodestone/visuals.json (engine/tools/lodestone_visuals.py). Job labels: a launch script writes
+  ~/server_jobs/<container>.json {label, kind: research|search|build|compare|test, log}; the page shows the log's progress lines.
+  Full suite running (~/live_full_tests.sh -> ~/live_full_tests.log). When green: ENGINE_VERSION 2026-12-08.2, docker compose
+  up -d --build app (restart wipes nothing: /data is a volume), curl /lodestone/live, THEN git push (page goes live), check
+  https://phaphofbuilding.com/lodestone.html. ab75fin (task 75 check) runs beside it.
 - **12-08 ~21:30 UTC:** Kyle started the PC (PC worker [901607]). Sent PC_TODO job 8 = PoB 0.24.0 rehearsal (released 12-08,
   still 0.5 data; no 1.0 PoB yet) -> branch pc-dec8b. Review + merge when done; switching live PoB is Kyle's call.
   Server: ~/ab75/fin.sh (task 75 (A) check, finalists_1_0_reserve.json) still running.
