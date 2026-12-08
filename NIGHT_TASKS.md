@@ -21,6 +21,11 @@
   ~/ab75/run.sh (container ab75, 6 cpus, patched) searches Staff, Crossbow, Bow -> ~/ab75/<weapon>.json (ranked rows with
   top_source / own_share), log ~/ab75/run.log. Read: does pick_rows give a real #2 (Flameblast? Comet?) and is own_share
   filled at all (dps_sources is empty without Full DPS: if None everywhere, the filter does nothing).
+  17:30 Staff search (old code): own_share None in 0 of 38 -> fixed (use_full_dps before dps_sources, checked on one build).
+  By hand, dropping Snap makes FLAMEBLAST the real Staff #2 (2.35M search score, 1.79M clear): for Flameblast the miss was
+  (A), not the round-1 cut. Comet is not in Staff's top 10 skills. ODD: Snap alone (evaluate, mid stage, tree) = 218,682
+  own 100%, but the search ranks Snap 2,548,592 (same digits as finalists_1_0): where the 10x comes from is not known.
+  Re-run with full rows (supports, partner, sources) running: ~/ab75 again (Staff, Crossbow, Bow; started ~18:20 UTC).
 - **12-07 22:15 UTC (NOTES DAY, read first):** 1.0 notes expected ~23:00 UTC (3 pm Pacific, Kyle's guess) at
   https://pathofexile2.com/community/patch-notes . The server can't read it (JS-only page; forum 403, Reddit 403,
   poe2db no 1.0 page): Kyle messages "notes are out", then the PC worker (session "PC worker [ebc238]", started 12-07
