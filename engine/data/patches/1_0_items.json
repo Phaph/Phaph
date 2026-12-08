@@ -1,6 +1,6 @@
 {
  "patch": "1.0 (official notes, pathofexile2.com/community/post/683): items part (uniques, bases, runes, flasks, charms, currency)",
- "_not_expressed": "Priority list: Mageblood, Megalomaniac, Grip of Kulemak, Leopold's Applause, Maligaro's Virtuosity, Sire of Shards, The Coming Calamity, Heart of the Well and Perfidy are not mentioned in the item notes (only The Runeseeker's Call is; written first).\nCRIT LINES NOT EXPRESSED: The Stars Answer Large Star crit 14% (previously 12): PoB keeps it on the Large Star stat set's level rows, which patch_gem cannot set. Cadiro's Gambit (Diamond Arrows crit Lucky / Crescendo chain damage): PoB has only the 'Each Arrow fired is a ...' line, no per-arrow numbers. Critical Hit Chance modifiers on Martial Weapons now increased local crit (57-66% at T1, previously +4.41-5%), 'of Unmaking' 35-40% (previously 35-38%), crit chance mods now on gloves and crit damage mods no longer on gloves, crit chance mods no longer on jewels, crit damage mods on all jewel types: modifier pool changes, no loader key for mods. The Celestial Alloy (5-8% increased Critical Hit Chance on martial weapons), Legacy of Hoghunt Rune (+3% crit, previously +5%), Legacy of the Smiling Knight Rune (50% aggravate on crit, bonded 15% crit): socketables, no loader key for runes/alloys.\nNEW 1.0 UNIQUES (not in PoB): all 66 'New Unique item' lines (Abyssus ... Zalatl's Ire). Reworked uniques not in PoB: Blue Flame Bracers, Everlasting Gaze, Pandemonius. Byrnabas: PoB's Byrnabas (Wide Belt, Lightning Resistance) has no 'increased Fire Damage' line, so the notes' 30-50% (previously 20-40%) has nothing to replace; the Cold/Lightning variants, +1 Storm limit and the two skills are new too.\nGRANTED SKILLS AND SKILL TIMINGS (new skills or rules on granted skills): Alpha's Howl Werewolf Pack + Packleader, Apron of Emiran Guillotine, Ashrend Oaksworn Flame, Beetlebite Beetle Swarm, Birth of Fury Flamewalker, Everlasting Gaze Blessing of Lunaris, Forgotten Warden Spirit Vessel slams/warcries, Gloomform Shadow Illusion, Icetomb Arctic Tomb, Idle Hands skill, Igniferis Warmth, Keelhaul Geyser, Ligurium Talisman Self Sacrifice, Nightscale Siren's Scales, Obern's Bastion Bastion of Light, Powertread Power Leylines, Quatl's Molt Serpent Bearer, Radiant Grief Radiance, Rondel of Fragility Empower Medallion, The Dancing Mirage Dancing Mirages, The Infinite Pursuit Bonespear Field, Thunderstep Thunderous Impact, Tidebreaker Anchor Drop, Titanrot Cataphract Stone Ward, Surefooted Sigil Agility (added as text only). Attack/cast time rule changes (Added Attack Time replacing Total Attack Time; PoB's model differs): Atziri's Contempt Shattering Spite 0.45 s, Fury of the King Molten Crash 0.65 s, The Ordained Righteous Descent 2.5 s, Twisted Empyrean Starborn Onslaught 1.5 s, Nightfall Embrace the Fall 1.5 s base attack time (no Embrace the Fall gem in PoB) and Soaring Midnight base cost 0, The Unborn Lich His Foul Emergence 2.4 s base cast time (castTime is not a per-level field patch_gem sets) and His Grave Command. Adonia's Ego Pinnacle of Power 12 s base duration (previously 5 s per power charge): a rule change. The Last Lament 'Requiem no longer has a mana cost': unclear which of PoB's two skills (Compose Requiem costs mana, Requiem already costs 0). Atziri's Rule Mirror of Refraction projectiles. The Auspex Mist Raven targeting. Raven's Flock (not in PoB), Black Insignia, The Sands of Time, Reverie Rite of Restoration limit: descriptive only.\nRULES PoB CAN'T EXPRESS / NO MOD TEXT GIVEN: Nebuloch 'consumes an Endurance Charge to gain 150% of damage as extra Chaos Damage' (no mod text, no PoB mod). Deathblow Reaper's Touch. Dustbloom Fragile Regrowth rework (recover 10% of Life and Mana per stack over 4 s when Hit): its new stat lines are written, the old per-stack regeneration lines kept (the notes do not say they go). Keeper of the Arc Runic Influx (40% less hit damage scaling to 10% and back over 10 s; DoT the opposite): time-varying, PoB's alternating lines kept. The Knight-errant Valour (1% more Armour and Evasion per metre, max 40%) and alternating 100% Armour/Evasion and +30-50 Stun and Ailment Threshold. Myris Uxor Executioner buff (100% culling threshold plus an unnumbered damage bonus) replacing the plain 100% culling line: left as is. Doedre's Tenure 'Spells have +0.1 second to Total Cast Time' (previously 15-25% reduced cast speed): PoB has no mod for added cast time, and replacing the line would drop the penalty, so PoB's old line is kept. Immaculate Adherence Divinity regeneration 8% of base (no line in PoB). Trampletoe overkill damage rules. Melting Maelstrom one Flask Effect at a time. Serpent's Egg incubating modifier. Headhunter corruption enchantment. Atziri's Acuity mutated modifier, Doryani's Prototype cultivated modifier, Redflare Conduit and Rathpith Globe Vaal Cultivation Orb pools: corruption/mutation outcomes, not on the base item. Ligurium Talisman is now a Vaal unique. Strugglescream rare corruption. Runemastered bases of Ab Aeterno, Solus Ipse, Sine Aequo 'improved' (no numbers). Renames: Infernoclasp -> Molten Tenet, Kingsguard -> The Biting Gale (PoB names kept; numbers applied), Sword Spear -> Bladed Spear, Legacy of a Worthy Foe -> Legacy of Eyes of the Runefather, Rune of Acrobatics -> Rune of Liberation.\nUNIQUE BASE SWAPS (not made; defences stay the old base's): Beetlebite -> Threaded Shoes, Pragmatism -> Maji Platemail (not in PoB), Umbilicus Immortalis -> Rawhide Belt, Zerphi's Serape -> Torment Jacket, Irongrasp -> Knight Armour, Killjoy -> Buckled Wraps, Midnight Braid -> Linen Belt. Their stated level requirements were applied (Beetlebite 16, Zerphi's 65, Irongrasp 45, Killjoy 45, Meginord's Girdle 40).\nBASE ITEMS: Runeforged Long Quarterstaff, Runeforged Crescent Quarterstaff, Runeforged Gothic Quarterstaff, Runemastered Gothic Quarterstaff are not in PoB (their attack speed / crit lines skipped). Base damage changes 'far too numerous to list' (no numbers). Two-handed martial weapons 'roughly 1.3 times' one-handed (previously roughly 1.4) and two-hand added-damage explicit mods 'reduced by roughly 9%': approximate, no exact numbers. Base implicit changes (base implicits are a text field patch_base cannot change): Dyad/Twin/Gemini Crossbow (Rain Skills fire an additional Projectile), Construct/Bleak/Desolate Crossbow (Loads an additional Bolt), Piercing/Elegant Crossbow (Bolts Pierce an additional target), Blackfire Crossbow (30-40% Ignite Magnitude; its 6-36 Fire Damage IS written), Trarthan Cannon (15-25% grenade cooldown recovery), Spiked Club / Runeforged Spiked Club (25% Melee Strike Range), Plated/Marching/Runeforged Marching/Crown Mace (20-25% Aftershock), Brigand Mace (Break 15-25 Armour), Marauding Mace (Break 150-250 Armour), Morning Star (15-20% Sunder), Construct/Fortified Hammer (25% Jagged Ground), Jade/Akoyan Club (1 Glory on kill), Serrated Quiver (15-20% Maim), Toxic Quiver (15-25% Poison Magnitude), Fine Belt (0.25-0.33 flask charges/s, previously 0.17), Rawhide Belt (30-40% Life flask recovery, previously 20-30), Linen Belt (30-40% Mana flask recovery, previously 20-30), belt implicits +1-2 Charm Slots (previously 1-3). Shields split into Tower/Crest/Targe, Targes grant Parry: item class rule.\nMODIFIER POOLS (no loader key for crafting/mod pools): staff/wand/focus +levels to spell gems (+4/+5, +3/+4, +1; now prefixes), caster damage prefixes becoming 'more' (values not final), new caster suffixes (not final), 18 new weapon suffixes, Maximum Life on Body Armour T1 +225-250, amulet Spell Damage T1 39-45%, ring Fire/Cold/Lightning/Chaos Damage T1 35-40%, Cast Speed T1 (jewellery 21-24%, wands/foci 28-30%, staves 43-48%), quiver Projectile Speed T1 36-40% and Bow Damage T1 41-45%, quiver added elemental mods removed, belt flask-charge prefixes 0.56-0.62, jewel changes (smaller ranges, new jewel and Time-Lost mods, Bolting/Perforating 1-2%, Notable regen 0.1-0.15%, bleed/blind/daze/incision/poison chance and weapon-specific attack speed removed, radius jewels 30% smaller incl. uniques), desecrated mod changes (wand bleed prefix -> 74-89% DoT, incision, Amanamu daze), Medved's Tending soul mods 1-15%.\nRUNES, SOULCORES, IDOLS, ALLOYS, CURRENCY (no loader key for socketables or currency): Body/Desert/Glacial/Iron/Mind/Stone/Storm Rune values, Iron Rune bonded mod, Saqawal's Rune 7%, Thrud's Might, Astrid's Creativity socket-bound, Vision Runes removed, Warding Rune of Equinox 60%, all Legacy rune changes (Bristleboar, The Unleashed 20%, Wanderlust 66%, Hoghunt +3%, Runeseeker's Call 65%, Kingsguard disabled, Smiling Knight 50% / 15%, Edyrn's Tusks +120-160 Thorns, The Blood Thorn 10-17, Elevore, Spiteful Floret +10 Str), Rune of Liberation +1 Charm Slot, Soul Core of Vizoma (new), Soul Core of Quipolatl limited to 1, Fox Idol, Idol of Thruldana, Idol of Maxarius +0.30, The Celestial Alloy, The Swift Alloy, Fluxes, Fracturing Orbs, Essence of the Breach, Aldur's Legacy runes, Omens, Liquid Emotions (Melancholy, Despair, Fear, Contempt), Genesis Tree amulets, item quality cap 50% (previously 40%).",
+ "_not_expressed": "Priority list: Mageblood, Megalomaniac, Grip of Kulemak, Leopold's Applause, Maligaro's Virtuosity, Sire of Shards, The Coming Calamity, Heart of the Well and Perfidy are not mentioned in the item notes (only The Runeseeker's Call is; written first).\nCRIT LINES NOT EXPRESSED: The Stars Answer Large Star crit 14% (previously 12): PoB keeps it on the Large Star stat set's level rows, which patch_gem cannot set. Cadiro's Gambit (Diamond Arrows crit Lucky / Crescendo chain damage): PoB has only the 'Each Arrow fired is a ...' line, no per-arrow numbers. Critical Hit Chance modifiers on Martial Weapons now increased local crit (57-66% at T1, previously +4.41-5%), 'of Unmaking' 35-40% (previously 35-38%), crit chance mods now on gloves and crit damage mods no longer on gloves, crit chance mods no longer on jewels, crit damage mods on all jewel types: modifier pool changes, no loader key for mods. The Celestial Alloy (5-8% increased Critical Hit Chance on martial weapons), Legacy of Hoghunt Rune (+3% crit, previously +5%), Legacy of the Smiling Knight Rune (50% aggravate on crit, bonded 15% crit): socketables, no loader key for runes/alloys.\nNEW 1.0 UNIQUES (not in PoB): all 66 'New Unique item' lines (Abyssus ... Zalatl's Ire). Reworked uniques not in PoB: Blue Flame Bracers, Everlasting Gaze, Pandemonius. Byrnabas: PoB's Byrnabas (Wide Belt, Lightning Resistance) has no 'increased Fire Damage' line, so the notes' 30-50% (previously 20-40%) has nothing to replace; the Cold/Lightning variants, +1 Storm limit and the two skills are new too.\nGRANTED SKILLS AND SKILL TIMINGS (new skills or rules on granted skills): Alpha's Howl Werewolf Pack + Packleader, Apron of Emiran Guillotine, Ashrend Oaksworn Flame, Beetlebite Beetle Swarm, Birth of Fury Flamewalker, Everlasting Gaze Blessing of Lunaris, Forgotten Warden Spirit Vessel slams/warcries, Gloomform Shadow Illusion, Icetomb Arctic Tomb, Idle Hands skill, Igniferis Warmth, Keelhaul Geyser, Ligurium Talisman Self Sacrifice, Nightscale Siren's Scales, Obern's Bastion Bastion of Light, Powertread Power Leylines, Quatl's Molt Serpent Bearer, Radiant Grief Radiance, Rondel of Fragility Empower Medallion, The Dancing Mirage Dancing Mirages, The Infinite Pursuit Bonespear Field, Thunderstep Thunderous Impact, Tidebreaker Anchor Drop, Titanrot Cataphract Stone Ward, Surefooted Sigil Agility (added as text only). Attack/cast time rule changes (Added Attack Time replacing Total Attack Time; PoB's model differs): Atziri's Contempt Shattering Spite 0.45 s, Fury of the King Molten Crash 0.65 s, The Ordained Righteous Descent 2.5 s, Twisted Empyrean Starborn Onslaught 1.5 s, Nightfall Embrace the Fall 1.5 s base attack time (no Embrace the Fall gem in PoB) and Soaring Midnight base cost 0, The Unborn Lich His Foul Emergence 2.4 s base cast time (castTime is not a per-level field patch_gem sets) and His Grave Command. Adonia's Ego Pinnacle of Power 12 s base duration (previously 5 s per power charge): a rule change. The Last Lament 'Requiem no longer has a mana cost': unclear which of PoB's two skills (Compose Requiem costs mana, Requiem already costs 0). Atziri's Rule Mirror of Refraction projectiles. The Auspex Mist Raven targeting. Raven's Flock (not in PoB), Black Insignia, The Sands of Time, Reverie Rite of Restoration limit: descriptive only.\nRULES PoB CAN'T EXPRESS / NO MOD TEXT GIVEN: Nebuloch 'consumes an Endurance Charge to gain 150% of damage as extra Chaos Damage' (no mod text, no PoB mod). Deathblow Reaper's Touch. Dustbloom Fragile Regrowth rework (recover 10% of Life and Mana per stack over 4 s when Hit): its new stat lines are written, the old per-stack regeneration lines kept (the notes do not say they go). Keeper of the Arc Runic Influx (40% less hit damage scaling to 10% and back over 10 s; DoT the opposite): time-varying, PoB's alternating lines kept. The Knight-errant Valour (1% more Armour and Evasion per metre, max 40%) and alternating 100% Armour/Evasion and +30-50 Stun and Ailment Threshold. Myris Uxor Executioner buff (100% culling threshold plus an unnumbered damage bonus) replacing the plain 100% culling line: left as is. Doedre's Tenure 'Spells have +0.1 second to Total Cast Time' (previously 15-25% reduced cast speed): PoB has no mod for added cast time, and replacing the line would drop the penalty, so PoB's old line is kept. Immaculate Adherence Divinity regeneration 8% of base (no line in PoB). Trampletoe overkill damage rules. Melting Maelstrom one Flask Effect at a time. Serpent's Egg incubating modifier. Headhunter corruption enchantment. Atziri's Acuity mutated modifier, Doryani's Prototype cultivated modifier, Redflare Conduit and Rathpith Globe Vaal Cultivation Orb pools: corruption/mutation outcomes, not on the base item. Ligurium Talisman is now a Vaal unique. Strugglescream rare corruption. Runemastered bases of Ab Aeterno, Solus Ipse, Sine Aequo 'improved' (no numbers). Renames: Infernoclasp -> Molten Tenet, Kingsguard -> The Biting Gale (PoB names kept; numbers applied), Sword Spear -> Bladed Spear, Legacy of a Worthy Foe -> Legacy of Eyes of the Runefather, Rune of Acrobatics -> Rune of Liberation.\nUNIQUE BASE SWAPS (not made; defences stay the old base's): Beetlebite -> Threaded Shoes, Pragmatism -> Maji Platemail (not in PoB), Umbilicus Immortalis -> Rawhide Belt, Zerphi's Serape -> Torment Jacket, Irongrasp -> Knight Armour, Killjoy -> Buckled Wraps, Midnight Braid -> Linen Belt. Their stated level requirements were applied (Beetlebite 16, Zerphi's 65, Irongrasp 45, Killjoy 45, Meginord's Girdle 40).\nBASE ITEMS: Runeforged Long Quarterstaff, Runeforged Crescent Quarterstaff, Runeforged Gothic Quarterstaff, Runemastered Gothic Quarterstaff are not in PoB (their attack speed / crit lines skipped). Base damage changes 'far too numerous to list' (no numbers). Two-handed martial weapons 'roughly 1.3 times' one-handed (previously roughly 1.4) and two-hand added-damage explicit mods 'reduced by roughly 9%': approximate, no exact numbers. Base implicit changes (base implicits are a text field patch_base cannot change): Dyad/Twin/Gemini Crossbow (Rain Skills fire an additional Projectile), Construct/Bleak/Desolate Crossbow (Loads an additional Bolt), Piercing/Elegant Crossbow (Bolts Pierce an additional target), Blackfire Crossbow (30-40% Ignite Magnitude; its 6-36 Fire Damage IS written), Trarthan Cannon (15-25% grenade cooldown recovery), Spiked Club / Runeforged Spiked Club (25% Melee Strike Range), Plated/Marching/Runeforged Marching/Crown Mace (20-25% Aftershock), Brigand Mace (Break 15-25 Armour), Marauding Mace (Break 150-250 Armour), Morning Star (15-20% Sunder), Construct/Fortified Hammer (25% Jagged Ground), Jade/Akoyan Club (1 Glory on kill), Serrated Quiver (15-20% Maim), Toxic Quiver (15-25% Poison Magnitude), Fine Belt (0.25-0.33 flask charges/s, previously 0.17), Rawhide Belt (30-40% Life flask recovery, previously 20-30), Linen Belt (30-40% Mana flask recovery, previously 20-30), belt implicits +1-2 Charm Slots (previously 1-3). Shields split into Tower/Crest/Targe, Targes grant Parry: item class rule.\nMODIFIER POOLS (no loader key for crafting/mod pools): staff/wand/focus +levels to spell gems (+4/+5, +3/+4, +1; now prefixes), caster damage prefixes becoming 'more' (values not final), new caster suffixes (not final), 18 new weapon suffixes, Maximum Life on Body Armour T1 +225-250, amulet Spell Damage T1 39-45%, ring Fire/Cold/Lightning/Chaos Damage T1 35-40%, Cast Speed T1 (jewellery 21-24%, wands/foci 28-30%, staves 43-48%), quiver Projectile Speed T1 36-40% and Bow Damage T1 41-45%, quiver added elemental mods removed, belt flask-charge prefixes 0.56-0.62, jewel changes (smaller ranges, new jewel and Time-Lost mods, Bolting/Perforating 1-2%, Notable regen 0.1-0.15%, bleed/blind/daze/incision/poison chance and weapon-specific attack speed removed, radius jewels 30% smaller incl. uniques), desecrated mod changes (wand bleed prefix -> 74-89% DoT, incision, Amanamu daze), Medved's Tending soul mods 1-15%.\nRUNES, SOULCORES, IDOLS, ALLOYS, CURRENCY (no loader key for socketables or currency): Body/Desert/Glacial/Iron/Mind/Stone/Storm Rune values, Iron Rune bonded mod, Saqawal's Rune 7%, Thrud's Might, Astrid's Creativity socket-bound, Vision Runes removed, Warding Rune of Equinox 60%, all Legacy rune changes (Bristleboar, The Unleashed 20%, Wanderlust 66%, Hoghunt +3%, Runeseeker's Call 65%, Kingsguard disabled, Smiling Knight 50% / 15%, Edyrn's Tusks +120-160 Thorns, The Blood Thorn 10-17, Elevore, Spiteful Floret +10 Str), Rune of Liberation +1 Charm Slot, Soul Core of Vizoma (new), Soul Core of Quipolatl limited to 1, Fox Idol, Idol of Thruldana, Idol of Maxarius +0.30, The Celestial Alloy, The Swift Alloy, Fluxes, Fracturing Orbs, Essence of the Breach, Aldur's Legacy runes, Omens, Liquid Emotions (Melancholy, Despair, Fear, Contempt), Genesis Tree amulets, item quality cap 50% (previously 40%). [official checker 12-08 fixes, applied by the server session] Dropped: base attack speed changes on 93 bases (their damage changed too, no numbers: Seaglass Spear, Akoyan Spear, Barbarous Quarterstaff, Sinister Quarterstaff, Gothic Quarterstaff, Elegant Crossbow, Piercing Crossbow, Runemastered Dyad Crossbow, Winged Spear, Runeforged Winged Spear, Soaring Spear, War Spear, Runeforged War Spear, Swift Spear, Flying Spear, Crossblade Spear, Construct Hammer, Structured Hammer, Fortified Hammer, Plated Mace, Marching Mace, Runeforged Marching Mace, Crown Mace, Morning Star, Runeforged Morning Star, Warpick, Runeforged Warpick, Battle Pick, Strife Pick, Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace, Akoyan Club, Runeforged Spiked Club, Slim Mace, Runeforged Slim Mace, Flared Mace, Flanged Mace, Felled Greatclub, Runeforged Felled Greatclub, Runemastered Felled Greatclub, Studded Greatclub, Runeforged Studded Greatclub, Runemastered Studded Greatclub, Forge Maul, Runeforged Forge Maul, Blacksmith Maul, Anvil Maul, Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer, Ironwood Greathammer, Giant Maul, Hefty Quarterstaff, Skullcrusher Quarterstaff, Barrier Quarterstaff, Guardian Quarterstaff, Aegis Quarterstaff, Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff, Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff, Alloy Crossbow, Blackfire Crossbow, Bleak Crossbow, Bombard Crossbow, Cannonade Crossbow, Construct Crossbow, Dyad Crossbow, Desolate Crossbow, Gemini Crossbow, Robust Crossbow, Runeforged Bombard Crossbow, Runeforged Dyad Crossbow, Siege Crossbow, Stout Crossbow, Sturdy Crossbow, Twin Crossbow); Blackfire Crossbow's 6-36 fire (unclear whether it replaces physical; base damage changed anyway).",
  "changes": [
   {
    "unique": "Runeseeker's Call",
@@ -34,16 +34,16 @@
    "id": "TheStarsAnswerCometPlayer",
    "set": 2,
    "scale": {
-    "spell_minimum_base_physical_damage": 0.6555740432612313,
-    "spell_maximum_base_physical_damage": 0.656319290465632,
-    "spell_minimum_base_cold_damage": 0.6555740432612313,
-    "spell_maximum_base_cold_damage": 0.656319290465632
+    "spell_minimum_base_physical_damage": 0.4265927977839335,
+    "spell_maximum_base_physical_damage": 0.4269870609981516,
+    "spell_minimum_base_cold_damage": 0.4265927977839335,
+    "spell_maximum_base_cold_damage": 0.4269870609981516
    },
    "constant": {
     "active_skill_base_area_of_effect_radius": 17
    },
    "note": "The Stars Answer: Small Stars now have a base Critical Hit Chance of 11% (previously 8), and Large Stars now have a base Critical Hit Chance of 14% (previously 12%). Small Stars now deal 245 to 368 Physical Damage and 245 to 368 Cold Damage at gem level 20 (previously both 240 to 361), but now have less Skill growth per level. The Large Stars now deal 394 to 592 Physical Damage and 394 to 592 Cold Damage at gem level 20 (previously both 601 to 902), but now have less Skill growth per level. The Small Stars now have a base Area of Effect of 1 metre (previously 0.8), and the Large Stars have a base Area of Effect of 1.7 metres (previously 1.4).",
-   "_reading": "Large Star (stat set 2): PoB stores each damage stat twice (240+361 = 601, 361+541 = 902 at level 20), so both copies are scaled by new/old (394/601, 592/902); same level-growth caveat; radius 14 -> 17. Its crit 14% (previously 12) is NOT applied: PoB keeps it on the stat set's level rows, which patch_gem cannot set (see _not_expressed)."
+   "_reading": "PoB lists Large Star damage twice (240 + 361 min, 361 + 541 max at 20 = 601-902) and scale changes the last copy only: last copy scaled so the total is 394-592 at 20 (checker)."
   },
   {
    "unique": "Rathpith Globe",
@@ -219,65 +219,58 @@
   {
    "base": "Seaglass Spear",
    "weapon": {
-    "AttackRateBase": 1.55,
     "CritChanceBase": 7.5
    },
    "note": "Seaglass Spear and Akoyan Spear now have 1.55 Attacks per second (previously 1.6), and now have a 7.5% base Critical Hit Chance (previously 7%).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Akoyan Spear",
    "weapon": {
-    "AttackRateBase": 1.55,
     "CritChanceBase": 7.5
    },
    "note": "Seaglass Spear and Akoyan Spear now have 1.55 Attacks per second (previously 1.6), and now have a 7.5% base Critical Hit Chance (previously 7%).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Barbarous Quarterstaff",
    "weapon": {
-    "AttackRateBase": 1.3,
     "CritChanceBase": 13
    },
    "note": "Barbarous Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Sinister Quarterstaff",
    "weapon": {
-    "AttackRateBase": 1.3,
     "CritChanceBase": 13
    },
    "note": "Sinister Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance. (previously 12%).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Gothic Quarterstaff",
    "weapon": {
-    "AttackRateBase": 1.3,
     "CritChanceBase": 13
    },
    "note": "Gothic Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Elegant Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "CritChanceBase": 8.5
    },
    "note": "Elegant Crossbow now has 1.55 Attacks per second (previously 1.65), and 8.5% Critical Hit Chance (previously 5%).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Piercing Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "CritChanceBase": 8.5
    },
    "note": "Piercing Crossbow now has 1.55 Attacks per second (previously 1.65), and 8.5% Critical Hit Chance (previously 5%).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Runeforged Sturdy Crossbow",
@@ -289,12 +282,11 @@
   {
    "base": "Runemastered Dyad Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 0.5,
     "CritChanceBase": 10
    },
    "note": "Runemastered Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), 0.5 second Reload Time (previously 0.75), and 10% Critical Hit Chance (previously 7%).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "unique": "Tidebreaker",
@@ -1309,623 +1301,28 @@
    "_reading": "Evasion and Cold Resistance already match. Unsure: the Fragile Regrowth rework (lose all stacks when Hit to recover 10% of Life and Mana per stack over 4 s) probably replaces the per-stack regeneration lines, but the notes do not say so; PoB's Fragile Regrowth lines are kept."
   },
   {
-   "base": "Winged Spear",
-   "weapon": {
-    "AttackRateBase": 1.6
-   },
-   "note": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7).",
-   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Winged Spear",
-   "weapon": {
-    "AttackRateBase": 1.6
-   },
-   "note": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7).",
-   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Soaring Spear",
-   "weapon": {
-    "AttackRateBase": 1.6
-   },
-   "note": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7).",
-   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "War Spear",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged War Spear",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Swift Spear",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Flying Spear",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Crossblade Spear",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Construct Hammer",
-   "weapon": {
-    "AttackRateBase": 1.3
-   },
-   "note": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Structured Hammer",
-   "weapon": {
-    "AttackRateBase": 1.3
-   },
-   "note": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Fortified Hammer",
-   "weapon": {
-    "AttackRateBase": 1.3
-   },
-   "note": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Plated Mace",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Marching Mace",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Marching Mace",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Crown Mace",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Morning Star",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Morning Star and Runeforged Morning Star now have 1.35 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Morning Star",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Morning Star and Runeforged Morning Star now have 1.35 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Warpick",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Warpick",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Battle Pick",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Strife Pick",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Smithing Hammer",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Spiked Club",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Brigand Mace",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Jade Club",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Calescent Hammer",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Bandit Mace",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Molten Hammer",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Marauding Mace",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Akoyan Club",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Spiked Club",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Runeforged Spiked Club now has 1.4 Attacks per second (previously 1.5).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Slim Mace",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Slim Mace",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Flared Mace",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Flanged Mace",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Felled Greatclub",
-   "weapon": {
-    "AttackRateBase": 1.2
-   },
-   "note": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1).",
-   "_reading": "Attack speed 1.2. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Felled Greatclub",
-   "weapon": {
-    "AttackRateBase": 1.2
-   },
-   "note": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1).",
-   "_reading": "Attack speed 1.2. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runemastered Felled Greatclub",
-   "weapon": {
-    "AttackRateBase": 1.2
-   },
-   "note": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1).",
-   "_reading": "Attack speed 1.2. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Studded Greatclub",
-   "weapon": {
-    "AttackRateBase": 1.15
-   },
-   "note": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1).",
-   "_reading": "Attack speed 1.15. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Studded Greatclub",
-   "weapon": {
-    "AttackRateBase": 1.15
-   },
-   "note": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1).",
-   "_reading": "Attack speed 1.15. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runemastered Studded Greatclub",
-   "weapon": {
-    "AttackRateBase": 1.15
-   },
-   "note": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1).",
-   "_reading": "Attack speed 1.15. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Forge Maul",
-   "weapon": {
-    "AttackRateBase": 1.1
-   },
-   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
-   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Forge Maul",
-   "weapon": {
-    "AttackRateBase": 1.1
-   },
-   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
-   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Blacksmith Maul",
-   "weapon": {
-    "AttackRateBase": 1.1
-   },
-   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
-   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Anvil Maul",
-   "weapon": {
-    "AttackRateBase": 1.1
-   },
-   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
-   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Oak Greathammer",
-   "weapon": {
-    "AttackRateBase": 1.05
-   },
-   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
-   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runeforged Oak Greathammer",
-   "weapon": {
-    "AttackRateBase": 1.05
-   },
-   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
-   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Runemastered Oak Greathammer",
-   "weapon": {
-    "AttackRateBase": 1.05
-   },
-   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
-   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Ironwood Greathammer",
-   "weapon": {
-    "AttackRateBase": 1.05
-   },
-   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
-   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Giant Maul",
-   "weapon": {
-    "AttackRateBase": 1
-   },
-   "note": "Giant Maul now has 1 Attack per second (previously 1.1).",
-   "_reading": "Attack speed 1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Hefty Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.25
-   },
-   "note": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per second (previously 1.3).",
-   "_reading": "Attack speed 1.25. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Skullcrusher Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.25
-   },
-   "note": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per second (previously 1.3).",
-   "_reading": "Attack speed 1.25. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Barrier Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.3
-   },
-   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Guardian Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.3
-   },
-   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Aegis Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.3
-   },
-   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Long Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Crackling Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Steelpoint Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Slicing Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Arcing Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Bladed Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Striking Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Bolting Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Razor Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.35
-   },
-   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
-   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Crescent Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Smooth Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Waxing Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Lunar Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Dreaming Quarterstaff",
-   "weapon": {
-    "AttackRateBase": 1.4
-   },
-   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
-   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Alloy Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.65
-   },
-   "note": "Alloy Crossbow now has 1.65 Attacks per second (previously 1.7).",
-   "_reading": "Attack speed 1.65. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Blackfire Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.5
-   },
-   "note": "Blackfire Crossbow now has 1.5 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.5. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
    "base": "Bleak Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 1.0
    },
    "note": "Bleak Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.00 second Reload Time (previously 0.8).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Bombard Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "Bombard Crossbow now has 1.55 Attacks per second (previously 1.65).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Cannonade Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "Cannonade Crossbow now has 1.55 Attacks per second (previously 1.65).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Construct Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "Construct Crossbow now has 1.55 Attacks per second (previously 1.6).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Dyad Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 0.8
    },
    "note": "Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Desolate Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 1.0
    },
    "note": "Desolate Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.00 second Reload Time (previously 0.8).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Engraved Crossbow",
@@ -1937,11 +1334,10 @@
   {
    "base": "Gemini Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 1.1
    },
    "note": "Gemini Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.1 second Reload Time (previously 0.8).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0). PoB already has Reload Time 1.1 (notes say previously 0.8), so that part changes nothing."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Painted Crossbow",
@@ -1951,63 +1347,28 @@
    "note": "Painted Crossbow now has 0.6 Reload Time (previously 0.8)."
   },
   {
-   "base": "Robust Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Robust Crossbow now has 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
    "base": "Runeforged Bombard Crossbow",
    "weapon": {
-    "AttackRateBase": 1.6,
     "ReloadTimeBase": 0.65
    },
    "note": "Runeforged Bombard Crossbow now has 1.6 Attacks per second (previously 1.65), and 0.65 second Reload Time (previously 0.6).",
-   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0). PoB has Reload Time 0.75 (notes say previously 0.6); set to the notes' 0.65."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Runeforged Dyad Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 0.8
    },
    "note": "Runeforged Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Siege Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.55
-   },
-   "note": "Siege Crossbow now has 1.55 Attacks per second (previously 1.65).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Stout Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Stout Crossbow now has 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
-  },
-  {
-   "base": "Sturdy Crossbow",
-   "weapon": {
-    "AttackRateBase": 1.45
-   },
-   "note": "Sturdy Crossbow now has 1.45 Attacks per second (previously 1.55).",
-   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Twin Crossbow",
    "weapon": {
-    "AttackRateBase": 1.55,
     "ReloadTimeBase": 0.8
    },
    "note": "Twin Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1).",
-   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+   "_reading": "Attack speed change left out: the notes change this base's damage too but give no numbers (checker: speed alone skews weapon DPS -7% to +9%)."
   },
   {
    "base": "Varnished Crossbow",
@@ -2190,15 +1551,6 @@
     "level": 45
    },
    "note": "The Stratified Targe and Voltfang Talisman base types now have a level requirement of 45 (previously 46)."
-  },
-  {
-   "base": "Blackfire Crossbow",
-   "weapon": {
-    "FireMin": 6,
-    "FireMax": 36
-   },
-   "note": "The Implicit Modifier on Blackfire Crossbow is now 30-40% increased Ignite Magnitude, and the weapon now deals 6-36 Fire Damage. Existing Blackfire Crossbows are not affected by these changes.",
-   "_reading": "Fire damage 6-36 added to the base (on top of its physical damage). The implicit change (30-40% increased Ignite Magnitude) cannot be expressed: base implicits are not patchable."
   }
  ]
 }
