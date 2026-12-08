@@ -1,0 +1,426 @@
+{
+ "patch": "1.0 tree part (PoE 2 1.0 official notes, pathofexile2.com post 683, fetched 2026-12-08): Player Changes, Ascendancy Changes, Passive Skill Tree Changes. Number changes on named nodes only; written against PoB's 0.5 tree.",
+ "_not_expressed": "CRIT: the notes name no crit node. 'Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree ... generally replaced with conditional damage from Critically Hitting or Critical Damage Bonus' is a blanket statement with no node names or numbers: not written (the crit what-if in PATCH_1_0_PRECHECK.md stays the only estimate; it needs PoB's 1.0 tree). OTHER BLANKET TREE LINES (no node names; 'approximately'/'most'): removal of max Endurance/Frenzy/Power Charge sources (+2 notables now +1; +1 notables get 'higher values' with no numbers); all Slam Aftershock chance now Surpassing and 'increased'; removal of Bleeding, Poison, Incision, Armour Break, Blind, Daze, Impale sources; Flask bonuses during Flask Effect -> fixed duration; Mana Flask Recovery Rate ~2.5x (most 25%), Life Recovery from Flasks ~2x (most 20%), flask charges per second ~2.5x (most 0.25/s); jewel sockets moved (63 total); tree refund. NEW TREE CONTENT (not in PoB until its 1.0 tree): all 'Added N new ... Passive Skills' lines; new keystones Emergency Aid, Trarthan Ingenuity, Arcane Archery, Withering Disintegration, Indomitable Will, Embrace the Night; Dance with Death's move to the Duelist area. NO FUNCTIONAL CHANGE: Crystal Immunities wording (also not found by that name in PoB); Gathering Winds wording (Deadeye); The Price of Power wording (Lich); Ruzhan's Trap renamed Ruzhan's Gambit; Spirit Walker renames to The Catha's Guidance / The Morrigan's Balance (no rename key for passives); multi-choice ascendancy nodes shown as a list. GEMLING LEGIONNAIRE: every Advanced Thaumaturgy quality change (Ancestral Warrior Totem through Wind Dancer, ~60 gems; Mirage Archer renamed Projected Mirage) lives in PoB's per-gem altQualityStats (gem data), not on the node (the node only sets the GemlingQuality flag); no changes-file key writes altQualityStats, so none of it is expressed. The node itself is unchanged by the notes. GRANTED SKILLS / MINIONS / SKILL DATA (gem-side or not in PoB): Answered Call's Ancestral Spirits effects (Jadecaster, Jade Hulk, Warhorn, Spirit Turtle); Heat of the Forge's Fire Spell on Hit (20-400% damage, quality 0-30%); Living Weapon's Manifest Weapon 50% more damage; Forced Outcome's 50% less Crit Damage Bonus per missed crit (in PoB's code, not the node text); Witch Hunter Sorcery Ward barrier 30% of Armour+Evasion up to 5,000; Pathfinder Shattering / Fulminating / Explosive / Bleeding Concoction numbers (gems: for the gems file); Spirit Walker tamed beasts (Ashar, Akthi, Chetza, Karash, Scourge of the Skies), new beasts Vermin Lord and Siro, Primal Bounty skill 20-25% proj speed + 5-8% extra cold + quality, Primal Bounty / Olroth's Conviction tracking; Ritualist Blood Boil rework; Blood Mage Exsanguinate (Blood Barbs) and Blood Reservoir (Sanguine Tides, now requires Vitality Siphon); Infernalist Pyromantic Pact skill, Loyal Hellhound no longer a Companion + command skill; Abyssal Lich Umbral Well soul bonuses (8 skeleton types; PoB node only has the grant line); Disciple of Varashta Kelari's Malediction scaling; Acolyte Void Illusion now a Shade, Archon of Chayula Sustained tag; Martial Artist Hollow Form no Power Charges, Way of the Stone Fists of Stone mods (+2% crit, 22% AoE, 33% ES recharge start; per 1 level -> per 2 levels; transformed in PoB's item code, not node text); Invoker Unbound Avatar 50% more elemental damage + all damage contributes to ailments, Elemental Expression now an attack (95-296% / 85-265% / 75-234%). NEW ASCENDANCY NODES: Blood Mage Dominion of Blood; Infernalist Loyal Pack, Vassal of K'Tash, Infernal Covenant (Beidat / Ghorr / K'Tash); Acolyte Order of the Keepers, Shared Teachings, Unravelling's 3 new choices (+ now requires Waking Dream). PLAYER CHANGES (game rules, no named node; main session decides): campaign XP; Corrupted Blood rework; Decay; Opening Blows; Poison base duration 4 s (was 2); Necrotic Poison; Gas Cloud poison rules; Bleeding base magnitude 30% (was 15%) and 8 s on monsters (was 5); Ignite 5 s (was 4); Wildfire spread 0.5 s; Arcane Surge 8 s (was 4); Volatility removed; Exposure -30% (was -20%); Sekhemas Ward honour; 6 charm slots; Critical Weakness +1% total crit, 8 s, 10 stacks; Armour Break duration 15 s; Fully Broken Armour 25% (was 20%); Sundered Armour 25% (was 20%); Impale limit 20 (was 60), poisoned-impale explosion, impale-extraction rule; Freeze/Pin multi-consume; Withered 5% increased DoT taken up to 10 (was 5% chaos taken); Jagged Ground 4 s, 40% slow; Archon of Undeath; Combo falloff 6 s; dual wield attack speed / trigger weapon rules; the 9 Spirit buffs (Owl, Serpent, Primate, Bear, Boar, Ox, Wolf, Stag, Cat); channel re-press; player Power 1 (was 5); Companion revive 15 s; Hazard arming rules; Seven Pillars bonus removed.",
+ "changes": [
+  {
+   "passive": "Pyromantic Pact",
+   "replace": [
+    [
+     "Maximum Mana is replaced by twice as much Maximum Infernal Flame",
+     ""
+    ],
+    [
+     "Gain Infernal Flame instead of spending Mana for Skill costs",
+     ""
+    ],
+    [
+     "Take maximum Life and Energy Shield as Fire Damage when Infernal Flame reaches maximum",
+     ""
+    ],
+    [
+     "Lose all Infernal Flame on reaching maximum Infernal Flame",
+     ""
+    ],
+    [
+     "25% of Infernal Flame lost per second if none was gained in the past 2 seconds",
+     ""
+    ]
+   ],
+   "add": [
+    "Gain 5% of Damage as Extra Fire Damage"
+   ],
+   "note": "The Pyromantic Pact Ascendancy Passive Skill has been reworked, it now grants the Pyromantic Pact Skill, and Gain 5% of Damage as Extra Fire Damage. The Skill causes your Non-Channelling Spells to cost additional Mana based on your maximum Mana and deal extra Fire damage based on your current Mana, both doubled while you have High Mana.",
+   "_reading": "Read as the full new grant list: the old Infernal Flame lines are gone (they parsed to no mods in PoB anyway). The new Pyromantic Pact Skill (mana cost + extra fire by current mana) is not in PoB: under _not_expressed."
+  },
+  {
+   "passive": "Beidat's Gaze",
+   "replace": [
+    [
+     "Reserves 25% of Life",
+     "Reserves 33% of Life"
+    ]
+   ],
+   "note": "The Beidat's Gaze, Beidat's Hand, and Beidat's Will Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%)."
+  },
+  {
+   "passive": "Beidat's Hand",
+   "replace": [
+    [
+     "Reserves 25% of Life",
+     "Reserves 33% of Life"
+    ]
+   ],
+   "note": "The Beidat's Gaze, Beidat's Hand, and Beidat's Will Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%)."
+  },
+  {
+   "passive": "Beidat's Will",
+   "replace": [
+    [
+     "Reserves 25% of Life",
+     "Reserves 33% of Life"
+    ]
+   ],
+   "note": "The Beidat's Gaze, Beidat's Hand, and Beidat's Will Ascendancy Passive Skills each now reserve 33% of Maximum Life (previously 25%)."
+  },
+  {
+   "passive": "Altered Flesh",
+   "replace": [
+    [
+     "20% of Physical Damage taken as Chaos Damage",
+     "15% of Physical Damage taken as Fire Damage"
+    ]
+   ],
+   "note": "The Altered Flesh Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage).",
+   "_reading": "Only the physical-taken-as line changes; the lightning/cold taken as fire lines are not mentioned and kept."
+  },
+  {
+   "passive": "Bringer of Flame",
+   "replace": [
+    [
+     "All Damage from you and Allies in your Presence",
+     ""
+    ],
+    [
+     "contributes to Flammability and Ignite Magnitudes",
+     ""
+    ]
+   ],
+   "note": "The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed."
+  },
+  {
+   "passive": "Grinning Immolation",
+   "replace": [
+    [
+     "Become Ignited when you deal a Critical Hit, taking 15% of your maximum Life and Energy Shield as Fire Damage per second",
+     ""
+    ],
+    [
+     "50% more Critical Damage Bonus",
+     ""
+    ]
+   ],
+   "note": "The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed."
+  },
+  {
+   "passive": "Seething Body",
+   "replace": [
+    [
+     "Gain Elemental Archon when you cast a Spell while on High Infernal Flame",
+     ""
+    ],
+    [
+     "Elemental Archon does not expire while on High Infernal Flame",
+     ""
+    ],
+    [
+     "Lose Elemental Archon on reaching maximum Infernal Flame",
+     ""
+    ]
+   ],
+   "note": "The Bringer of Flame, Grinning Immolation and Seething Body Ascendancy Passive Skills have been removed."
+  },
+  {
+   "passive": "Earthbreaker",
+   "replace": [
+    [
+     "25% chance for Slam Skills you use yourself to cause an additional Aftershock",
+     "35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock"
+    ]
+   ],
+   "note": "The Earthbreaker Ascendancy Passive Skill now grants 35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock (previously 25%).",
+   "_reading": "PoB parses neither the old nor the new line (no mods): text only, no damage change in PoB."
+  },
+  {
+   "passive": "I am the Blizzard...",
+   "replace": [
+    [
+     "Gain 10% of Damage as Extra Cold Damage",
+     "Gain 15% of Damage as Extra Cold Damage"
+    ]
+   ],
+   "note": "The I am the Blizzard... Ascendancy Passive Skill now grants 15% of Damage as Extra Cold Damage (previously 10%)."
+  },
+  {
+   "passive": "I am the Thunder...",
+   "replace": [
+    [
+     "Gain 10% of Damage as Extra Lightning Damage",
+     "Gain 15% of Damage as Extra Lightning Damage"
+    ]
+   ],
+   "note": "The I am the Thunder... Ascendancy Passive Skill now grants 15% of Damage as Extra Lightning Damage (previously 10%)."
+  },
+  {
+   "passive": "...and Protect me from Harm",
+   "replace": [
+    [
+     "35% less Evasion Rating",
+     "25% less Evasion Rating"
+    ]
+   ],
+   "note": "The ...and Protect me from Harm Ascendancy Passive Skill now grants 25% less Evasion Rating (previously 35%)."
+  },
+  {
+   "passive": "Gore Spike",
+   "replace": [
+    [
+     "1% increased Critical Damage Bonus per 50 current Life",
+     ""
+    ]
+   ],
+   "note": "The Gore Spike Ascendancy Passive Skill has been removed."
+  },
+  {
+   "passive": "Blood Barbs",
+   "replace": [
+    [
+     "Elemental Damage also Contributes to Bleeding Magnitude",
+     ""
+    ],
+    [
+     "Bleeding you inflict on Cursed targets is Aggravated",
+     ""
+    ]
+   ],
+   "note": "The Blood Barbs Ascendancy Passive Skill has been reworked, now granting the Exsanguinate Skill. This Skill expels your own blood as Chaining blood tendrils in a cone in front of you. Enemies Hit by the tendrils take Physical damage and are inflicted with Corrupted Blood.",
+   "_reading": "Read as: the old lines are gone, the node now only grants Exsanguinate (not in PoB, under _not_expressed). The notes don't say outright that the old lines are removed."
+  },
+  {
+   "passive": "Sanguine Tides",
+   "replace": [
+    [
+     "Flasks do not recover Life",
+     ""
+    ],
+    [
+     "Gain 1 Life Flask Charge per 2% Life spent",
+     ""
+    ],
+    [
+     "On Hitting an Enemy while a Life Flask is at full Charges, 40% of its Charges are consumed",
+     ""
+    ],
+    [
+     "Gain 1% of damage as Physical damage for 5 seconds per Charge consumed this way",
+     ""
+    ]
+   ],
+   "note": "The Sanguine Tides Ascendancy Passive Skill has been reworked. It now requires the Vitality Siphon Passive Skill, and grants the Blood Reservoir Skill. While active, this skill stores blood equal to a percentage of the life you recover from Leech. Using this Skill violently expels the stored blood, damaging enemies around you for a short duration.",
+   "_reading": "Read as: the old lines are gone, the node now grants Blood Reservoir (not in PoB) and needs Vitality Siphon (not expressible). The notes don't say outright that the old lines are removed."
+  },
+  {
+   "passive": "Chayula's Gift",
+   "add": [
+    "20% of Physical Damage taken as Chaos Damage"
+   ],
+   "note": "The Chayula's Gift Ascendancy Passive Skill now also grants 20% of Physical Damage taken as Chaos Damage."
+  },
+  {
+   "passive": "Inner Turmoil",
+   "replace": [
+    [
+     "Gain 1 Volatility on inflicting an Elemental Ailment",
+     ""
+    ],
+    [
+     "Take no Damage from Volatility",
+     ""
+    ]
+   ],
+   "note": "The Inner Turmoil Ascendancy Passive Skill has been removed."
+  },
+  {
+   "passive": "Turtle Charm",
+   "replace": [
+    [
+     "You take 20% of damage from Blocked Hits",
+     "You take 15% of damage from Blocked Hits"
+    ]
+   ],
+   "note": "The Turtle Charm Ascendancy Passive Skill now causes you to take 15% of Damage from Blocked Hits (previously 20%)."
+  },
+  {
+   "passive": "Wooden Wall",
+   "replace": [
+    [
+     "20% of Damage from Hits is taken from your nearest Totem's Life before you",
+     "30% of Damage from Hits is taken from your nearest Totem's Life before you"
+    ]
+   ],
+   "note": "The Wooden Wall Ascendancy Passive Skill now causes 30% of Damage from Hits to be taken from your nearest Totem's Life before you (previously 20%)."
+  },
+  {
+   "passive": "Block Chance",
+   "replace": [
+    [
+     "6% increased Block chance",
+     "8% increased Block chance"
+    ]
+   ],
+   "note": "The small Passive Skills providing increased Block Chance now have values of 8% (previously 6%).",
+   "_reading": "Warbringer section. PoB's 2 Warbringer 'Block Chance' small nodes read 6%; the 3 main-tree nodes of the same name already read 8% and don't match the old text, so only the Warbringer ones change."
+  },
+  {
+   "passive": "Harmony Within",
+   "add": [
+    "50% increased Cost Efficiency of Skills used by Totems"
+   ],
+   "note": "The Harmony Within Ascendancy Passive Skill now also grants 50% increased Cost Efficiency of Skills used by Totems."
+  },
+  {
+   "passive": "First Sting",
+   "replace": [
+    [
+     "30% chance to Poison on Hit against Enemies that are not Poisoned",
+     "50% chance to Poison on Hit against Enemies that are not Poisoned"
+    ],
+    [
+     "80% increased Magnitude of Poison you inflict on targets that are not Poisoned",
+     "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
+    ]
+   ],
+   "note": "The First Sting Notable Passive Skill revealed by The Unseen Path now grants 50% chance to Poison against non-Poisoned enemies (previously 30%), and now grants 30% increased Magnitude of Poison you inflict on targets that are not poisoned (previously 80%)."
+  },
+  {
+   "passive": "Whoever Pays Best",
+   "replace": [
+    [
+     "There is no Limit on the number of Banners you can place",
+     ""
+    ]
+   ],
+   "add": [
+    "Skills can store up to double their maximum Glory"
+   ],
+   "note": "The Whoever Pays Best Ascendancy Passive Skill now grants Skills can store up to double their maximum Glory. It no longer grants There is no Limit to the number of Banners you can place, as this is now standard behaviour.",
+   "_reading": "Banner limit line removed (now standard behaviour, not modelled by PoB); 'Banners gain 5 Glory per second' is not mentioned and kept."
+  },
+  {
+   "passive": "Running Assault",
+   "replace": [
+    [
+     "30% less Movement Speed Penalty from using Skills while moving",
+     "40% less Movement Speed Penalty from using Skills while moving"
+    ]
+   ],
+   "note": "The Running Assault Ascendancy Passive Skill now grants 40% less Movement Speed Penalty from using Skills while moving (previously 30%)."
+  },
+  {
+   "passive": "Sustainable Practices",
+   "replace": [
+    [
+     "50% of Evasion Rating also grants Elemental Damage reduction",
+     "60% of Evasion Rating also grants Elemental Damage reduction"
+    ]
+   ],
+   "note": "The Sustainable Practices Ascendancy Passive Skill now grants 60% of Evasion Rating also grants Elemental Damage reduction (previously 50%)."
+  },
+  {
+   "passive": "Pain Attunement",
+   "replace": [
+    [
+     "30% less Critical Damage Bonus when on Full Life",
+     ""
+    ],
+    [
+     "30% more Critical Damage Bonus when on Low Life",
+     ""
+    ]
+   ],
+   "add": [
+    "Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life",
+    "Hits against you have 50% more Critical Damage Bonus"
+   ],
+   "note": "The Pain Attunement Keystone Passive Skill has been reworked. It now grants: \"Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life\" and \"Hits against you have 50% more Critical Damage Bonus\"."
+  },
+  {
+   "passive": "Unwavering Stance",
+   "replace": [
+    [
+     "Cannot Dodge Roll or Sprint",
+     ""
+    ]
+   ],
+   "add": [
+    "Hits you take while Sprinting build up 35% Heavy Stun instead of Heavily Stunning",
+    "Sprint bonus is halved"
+   ],
+   "note": "The Unwavering Stance Keystone Passive Skill has been reworked. It now grants: \"Cannot be Light Stunned\", \"Hits you take while Sprinting build up 35% Heavy Stun instead of Heavily Stunning\" and \"Sprint bonus is halved\"."
+  },
+  {
+   "passive": "Dance with Death",
+   "replace": [
+    [
+     "25% more Skill Speed while Off Hand is empty and you have",
+     ""
+    ],
+    [
+     "a One-Handed Martial Weapon equipped in your Main Hand",
+     ""
+    ]
+   ],
+   "add": [
+    "Hits with Parry Heavily Stun Enemies unless you have Danced with Death",
+    "Gain Danced with Death when you Heavily Stun with Parry for 2 seconds per Monster Power",
+    "Hits taken while using Parry Heavily Stun you, unless you started using Parry in the past 0.5 seconds",
+    "Using Parry causes 20% Heavy Stun buildup on you"
+   ],
+   "note": "The Dance with Death Keystone Passive Skill has been reworked and moved to the Duelist area of the passive tree, it now grants: \"Hits with Parry Heavily Stun Enemies unless you have Danced with Death\", \"Gain Danced with Death when you Heavily Stun with Parry for 2 seconds per Monster Power\", \"Hits taken while using Parry Heavily Stun you, unless you started using Parry in the past 0.5 seconds\" and \"Using Parry causes 20% Heavy Stun buildup on you\".",
+   "_reading": "Its move to the Duelist area is not expressed (node position needs PoB's 1.0 tree)."
+  },
+  {
+   "passive": "Growing Peril",
+   "replace": [
+    [
+     "1% increased Chaos Damage over Time per Volatility",
+     "1% increased Chaos Damage over Time per Capped Chaos Resistance"
+    ]
+   ],
+   "note": "The Growing Peril Annoint-Only Notable now grants 1% increased Chaos Damage over Time per Capped Chaos Resistance (previously 1% increased Chaos Damage over Time per Volatility)."
+  },
+  {
+   "passive": "Life Recoup",
+   "replace": [
+    [
+     "3% of Damage taken Recouped as Life",
+     "4% of Damage taken Recouped as Life"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%).",
+   "_reading": "Read as every small passive granting 3% Recoup, tree-wide (the sentence sits in a Druid-section line; it may mean only the Druid section). PoB's small 3% Recoup nodes: Life Recoup (18), Mana Recoup (3), Energy Shield Recoup (3), Physical Damage and Life Recoup (1)."
+  },
+  {
+   "passive": "Mana Recoup",
+   "replace": [
+    [
+     "3% of Damage taken Recouped as Mana",
+     "4% of Damage taken Recouped as Mana"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%).",
+   "_reading": "Read as every small passive granting 3% Recoup, tree-wide (the sentence sits in a Druid-section line; it may mean only the Druid section). PoB's small 3% Recoup nodes: Life Recoup (18), Mana Recoup (3), Energy Shield Recoup (3), Physical Damage and Life Recoup (1)."
+  },
+  {
+   "passive": "Energy Shield Recoup",
+   "replace": [
+    [
+     "3% of Elemental Damage taken Recouped as Energy Shield",
+     "4% of Elemental Damage taken Recouped as Energy Shield"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%).",
+   "_reading": "Read as every small passive granting 3% Recoup, tree-wide (the sentence sits in a Druid-section line; it may mean only the Druid section). PoB's small 3% Recoup nodes: Life Recoup (18), Mana Recoup (3), Energy Shield Recoup (3), Physical Damage and Life Recoup (1)."
+  },
+  {
+   "passive": "Physical Damage and Life Recoup",
+   "replace": [
+    [
+     "3% of Physical Damage taken Recouped as Life",
+     "4% of Physical Damage taken Recouped as Life"
+    ]
+   ],
+   "note": "Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%).",
+   "_reading": "Read as every small passive granting 3% Recoup, tree-wide (the sentence sits in a Druid-section line; it may mean only the Druid section). PoB's small 3% Recoup nodes: Life Recoup (18), Mana Recoup (3), Energy Shield Recoup (3), Physical Damage and Life Recoup (1)."
+  }
+ ]
+}

@@ -1,0 +1,2204 @@
+{
+ "patch": "1.0 (official notes, pathofexile2.com/community/post/683): items part (uniques, bases, runes, flasks, charms, currency)",
+ "_not_expressed": "Priority list: Mageblood, Megalomaniac, Grip of Kulemak, Leopold's Applause, Maligaro's Virtuosity, Sire of Shards, The Coming Calamity, Heart of the Well and Perfidy are not mentioned in the item notes (only The Runeseeker's Call is; written first).\nCRIT LINES NOT EXPRESSED: The Stars Answer Large Star crit 14% (previously 12): PoB keeps it on the Large Star stat set's level rows, which patch_gem cannot set. Cadiro's Gambit (Diamond Arrows crit Lucky / Crescendo chain damage): PoB has only the 'Each Arrow fired is a ...' line, no per-arrow numbers. Critical Hit Chance modifiers on Martial Weapons now increased local crit (57-66% at T1, previously +4.41-5%), 'of Unmaking' 35-40% (previously 35-38%), crit chance mods now on gloves and crit damage mods no longer on gloves, crit chance mods no longer on jewels, crit damage mods on all jewel types: modifier pool changes, no loader key for mods. The Celestial Alloy (5-8% increased Critical Hit Chance on martial weapons), Legacy of Hoghunt Rune (+3% crit, previously +5%), Legacy of the Smiling Knight Rune (50% aggravate on crit, bonded 15% crit): socketables, no loader key for runes/alloys.\nNEW 1.0 UNIQUES (not in PoB): all 66 'New Unique item' lines (Abyssus ... Zalatl's Ire). Reworked uniques not in PoB: Blue Flame Bracers, Everlasting Gaze, Pandemonius. Byrnabas: PoB's Byrnabas (Wide Belt, Lightning Resistance) has no 'increased Fire Damage' line, so the notes' 30-50% (previously 20-40%) has nothing to replace; the Cold/Lightning variants, +1 Storm limit and the two skills are new too.\nGRANTED SKILLS AND SKILL TIMINGS (new skills or rules on granted skills): Alpha's Howl Werewolf Pack + Packleader, Apron of Emiran Guillotine, Ashrend Oaksworn Flame, Beetlebite Beetle Swarm, Birth of Fury Flamewalker, Everlasting Gaze Blessing of Lunaris, Forgotten Warden Spirit Vessel slams/warcries, Gloomform Shadow Illusion, Icetomb Arctic Tomb, Idle Hands skill, Igniferis Warmth, Keelhaul Geyser, Ligurium Talisman Self Sacrifice, Nightscale Siren's Scales, Obern's Bastion Bastion of Light, Powertread Power Leylines, Quatl's Molt Serpent Bearer, Radiant Grief Radiance, Rondel of Fragility Empower Medallion, The Dancing Mirage Dancing Mirages, The Infinite Pursuit Bonespear Field, Thunderstep Thunderous Impact, Tidebreaker Anchor Drop, Titanrot Cataphract Stone Ward, Surefooted Sigil Agility (added as text only). Attack/cast time rule changes (Added Attack Time replacing Total Attack Time; PoB's model differs): Atziri's Contempt Shattering Spite 0.45 s, Fury of the King Molten Crash 0.65 s, The Ordained Righteous Descent 2.5 s, Twisted Empyrean Starborn Onslaught 1.5 s, Nightfall Embrace the Fall 1.5 s base attack time (no Embrace the Fall gem in PoB) and Soaring Midnight base cost 0, The Unborn Lich His Foul Emergence 2.4 s base cast time (castTime is not a per-level field patch_gem sets) and His Grave Command. Adonia's Ego Pinnacle of Power 12 s base duration (previously 5 s per power charge): a rule change. The Last Lament 'Requiem no longer has a mana cost': unclear which of PoB's two skills (Compose Requiem costs mana, Requiem already costs 0). Atziri's Rule Mirror of Refraction projectiles. The Auspex Mist Raven targeting. Raven's Flock (not in PoB), Black Insignia, The Sands of Time, Reverie Rite of Restoration limit: descriptive only.\nRULES PoB CAN'T EXPRESS / NO MOD TEXT GIVEN: Nebuloch 'consumes an Endurance Charge to gain 150% of damage as extra Chaos Damage' (no mod text, no PoB mod). Deathblow Reaper's Touch. Dustbloom Fragile Regrowth rework (recover 10% of Life and Mana per stack over 4 s when Hit): its new stat lines are written, the old per-stack regeneration lines kept (the notes do not say they go). Keeper of the Arc Runic Influx (40% less hit damage scaling to 10% and back over 10 s; DoT the opposite): time-varying, PoB's alternating lines kept. The Knight-errant Valour (1% more Armour and Evasion per metre, max 40%) and alternating 100% Armour/Evasion and +30-50 Stun and Ailment Threshold. Myris Uxor Executioner buff (100% culling threshold plus an unnumbered damage bonus) replacing the plain 100% culling line: left as is. Doedre's Tenure 'Spells have +0.1 second to Total Cast Time' (previously 15-25% reduced cast speed): PoB has no mod for added cast time, and replacing the line would drop the penalty, so PoB's old line is kept. Immaculate Adherence Divinity regeneration 8% of base (no line in PoB). Trampletoe overkill damage rules. Melting Maelstrom one Flask Effect at a time. Serpent's Egg incubating modifier. Headhunter corruption enchantment. Atziri's Acuity mutated modifier, Doryani's Prototype cultivated modifier, Redflare Conduit and Rathpith Globe Vaal Cultivation Orb pools: corruption/mutation outcomes, not on the base item. Ligurium Talisman is now a Vaal unique. Strugglescream rare corruption. Runemastered bases of Ab Aeterno, Solus Ipse, Sine Aequo 'improved' (no numbers). Renames: Infernoclasp -> Molten Tenet, Kingsguard -> The Biting Gale (PoB names kept; numbers applied), Sword Spear -> Bladed Spear, Legacy of a Worthy Foe -> Legacy of Eyes of the Runefather, Rune of Acrobatics -> Rune of Liberation.\nUNIQUE BASE SWAPS (not made; defences stay the old base's): Beetlebite -> Threaded Shoes, Pragmatism -> Maji Platemail (not in PoB), Umbilicus Immortalis -> Rawhide Belt, Zerphi's Serape -> Torment Jacket, Irongrasp -> Knight Armour, Killjoy -> Buckled Wraps, Midnight Braid -> Linen Belt. Their stated level requirements were applied (Beetlebite 16, Zerphi's 65, Irongrasp 45, Killjoy 45, Meginord's Girdle 40).\nBASE ITEMS: Runeforged Long Quarterstaff, Runeforged Crescent Quarterstaff, Runeforged Gothic Quarterstaff, Runemastered Gothic Quarterstaff are not in PoB (their attack speed / crit lines skipped). Base damage changes 'far too numerous to list' (no numbers). Two-handed martial weapons 'roughly 1.3 times' one-handed (previously roughly 1.4) and two-hand added-damage explicit mods 'reduced by roughly 9%': approximate, no exact numbers. Base implicit changes (base implicits are a text field patch_base cannot change): Dyad/Twin/Gemini Crossbow (Rain Skills fire an additional Projectile), Construct/Bleak/Desolate Crossbow (Loads an additional Bolt), Piercing/Elegant Crossbow (Bolts Pierce an additional target), Blackfire Crossbow (30-40% Ignite Magnitude; its 6-36 Fire Damage IS written), Trarthan Cannon (15-25% grenade cooldown recovery), Spiked Club / Runeforged Spiked Club (25% Melee Strike Range), Plated/Marching/Runeforged Marching/Crown Mace (20-25% Aftershock), Brigand Mace (Break 15-25 Armour), Marauding Mace (Break 150-250 Armour), Morning Star (15-20% Sunder), Construct/Fortified Hammer (25% Jagged Ground), Jade/Akoyan Club (1 Glory on kill), Serrated Quiver (15-20% Maim), Toxic Quiver (15-25% Poison Magnitude), Fine Belt (0.25-0.33 flask charges/s, previously 0.17), Rawhide Belt (30-40% Life flask recovery, previously 20-30), Linen Belt (30-40% Mana flask recovery, previously 20-30), belt implicits +1-2 Charm Slots (previously 1-3). Shields split into Tower/Crest/Targe, Targes grant Parry: item class rule.\nMODIFIER POOLS (no loader key for crafting/mod pools): staff/wand/focus +levels to spell gems (+4/+5, +3/+4, +1; now prefixes), caster damage prefixes becoming 'more' (values not final), new caster suffixes (not final), 18 new weapon suffixes, Maximum Life on Body Armour T1 +225-250, amulet Spell Damage T1 39-45%, ring Fire/Cold/Lightning/Chaos Damage T1 35-40%, Cast Speed T1 (jewellery 21-24%, wands/foci 28-30%, staves 43-48%), quiver Projectile Speed T1 36-40% and Bow Damage T1 41-45%, quiver added elemental mods removed, belt flask-charge prefixes 0.56-0.62, jewel changes (smaller ranges, new jewel and Time-Lost mods, Bolting/Perforating 1-2%, Notable regen 0.1-0.15%, bleed/blind/daze/incision/poison chance and weapon-specific attack speed removed, radius jewels 30% smaller incl. uniques), desecrated mod changes (wand bleed prefix -> 74-89% DoT, incision, Amanamu daze), Medved's Tending soul mods 1-15%.\nRUNES, SOULCORES, IDOLS, ALLOYS, CURRENCY (no loader key for socketables or currency): Body/Desert/Glacial/Iron/Mind/Stone/Storm Rune values, Iron Rune bonded mod, Saqawal's Rune 7%, Thrud's Might, Astrid's Creativity socket-bound, Vision Runes removed, Warding Rune of Equinox 60%, all Legacy rune changes (Bristleboar, The Unleashed 20%, Wanderlust 66%, Hoghunt +3%, Runeseeker's Call 65%, Kingsguard disabled, Smiling Knight 50% / 15%, Edyrn's Tusks +120-160 Thorns, The Blood Thorn 10-17, Elevore, Spiteful Floret +10 Str), Rune of Liberation +1 Charm Slot, Soul Core of Vizoma (new), Soul Core of Quipolatl limited to 1, Fox Idol, Idol of Thruldana, Idol of Maxarius +0.30, The Celestial Alloy, The Swift Alloy, Fluxes, Fracturing Orbs, Essence of the Breach, Aldur's Legacy runes, Omens, Liquid Emotions (Melancholy, Despair, Fear, Contempt), Genesis Tree amulets, item quality cap 50% (previously 40%).",
+ "changes": [
+  {
+   "unique": "Runeseeker's Call",
+   "replace": [
+    [
+     "200% increased effect of Socketed Runes",
+     "100% increased effect of Socketed Runes"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Runeseeker's Call. Now has 100% increased Effect of Socketed Runes (previously 200%)."
+  },
+  {
+   "id": "TheStarsAnswerCometPlayer",
+   "set": 1,
+   "level": {
+    "critChance": 11
+   },
+   "scale": {
+    "spell_minimum_base_physical_damage": 1.0208333333333333,
+    "spell_maximum_base_physical_damage": 1.0193905817174516,
+    "spell_minimum_base_cold_damage": 1.0208333333333333,
+    "spell_maximum_base_cold_damage": 1.0193905817174516
+   },
+   "constant": {
+    "active_skill_base_area_of_effect_radius": 10
+   },
+   "note": "The Stars Answer: Small Stars now have a base Critical Hit Chance of 11% (previously 8), and Large Stars now have a base Critical Hit Chance of 14% (previously 12%). Small Stars now deal 245 to 368 Physical Damage and 245 to 368 Cold Damage at gem level 20 (previously both 240 to 361), but now have less Skill growth per level. The Large Stars now deal 394 to 592 Physical Damage and 394 to 592 Cold Damage at gem level 20 (previously both 601 to 902), but now have less Skill growth per level. The Small Stars now have a base Area of Effect of 1 metre (previously 0.8), and the Large Stars have a base Area of Effect of 1.7 metres (previously 1.4).",
+   "_reading": "Small Star (stat set 1): crit 11 (gem-level critChance, which Small Star uses); damage scaled so level 20 is exactly 245-368 phys and cold (240-361 before); the notes give no numbers for the lower per-level growth, so every level gets the same factor; radius 8 -> 10 (1 metre)."
+  },
+  {
+   "id": "TheStarsAnswerCometPlayer",
+   "set": 2,
+   "scale": {
+    "spell_minimum_base_physical_damage": 0.6555740432612313,
+    "spell_maximum_base_physical_damage": 0.656319290465632,
+    "spell_minimum_base_cold_damage": 0.6555740432612313,
+    "spell_maximum_base_cold_damage": 0.656319290465632
+   },
+   "constant": {
+    "active_skill_base_area_of_effect_radius": 17
+   },
+   "note": "The Stars Answer: Small Stars now have a base Critical Hit Chance of 11% (previously 8), and Large Stars now have a base Critical Hit Chance of 14% (previously 12%). Small Stars now deal 245 to 368 Physical Damage and 245 to 368 Cold Damage at gem level 20 (previously both 240 to 361), but now have less Skill growth per level. The Large Stars now deal 394 to 592 Physical Damage and 394 to 592 Cold Damage at gem level 20 (previously both 601 to 902), but now have less Skill growth per level. The Small Stars now have a base Area of Effect of 1 metre (previously 0.8), and the Large Stars have a base Area of Effect of 1.7 metres (previously 1.4).",
+   "_reading": "Large Star (stat set 2): PoB stores each damage stat twice (240+361 = 601, 361+541 = 902 at level 20), so both copies are scaled by new/old (394/601, 592/902); same level-growth caveat; radius 14 -> 17. Its crit 14% (previously 12) is NOT applied: PoB keeps it on the stat set's level rows, which patch_gem cannot set (see _not_expressed)."
+  },
+  {
+   "unique": "Rathpith Globe",
+   "replace": [
+    [
+     "Non-Channelling Spells have 3% increased Critical Hit Chance per 100 maximum Life",
+     "Non-Channelling Spells have 1% increased Critical Hit Chance per 100 maximum Life"
+    ],
+    [
+     "Non-Channelling Spells deal 6% increased Damage per 100 maximum Life",
+     "Non-Channelling Spells deal 7% increased Damage per 100 maximum Life"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Rathpith Globe. Now grants Non-Channelling Skills have 1% increased Spell Critical Hit Chance per 100 Maximum Life (previously 3%) and Non-Channelling Skills deal 7% increased Spell Damage per 100 Maximum Life (previously 6%). The descriptions have been updated to clarify it provides increased Spell Critical Hit Chance and increased Spell Damage, this is not a functional change.",
+   "_reading": "PoB's wording kept (the notes call the rewording non-functional); only the numbers change."
+  },
+  {
+   "unique": "Nightscale",
+   "replace": [
+    [
+     "150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
+     "100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently"
+    ],
+    [
+     "Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently",
+     ""
+    ],
+    [
+     "(30-50)% increased Critical Hit Chance",
+     "(30-40)% increased Critical Hit Chance"
+    ]
+   ],
+   "note": "Reworked Unique item: Nightscale. It no longer has Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently. Now grants 100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently (previously 150%), and 30-40% increased Critical Hit Chance (previously 30-50%). A Divine Orb can be used to update the values on existing items, if you really wanted to.",
+   "_reading": "Siren's Scales skill not expressed."
+  },
+  {
+   "unique": "Seed of Cataclysm",
+   "replace": [
+    [
+     "(30-50)% increased Critical Hit Chance for Spells",
+     "(25-40)% increased Critical Hit Chance for Spells"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Seed of Cataclysm. Now grants 25-40% increased Critical Hit Chance for Spells (previously 30-50%). A Divine Orb can be used to receive the new values on existing items."
+  },
+  {
+   "unique": "Tangletongue",
+   "replace": [
+    [
+     "+(5-8)% to Critical Hit Chance",
+     "+(4-6)% to Critical Hit Chance"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Tangletongue. Now grants +4-6% to Critical Hit Chance (previously +5-8%)."
+  },
+  {
+   "unique": "The Ordained",
+   "replace": [
+    [
+     "+(5-8)% to Critical Hit Chance",
+     "+(3-7)% to Critical Hit Chance"
+    ],
+    [
+     "(150-250)% increased Physical Damage",
+     "(100-150)% increased Physical Damage"
+    ]
+   ],
+   "note": "Rebalanced Unique item: The Ordained. Now grants +3-7% to base Critical Hit Chance (previously +5-8%). Now has 100-150% Increased Physical Damage (previously 150-250%)."
+  },
+  {
+   "unique": "Rondel of Fragility",
+   "replace": [
+    [
+     "(15-30)% increased Skill Speed",
+     "10% increased Skill Speed"
+    ],
+    [
+     "(20-30)% increased Critical Hit Chance",
+     "(12-15)% increased Critical Hit Chance"
+    ],
+    [
+     "-30% to all Elemental Resistances",
+     "-10% to all Elemental Resistances"
+    ],
+    [
+     "(30-50)% increased Damage",
+     "(20-30)% increased Damage"
+    ]
+   ],
+   "note": "Reworked Unique item: Rondel of Fragility. Now grants 10% increased Skill Speed (previously 15-30%), 12-15% increased Critical Hit Chance (previously 20-30%), 20-30% increased Damage (previously 30-50%), and -10% to all Elemental Resistances (previously -30%).",
+   "_reading": "Empower Medallion skill not expressed."
+  },
+  {
+   "unique": "Nebuloch",
+   "replace": [
+    [
+     "Attacks consume an Endurance Charge to Critically Hit\n",
+     ""
+    ]
+   ],
+   "add": [
+    "(40-75)% increased Critical Hit Chance"
+   ],
+   "note": "Reworked Unique item: Nebuloch. No longer has Attacks consume an Endurance Charge if able to Critically Hit. It now consumes an Endurance Charge to gain 150% of damage as extra Chaos Damage and also has 40-75% increased Critical Hit Chance. Existing items are unaffected by this change.",
+   "_reading": "The new 'consumes an Endurance Charge to gain 150% of damage as extra Chaos Damage' is not added: the notes give no mod text and PoB has no such mod (see _not_expressed)."
+  },
+  {
+   "unique": "Hinekora's Sight",
+   "replace": [
+    [
+     "+(300-600) to Accuracy Rating",
+     "+(500-1000) to Accuracy Rating"
+    ],
+    [
+     "+(300-600) to Evasion Rating",
+     "+(500-1000) to Evasion Rating"
+    ],
+    [
+     "Implicits: 2\nGrants Skill: Level (1-20) Future-Past\n",
+     "Implicits: 1\n"
+    ]
+   ],
+   "add": [
+    "Inevitable Attack Critical Hits"
+   ],
+   "note": "Reworked Unique item: Hinekora's Sight. Now grants +500-1000 Accuracy rating and +500-1000 Evasion Rating (both previously 300-600). Existing items can be upgraded with a Divine Orb. No longer grants the Future-Past Skill, and now has Inevitable Attack Critical Hits. Existing Items will not have these changes.",
+   "_reading": "Future-Past was an implicit line, so the implicit count drops to 1."
+  },
+  {
+   "gem": "Coiling Bolts",
+   "level": {
+    "critChance": 9
+   },
+   "note": "Rebalanced Unique Item: Liminal Coil The Coiling Bolts skill Now has a base Critical Hit Chance of 9% (previously 7%)."
+  },
+  {
+   "unique": "Powertread",
+   "replace": [
+    [
+     "{variant:2,3}12% increased Critical Damage Bonus per Power Charge",
+     ""
+    ]
+   ],
+   "add": [
+    "20% chance for Remnants to be Power Charge remnants instead"
+   ],
+   "note": "Reworked Unique item: Powertread. No longer grants 12% increased Critical Damage Bonus per Power Charge.",
+   "_reading": "Power Leylines skill not expressed."
+  },
+  {
+   "unique": "The Infinite Pursuit",
+   "replace": [
+    [
+     "\n10% increased Movement Speed\n",
+     "\n15% increased Movement Speed\n"
+    ],
+    [
+     "{range:0.5}(80-100)% increased Chance to be afflicted by Ailments when Hit\n",
+     ""
+    ],
+    [
+     "{variant:2}25% increased Movement Speed while affected by an Ailment",
+     ""
+    ]
+   ],
+   "add": [
+    "(10-20)% increased Hazard Critical Hit Chance",
+    "50% increased Hazard Critical Hit Damage Bonus"
+   ],
+   "note": "Reworked Unique Item: The Infinite Pursuit. Now grant 10-20% increased Hazard Critical Hit Chance, 50% increased Hazard Critical Hit Damage Bonus and 15% Movement Speed (previously 10%). Existing versions of this Unique can be updated to the new Movement Speed value with a Divine Orb. The Boots no longer grant increased chance to be afflicted by ailments when hit, or 25% increased Movement Speed while affected by an Ailment.",
+   "_reading": "Bonespear Field skill not expressed."
+  },
+  {
+   "base": "Seaglass Spear",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 7.5
+   },
+   "note": "Seaglass Spear and Akoyan Spear now have 1.55 Attacks per second (previously 1.6), and now have a 7.5% base Critical Hit Chance (previously 7%).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Akoyan Spear",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 7.5
+   },
+   "note": "Seaglass Spear and Akoyan Spear now have 1.55 Attacks per second (previously 1.6), and now have a 7.5% base Critical Hit Chance (previously 7%).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Barbarous Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3,
+    "CritChanceBase": 13
+   },
+   "note": "Barbarous Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Sinister Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3,
+    "CritChanceBase": 13
+   },
+   "note": "Sinister Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance. (previously 12%).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Gothic Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3,
+    "CritChanceBase": 13
+   },
+   "note": "Gothic Quarterstaff now has 1.3 Attacks per second (previously 1.4), and now has 13% base Critical Hit Chance (previously 12%).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Elegant Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 8.5
+   },
+   "note": "Elegant Crossbow now has 1.55 Attacks per second (previously 1.65), and 8.5% Critical Hit Chance (previously 5%).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Piercing Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "CritChanceBase": 8.5
+   },
+   "note": "Piercing Crossbow now has 1.55 Attacks per second (previously 1.65), and 8.5% Critical Hit Chance (previously 5%).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Sturdy Crossbow",
+   "weapon": {
+    "CritChanceBase": 5
+   },
+   "note": "Runeforged Sturdy Crossbow now has 5% Critical Hit Chance (previously 7%)."
+  },
+  {
+   "base": "Runemastered Dyad Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 0.5,
+    "CritChanceBase": 10
+   },
+   "note": "Runemastered Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), 0.5 second Reload Time (previously 0.75), and 10% Critical Hit Chance (previously 7%).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "unique": "Tidebreaker",
+   "replace": [
+    [
+     "(120-150)% increased Physical Damage",
+     "(140-180)% increased Physical Damage"
+    ]
+   ],
+   "note": "Reworked Unique item: Tidebreaker. Now has 140-180% increased Physical Damage (previously 120-150%), existing items can be updated to the new values with a Divine Orb."
+  },
+  {
+   "unique": "Aerisvane's Wings",
+   "replace": [
+    [
+     "(50-70)% increased Armour and Evasion",
+     "(80-120)% increased Armour and Evasion"
+    ],
+    [
+     "(5-10)% increased Attack Speed",
+     "(8-14)% increased Attack Speed"
+    ],
+    [
+     "{range:0.5}+(20-30) to Intelligence\n",
+     ""
+    ],
+    [
+     "Decimating Strike",
+     ""
+    ]
+   ],
+   "add": [
+    "Gain Deflection Rating equal to 100% of missing Armour",
+    "(80-100)% increased Armour Break Duration",
+    "Break your Armour equal to 1% of Physical Damage you deal with Hits",
+    "You have Divine Strikes while your Armour is Fully Broken",
+    "Hits against you Break Armour equal to (40-60)% of Physical Damage"
+   ],
+   "note": "Reworked Unique item: Aerisvane's Wings. No longer has Decimating Strike or +20-30 to Intelligence. Now grants 80-120% increased Armour and Evasion (previously 50-70%), and 8-14% increased Attack Speed (previously 5-10%). Existing items can be updated to the new values with a Divine Orb. Now grants Gain Deflection Rating Equal to 100% of Missing Armour, 80-100% increased Armour Break Duration, and Break your Armour equal to 1% of Physical Damage you deal with Hits. It also now grants You have Divine Strikes while your Armour is Fully Broken, and Hits against you Break Armour equal to 40-60% of Physical Damage."
+  },
+  {
+   "unique": "Alpha's Howl",
+   "replace": [
+    [
+     "+100 to Spirit",
+     "+60 to Spirit"
+    ]
+   ],
+   "note": "Reworked Unique item: Alpha's Howl. It also now has the unique modifier Packleader, and +60 to Spirit (previously +100). Existing items can receive the new, worse Spirit value with a Divine Orb, but will not receive the other changes.",
+   "_reading": "Werewolf Pack skill and Packleader not expressed."
+  },
+  {
+   "unique": "Apron of Emiran",
+   "replace": [
+    [
+     "(30-50)% increased Evasion and Energy Shield",
+     "(100-150)% increased Evasion and Energy Shield"
+    ]
+   ],
+   "add": [
+    "+(50-60) to maximum Life"
+   ],
+   "note": "Reworked Unique item: Apron of Emiran. Now grants 100-150% Increased Evasion and Energy Shield (previously 30-50%), existing items can be buffed with a Divine Orb. In addition it now grants +50-60 Life, and the Guillotine Skill, allowing you to drop the Executioner's Guillotine from the sky on your unsuspecting foes, inflicting massive bleeds and culling enemies. Killing enemies with this skill allows you to gain the Executioner buff, making your culling strikes much more effective. Existing items will not be affected by these changes.",
+   "_reading": "Guillotine skill not expressed."
+  },
+  {
+   "unique": "Beetlebite",
+   "replace": [
+    [
+     "LevelReq: 52",
+     "LevelReq: 16"
+    ],
+    [
+     "(20-30)% increased Movement Speed",
+     "(15-20)% increased Movement Speed"
+    ],
+    [
+     "100% increased Thorns damage",
+     ""
+    ]
+   ],
+   "add": [
+    "50% chance to Knockback Bleeding Enemies",
+    "Adds (5-7) to (10-14) Physical Damage to Attacks"
+   ],
+   "note": "Reworked Unique item: Beetlebite. Is now found on the Threaded Shoes base item type, and has a level requirement of 16 (previously 52). Now grants 15-20% Movement Speed (previously 20-30%). Existing Items can be updated with a Divine Orb, if you want to move slower. No longer grants 100% increased Thorns damage. It now grants 50% chance to knockback bleeding enemies, and 5-7 to 10-14 Physical Damage to Attacks.",
+   "_reading": "Level requirement set to 16; the base swap to Threaded Shoes is not made (base stays Velour Shoes, so its defences are too high). '5-7 to 10-14 Physical Damage to Attacks' written in PoB's 'Adds (a-b) to (c-d)' form. Beetle Swarm skill not expressed."
+  },
+  {
+   "unique": "Birth of Fury",
+   "replace": [
+    [
+     "Drop Ignited Ground while moving, which lasts 8 seconds and Ignites as though dealing Fire Damage equal to 10% of your maximum Life",
+     ""
+    ]
+   ],
+   "add": [
+    "+(40-60) to Armour",
+    "+25% of Armour also applies to Fire Damage",
+    "Flammability cannot be inflicted on you"
+   ],
+   "note": "Reworked Unique item: Birth of Fury. No longer no longer grant Drop Ignited Ground while moving. These Boots also now grant +40-60 to Armour, +25% of Armour applies to Fire Damage, and Flammability cannot be inflicted on you. These changes do not affect existing versions of this Unique.",
+   "_reading": "Flamewalker skill not expressed."
+  },
+  {
+   "unique": "Bloodbarrier",
+   "replace": [
+    [
+     "Inflict Corrupted Blood for 5 seconds on Block, dealing 50% of\nyour maximum Life as Physical damage per second",
+     "Inflict Corrupted Blood equal to 200% of your maximum Life when you Block"
+    ]
+   ],
+   "add": [
+    "Deal Physical Damage equal to 5% of Target's Corrupted Blood when inflicting Parried"
+   ],
+   "note": "Reworked Unique item: Bloodbarrier No longer has Inflict Corrupted Blood for 5 Seconds on Block, Dealing 50% of Your Maximum Life as Physical Damage Per Second. Now has Inflict Corrupted Blood Equal to 200% of Your Maximum Life when you Block. Existing items are affected by this change. Now has Deal Physical Damage Equal to 5% of Target's Corrupted Blood when Inflicting Parried. Existing items will not receive this change."
+  },
+  {
+   "unique": "Blood Price",
+   "replace": [
+    [
+     "(80-120)% increased Armour",
+     "(80-100)% increased Armour"
+    ]
+   ],
+   "add": [
+    "+(180-220) to maximum Life",
+    "Attacks gain added Physical Damage equal to (25-33)% of their Life Cost",
+    "Blood Magic"
+   ],
+   "note": "Reworked Unique item: Blood Price. Now provides 80-100% increased Armour, +180-220 to Maximum Life, and Enemies in your Presence have at least 10% of Life Reserved. It also now grants Attacks gain added Physical Damage equal to 25-33% of their Life Cost, and Blood Magic. Existing versions of this Unique are unaffected by these changes.",
+   "_reading": "Other current lines kept: the notes do not say they are removed."
+  },
+  {
+   "unique": "Briskwrap",
+   "add": [
+    "Every 3 seconds, Consume a Corpse in your Presence",
+    "Gain (1-3) Life Flask Charges when you Consume a Corpse",
+    "Gain (1-3) Mana Flask Charges when you Consume a Corpse",
+    "25% chance to gain a Frenzy Charge when you Consume a Corpse"
+   ],
+   "note": "Reworked Unique item: Briskwrap. It now grants 60-100% Increased Evasion Rating, +20-30 to Dexterity, +20-30% to Cold Resistance, and Gain Deflection Rating equal to 20-30% of Evasion Rating. In addition, it now has Every 3 seconds, Consume a Corpse in your Presence, Gain +1-3 Life Flask Charges when you Consume a Corpse, Gain +1-3 Mana Flask Charges when you Consume a Corpse, and 25% Chance to gain a Frenzy Charge when you Consume a Corpse. Existing Items are not affected by these changes.",
+   "_reading": "Evasion, Dexterity, Cold Resistance and Deflection lines already match. Unsure: if the notes' list is the full new mod list, the two Flask Recovery rate lines should go; they are kept."
+  },
+  {
+   "unique": "Forgotten Warden",
+   "replace": [
+    [
+     "(200-300)% increased Evasion and Energy Shield",
+     "(150-200)% increased Evasion and Energy Shield"
+    ]
+   ],
+   "note": "Reworked Unique item: Forgotten Warden. Now has 150-200% Increased Evasion and Energy Shield (previously 200-300%). Existing items can be updated using a Divine Orb."
+  },
+  {
+   "unique": "Gloomform",
+   "replace": [
+    [
+     "(100-150)% increased Evasion Rating",
+     "(100-150)% increased Evasion and Energy Shield"
+    ],
+    [
+     "You have a Smoke Cloud around you while stationary",
+     ""
+    ]
+   ],
+   "add": [
+    "Enemies in your Presence are Blinded",
+    "Double Evasion Rating while Sprinting"
+   ],
+   "note": "Reworked Unique item: Gloomform. No longer has Creates a Smoke Cloud when Stationary. Now provides 100-150% increased Evasion and Energy Shield (previously 100-150% increased Evasion Rating), this change affects existing versions of this Unique. Now grants Enemies in your Presence are Blinded. It also now grants Double Evasion Rating while Sprinting, and now grants the Shadow Illusion Skill. While active, this Skill creates a short-lived Shade whenever you dodge roll. Shades created this way have 1 Life, and Trigger an explosion if destroyed by an enemy Hit. The same explosion is also Triggered if you are Hit while Sprinting.",
+   "_reading": "Shadow Illusion skill not expressed."
+  },
+  {
+   "unique": "Icetomb",
+   "replace": [
+    [
+     "{range:0.5}Gain Cold Thorns Damage equal to (10-18)% of your maximum Mana",
+     ""
+    ],
+    [
+     "+(30-40)% to Cold Resistance",
+     "+75% to Cold Resistance"
+    ]
+   ],
+   "add": [
+    "(120-160)% increased Armour and Energy Shield",
+    "+(60-100) to maximum Mana"
+   ],
+   "note": "Reworked Unique item: Icetomb. No longer grants Thorns Damage equal to 10-18% of your Maximum Mana. Now grants 120-160% Increased Armour And Energy Shield, and +60-100 Maximum Mana. In addition it now grants +75% to Cold Resistance (previously 30-40%), existing items can receive this new value with a Divine Orb.",
+   "_reading": "Arctic Tomb skill not expressed."
+  },
+  {
+   "unique": "Idle Hands",
+   "replace": [
+    [
+     "25% increased Attack Speed while on Full Mana",
+     "12% increased Skill Speed while on Full Mana"
+    ]
+   ],
+   "note": "Reworked Unique Item: Idle Hands. Now grants 12% increased Skill Speed when on Full Mana. It no longer grants 25% increased Attack Speed while on Full Mana.",
+   "_reading": "'when on Full Mana' written as PoB's 'while on Full Mana'. Idle Hands skill not expressed."
+  },
+  {
+   "unique": "Igniferis",
+   "replace": [
+    [
+     "Recover 1 Life for every 0.2 Life Recovery",
+     "Recover 4 Life for every 0.5 Life Recovery"
+    ]
+   ],
+   "note": "Reworked Unique item: Igniferis. Now grants Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration (previously 1 life for every 0.2). This change affects existing versions of this Unique.",
+   "_reading": "Warmth skill not expressed."
+  },
+  {
+   "unique": "Infernoclasp",
+   "replace": [
+    [
+     "+(30-50)% to Fire Resistance",
+     "+(25-50)% to Fire Resistance"
+    ]
+   ],
+   "add": [
+    "Gain 10% of Physical Damage as Extra Fire Damage",
+    "+(25-50)% of Armour also applies to Fire Damage",
+    "Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage",
+    "10% of Fire Damage prevented Recouped as Life"
+   ],
+   "note": "Reworked Unique item: Infernoclasp. Has been renamed to Molten Tenet, and can once again be obtained. Now grants +10-20 Strength, 25-50% to Fire Resistance, and Gain 10% of Physical Damage as Extra Fire Damage. It also now grants 25-50% of Armour also Applies to Fire Damage, Enemies in your Presence gain 10% of their Physical Damage as Extra Fire Damage, and 10% of Fire Damage prevented Recouped as Life.",
+   "_reading": "Renamed Molten Tenet in 1.0; PoB keeps the old name. +10-20 Strength already there. Unsure: if this is the full new list, the Armour and +3-5% Maximum Fire Resistance lines should go; they are kept."
+  },
+  {
+   "unique": "Keelhaul",
+   "replace": [
+    [
+     "{variant:2}Life Flasks gain 0.25 charges per Second",
+     "{variant:2}Life Flasks gain (1-2) charges per Second"
+    ],
+    [
+     "{variant:2}Mana Flasks gain 0.25 charges per Second",
+     "{variant:2}Mana Flasks gain (1-2) charges per Second"
+    ],
+    [
+     "(-25-25)% reduced Flask Life Recovery rate",
+     "50% reduced Flask Life Recovery rate"
+    ],
+    [
+     "(-25-25)% reduced Flask Mana Recovery rate",
+     "50% reduced Flask Mana Recovery rate"
+    ]
+   ],
+   "note": "Reworked Unique item: Keelhaul. Now grants Life Flasks gain 1-2 Charges Per Second (previously 0.25 charges per second), Mana Flasks gain charges 1-2 per second (previously 0.25 charges per second), 50% reduced Life Flask Recovery Rate, and 50% reduced Mana Flask Recovery Rate.",
+   "_reading": "Geyser trigger not expressed."
+  },
+  {
+   "unique": "Kingsguard",
+   "replace": [
+    [
+     "+(5-10)% to all Elemental Resistances",
+     "+(10-15)% to all Elemental Resistances"
+    ],
+    [
+     "{range:0.5}+(40-60) to maximum Mana\n",
+     ""
+    ],
+    [
+     "25% reduced Endurance Charge Duration\n",
+     ""
+    ],
+    [
+     "Recover 5% of maximum Life for each Endurance Charge consumed",
+     ""
+    ]
+   ],
+   "add": [
+    "(70-100)% increased Armour",
+    "Deflect all Hits you take while you have Endurance Charges",
+    "-10% to amount of Damage Prevented by Deflection",
+    "Lose 1 Endurance Charge when you take Damage from a Deflected Hit"
+   ],
+   "note": "Reworked Unique item: Kingsguard Has been renamed to The Biting Gale. It now provides 70-100% increased Armour, +60-80 to Maximum Life, 10-15% to All Elemental Resistances, Deflect all Hits you take while you have Endurance Charges, -10% to Amount of Damage Prevented by Deflection, and Lose 1 Endurance Charge when you take Damage from a deflected Hit.",
+   "_reading": "Renamed The Biting Gale (PoB keeps the old name). Read as the full new mod list ('It now provides ...'), so the Mana, Endurance Charge Duration and Recover-on-consume lines are removed."
+  },
+  {
+   "unique": "Lifesprig",
+   "replace": [
+    [
+     "Leeches 1% of maximum Life when you Cast a Spell",
+     ""
+    ]
+   ],
+   "add": [
+    "(5-10) Life Regeneration per second if you've used a Spell Recently",
+    "After spending 200 Mana your next Plant Skill will be Overgrown"
+   ],
+   "note": "Reworked Unique Item: Lifesprig No longer has Leeches 1% of maximum Life when you Cast a Spell. Now grants (5-10) Life Regeneration per second if you've used a spell recently. Now grants After spending 200 Mana your next plant skill will be Overgrown."
+  },
+  {
+   "unique": "Pragmatism",
+   "replace": [
+    [
+     "(200-300)% increased Armour and Evasion",
+     "(200-260)% increased Armour and Evasion"
+    ],
+    [
+     "-17% to Chaos Resistance",
+     "+17% to Chaos Resistance"
+    ],
+    [
+     "Charms use no Charges",
+     "Charms cannot be used"
+    ]
+   ],
+   "add": [
+    "+(1-3) Charm Slots",
+    "Grants Wildwood Empowerment Bonuses based on your Charms"
+   ],
+   "note": "Reworked Unique item: Pragmatism. Now has 200-260% Increased Armour and Evasion (previously 200-300%). Now has +17% to Chaos Resistance (previously -17% to Chaos Resistance). Now also has +1-3 Charm Slots. No longer has Charms use no Charges. It now has Charms cannot be used, and Grants Wildwood Empowerment Bonuses based on your Charms. Wildwood Empowerment Bonuses are buffs that are tied to each equipped charm which also includes unique bonuses for Unique charms.",
+   "_reading": "Base swap to Maji Platemail not made (no such base in PoB)."
+  },
+  {
+   "unique": "Quatl's Molt",
+   "replace": [
+    [
+     "+(17-23)% to Chaos Resistance",
+     "+(17-31)% to Chaos Resistance"
+    ]
+   ],
+   "note": "Reworked Unique item: Quatl's Molt. It also now grants +17-31% Chaos Resistance (previously +17-23%). Existing versions of this Unique can try to obtain better Chaos Resistance values with a Divine Orb, but cannot receive the new Skill.",
+   "_reading": "Serpent Bearer skill not expressed."
+  },
+  {
+   "unique": "Radiant Grief",
+   "replace": [
+    [
+     "+(15-25)% to Fire Resistance",
+     "+(25-35)% to Fire Resistance"
+    ],
+    [
+     "{variant:2}Enemies in your Presence are Ignited as though dealt 200 Base Fire Damage",
+     ""
+    ],
+    [
+     "Implicits: 1\n{tags:elemental_damage,damage,elemental,fire,ailment}{base:2}{range:1}(30-50)% increased Ignite Magnitude\n",
+     "Implicits: 0\n"
+    ]
+   ],
+   "add": [
+    "Increases and Reductions to Light Radius also apply to Ignite Magnitude",
+    "+(30-50) to maximum Life"
+   ],
+   "note": "Reworked Unique item: Radiant Grief. Now grants +25-35% to Fire Resistance (previously 15-25%), existing items can be upgraded with a Divine Orb. Now grants Increases and Reductions to Light Radius also apply to Ignite Magnitude, and +30-50 to Maximum Life. No longer has Enemies in your Presence are Ignited as though dealt 200 Base Fire Damage. The Radiant Grief Runemastered Verisium Upgrade no longer grants 30-50% increased Ignite Magnitude. Existing items will not be affected by this change.",
+   "_reading": "The Runemastered implicit (30-50% Ignite Magnitude) is removed, so the implicit count drops to 0. Radiance skill not expressed."
+  },
+  {
+   "unique": "Surefooted Sigil",
+   "replace": [
+    [
+     "+(5-15) to Dexterity",
+     "+(10-15) to Dexterity"
+    ]
+   ],
+   "add": [
+    "Skills which Leap into the air grant Agility when you land"
+   ],
+   "note": "Reworked Unique item: Surefooted Sigil. Now grants +10-15 Dexterity (previously +5-15), existing items can be updated with a Divine Orb. Now grants Skills which leap into the air grant Agility when you land. Agility is a buff which grants you the benefits of sprinting temporarily."
+  },
+  {
+   "unique": "Stone of Lazhwar",
+   "replace": [
+    [
+     "+(15-25)% to Block Chance while holding a Focus",
+     ""
+    ]
+   ],
+   "add": [
+    "(20-30)% increased Mana Cost Efficiency",
+    "+5% chance to Block per 10% of Maximum Mana you have",
+    "Lose 5% of Maximum Mana when you Block"
+   ],
+   "note": "Reworked Unique item: Stone of Lazhwar. Now grants 20-30% increased Mana Cost Efficiency, +5% chance to Block per 10% of Maximum Mana you have, and Lose 5% of Maximum Mana when you block. It no longer has +15-25% chance to Block while holding a Focus."
+  },
+  {
+   "unique": "Trampletoe",
+   "replace": [
+    [
+     "{variant:2}15% increased Movement Speed",
+     "{variant:2}20% increased Movement Speed"
+    ]
+   ],
+   "note": "Reworked Unique item: Trampletoe. Now provides 20% increased Movement Speed (previously 15%), existing versions of this Unique can be updated to the new value with a Divine Orb.",
+   "_reading": "The Overkill damage rule changes are not expressed."
+  },
+  {
+   "unique": "Thunderstep",
+   "replace": [
+    [
+     "{variant:2}{range:0.5}(10-20)% increased Movement Speed",
+     "{variant:2}{range:0.5}(15-25)% increased Movement Speed"
+    ],
+    [
+     "(40-60)% increased Evasion Rating",
+     "(80-100)% increased Evasion Rating"
+    ],
+    [
+     "{range:0.5}+(3-5)% to Maximum Lightning Resistance\n",
+     ""
+    ]
+   ],
+   "add": [
+    "+(10-15) to Dexterity"
+   ],
+   "note": "Reworked Unique item: Thunderstep. They now have 80-100% increased Evasion Rating, 15-25% increased Movement Speed, +10-15 to Dexterity, and +30-50% Lightning Resistance.",
+   "_reading": "Read as the full new mod list ('They now have ...'), so +3-5% Maximum Lightning Resistance is removed. Thunderous Impact skill not expressed."
+  },
+  {
+   "unique": "Titanrot Cataphract",
+   "add": [
+    "Cannot be Light Stunned"
+   ],
+   "note": "Reworked Unique item: Titanrot Cataphract. Now grants Cannot be Light Stunned, and the Stone Ward Skill, which builds up stone when you prevent damage, after building up enough, forms the stone into your own suit of armour, granting you guard for a duration. Existing items will not be affected by these changes.",
+   "_reading": "Stone Ward skill not expressed."
+  },
+  {
+   "unique": "Umbilicus Immortalis",
+   "replace": [
+    [
+     "(30-40)% reduced Flask Effect Duration\n",
+     ""
+    ],
+    [
+     "Minions cannot Die while affected by a Life Flask\n",
+     ""
+    ],
+    [
+     "(20-30)% increased Flask Charges gained",
+     ""
+    ]
+   ],
+   "add": [
+    "Undead Minions cannot be Killed",
+    "Undead Minions deal 5% less Damage per 5% of maximum Life they have missing",
+    "Life Flasks gain 0.5 charges per Second"
+   ],
+   "note": "Reworked Unique item: Umbilicus Immortalis No longer has 30-40% reduced Flask Effect Duration, 20-30% increased Flask Charges gained, or Minions cannot Die while affected by a Life Flask. It now has Minions have 20-30% increased maximum Life, Undead Minions Cannot be Killed, and Undead Minions deal 5% less Damage per 5% of maximum Life they have missing. It also now has +20-30 to Intelligence, Your Life Flask also applies to your Minions, and Life Flasks gain 0.5 Charges per second.",
+   "_reading": "Base swap to Rawhide Belt not made (implicit stays the Linen Belt's)."
+  },
+  {
+   "unique": "Windscream",
+   "replace": [
+    [
+     "{variant:2}{range:0.5}(10-20)% increased Movement Speed",
+     "{variant:2}{range:0.5}(15-20)% increased Movement Speed"
+    ]
+   ],
+   "add": [
+    "Whispers of Doom"
+   ],
+   "note": "Reworked Unique item: Windscream. Now grants 15-20% Movement Speed (previously 10-20%), and existing Items can be updated with a Divine Orb. Now grants Whispers of Doom."
+  },
+  {
+   "unique": "Xoph's Blood",
+   "add": [
+    "Avatar of Fire",
+    "(10-20)% of Non-Fire Damage taken as Fire Damage"
+   ],
+   "note": "Reworked Unique item: Xoph's Blood. Now grants Avatar of Fire and 10-20% of Non-Fire Damage is taken as Fire Damage. Existing items will not receive these changes."
+  },
+  {
+   "unique": "Zerphi's Serape",
+   "replace": [
+    [
+     "LevelReq: 39",
+     "LevelReq: 65"
+    ],
+    [
+     "(60-80)% increased Evasion and Energy Shield",
+     "(210-270)% increased Evasion and Energy Shield"
+    ]
+   ],
+   "add": [
+    "Life Regeneration can Overflow maximum Life",
+    "(-50-0)% less Life Regeneration Rate",
+    "Lose 1% of Life per second while you have a Soul",
+    "(2-4)% increased Life Regeneration Rate per Soul"
+   ],
+   "note": "Reworked Unique item: Zerphi's Serape. Is now found on the Torment Jacket base item type, with a level requirement of 65. Now grants 210-270% Increased Evasion and Energy Shield, Life Regeneration can Overflow Maximum Life, and -50 to 0% less Life Regeneration Rate. It also now grants Lose 1% of Life per second while you have a Soul, 2-4% Increased Life Regeneration Rate per Soul, and Soul Eater.",
+   "_reading": "Base swap to Torment Jacket not made; level requirement 65 set. '-50 to 0% less' written as PoB's (-50-0)% range. Unsure: if this is the full new list, the Mana, Attribute Requirement and the two (-30-30)% regeneration lines should go; they are kept."
+  },
+  {
+   "unique": "Ab Aeterno",
+   "replace": [
+    [
+     "(15-30)% increased Movement Speed",
+     "30% increased Movement Speed"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Ab Aeterno. Now grant 30% Movement Speed (previously 15-30%). Existing versions of this Unique can be updated to the new value with a Divine Orb."
+  },
+  {
+   "unique": "Arakaali's Gift",
+   "replace": [
+    [
+     "Recover Life equal to (15-20)% of Mana Flask's Recovery Amount",
+     "Recover Life equal to (40-60)% of Mana Flask's Recovery Amount"
+    ]
+   ],
+   "note": "Rebalanced Unique Item: Arakaali's Gift. Now grants Recover Life equal to 40-60% of Mana Flask's Recovery Amount when used (previously 15-20%). Existing versions of this Unique can be updated using a Divine Orb."
+  },
+  {
+   "unique": "Blackflame",
+   "replace": [
+    [
+     "Withered you inflict also increases Fire Damage taken",
+     "Withered you inflict also increases Fire Hit Damage taken"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Blackflame. Now has Withered you inflict also increased Fire Hit Damage Taken (previously all Fire Damage Taken)."
+  },
+  {
+   "unique": "Bristleboar",
+   "replace": [
+    [
+     "{variant:2}{range:0.5}(3-5) Life Regeneration per second\n",
+     ""
+    ],
+    [
+     "Gain 10 Rage when Critically Hit by an Enemy",
+     "Gain 30 Rage when Critically Hit by an Enemy"
+    ]
+   ],
+   "add": [
+    "+(15-20) to Maximum Rage",
+    "Rage grants 1 Life Regeneration per second"
+   ],
+   "note": "Rebalanced Unique item: Bristleboar. No longer grants 3-5 Life Regenerated Per Second. Now grants +15-20 to Maximum Rage, and Rage Grants 1 Life Regenerated Per second. Also now has Gain 30 Rage when Critically Hit by an enemy (previously +10), existing versions of this Unique can be updated to the new values with a Divine Orb."
+  },
+  {
+   "unique": "Carnage Heart",
+   "replace": [
+    [
+     "{variant:2,3}{tags:life}(100-200)% increased amount of Life Leeched\n",
+     ""
+    ],
+    [
+     "(25-50)% increased Damage while Leeching",
+     "50% increased Damage while Leeching"
+    ]
+   ],
+   "add": [
+    "Leech 25% of Physical Attack Damage as Life"
+   ],
+   "note": "Rebalanced Unique item: Carnage Heart. Now grants 25% of Physical Attack Damage Leeched as Life, and no longer grants 100-200% increased amount of Life Leeched. Existing items will not be affected by these changes. Now grants gain 50% damage while leeching (previously 25-50%). A Divine Orb can be used on existing items to obtain the new value."
+  },
+  {
+   "unique": "Corona of the Red Sun",
+   "replace": [
+    [
+     "{range:0.5}+(100-150) to Accuracy Rating\n",
+     ""
+    ]
+   ],
+   "add": [
+    "(40-60)% increased Armour",
+    "Leech (5-15)% of Physical Attack Damage as Life against Ignited Enemies",
+    "Life Leech recovers based on your Fire damage as well as Physical damage"
+   ],
+   "note": "Rebalanced Unique item: Corona of the Red Sun. No longer grants Accuracy Rating. It now grants 40-60% increased Armour, Leech 5-15% of Physical Attack Damage as Life against Ignited Enemies, and Life Leech Recovers based on Fire Damage as well as Physical Damage. Existing items will not be affected by these changes."
+  },
+  {
+   "unique": "Coward's Legacy",
+   "add": [
+    "You count as on Low Life",
+    "5% increased Movement Speed",
+    "You are Cursed with Despair"
+   ],
+   "note": "Rebalanced Unique item: Coward's Legacy. Now grants 5% increased Movement Speed, You are Cursed with Despair, and You count as on Low Life (previously while at 75% of maximum Life or Below). Existing items are unaffected by these changes.",
+   "_reading": "PoB cannot read 'You count as on Low Life' yet, so PoB's old (readable) 'considered on Low Life while at 75%' line is kept rather than replaced; the new line is added as text."
+  },
+  {
+   "unique": "Decree of Loyalty",
+   "replace": [
+    [
+     "(200-300)% increased Armour and Energy Shield",
+     "(100-200)% increased Armour and Energy Shield"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Decree of Loyalty. Now has 100-200% Increased Armour and Energy Shield (previously 200-300%)."
+  },
+  {
+   "unique": "Doryani's Prototype",
+   "add": [
+    "-(40-20)% to Lightning Resistance"
+   ],
+   "note": "Rebalanced Unique item: Doryani's Prototype. Now also provides -20 to -40% Lightning Resistance. Existing items will be unaffected by this change.",
+   "_reading": "'-20 to -40%' written in PoB's negative-range form, as The Brass Dome's -(5-1)%."
+  },
+  {
+   "unique": "Edyrn's Tusks",
+   "replace": [
+    [
+     "{variant:2}50% chance to inflict Bleeding on Hit\n",
+     ""
+    ],
+    [
+     "50% reduced Slowing Potency of Debuffs on You\n",
+     ""
+    ]
+   ],
+   "add": [
+    "Cannot be Heavy Stunned while Sprinting",
+    "Possessed by Spirit of the Boar"
+   ],
+   "note": "Rebalanced Unique item: Edyrn's Tusks. Now grants Cannot be Heavy Stunned While Sprinting, and Possessed by Spirit of the Boar. No longer has 50% reduced Slowing Potency of Debuffs on You. No longer grants 50% chance to inflict Bleeding on Hit."
+  },
+  {
+   "unique": "Empire's Grasp",
+   "replace": [
+    [
+     "{range:0.5}(10-20)% increased Global Physical Damage\n",
+     ""
+    ]
+   ],
+   "add": [
+    "Sundered Armour on Knocking back enemies with Fully Broken Armour"
+   ],
+   "note": "Rebalanced Unique item: Empire's Grasp. No longer grant 10-20% increased Global Physical Damage. Now grants Sundered Armour on Knocking back enemies with Fully Broken Armour. Existing Items will not have these changes."
+  },
+  {
+   "unique": "Enfolding Dawn",
+   "replace": [
+    [
+     "+(5-15)% to all Elemental Resistances",
+     "+(10-20)% to all Elemental Resistances"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Enfolding Dawn Now grants +10-20% All Elemental Resistances (previously +5-15%). Existing items can be buffed with a Divine Orb."
+  },
+  {
+   "unique": "Ezomyte Peak",
+   "replace": [
+    [
+     "(10-20)% increased Area of Effect",
+     "(15-25)% increased Area of Effect"
+    ]
+   ],
+   "add": [
+    "+(100-160) to Stun Threshold"
+   ],
+   "note": "Rebalanced Unique item: Ezomyte Peak. Now grants +100-160 to Stun Threshold, and 15-25% increased Area of Effect (previously 10-20%). A Divine Orb can be used on existing items to receive the new Area of Effect values."
+  },
+  {
+   "unique": "Foxshade",
+   "replace": [
+    [
+     "10% increased Movement Speed when on Full Life",
+     "20% increased Movement Speed when on Full Life"
+    ],
+    [
+     "+(50-70) to Evasion Rating",
+     "+(80-120) to Evasion Rating"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Foxshade. Now grants 20% increased Movement Speed when on Full Life (previously 10%), and +80-120 to Evasion Rating (previously +50-70). A Divine Orb can be used on existing items to update them to the new values."
+  },
+  {
+   "unique": "Glowswarm",
+   "replace": [
+    [
+     "Mana Flasks gain (0.17-0.25) charges per Second",
+     "Mana Flasks gain (0.3-0.5) charges per Second"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Glowswarm. Now grants Mana Flasks gain 0.3-0.5 Charges per second (previously 0.17-0.25). Existing items can be upgraded with a Divine Orb)."
+  },
+  {
+   "unique": "Guiding Palm of the Eye",
+   "add": [
+    "50% reduced Spirit"
+   ],
+   "note": "Rebalanced Unique item: Guiding Palm of the Eye. Now has 50% reduced Spirit. Existing items are not affected by this change."
+  },
+  {
+   "unique": "Guiding Palm of the Heart",
+   "add": [
+    "50% reduced Spirit"
+   ],
+   "note": "Rebalanced Unique item: Guiding Palm of the Heart. Now has 50% reduced Spirit. Existing items are not affected by this change."
+  },
+  {
+   "unique": "Guiding Palm of the Mind",
+   "add": [
+    "50% reduced Spirit"
+   ],
+   "note": "Rebalanced Unique item: Guiding Palm of the Mind. Now has 50% reduced Spirit. Existing items are not affected by this change."
+  },
+  {
+   "unique": "Headhunter",
+   "replace": [
+    [
+     "+(20-40) to Strength",
+     "+(10-20) to Strength"
+    ],
+    [
+     "+(20-40) to Dexterity",
+     "+(10-20) to Dexterity"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Headhunter. Now has +10-20 Strength (previously +20-40), and +10-20 Dexterity (previously 20-40). Existing items can be made worse with a Divine Orb."
+  },
+  {
+   "unique": "Irongrasp",
+   "replace": [
+    [
+     "{variant:2}{range:0.5}+(20-30) to Strength",
+     "{variant:2}+100 to Strength"
+    ],
+    [
+     "LevelReq: 16",
+     "LevelReq: 45"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Irongrasp. Now grants +100 Strength (previously +20-30). Existing items can be buffed with a Divine Orb. Is now found on the Knight Armour base item type, with a level requirement of 45. Existing items will be unaffected by this change.",
+   "_reading": "Level requirement 45 set; the base swap to Knight Armour is not made."
+  },
+  {
+   "unique": "Icefang Orbit",
+   "replace": [
+    [
+     "(10-20)% chance to Poison on Hit\n",
+     ""
+    ],
+    [
+     "(15-25)% increased Magnitude of Poison you inflict",
+     "(25-35)% increased Magnitude of Poison you inflict"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Icefang's Orbit. No longer has 10-20% chance to Poison on Hit, and now has 25-35% increased Magnitude of Poison you inflict. Existing items can be updated to the new Poison Magnitude value with a Divine Orb.",
+   "_reading": "PoB's name is 'Icefang Orbit' (notes: Icefang's Orbit)."
+  },
+  {
+   "unique": "Immaculate Adherence",
+   "replace": [
+    [
+     "20% reduced maximum Divinity per Corrupted Item Equipped",
+     "50% reduced maximum Divinity per Corrupted Item Equipped"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Immaculate Adherence. Divinity Regeneration rate is now 8% of Base Divinity (previously 25%), and now grants 50% reduced maximum Divinity per Corrupted Item Equipped (previously 20%).",
+   "_reading": "The Divinity regeneration rate (8% of base, previously 25%) has no line in PoB's text: not expressed."
+  },
+  {
+   "unique": "Killjoy",
+   "replace": [
+    [
+     "LevelReq: 16",
+     "LevelReq: 45"
+    ],
+    [
+     "(30-60)% increased Evasion and Energy Shield",
+     "(70-100)% increased Evasion and Energy Shield"
+    ],
+    [
+     "+(30-50) to maximum Life",
+     "+(60-90) to maximum Life"
+    ]
+   ],
+   "add": [
+    "Gain (25-35) Life per enemy killed"
+   ],
+   "note": "Rebalanced Unique item: Killjoy. Are now found on the Buckled Wraps base type, have a level requirement of 45 (previously 16), and now have Gain 25-35 Life per enemy killed, these changes do not affect existing items. They now have 70-100% increased Evasion and Energy Shield (previously 30-60%), now have 60-90 to Maximum Life (previously 30-50). Existing items can be updated to these new values with a Divine Orb.",
+   "_reading": "Level requirement 45 set; the base swap to Buckled Wraps is not made."
+  },
+  {
+   "unique": "Legionstride",
+   "add": [
+    "20% increased Movement Speed while Sprinting",
+    "100% increased Block chance while Sprinting"
+   ],
+   "note": "Rebalanced Unique Item: Legionstride. Now grants 20% increased Movement Speed while Sprinting, and 100% increased Block chance while Sprinting. Existing items are not affected by these changes."
+  },
+  {
+   "unique": "Meginord's Girdle",
+   "replace": [
+    [
+     "Implicits: 2",
+     "Requires Level 40\nImplicits: 2"
+    ],
+    [
+     "+(10-15)% to Cold Resistance",
+     "+(30-45)% to Cold Resistance"
+    ]
+   ],
+   "add": [
+    "Gain 10 Glory per second during Life Flask Effect",
+    "Gain (5-30) Rage when a Life Flask Ends if you have at least 200 Strength"
+   ],
+   "note": "Rebalanced Unique item: Meginord's Girdle. Now has a level requirement of 40, this does not affect existing items. Now grants 30-45% to Cold Resistance (previously +10-15%), existing items can be upgraded with a Divine Orb. Now grants Gain 10 Glory per second during Life Flasks, and Gain 5-30 Rage when a Life Flask Ends if you have at least 200 Strength. Existing items will not have these modifiers.",
+   "_reading": "PoB's text had no level line; 'Requires Level 40' added in PoB's raw format."
+  },
+  {
+   "unique": "Midnight Braid",
+   "replace": [
+    [
+     "+(5-10)% to all Elemental Resistances",
+     "+(10-15)% to all Elemental Resistances"
+    ]
+   ],
+   "add": [
+    "Gain Arcane Surge on using a Mana Flask"
+   ],
+   "note": "Rebalanced Unique item: Midnight Braid. Is now found on the Linen Belt base item type, and grants Gain Arcane Surge on using a Mana Flask. Existing Items will not be affected by these changes. Now grants +10-15% to all Elemental Resistances (previously +5-10), existing Items can be upgraded with a Divine Orb.",
+   "_reading": "Base swap to Linen Belt not made."
+  },
+  {
+   "unique": "Olroth's Resolve",
+   "replace": [
+    [
+     "{version:3}Regenerate (2.5-5)% of maximum Runic Ward per second during Effect\n",
+     ""
+    ],
+    [
+     "{version:3}Gain Guard equal to Current Runic Ward for 10 seconds when Effect ends",
+     "{version:3}Lose 50% of Current Runic Ward when effect ends to gain 200% of that amount as Guard for 10 seconds"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Olroth's Resolve. No longer has Renegerate 2.5-5% of maximum Runic Ward per second during Effect, or Gain Guard equal to Current Runic Ward for 10 seconds when Effect ends. Now has Lose 50% of Current Runic Ward when effect ends to gain 200% of that amount as Guard for 10 seconds."
+  },
+  {
+   "unique": "Palm of the Dreamer",
+   "add": [
+    "100% reduced Spirit"
+   ],
+   "note": "Rebalanced Unique item: Palm of the Dreamer. Now has 100% reduced Spirit. Existing items are not affected by this change."
+  },
+  {
+   "unique": "Redemption",
+   "replace": [
+    [
+     "Gain 1 Explosive Rhythm every (2-3) times",
+     "Gain 1 Explosive Rhythm every (1-2) times"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Redemption. Now has Gain 1 Explosive Rhythm every 1-2 times you use a Grenade Skill (previously every 2-3 times you use a Grenade Skill). Existing items can be updated to the new values with a Divine Orb."
+  },
+  {
+   "unique": "Redflare Conduit",
+   "add": [
+    "(80-100)% increased Evasion and Energy Shield",
+    "+3 to Maximum Power Charges"
+   ],
+   "note": "Rebalanced Unique item: Redflare Conduit. Now grants 80-100% increased Evasion and Energy Shield, and +3 Maximum Power Charges. Existing items are not affected by these changes."
+  },
+  {
+   "unique": "Revered Resin",
+   "replace": [
+    [
+     "Life Flasks gain (0.17-0.25) charges per Second",
+     "Life Flasks gain (0.3-0.5) charges per Second"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Revered Resin. Now grants Life Flasks gain 0.3-0.5 Charges per second (previously 0.17-0.25). Existing items can be upgraded with a Divine Orb."
+  },
+  {
+   "unique": "The Knight-errant",
+   "replace": [
+    [
+     "Iron Reflexes",
+     ""
+    ]
+   ],
+   "note": "Rebalanced Unique item: The Knight-errant. No longer grant Iron Reflexes.",
+   "_reading": "Only the Iron Reflexes removal; Valour and the alternating Armour/Evasion bonuses are not expressed."
+  },
+  {
+   "unique": "Reverie",
+   "replace": [
+    [
+     "(40-60)% less Life Flask Recovery",
+     "(60-70)% less Life Flask Recovery"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Reverie. Now has 60-70% less Life Flask Recovery (previously 40-60%). Existing items can be updated using a Divine Orb."
+  },
+  {
+   "unique": "Ryslatha's Coil",
+   "replace": [
+    [
+     "(30-40)% less minimum Physical Attack Damage",
+     "30% less minimum Physical Attack Damage"
+    ]
+   ],
+   "note": "Rebalanced Unique item: Ryslatha's Coil. Now has 30% Less Minimum Physical Attack Damage (previously 30-40%). Existing items can be updated using a Divine Orb, if you really felt like it."
+  },
+  {
+   "unique": "Sacred Flame",
+   "add": [
+    "50% reduced Spirit"
+   ],
+   "note": "Rebalanced Unique item: Sacred Flame. Now has 50% reduced Spirit. Existing items are not affected by this change."
+  },
+  {
+   "unique": "The Adorned",
+   "replace": [
+    [
+     "{variant:2}(0-150)% increased Effect of Jewel Socket Passive Skills",
+     "{variant:2}(13-127)% increased Effect of Jewel Socket Passive Skills"
+    ]
+   ],
+   "add": [
+    "(3-29)% increased Effect of Jewel Socket Passive Skills containing Corrupted Rare Jewels"
+   ],
+   "note": "Rebalanced Unique item: The Adorned. Now has 13-127% Increased Effect of Jewel Socket Passive Skills Containing Corrupted Magic Jewels (previously 0-150%). Now has 3-29% Increased Effect of Jewel Socket Passive Skills Containing Corrupted Rare Jewels (previously 0-75%).",
+   "_reading": "The Rare-jewel line is missing from PoB's text (notes: previously 0-75%), so it is added at the new values."
+  },
+  {
+   "unique": "The Brass Dome",
+   "replace": [
+    [
+     "-(5-1)% to all Maximum Elemental Resistances",
+     "-(10-5)% to all Maximum Elemental Resistances"
+    ]
+   ],
+   "note": "Rebalanced Unique item: The Brass Dome Now has -10 to -5% to all Maximum Elemental Resistances (previously -5 to -1%). Existing versions of this Unique can be updated to the new values with a Divine Orb."
+  },
+  {
+   "unique": "The Sentry",
+   "replace": [
+    [
+     "{variant:2}+(30-50) to Accuracy Rating\n",
+     ""
+    ],
+    [
+     "+20% to Fire Resistance",
+     "+(20-30)% to Fire Resistance"
+    ]
+   ],
+   "add": [
+    "Your Ignites deal Damage 10% faster per Ignite you have inflicted Recently, up to a maximum of 200%"
+   ],
+   "note": "Rebalanced Unique item: The Sentry. No longer grants Accuracy Rating. It now grants your ignites deal Damage 10% faster per Ignite you have inflicted recently, up to a maximum of 200%. Existing items are unaffected by these changes. It also now grants +20-30% Fire Resistance (previously 20%), existing items can receive the new values with a Divine Orb."
+  },
+  {
+   "unique": "The Taming",
+   "replace": [
+    [
+     "Wind Skills which can be boosted by Elemental Ground Surfaces count\nas being boosted by Ignited, Shocked, and Chilled Ground",
+     "Wind Skills which can be boosted by Elemental Ground Surfaces have a (25-50)% chance to count as being boosted by Ignited Ground\nWind Skills which can be boosted by Elemental Ground Surfaces have a (25-50)% chance to count as being boosted by Shocked Ground\nWind Skills which can be boosted by Elemental Ground Surfaces have a (25-50)% chance to count as being boosted by Chilled Ground"
+    ]
+   ],
+   "note": "Rebalanced Unique item: The Taming. No longer has Wind Skills which can be boosted by Elemental Ground Surfaces count as being boosted by Ignited, Shocked, and Chilled Ground. It now instead has Wind Skills which can be boosted by Elemental Ground Surfaces have a: 25-50% chance to count as being boosted by Ignited Ground, 25-50% chance to count as being boosted by Shocked Ground, and 25-50% chance to count as being boosted by Chilled Ground."
+  },
+  {
+   "unique": "The Unborn Lich",
+   "replace": [
+    [
+     "{variant:10}{desecrated}(20-30)% chance to inflict Bleeding on Hit",
+     "{variant:10}{desecrated}(40-50)% increased Pin Buildup"
+    ]
+   ],
+   "note": "Rebalanced Unique item: The Unborn Lich. The Prefix Desecrated Modifier no longer grants 20-30% chance to inflict Bleeding on Hit now, instead now providing 40-50% increased Pin Buildup."
+  },
+  {
+   "unique": "Treefingers",
+   "add": [
+    "Ignore Strength requirements of main hand Weapon"
+   ],
+   "note": "Rebalanced Unique item: Treefingers Now grants \"Ignore Strength requirements of main hand Weapon\". Existing items will not be affected by this change."
+  },
+  {
+   "unique": "Venopuncture",
+   "replace": [
+    [
+     "(10-20)% chance to inflict Bleeding on Hit\n",
+     ""
+    ]
+   ],
+   "add": [
+    "Bleeding Enemies you Kill with Hits Shatter"
+   ],
+   "note": "Rebalanced Unique item: Venopuncture. No longer has 10-20% chance to inflict bleeding on Hit. It instead now has Bleeding Enemies you Kill with Hits Shatter. Existing items are not affected by this change."
+  },
+  {
+   "unique": "Splinter of Lorrata",
+   "replace": [
+    [
+     "Any number of Poisons from this Weapon can affect a target at the same time",
+     "Poison you inflict is Necrotic"
+    ]
+   ],
+   "note": "The Splinter of Lorrata Unique Spear now causes Poison you inflict to be Necrotic, instead of allowing Poison to stack infinitely."
+  },
+  {
+   "unique": "Against the Darkness",
+   "replace": [
+    [
+     "Notable Passive Skills in Radius also grant +(8-12) to Spirit",
+     "Notable Passive Skills in Radius also grant +(6-8) to Spirit"
+    ]
+   ],
+   "note": "The Against the Darkness Unique Jewel Modifier now grants Notable Passive Skills in Radius also grant +6-8 to Spirit (previously +8-12)."
+  },
+  {
+   "unique": "Dustbloom",
+   "add": [
+    "(10-50)% increased Recoup Speed",
+    "(10-50)% increased Life and Mana Regeneration Rate",
+    "(10-50)% increased Flask Recovery Rate",
+    "(10-50)% increased Energy Shield Recharge Rate"
+   ],
+   "note": "Reworked Unique item: Dustbloom. Now grants the Fragile Regrowth Buff, which builds up to 10 stacks. WHen Hit, lose all stacks of Fragile Regrowth to recover 10% of your maximum Life and Mana per stack over 4 seconds. Now grants 100-150% Increased Evasion Rating, 20-30% to Cold Resistance, 10-50% Increased Recoup Speed, and 10-50% Increased Life and Mana Regeneration Rate. Also now grants 10-50% Increased Flask Recovery Rate, and 10-50% Increased Energy Shield Recharge Rate. Existing items are unaffected by these changes.",
+   "_reading": "Evasion and Cold Resistance already match. Unsure: the Fragile Regrowth rework (lose all stacks when Hit to recover 10% of Life and Mana per stack over 4 s) probably replaces the per-stack regeneration lines, but the notes do not say so; PoB's Fragile Regrowth lines are kept."
+  },
+  {
+   "base": "Winged Spear",
+   "weapon": {
+    "AttackRateBase": 1.6
+   },
+   "note": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7).",
+   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Winged Spear",
+   "weapon": {
+    "AttackRateBase": 1.6
+   },
+   "note": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7).",
+   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Soaring Spear",
+   "weapon": {
+    "AttackRateBase": 1.6
+   },
+   "note": "Winged Spear, Runeforged Winged Spear and Soaring Spear now have 1.6 Attacks per second (previously 1.7).",
+   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "War Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged War Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Swift Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Flying Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Crossblade Spear",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "War Spear, Runeforged War Spear, Swift Spear, Flying Spear and Crossblade Spear now have 1.55 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Construct Hammer",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Structured Hammer",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Fortified Hammer",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Construct Hammer, Structured Hammer and Fortified Hammer now have 1.3 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Plated Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Marching Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Marching Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Crown Mace",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Plated Mace, Marching Mace, Runeforged Marching Mace and Crown Mace now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Morning Star",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Morning Star and Runeforged Morning Star now have 1.35 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Morning Star",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Morning Star and Runeforged Morning Star now have 1.35 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Warpick",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Warpick",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Battle Pick",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Strife Pick",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Warpick, Runeforged Warpick, Battle Pick and Strife Pick now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Smithing Hammer",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Spiked Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Brigand Mace",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Jade Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Calescent Hammer",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Bandit Mace",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Molten Hammer",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Marauding Mace",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Akoyan Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Spiked Club",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Runeforged Spiked Club now has 1.4 Attacks per second (previously 1.5).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Slim Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Slim Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Flared Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Flanged Mace",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Slim Mace, Runeforged Slim Mace, Flared Mace and Flanged Mace now have 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Felled Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.2
+   },
+   "note": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1).",
+   "_reading": "Attack speed 1.2. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Felled Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.2
+   },
+   "note": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1).",
+   "_reading": "Attack speed 1.2. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runemastered Felled Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.2
+   },
+   "note": "Felled Greatclub, Runeforged Felled Greatclub and Runemastered Felled Greatclub now have 1.2 Attacks per second (previously 1.1).",
+   "_reading": "Attack speed 1.2. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Studded Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.15
+   },
+   "note": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1).",
+   "_reading": "Attack speed 1.15. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Studded Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.15
+   },
+   "note": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1).",
+   "_reading": "Attack speed 1.15. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runemastered Studded Greatclub",
+   "weapon": {
+    "AttackRateBase": 1.15
+   },
+   "note": "Studded Greatclub, Runeforged Studded Greatclub and Runemastered Studded Greatclub now have 1.15 Attacks per second (previously 1.1).",
+   "_reading": "Attack speed 1.15. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Forge Maul",
+   "weapon": {
+    "AttackRateBase": 1.1
+   },
+   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
+   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Forge Maul",
+   "weapon": {
+    "AttackRateBase": 1.1
+   },
+   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
+   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Blacksmith Maul",
+   "weapon": {
+    "AttackRateBase": 1.1
+   },
+   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
+   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Anvil Maul",
+   "weapon": {
+    "AttackRateBase": 1.1
+   },
+   "note": "Forge Maul, Runeforged Forge Maul, Blacksmith Maul and Anvil Maul now have 1.1 Attacks per second (previously 1.05).",
+   "_reading": "Attack speed 1.1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Oak Greathammer",
+   "weapon": {
+    "AttackRateBase": 1.05
+   },
+   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
+   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Oak Greathammer",
+   "weapon": {
+    "AttackRateBase": 1.05
+   },
+   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
+   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runemastered Oak Greathammer",
+   "weapon": {
+    "AttackRateBase": 1.05
+   },
+   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
+   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Ironwood Greathammer",
+   "weapon": {
+    "AttackRateBase": 1.05
+   },
+   "note": "Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer and Ironwood Greathammer now have 1.05 Attacks per second (previously 1).",
+   "_reading": "Attack speed 1.05. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Giant Maul",
+   "weapon": {
+    "AttackRateBase": 1
+   },
+   "note": "Giant Maul now has 1 Attack per second (previously 1.1).",
+   "_reading": "Attack speed 1. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Hefty Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.25
+   },
+   "note": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per second (previously 1.3).",
+   "_reading": "Attack speed 1.25. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Skullcrusher Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.25
+   },
+   "note": "Hefty Quarterstaff and Skullcrusher Quarterstaff now have 1.25 Attacks per second (previously 1.3).",
+   "_reading": "Attack speed 1.25. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Barrier Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Guardian Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Aegis Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.3
+   },
+   "note": "Barrier Quarterstaff, Guardian Quarterstaff and Aegis Quarterstaff now have 1.3 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.3. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Long Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Crackling Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Steelpoint Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Slicing Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Arcing Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Bladed Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Striking Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Bolting Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Razor Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.35
+   },
+   "note": "Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff and Runeforged Long Quarterstaff now have 1.35 Attacks per second (previously 1.4).",
+   "_reading": "Attack speed 1.35. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Crescent Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Smooth Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Waxing Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Lunar Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Dreaming Quarterstaff",
+   "weapon": {
+    "AttackRateBase": 1.4
+   },
+   "note": "Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff and Runeforged Crescent Quarterstaff now have 1.4 Attacks per second (previously 1.5).",
+   "_reading": "Attack speed 1.4. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Alloy Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.65
+   },
+   "note": "Alloy Crossbow now has 1.65 Attacks per second (previously 1.7).",
+   "_reading": "Attack speed 1.65. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Blackfire Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.5
+   },
+   "note": "Blackfire Crossbow now has 1.5 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.5. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Bleak Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 1.0
+   },
+   "note": "Bleak Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.00 second Reload Time (previously 0.8).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Bombard Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Bombard Crossbow now has 1.55 Attacks per second (previously 1.65).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Cannonade Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Cannonade Crossbow now has 1.55 Attacks per second (previously 1.65).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Construct Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Construct Crossbow now has 1.55 Attacks per second (previously 1.6).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Dyad Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 0.8
+   },
+   "note": "Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Desolate Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 1.0
+   },
+   "note": "Desolate Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.00 second Reload Time (previously 0.8).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Engraved Crossbow",
+   "weapon": {
+    "ReloadTimeBase": 0.6
+   },
+   "note": "Engraved Crossbow now has 0.6 second Reload Time (previously 0.8)."
+  },
+  {
+   "base": "Gemini Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 1.1
+   },
+   "note": "Gemini Crossbow now has 1.55 Attacks per second (previously 1.6), and 1.1 second Reload Time (previously 0.8).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0). PoB already has Reload Time 1.1 (notes say previously 0.8), so that part changes nothing."
+  },
+  {
+   "base": "Painted Crossbow",
+   "weapon": {
+    "ReloadTimeBase": 0.6
+   },
+   "note": "Painted Crossbow now has 0.6 Reload Time (previously 0.8)."
+  },
+  {
+   "base": "Robust Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Robust Crossbow now has 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Runeforged Bombard Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.6,
+    "ReloadTimeBase": 0.65
+   },
+   "note": "Runeforged Bombard Crossbow now has 1.6 Attacks per second (previously 1.65), and 0.65 second Reload Time (previously 0.6).",
+   "_reading": "Attack speed 1.6. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0). PoB has Reload Time 0.75 (notes say previously 0.6); set to the notes' 0.65."
+  },
+  {
+   "base": "Runeforged Dyad Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 0.8
+   },
+   "note": "Runeforged Dyad Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Siege Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55
+   },
+   "note": "Siege Crossbow now has 1.55 Attacks per second (previously 1.65).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Stout Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Stout Crossbow now has 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Sturdy Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.45
+   },
+   "note": "Sturdy Crossbow now has 1.45 Attacks per second (previously 1.55).",
+   "_reading": "Attack speed 1.45. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Twin Crossbow",
+   "weapon": {
+    "AttackRateBase": 1.55,
+    "ReloadTimeBase": 0.8
+   },
+   "note": "Twin Crossbow now has 1.55 Attacks per second (previously 1.6), and 0.8 second Reload Time (previously 1.1).",
+   "_reading": "Attack speed 1.55. The notes say every weapon with an attack speed change also had its base damage changed, but give no numbers: base damage left as PoB has it (DPS from this base is likely off until PoB 1.0)."
+  },
+  {
+   "base": "Varnished Crossbow",
+   "weapon": {
+    "ReloadTimeBase": 0.6
+   },
+   "note": "Varnished Crossbow now has 0.6 Reload Time (previously 0.8)."
+  },
+  {
+   "base": "Tense Crossbow",
+   "req": {
+    "level": 5
+   },
+   "note": "The Tense Crossbow base type now has a level requirement of 5 (previously 4)."
+  },
+  {
+   "base": "Conqueror Plate",
+   "req": {
+    "level": 67
+   },
+   "note": "The Conqueror Plate, Corvus Mantle, and Enlightened Robe base types now have a level requirement of 67 (previously 68)."
+  },
+  {
+   "base": "Corvus Mantle",
+   "req": {
+    "level": 67
+   },
+   "note": "The Conqueror Plate, Corvus Mantle, and Enlightened Robe base types now have a level requirement of 67 (previously 68)."
+  },
+  {
+   "base": "Enlightened Robe",
+   "req": {
+    "level": 67
+   },
+   "note": "The Conqueror Plate, Corvus Mantle, and Enlightened Robe base types now have a level requirement of 67 (previously 68)."
+  },
+  {
+   "base": "Blacksteel Tower Shield",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Death Mask",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Dueling Wand",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Engraved Bracers",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Exquisite Vest",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Giant Maul",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Havoc Raiment",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Heavy Bow",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Helix Spear",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Heroic Armour",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Magus Tiara",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Ornate Gauntlets",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Revered Vestments",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Torment Club",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Utility Wraps",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Wyrm Quarterstaff",
+   "req": {
+    "level": 61
+   },
+   "note": "The following base types now have a level requirement of 61 (previously 65): Blacksteel Tower Shield, Death Mask, Dueling Wand, Engraved Bracers, Exquisite Vest, Giant Maul, Havoc Raiment, Heavy Bow, Helix Spear, Heroic Armour, Magus Tiara, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps, and Wyrm Quarterstaff."
+  },
+  {
+   "base": "Sanctified Staff",
+   "req": {
+    "level": 58
+   },
+   "note": "The Sanctified Staff base type now has a level requirement of 58 (previously 56)."
+  },
+  {
+   "base": "Execratus Hammer",
+   "req": {
+    "level": 57
+   },
+   "note": "The Execratus Hammer base type now has a level requirement of 57 (previously 55)."
+  },
+  {
+   "base": "Paralysing Staff",
+   "req": {
+    "level": 54
+   },
+   "note": "The Paralysing Staff base type now has a level requirement of 54 (previously 52)."
+  },
+  {
+   "base": "Stratified Targe",
+   "req": {
+    "level": 45
+   },
+   "note": "The Stratified Targe and Voltfang Talisman base types now have a level requirement of 45 (previously 46)."
+  },
+  {
+   "base": "Voltfang Talisman",
+   "req": {
+    "level": 45
+   },
+   "note": "The Stratified Targe and Voltfang Talisman base types now have a level requirement of 45 (previously 46)."
+  },
+  {
+   "base": "Blackfire Crossbow",
+   "weapon": {
+    "FireMin": 6,
+    "FireMax": 36
+   },
+   "note": "The Implicit Modifier on Blackfire Crossbow is now 30-40% increased Ignite Magnitude, and the weapon now deals 6-36 Fire Damage. Existing Blackfire Crossbows are not affected by these changes.",
+   "_reading": "Fire damage 6-36 added to the base (on top of its physical damage). The implicit change (30-40% increased Ignite Magnitude) cannot be expressed: base implicits are not patchable."
+  }
+ ]
+}
