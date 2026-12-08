@@ -58,6 +58,24 @@ def test_stage_rules_channel_flameblast_full(pob):
     assert pob.send("set_stages", group=g)["count"] == 1
 
 
+def test_flameblast_without_cooldown_blasts_once_per_channel(pob):
+    """1.0 removes Flameblast's cooldown (patch file: cooldown 0). PoB then counted a full-stage blast every cast;
+    runner makes one blast take its whole channel (hit time = stages x cast time). With the cooldown: unchanged."""
+    pob.new()
+    pob.set_class("Sorceress", None)
+    pob.set_level(70)
+    pob.add_skill(["Flameblast"])
+    F = ["TotalDPS", "HitSpeed", "ChannelTime", "Speed"]
+    before = pob.calc(F)
+    assert not before.get("HitSpeed")                     # cooldown sets the rate, as PoB has it
+    pob.send("patch_gem", skill="Flameblast", level={"cooldown": 0})
+    after = pob.calc(F)
+    assert after["HitSpeed"] and abs(after["HitSpeed"] - 1 / after["ChannelTime"]) < 1e-6
+    assert after["TotalDPS"] < after["Speed"] * after["ChannelTime"] * before["TotalDPS"]
+    pob.send("patch_reset")
+    assert abs(pob.calc(["TotalDPS"])["TotalDPS"] - before["TotalDPS"]) < 1e-6
+
+
 def test_wolf_pack_counts_the_pack(pob):
     """Wolf Pack's pack size maps to its wolf limit (PoB had no mapping: one wolf counted)."""
     pob.new()
