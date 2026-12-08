@@ -82,8 +82,11 @@ instead isn't known). Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lo
 - **Spiral Volley Deadeye (Bow): clear 3.03M, boss 0.63M** vs Ice Shot Deadeye 2.83M / 2.04M: +7% clear, -69% boss.
   Not checked: whether the build consumes Frenzy Charges at all (the new 60% more per charge); a weak boss number hints
   it doesn't, so this is a lower bound.
-Still running:  Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
-Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot.
+- **Eye of Winter Stormweaver (Staff): clear 0.71M, boss 0.08M** (orders 0.71M / 0.39M / 0.33M clear) vs Spark
+  Stormweaver in the same run 3.51M / 1.29M: about 1/5 of Spark's clear, 1/16 of its boss. Cooldown removal doesn't
+  rescue it either (scan said +186%, again from a small base). The engine picked odd supports (Living Lightning II,
+  Minion Pact II next to Cold Mastery), and a boss number this far below clear is unusual; why is not checked.
+Still running on the server (12:30 UTC): Shockburst Rounds Deadeye vs Rapid Shot, then Arc Stormweaver vs Spark.
 
 ## Not modelled / caveats
 - New tree, new classes and ascendancies, new 1.0 gems (except a few provisional ones), notes with no numbers.
