@@ -1,0 +1,763 @@
+{
+ "pob_version": "0.23.1",
+ "patch": "0_5",
+ "updated": "2026-12-08 03:37",
+ "uniques": {
+  "Infernoclasp": [
+   "Enemies in your Presence Gain 10% of their Physical Damage as Extra Fire Damage",
+   "10% of Fire Damage prevented Recouped as Life"
+  ],
+  "Bramblejack": [
+   "250% of Melee Physical Damage taken reflected to Attacker"
+  ],
+  "Spire of Ire": [
+   "When you Consume a Charge Trigger Chaotic Surge to gain 2 Chaos Surges"
+  ],
+  "Prized Pain": [
+   "(15-25)% chance to deal your Thorns Damage to Enemies you Hit with Melee Attacks"
+  ],
+  "Drillneck": [
+   "Attack Projectiles Return if they Pierced at least (2-4) times",
+   "Projectiles deal (42-64)% increased Damage with Hits for each time they have Pierced",
+   "Projectiles have (42-64)% increased Critical Hit chance for each time they have Pierced"
+  ],
+  "Guiding Palm": [
+   "50% of your Base Life Regeneration is granted to Allies in your Presence"
+  ],
+  "Safrin's Resolve": [
+   "+(5-10)% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier"
+  ],
+  "Berek's Grip": [
+   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+   "as being boosted by Shocked Ground"
+  ],
+  "The Fallen Formation": [
+   "Banners always have maximum Valour"
+  ],
+  "Guiding Palm of the Eye": [
+   "50% of your Base Life Regeneration is granted to Allies in your Presence",
+   "Grants effect of Guided Freezing Shrine"
+  ],
+  "Redblade Banner": [
+   "Enemies in your Presence count as having double Power"
+  ],
+  "Murkshaft": [
+   "Blind Targets when you Poison them"
+  ],
+  "Tyranny's Grip": [
+   "Strikes deal Splash Damage",
+   "Knocks Back Enemies on Hit"
+  ],
+  "Killjoy": [
+   "Flasks do not recover Life",
+   "On-Kill Effects happen twice"
+  ],
+  "Guiding Palm of the Heart": [
+   "50% of your Base Life Regeneration is granted to Allies in your Presence",
+   "Grants effect of Guided Meteoric Shrine"
+  ],
+  "Berek's Pass": [
+   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+   "as being boosted by Chilled Ground"
+  ],
+  "Seed of Cataclysm": [
+   "5% reduced Critical Spell Damage Bonus per Critical Hit you've dealt with Spells Recently",
+   "(15-30)% chance for Spell Damage with Critical Hits to be Lucky"
+  ],
+  "The Bringer of Rain": [
+   "Has 4 Augment Sockets"
+  ],
+  "Redflare Conduit": [
+   "20% chance to gain a Power Charge on Hit",
+   "Lose all Power Charges on reaching maximum Power Charges",
+   "Shocks you when you reach maximum Power Charges"
+  ],
+  "Atziri's Step": [
+   "Cannot be Light Stunned by Deflected Hits"
+  ],
+  "Guiding Palm of the Mind": [
+   "50% of your Base Life Regeneration is granted to Allies in your Presence",
+   "Grants effect of Guided Tempest Shrine"
+  ],
+  "Melting Maelstrom": [
+   "Every 3 seconds during Effect, deal 100% of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres",
+   "Deals 25% of current Mana as Chaos Damage to you when Effect ends"
+  ],
+  "Berek's Respite": [
+   "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+   "as being boosted by Ignited Ground"
+  ],
+  "Meginord's Girdle": [
+   "Gain 10 Glory per second during Life Flask Effect",
+   "Gain (5-30) Rage when a Life Flask Ends if you have at least 200 Strength"
+  ],
+  "Palm of the Dreamer": [
+   "Grants effect of Dreaming Gloom Shrine"
+  ],
+  "Wylund's Stake": [
+   "Hits Break (30-50) Armour",
+   "Inflicts Elemental Exposure when this Weapon Fully Breaks Armour"
+  ],
+  "The Taming": [
+   "Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces",
+   "Wind Skills which can be boosted by Elemental Ground Surfaces have a (25-50)% chance to count as being boosted by Ignited Ground",
+   "Wind Skills which can be boosted by Elemental Ground Surfaces have a (25-50)% chance to count as being boosted by Shocked Ground",
+   "Wind Skills which can be boosted by Elemental Ground Surfaces have a (25-50)% chance to count as being boosted by Chilled Ground"
+  ],
+  "Redemption": [
+   "Gain 1 Explosive Rhythm every (1-2) times you use a Grenade Skill",
+   "Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds"
+  ],
+  "Sierran Inheritance": [
+   "All Damage taken from Hits Contributes to Magnitude of Chill inflicted on you"
+  ],
+  "Arakaali's Gift": [
+   "Used when you become Poisoned",
+   "Recover Life equal to (40-60)% of Mana Flask's Recovery Amount when used",
+   "Recover Mana equal to (15-20)% of Life Flask's Recovery Amount when used"
+  ],
+  "Queen of the Forest": [
+   "Increases Movement Speed by 25%, plus 1% per 600 Evasion Rating, up to a maximum of 75%",
+   "Other Modifiers to Movement Speed except for Sprinting do not apply"
+  ],
+  "Sacred Flame": [
+   "Allies in your Presence Regenerate (2-3)% of their Maximum Life per second"
+  ],
+  "Thief's Torment": [
+   "50% reduced Duration of Curses on you"
+  ],
+  "Soul Tether": [
+   "Excess Life Recovery from Leech is applied to Energy Shield"
+  ],
+  "Dusk Vigil": [
+   "Trigger Ember Fusillade Skill on casting a Spell"
+  ],
+  "Corpsewade": [
+   "Trigger Decompose every 1.2 metres travelled"
+  ],
+  "Edyrn's Tusks": [
+   "Possessed by Spirit of the Boar"
+  ],
+  "Zerphi's Serape": [
+   "Life Regeneration can Overflow maximum Life",
+   "Lose 1% of Life per second while you have a Soul",
+   "(2-4)% increased Life Regeneration Rate per Soul"
+  ],
+  "Beira's Anguish": [
+   "Used when you become Ignited",
+   "(20-25)% Chance to gain a Charge when you kill an enemy",
+   "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life"
+  ],
+  "Sylvan's Effigy": [
+   "You can have any number of Companions of different types"
+  ],
+  "Blackflame": [
+   "Withered you inflict also increases Fire Hit Damage taken",
+   "Withered does not expire on Enemies Ignited by you"
+  ],
+  "Waistgate": [
+   "Life and Mana Flasks can be equipped in either slot"
+  ],
+  "Choir of the Storm": [
+   "Trigger Lightning Bolt Skill on Critical Hit"
+  ],
+  "The Black Cat": [
+   "Used when you become Shocked",
+   "Lightning Damage of Enemies Hitting you is Unlucky during effect"
+  ],
+  "Amor Mandragora": [
+   "Gain 1 Druidic Prowess for every 20 total Rage spent"
+  ],
+  "Earthbound": [
+   "Trigger Spark Skill on killing a Shocked Enemy"
+  ],
+  "Treefingers": [
+   "Ignore Strength requirements of main hand Weapon"
+  ],
+  "Deathrattle": [
+   "20% chance for Energy Shield Recharge to start when you Kill an Enemy"
+  ],
+  "Window to Paradise": [
+   "Inflict Elemental Exposure to Enemies 3 metres in front of you",
+   "for 4 seconds, every 0.25 seconds while raised"
+  ],
+  "The Fall of the Axe": [
+   "Used when you are affected by a Slow",
+   "Grants Onslaught during effect"
+  ],
+  "The Infinite Pursuit": [
+   "50% increased Hazard Critical Hit Damage Bonus"
+  ],
+  "Venopuncture": [
+   "All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you",
+   "Bleeding Enemies you Kill with Hits Shatter"
+  ],
+  "For Utopia": [
+   "Used when you become Stunned"
+  ],
+  "Forsaken Bangle": [
+   "Used when you take Chaos damage from a Hit",
+   "50% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect"
+  ],
+  "The Flesh Poppet": [
+   "Copy a random Modifier from each enemy in your Presence when",
+   "you Shapeshift to an Animal form",
+   "Modifiers gained this way are lost after 30 seconds or when you next Shapeshift"
+  ],
+  "The Raven's Flock": [
+   "Minions have (10-20)% chance to inflict Gruelling Madness on Hit"
+  ],
+  "Nascent Hope": [
+   "Used when you become Frozen",
+   "(20-25)% Chance to gain a Charge when you kill an enemy",
+   "Energy Shield Recharge starts on use"
+  ],
+  "The Searing Touch": [
+   "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+  ],
+  "Ngamahu's Chosen": [
+   "Used when you take Fire damage from a Hit",
+   "Grants up to your maximum Rage on use"
+  ],
+  "Sire of Shards": [
+   "Spells fire Projectiles in a circle"
+  ],
+  "The Empty Roar": [
+   "Strikes deal Splash Damage"
+  ],
+  "Yriel's Fostering": [
+   "You can have two Companions of different types"
+  ],
+  "Bloodbarrier": [
+   "Inflict Corrupted Blood equal to 200% of your maximum Life when you Block",
+   "Deal Physical Damage equal to 5% of Target's Corrupted Blood when inflicting Parried"
+  ],
+  "Fury of the King": [
+   "Skills which require Glory generate (2-5) Glory every 2 seconds"
+  ],
+  "The Road Warrior": [
+   "Moving while Bleeding doesn't cause you to take extra damage"
+  ],
+  "Pragmatism": [
+   "Charms cannot be used",
+   "Grants Wildwood Empowerment Bonuses based on your Charms"
+  ],
+  "Blood Price": [
+   "Attacks gain added Physical Damage equal to (25-33)% of their Life Cost"
+  ],
+  "Bitterbloom": [
+   "Energy Shield Recharge starts when you use a Mana Flask"
+  ],
+  "The Hammer of Faith": [
+   "Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"
+  ],
+  "The Sunken Vessel": [
+   "Physical Damage of Enemies Hitting you is Unlucky"
+  ],
+  "Corona of the Red Sun": [
+   "Leeching Life from your Hits causes Allies in your Presence to also Leech the same amount of Life",
+   "Leech (5-15)% of Physical Attack Damage as Life against Ignited Enemies"
+  ],
+  "Zaida's Longevity": [
+   "+(5-10)% to Fire and Lightning Resistances per Equipped Item with a Cold Resistance Modifier"
+  ],
+  "Hoghunt": [
+   "Maim on Critical Hit"
+  ],
+  "Xoph's Blood": [
+   "(10-20)% of Non-Fire Damage taken as Fire Damage"
+  ],
+  "Ghostmarch": [
+   "Dodge Roll passes through Enemies"
+  ],
+  "Voll's Protector": [
+   "25% chance to gain a Power Charge on Critical Hit"
+  ],
+  "The Burrower": [
+   "Lightning Damage of Enemies Hitting you is Unlucky"
+  ],
+  "Lioneye's Glare": [
+   "+2 metres to Dodge Roll distance if you haven't Dodge Rolled Recently",
+   "-1 metre to Dodge Roll distance if you've Dodge Rolled Recently",
+   "Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence"
+  ],
+  "Wulfsbane": [
+   "Intimidate Enemies on Block for 8 seconds"
+  ],
+  "Hrimnor's Hymn": [
+   "Slam Skills you use yourself cause an additional Aftershock"
+  ],
+  "Serpent's Egg": [
+   "Gain an additional Charge when you gain a Charge"
+  ],
+  "Eyes of the Runefather": [
+   "Off-hand Hits inflict Runefather's Challenge",
+   "Inflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds",
+   "Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill"
+  ],
+  "Surge of the Tide": [
+   "Every second Slam Skill you use while Shapeshifted is Ancestrally Boosted",
+   "Every second Strike Skill you use while Shapeshifted is Ancestrally Boosted"
+  ],
+  "The Pandemonius": [
+   "Blind Chilled enemies on Hit"
+  ],
+  "Immaculate Adherence": [
+   "Convert 100% of maximum Energy Shield to maximum Divinity",
+   "(0-100)% increased maximum Divinity",
+   "50% reduced maximum Divinity per Corrupted Item Equipped",
+   "Skills Cost Divinity instead of Mana or Life"
+  ],
+  "Defiance of Destiny": [
+   "Recover (20-30)% of Missing Life before being Hit by an Enemy"
+  ],
+  "Couture of Crimson": [
+   "Life Leech can Overflow Maximum Life"
+  ],
+  "Hinekora's Sight": [
+   "Inevitable Attack Critical Hits"
+  ],
+  "Silverthorne": [
+   "Parrying applies 10 Stacks of Critical Weakness"
+  ],
+  "Collapsing Horizon": [
+   "Trigger skills refund half of Energy spent"
+  ],
+  "Sanguis Heroum": [
+   "Used when you start Bleeding"
+  ],
+  "Eventide Petals": [
+   "Ice Crystals have (-3-3)% reduced maximum Life per 5% Cold Resistance you have"
+  ],
+  "Igniferis": [
+   "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration"
+  ],
+  "Valako's Roar": [
+   "Used when you take Lightning damage from a Hit",
+   "Grants a Frenzy Charge on use"
+  ],
+  "Cracklecreep": [
+   "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+  ],
+  "Duality": [
+   "Gain Finality for 0.5 seconds per Combo expended when using Skills",
+   "Gain (500-1000) Guard for 0.5 seconds per Combo expended when using Skills"
+  ],
+  "Decree of Loyalty": [
+   "Damage over Time cannot bypass your Energy Shield"
+  ],
+  "Cadiro's Gambit": [
+   "Each Arrow fired is a Crescendo, Splinter, Reversing, Diamond, Covetous, or Blunt Arrow"
+  ],
+  "Serle's Grit": [
+   "Skills which Empower an Attack have (10-20)% chance to not count that Attack",
+   "(40-50) to (80-100) added Physical Thorns damage per Runic Plate"
+  ],
+  "Enezun's Charge": [
+   "25% chance to not destroy Corpses when Consuming Corpses"
+  ],
+  "Wandering Reliquary": [
+   "50% of Physical Damage prevented Recouped as Life"
+  ],
+  "Icefang Orbit": [
+   "All Damage taken from Hits while Poisoned Contributes to Magnitude of Chill on you"
+  ],
+  "Loreweave": [
+   "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+  ],
+  "Widow's Reign": [
+   "until you take no Damage to Life for 3 seconds"
+  ],
+  "Lifesprig": [
+   "(5-10) Life Regeneration per second if you've used a Spell Recently",
+   "After spending 200 Mana your next Plant Skill will be Overgrown"
+  ],
+  "Alkem Eira": [
+   "Damage Blocked is Recouped as Mana"
+  ],
+  "Tidebreaker": [
+   "Strikes deal Splash Damage"
+  ],
+  "Cornathaum": [
+   "5% increased Experience gain"
+  ],
+  "Nocturne": [
+   "Parried enemies take more Spell Damage instead of more Attack Damage"
+  ],
+  "Calgyra's Arc": [
+   "Infinite Parry Range"
+  ],
+  "Stone of Lazhwar": [
+   "+5% chance to Block per 10% of Maximum Mana you have",
+   "Lose 5% of Maximum Mana when you Block"
+  ],
+  "Ironbound": [
+   "Arrows Return if they have Pierced a target which had Fully Broken Armour"
+  ],
+  "Demon Stitcher": [
+   "Sacrifice (5-15)% of maximum Life to gain that much Energy Shield when you Cast a Spell"
+  ],
+  "Lycosidae": [
+   "Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
+  ],
+  "Surefooted Sigil": [
+   "+1 metre to Dodge Roll distance",
+   "Skills which Leap into the air grant Agility when you land"
+  ],
+  "Twisted Empyrean": [
+   "Convert 100% of Fire Damage with Mace Skills to Cold Damage"
+  ],
+  "Dionadair": [
+   "Double Stun Threshold while Shield is Raised"
+  ],
+  "Reverie": [
+   "Cannot use Life Flasks",
+   "Non-Unique Life Flasks apply their Effects constantly",
+   "Recovery from Life Flasks cannot be Instant",
+   "Recovery from your Life Flasks cannot be applied to anything other than you",
+   "(60-70)% less Life Flask Recovery"
+  ],
+  "Beetlebite": [
+   "Aggravate Bleeding on Enemies when they Enter your Presence",
+   "50% chance to Knockback Bleeding Enemies"
+  ],
+  "Crown of Thorns": [
+   "Lose 5 Life when you use a Skill"
+  ],
+  "Decree of Flight": [
+   "(20-30)% faster Dodge Roll",
+   "Gain Guard equal to (10-20)% of missing Energy Shield for 4 seconds when you Dodge Roll",
+   "Maximum amount of Guard is based on maximum Energy Shield instead",
+   "Divine Flight"
+  ],
+  "The Sentry": [
+   "Your Ignites deal Damage 10% faster per Ignite you have inflicted Recently, up to a maximum of 200%"
+  ],
+  "Prayers for Rain": [
+   "Energy Shield Recharge is not interrupted by Damage if Recharge began Recently"
+  ],
+  "Trampletoe": [
+   "Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed"
+  ],
+  "Eshtera's Path": [
+   "+(5-10)% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+  ],
+  "Birth of Fury": [
+   "Flammability cannot be inflicted on you"
+  ],
+  "Briskwrap": [
+   "Every 3 seconds, Consume a Corpse in your Presence",
+   "Gain (1-3) Life Flask Charges when you Consume a Corpse",
+   "Gain (1-3) Mana Flask Charges when you Consume a Corpse",
+   "25% chance to gain a Frenzy Charge when you Consume a Corpse"
+  ],
+  "Crown of the Pale King": [
+   "Thorns can Retaliate against all Hits"
+  ],
+  "The Hollow Mask": [
+   "Remnants you create affect Allies in your Presence as well as you when collected",
+   "(80-100)% increased Reservation Efficiency of Remnant Skills"
+  ],
+  "Radiant Grief": [
+   "Increases and Reductions to Light Radius also apply to Ignite Magnitude"
+  ],
+  "Vestige of Darkness": [
+   "The Bodach haunts your Presence"
+  ],
+  "Keeper of the Arc": [
+   "Every 5 seconds, gain a Verisium Infusion",
+   "Alternating every 5 seconds:",
+   "Take 40% less Damage from Hits"
+  ],
+  "Merit of Service": [
+   "Allies in your Presence have Block Chance equal to yours"
+  ],
+  "The Smiling Knight": [
+   "Aggravate Bleeding on targets you Critically Hit with Attacks"
+  ],
+  "Greymake": [
+   "Has 4 Augment Sockets"
+  ],
+  "The Deepest Tower": [
+   "Every 5 seconds, gain a Verisium Infusion"
+  ],
+  "Scold's Bridle": [
+   "Take (25-100)% of Mana Costs you pay for Skills as Physical Damage"
+  ],
+  "Atziri's Contempt": [
+   "Spear Skills inflict a Bloodstone Lance on Hit, up to a maximum of 30 on each target"
+  ],
+  "Apep's Supremacy": [
+   "+25% chance to be Poisoned"
+  ],
+  "Indigon": [
+   "Mana Recovery other than Regeneration cannot Recover Mana"
+  ],
+  "Wake of Destruction": [
+   "Drop Shocked Ground while moving, lasting 8 seconds"
+  ],
+  "The Black Insignia": [
+   "Gain Tailwind on Critical Hit, no more than once per second",
+   "Lose all Tailwind when Hit"
+  ],
+  "Soul Mantle": [
+   "Inflicts a random Curse on you when your Totems die, ignoring Curse limit"
+  ],
+  "Glowswarm": [
+   "Using a Mana Flask grants Guard equal to 100% of Flask's recovery amount for 4 seconds"
+  ],
+  "Dustbloom": [
+   "Maximum 10 Fragile Regrowth",
+   "Lose all Fragile Regrowth when Hit",
+   "Gain 1 Fragile Regrowth each second",
+   "(10-50)% increased Recoup Speed"
+  ],
+  "Chainsting": [
+   "(15-25)% chance to Maim on Hit"
+  ],
+  "Blessed Bonds": [
+   "Inflict Cold Exposure on Igniting an Enemy",
+   "Inflict Fire Exposure on Shocking an Enemy",
+   "Inflict Lightning Exposure on Critical Hit"
+  ],
+  "Tetzlapokal's Desire": [
+   "Life Recharges"
+  ],
+  "The Auspex": [
+   "Enemies in your Presence gain 1 Gruelling Madness each second"
+  ],
+  "Midnight Braid": [
+   "Gain Arcane Surge on using a Mana Flask"
+  ],
+  "Gravebind": [
+   "Your other Modifiers to Rarity of Items found do not apply",
+   "Enemies in your Presence killed by anyone count as being killed by you instead"
+  ],
+  "Olrovasara": [
+   "On Hitting an enemy, gains maximum added Lightning damage equal to",
+   "the enemy's Power for 20 seconds, up to a total of 500"
+  ],
+  "Aerisvane's Wings": [
+   "Gain Deflection Rating equal to 100% of missing Armour",
+   "(80-100)% increased Armour Break Duration",
+   "Break your Armour equal to 1% of Physical Damage you deal with Hits",
+   "You have Divine Strikes while your Armour is Fully Broken",
+   "Hits against you Break Armour equal to (40-60)% of Physical Damage"
+  ],
+  "The Unleashed": [
+   "(15-25)% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+   "Gain 1 Runic Binding on Hit with Spells, no more than once every 0.5 seconds",
+   "Lose all Runic Bindings when you Shapeshift to gain that much Unbound Potential"
+  ],
+  "Powertread": [
+   "20% chance for Remnants to be Power Charge remnants instead"
+  ],
+  "Heart of the Well": [
+   "(5-10)% chance to Aggravate Bleeding on targets you Hit with Attacks"
+  ],
+  "Horror's Flight": [
+   "Gain 1 Fear Incarnate when you Cull a target"
+  ],
+  "Empire's Grasp": [
+   "Sundered Armour on Knocking back enemies with Fully Broken Armour"
+  ],
+  "The Barrow Dweller": [
+   "Damage of Enemies Hitting you is Unlucky while you are on Low Life",
+   "50% chance to Avoid Death from Hits"
+  ],
+  "Lochtonial Caress": [
+   "Share Charges with Allies in your Presence"
+  ],
+  "Sadist's Mercy": [
+   "Hits with this Weapon inflict (2-5) Gruelling Madness",
+   "Enemies in your Presence have additional Power equal to their Gruelling Madness"
+  ],
+  "Hateforge": [
+   "Gain a random Charge on reaching Maximum Rage, no more than once every (3-6) seconds",
+   "Lose all Rage on reaching Maximum Rage"
+  ],
+  "Splinter of Lorrata": [
+   "Poison you inflict is Necrotic"
+  ],
+  "Atziri's Acuity": [
+   "10% of Physical damage dealt by your Hits causes Blood Loss"
+  ],
+  "The Wicked Quill": [
+   "Spells have a 25% chance to inflict Withered for 4 seconds on Hit"
+  ],
+  "The Devouring Diadem": [
+   "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"
+  ],
+  "Blood of the Warrior": [
+   "Effect is not removed when Unreserved Life is Filled",
+   "(15-30)% of Damage taken during effect Recouped as Life",
+   "Gain (3-5) Rage when Hit by an Enemy during effect",
+   "No Inherent loss of Rage during effect"
+  ],
+  "Grip of Kulemak": [
+   "Targets affected by Abyssal Wasting in your Presence have double Power",
+   "Abyssal Wasting you inflict has Infinite Duration"
+  ],
+  "Sculpted Suffering": [
+   "Breaks Armour equal to 40% of damage from Hits with this weapon",
+   "Fully Armour Broken enemies you kill with Hits Shatter"
+  ],
+  "Ab Aeterno": [
+   "Dodge Roll avoids all Hits",
+   "Gain Overencumbrance for 4 seconds when you Dodge Roll",
+   "Your speed is Unaffected by Slows while Sprinting"
+  ],
+  "The Dark Defiler": [
+   "Gain 5% of Damage as Chaos Damage per Undead Minion"
+  ],
+  "Saitha's Spear": [
+   "Aggravating any Bleeding with this Weapon also Aggravates all Ignites on the target",
+   "(25-40)% chance to Aggravate Bleeding on Hit"
+  ],
+  "Uhtred's Chalice": [
+   "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+  ],
+  "Belly of the Beast": [
+   "Life Recovery from Flasks is instant"
+  ],
+  "Veilpiercer": [
+   "Curses you inflict spread to enemies within 3 metres when Cursed enemy dies",
+   "Gain 1 Dark Whisper every second there is a Cursed Enemy in your Presence",
+   "(20-40)% increased Damage with Hits against targets in your Presence"
+  ],
+  "Breath of the Mountains": [
+   "Used when you take Cold damage from a Hit",
+   "Grants a Power Charge on use"
+  ],
+  "Brutus' Lead Sprinkler": [
+   "Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength"
+  ],
+  "Polcirkeln": [
+   "Enemies Chilled by your Hits can be Shattered as though Frozen"
+  ],
+  "Zerphi's Genesis": [
+   "(25-50)% increased Corrupted Charms effect duration",
+   "50% of Charges consumed by used Charms are granted to your Life Flasks",
+   "50% of Charges consumed by used Life Flasks are granted to your Charms",
+   "Skills from Corrupted Gems have (15-25)% increased Cost Efficiency during any Flask Effect"
+  ],
+  "Cat O' Nine Tails": [
+   "Life Recovery other than Flasks cannot Recover Life to above Low Life",
+   "Gain Physical Thorns damage equal to 8% - 12% of maximum Life"
+  ],
+  "Levinstone": [
+   "Lightning Skills Chain +1 times"
+  ],
+  "The Black Doubt": [
+   "Damage over Time bypasses your Energy Shield"
+  ],
+  "Coward's Legacy": [
+   "You count as on Low Life"
+  ],
+  "Font of Power": [
+   "When a Party Member in your Presence Casts a Spell, you",
+   "Sacrifice 20% of Mana and they Leech that Mana"
+  ],
+  "Olroth's Resolve": [
+   "Lose 50% of Current Runic Ward when effect ends to gain 200% of that amount as Guard for 10 seconds",
+   "Excess Life Recovery added as Guard for 10 seconds",
+   "Excess Life Recovery added as Guard for 20 seconds"
+  ],
+  "Bristleboar": [
+   "Gain 30 Rage when Critically Hit by an Enemy",
+   "Rage grants 1 Life Regeneration per second"
+  ],
+  "Coat of Red": [
+   "25% chance to be inflicted with Bleeding when Hit"
+  ],
+  "Forgotten Warden": [
+   "+(70-100) to Deflection Rating per 50 missing Energy Shield"
+  ],
+  "Gifts from Above": [
+   "(20-30)% increased Rarity of Items Dropped by Enemies killed with a Critical Hit"
+  ],
+  "Rite of Passage": [
+   "Used when you kill a Rare or Unique enemy",
+   "Possessed by Spirit Of The Cat for (10-20) seconds on use"
+  ],
+  "Skysliver": [
+   "Rolls only the minimum or maximum Damage value for each Damage Type"
+  ],
+  "Blistering Bond": [
+   "You take Fire Damage instead of Physical Damage from Bleeding"
+  ],
+  "The Gnashing Sash": [
+   "Life Recovery from Flasks can Overflow Maximum Life"
+  ],
+  "Kingsguard": [
+   "Deflect all Hits you take while you have Endurance Charges",
+   "Lose 1 Endurance Charge when you take Damage from a Deflected Hit"
+  ],
+  "Perandus Seal": [
+   "(10-15)% increased Quantity of Gold Dropped by Slain Enemies"
+  ],
+  "Opportunity": [
+   "Cannot be Used manually",
+   "Used when you release a skill with Perfect Timing",
+   "Skills have (80-120)% longer Perfect Timing window during effect"
+  ],
+  "Cospri's Will": [
+   "Withered you inflict has infinite Duration"
+  ],
+  "Blackheart": [
+   "25% chance to Intimidate Enemies for 4 seconds on Hit"
+  ],
+  "Double Vision": [
+   "When you reload, triggers Gemini Surge to alternately",
+   "gain (2-6) Cold Surges or (2-6) Fire Surges"
+  ],
+  "The Prisoner's Manacles": [
+   "Debuffs you inflict have (20-30)% increased Slow Magnitude"
+  ],
+  "Umbilicus Immortalis": [
+   "Your Life Flask also applies to your Minions",
+   "Undead Minions cannot be Killed",
+   "Undead Minions deal 5% less Damage per 5% of maximum Life they have missing"
+  ],
+  "Fairgraves' Curse": [
+   "50% reduced Projectile Range",
+   "Attack Hits inflict Spectral Fire for 8 seconds"
+  ],
+  "Doomgate": [
+   "Enemies are Culled on Block"
+  ],
+  "Quill Rain": [
+   "Projectiles have 50% chance for an additional Projectile when Forking"
+  ],
+  "Headhunter": [
+   "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
+  ],
+  "Effigy of Cruelty": [
+   "Critical Hits with Spells apply (1-3) Stack of Critical Weakness"
+  ],
+  "Blackgleam": [
+   "Projectiles Pierce all Ignited enemies"
+  ],
+  "Seeing Stars": [
+   "Energy Generation is doubled"
+  ],
+  "The Ordained": [
+   "Create a Fragment of Divinity in your Presence every 4 seconds"
+  ],
+  "Dreadfist": [
+   "Critical Hits inflict Impale",
+   "Critical Hits cannot Extract Impale"
+  ],
+  "Shackles of the Wretched": [
+   "You cannot be Chilled for 6 seconds after being Chilled",
+   "You cannot be Frozen for 6 seconds after being Frozen",
+   "You cannot be Ignited for 6 seconds after being Ignited",
+   "You cannot be Shocked for 6 seconds after being Shocked",
+   "Curses you inflict are reflected back to you"
+  ],
+  "The Last Lament": [
+   "(10-20)% chance to load a bolt into all Crossbow skills on Kill",
+   "Sacrifice 300 Life to not consume the last bolt when firing"
+  ]
+ }
+}
