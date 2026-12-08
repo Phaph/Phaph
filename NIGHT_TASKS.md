@@ -5,7 +5,8 @@
   minute on the host -> docker cp /data/live.json; scrubs the owner's name / paths); 1.0 charts from
   api/static/lodestone/visuals.json (engine/tools/lodestone_visuals.py). Job labels: a launch script writes
   ~/server_jobs/<container>.json {label, kind: research|search|build|compare|test, log}; the page shows the log's progress lines.
-  Full suite running (~/live_full_tests.sh -> ~/live_full_tests.log). When green: ENGINE_VERSION 2026-12-08.2, docker compose
+  LIVE 21:50 UTC: engine 2026-12-08.2 + page pushed (fe7b4e3); checked on phaphofbuilding.com: live strip updating, 12 patch rows,
+  7 theory cards, home link, no console errors, no robots meta. Was: full suite (288 passed + test_api 25 after the noindex test fix). When green: ENGINE_VERSION 2026-12-08.2, docker compose
   up -d --build app (restart wipes nothing: /data is a volume), curl /lodestone/live, THEN git push (page goes live), check
   https://phaphofbuilding.com/lodestone.html. ab75fin (task 75 check) runs beside it.
 - **12-08 ~21:30 UTC:** Kyle started the PC (PC worker [901607]). Sent PC_TODO job 8 = PoB 0.24.0 rehearsal (released 12-08,
