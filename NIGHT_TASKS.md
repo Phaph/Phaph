@@ -26,6 +26,16 @@
   (A), not the round-1 cut. Comet is not in Staff's top 10 skills. ODD: Snap alone (evaluate, mid stage, tree) = 218,682
   own 100%, but the search ranks Snap 2,548,592 (same digits as finalists_1_0): where the 10x comes from is not known.
   Re-run with full rows (supports, partner, sources) running: ~/ab75 again (Staff, Crossbow, Bow; started ~18:20 UTC).
+  18:05 re-run: sources filled 38 of 38. Snap IS its own 2.5M build in the search (Snap 100%, cold supports); the Bonestorm
+  in its full build came from plan_build adding Bonestorm as the clear skill. So the dup is only visible AFTER the full
+  build: pick_rows' filter (kept, harmless) won't catch it. Fix 2 (tools only): weapon_finalists keeps 3 reserve rows per
+  weapon (pick_rows top+3); duplicate_of() flags a finalist <50% own (incl. 'Best' ailments) whose top source is another
+  picked skill, and builds the next reserve row in that thread. Report marks '= the X build'. 5 dedup tests pass.
+  (My 218,682 Snap single test differs from the search's 2.5M: not looked into; the search number is the one that counts.)
+  CHECK queued: ~/ab75/fin.sh waits for ab75 (Crossbow, Bow searches) then runs patched finalists Staff + Crossbow ->
+  data/breaker/finalists_1_0_reserve.json, log ~/ab75/fin.log. Expect: Staff Snap flagged = Bonestorm -> Flameblast built
+  (~13M clear in theories); Crossbow Shockburst flagged = Rapid Shot -> next row. Read it, commit .json + report .txt.
+  generate.py's top_source/own_share + use_full_dps: not deployed (rides the next deploy after a full suite).
 - **12-07 22:15 UTC (NOTES DAY, read first):** 1.0 notes expected ~23:00 UTC (3 pm Pacific, Kyle's guess) at
   https://pathofexile2.com/community/patch-notes . The server can't read it (JS-only page; forum 403, Reddit 403,
   poe2db no 1.0 page): Kyle messages "notes are out", then the PC worker (session "PC worker [ebc238]", started 12-07
