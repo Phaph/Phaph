@@ -892,6 +892,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        (2) rename Interludes -> 'Acts 5-6' (display only, key 'interludes'; 9af8633, page 2026-12-08.1 pushed). Full suite running
        (~/rename_full_tests.sh -> ~/rename_full_tests.log); if green, deploy the engine (ENGINE_VERSION 2026-12-08.1) for gear.py's name.
        Not checked: whether the stage's levels (60-62) still fit the end of Act 6 in 1.0. PC: Kyle told it can close (nothing running).
+   16:10 UTC: full suite 286 passed (test_reveal needs data/reveal_1_0 copied in; the first run's 1 fail was my harness).
+       Engine 2026-12-08.1 LIVE: /catalog shows 'Acts 5-6'. Also ships main's engine changes since 12-02.1 (Flameblast
+       one-blast-per-channel fix a212294 etc.; game data still 0_5, patch mode tools-only).
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
