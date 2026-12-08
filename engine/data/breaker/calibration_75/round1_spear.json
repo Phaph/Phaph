@@ -1,0 +1,98 @@
+{
+ "Twister nosup": {
+  "score": 2882.088552234837,
+  "dps": 2882.138836608974,
+  "clear": 2882.0382687380065,
+  "boss": 2882.138836608974,
+  "supports": [],
+  "partner": {
+   "setup": "Whirling Slash",
+   "stages": 3,
+   "factor": 1.404,
+   "why": "3 Whirling Slash use(s) build the whirlwind, then Twister consumes it (x4.22 per use; x1.40 DPS over the whole cycle)"
+  },
+  "error": null
+ },
+ "Twister full": {
+  "score": 6970.6863439984745,
+  "dps": 8289.720785874617,
+  "clear": 5861.532536681238,
+  "boss": 8289.720785874617,
+  "supports": [
+   "Concentrated Area",
+   "Deliberation",
+   "Heft",
+   "Rakiata's Flow",
+   "Rapid Attacks II"
+  ],
+  "partner": {
+   "setup": "Whirling Slash",
+   "stages": 3,
+   "factor": 1.234,
+   "why": "3 Whirling Slash use(s) build the whirlwind, then Twister consumes it (x3.78 per use; x1.23 DPS over the whole cycle)"
+  },
+  "error": null
+ },
+ "Fangs of Frost nosup": {
+  "score": 4493.341615672531,
+  "dps": 4496.685851105454,
+  "clear": 4489.999867384807,
+  "boss": 4496.685851105454,
+  "supports": [],
+  "partner": {
+   "exposure": {
+    "setup": "Frost Bomb",
+    "factor": 1.039,
+    "drop_support": null,
+    "why": "Frost Bomb keeps Elemental Exposure on the target (x1.20 damage); casting it every 6 s costs time: x1.04 DPS overall"
+   }
+  },
+  "error": null
+ },
+ "Fangs of Frost full": {
+  "score": 26733.07706711144,
+  "dps": 31791.165454125,
+  "clear": 22479.748674435297,
+  "boss": 31791.165454125,
+  "supports": [
+   "Concentrated Area",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Rakiata's Flow",
+   "Rapid Attacks II"
+  ],
+  "partner": null,
+  "error": null
+ },
+ "Lightning Spear nosup": {
+  "score": 3454.1712588170612,
+  "dps": 3455.7755180663976,
+  "clear": 3452.567744305838,
+  "boss": 3455.7755180663976,
+  "supports": [],
+  "partner": {
+   "exposure": {
+    "setup": "Frost Bomb",
+    "factor": 1.039,
+    "drop_support": null,
+    "why": "Frost Bomb keeps Elemental Exposure on the target (x1.20 damage); casting it every 6 s costs time: x1.04 DPS overall"
+   }
+  },
+  "error": null
+ },
+ "Lightning Spear full": {
+  "score": 22583.360182397,
+  "dps": 22583.360182397,
+  "clear": 22583.360182397,
+  "boss": 22583.360182397,
+  "supports": [
+   "Deliberation",
+   "Elemental Armament II",
+   "Elemental Focus",
+   "Rakiata's Flow",
+   "Rapid Attacks II"
+  ],
+  "partner": null,
+  "error": null
+ }
+}
