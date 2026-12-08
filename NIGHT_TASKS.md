@@ -12,6 +12,9 @@
   step 2 = crit what-if ON TOP of 1_0.json (the notes' crit line is blanket, no nodes: 1_0.json leaves the tree's crit in,
   so the PC's patched numbers still have it). crit_tree_whatif.py takes PATCH_FILE / OUT now; container crit10 (2 cpus,
   ~/crit10/run.log -> crit_1_0_patched.json) -> commit as data/breaker/crit_tree_1_0_patched.json.
+  07:45: PC FINDINGS item F fixed on main (a212294): Flameblast at cooldown 0 now does one blast per full channel
+  (runner hitTimeMultiplier; unpatched identical; patched 439,977 -> 47,468 on the calibration build). PC worker [ebc238]
+  asked to merge main after its run and re-run the Staff + Wand finalists rows (Flameblast #1 there). Not deployed.
 - **12-08 ~00:15 UTC, KYLE: do nothing with the Chinese (Tencent) notes; wait for GGG's official English notes.** The Tencent-based
   files are parked in engine/data/patches/tencent_draft_unused/ (do not use); PC worker told to cancel the patched run (job 2 may run).
   On official notes: redo the notes-day plan from scratch on them.
