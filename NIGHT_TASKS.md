@@ -875,6 +875,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        (Comet x2 boss: real, cast-time change checked in PoB; Skyfall / Earthquake / WSF lose). pc-dec7 not merged yet
        (finalists still running).
    (c) draft exists: LAUNCH_PREDICTIONS_1_0.md; fill section 4 from theories_1_0.txt, add the finalists top list.
+   09:45 UTC: PC finished everything (finalists_1_0 + Staff/Wand re-run); pc-dec7 MERGED (697b6eb). New PC job 7
+       (PC_TODO, theories_1_0_pc.json: Arc, Shockburst, Eye of Winter, Spiral Volley -> theories_1_0/ on branch pc-dec8),
+       message sent. Server: ~/theories10_stop.sh stops theories10 after its 3rd lead (Flameblast x2 + Lightning Conduit);
+       then commit theories_1_0/ and run the report (lead_builds.py report). Merge pc-dec8 when the PC is done.
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
