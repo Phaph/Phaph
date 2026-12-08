@@ -49,8 +49,15 @@ instead isn't known). Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lo
 
 ## 4. Tonight's theory builds (server, patched game)
 
-Running: Flameblast Infernalist (Staff) vs Comet, Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
-Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot. Results go here when done.
+- **Flameblast Infernalist (Staff): clear 13.13M, boss 13.90M** (best of 3 orders: 7.54M / 12.25M / 13.13M clear).
+  Same run's Comet Infernalist: 4.00M clear / 5.88M boss, so Flameblast is 3.3x clear / 2.4x boss there. BUT the PC's
+  Comet Infernalist (same spec, patched) came out 9.63M / 14.32M: against that, Flameblast is 1.4x clear and about
+  even on bosses. The two Comet builds differ 2.4x for the same spec (search / order luck; cause not checked), so read
+  Flameblast as "at least Comet's level, likely above for mapping", not a 3x. Checked: the build blasts once per full
+  channel (1.05 s, 10 stages), so the 12-08 fix is in it. Supports: Considered Casting, Deliberation, Dialla's Desire,
+  Magnified Area II, Scouring Flame.
+Still running: Flameblast Gemling (Crossbow) vs Rapid Shot, Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
+Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot.
 
 ## Not modelled / caveats
 - New tree, new classes and ascendancies, new 1.0 gems (except a few provisional ones), notes with no numbers.
