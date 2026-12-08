@@ -1,0 +1,35 @@
+{
+ "_about": "1.0 launch-day theories (server, night of 12-08), full Uber builds on the PATCHED game (PATCH_FILE=data/patches/1_0.json, official notes), best of 3 orders, vs a common build on the same weapon. From the PC's 12-07 FINDINGS.md: cooldown removed (Flameblast, Lightning Conduit, Eye of Winter), Shockburst Rounds (renamed Galvanic Rounds) damage up (its new beams / shock NOT modelled: a lower bound), Arc base damage up. Flameblast needs main a212294 (one blast per full channel). Estimates on pre-1.0 PoB + the changes file; new tree, classes and gems are not in it.",
+ "leads": [
+  {"name": "Flameblast no cooldown (Infernalist, Staff)",
+   "build": {
+    "spec": {"name": "Flameblast Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Flameblast", "weapon_type": "Staff", "support_slots": 5},
+    "vs_spec": {"name": "Comet Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Comet", "weapon_type": "Staff", "support_slots": 5},
+    "stages": ["end"]}},
+  {"name": "Flameblast no cooldown (Gemling Legionnaire, Crossbow)",
+   "build": {
+    "spec": {"name": "Flameblast Gemling", "class": "Mercenary", "ascendancy": "Gemling Legionnaire", "skill": "Flameblast", "weapon_type": "Crossbow", "with_skills": ["Oil Grenade"], "support_slots": 5},
+    "vs_spec": {"name": "Rapid Shot Deadeye", "class": "Ranger", "ascendancy": "Deadeye", "skill": "Rapid Shot", "weapon_type": "Crossbow", "support_slots": 5},
+    "stages": ["end"]}},
+  {"name": "Lightning Conduit no cooldown (Stormweaver, Staff)",
+   "build": {
+    "spec": {"name": "Lightning Conduit Stormweaver", "class": "Sorceress", "ascendancy": "Stormweaver", "skill": "Lightning Conduit", "weapon_type": "Staff", "support_slots": 5},
+    "vs_spec": {"name": "Spark Stormweaver", "class": "Sorceress", "ascendancy": "Stormweaver", "skill": "Spark", "weapon_type": "Staff", "support_slots": 5},
+    "stages": ["end"]}},
+  {"name": "Arc buffed (Stormweaver, Staff)",
+   "build": {
+    "spec": {"name": "Arc Stormweaver", "class": "Sorceress", "ascendancy": "Stormweaver", "skill": "Arc", "weapon_type": "Staff", "support_slots": 5},
+    "vs_spec": {"name": "Spark Stormweaver", "class": "Sorceress", "ascendancy": "Stormweaver", "skill": "Spark", "weapon_type": "Staff", "support_slots": 5},
+    "stages": ["end"]}},
+  {"name": "Shockburst / Galvanic Rounds (Deadeye, Crossbow)",
+   "build": {
+    "spec": {"name": "Shockburst Rounds Deadeye", "class": "Ranger", "ascendancy": "Deadeye", "skill": "Shockburst Rounds", "weapon_type": "Crossbow", "support_slots": 5},
+    "vs_spec": {"name": "Rapid Shot Deadeye", "class": "Ranger", "ascendancy": "Deadeye", "skill": "Rapid Shot", "weapon_type": "Crossbow", "support_slots": 5},
+    "stages": ["end"]}},
+  {"name": "Eye of Winter no cooldown (Stormweaver, Staff)",
+   "build": {
+    "spec": {"name": "Eye of Winter Stormweaver", "class": "Sorceress", "ascendancy": "Stormweaver", "skill": "Eye of Winter", "weapon_type": "Staff", "support_slots": 5},
+    "vs_spec": {"name": "Spark Stormweaver", "class": "Sorceress", "ascendancy": "Stormweaver", "skill": "Spark", "weapon_type": "Staff", "support_slots": 5},
+    "stages": ["end"]}}
+ ]
+}

@@ -17,6 +17,7 @@
   asked to merge main after its run and re-run the Staff + Wand finalists rows (Flameblast #1 there). Not deployed.
   ~08:00: step 2 DONE: crit_tree_1_0_patched.json + summary in PATCH_1_0_PRECHECK.md 'Step 2 done' (Skyfall vs Comet
   1.96x -> 1.75x with tree crit gone; both Infernalists -80%+ from the patch). Next: review + merge pc-dec7 when the PC finishes.
+  **08:05: NIGHT PLAN = task 76 (Kyle wants broken builds / 1.0 predictions by morning). Do 76 (a)-(c) in order.**
 - **12-08 ~00:15 UTC, KYLE: do nothing with the Chinese (Tencent) notes; wait for GGG's official English notes.** The Tencent-based
   files are parked in engine/data/patches/tencent_draft_unused/ (do not use); PC worker told to cancel the patched run (job 2 may run).
   On official notes: redo the notes-day plan from scratch on them.
@@ -859,6 +860,23 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (no-unique gear, ease), so a gap alone isn't a bug. Also from the same doc, to look at in PoB only: Calgyra's Arc +
    Attrition parry stacking claimed "107% more damage for 6 s" on weapon swap (Reddit, May 2026), and a Sorcery Ward
    re-equip snapshot (a game bug, not PoB-testable). Source: Kyle's Google Doc 1aF-SdU0R_KhEPrE9pPt5l27d7sVcLRH3s1AZpldJtFA.
+
+76. [ ] (added 08:05 UTC 12-08, Kyle going to bed, PC left ON: "I want to see some broken builds and theories in the
+   morning! 1.0 launch day predictions.") NIGHT PLAN, in order, each step committed + pushed:
+   (a) Server: ~/theories10.sh (container theories10, 2 cpus, started 08:00 UTC, log ~/theories10.log) builds
+       data/breaker/theories_1_0.json on the PATCHED game: Flameblast Infernalist Staff vs Comet, Flameblast Gemling Crossbow
+       vs Rapid Shot, Lightning Conduit / Arc / Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot.
+       Out: data/breaker/theories_1_0/ + theories_1_0.txt. Resumable: if it died, re-run ~/theories10.sh. Guess ~3-5 h.
+   (b) PC (PC worker [ebc238]): pc-dec7 patched run (leads 9 of 10, finalists 17 at 06:47 UTC), then Staff + Wand finalists
+       re-run on a212294 (asked 07:45). When its status says done: review, merge pc-dec7 into main (pc-* -> main merge is the
+       server session's job), compare lead_builds_1_0 (patched) with lead_builds_1205 (unpatched) per lead.
+       If the PC goes idle with time left, message it a next job: patched builds of FINDINGS ideas it can model.
+   (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
+       top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
+       from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
+       Stone of Lazhwar + Bloodbarrier block), losers (Infernalist -80%+, crit off the tree), what was NOT modelled
+       (new tree / classes / gems, notes with no numbers, Interludes removed). Ask Kyle before publishing it anywhere
+       (a private artifact is fine to offer). No ntfy before 8 am Mazatlan (15:00 UTC); one short ping after if done.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
