@@ -3,6 +3,19 @@
   Staff build, 13.1M clear > the ranking's Staff #2). Split: (1) list which skills round 1 cuts that a full build ranks top-3,
   from finalists_1_0 vs theories_1_0 (no runs); (2) A/B a wider single-weapon prefilter (top N per weapon-skill by a
   round-2-like score) on Spear + Staff, ranking vs full builds; (3) deploy only if rankings improve. Needs a session with spare usage.
+  **(1) DONE 16:40 UTC 12-08 (no runs; finalists_1_0.json search lists vs full builds + theories):** two separate misses.
+  (A) WASTED SECOND SLOT, the bigger one: in 9 of 16 weapons the search's #2 is the #1 build under another skill's name
+  (its damage is the #1 skill or a helper: Snap [Bonestorm 100%] Staff, Shockburst [Rapid Shot 100%] Crossbow, Devour
+  [Flame Breath 100%], Stampede [HotG 97%], Glacial Lance [Fangs 100%], Glacial Cascade [Flicker 100%], Ice Shot [RoA 100%],
+  Unearth [Skyfall 89%], Voltaic Barrier [Ice Fragments 57%]). Search rows ('ranked') carry no damage sources, so
+  weapon_finalists' dedupe by skill name can't see it. (B) ROUND-1 CUT: skills whose full build would rank top 3 on their
+  weapon but never reached the search's top 2: Staff: Flameblast Infernalist 13.13M clear (#2 real, Snap row is Bonestorm),
+  Comet Infernalist 9.63M (#3); Crossbow: Galvanic/Shockburst direct 9.61M (#2 real); Bow: Spiral Volley Deadeye 3.03M and
+  Ice Shot Deadeye 2.83M (#2/#3 real, vs RoA Invoker 3.29M); Spear: Twister Gemling 2.53M (unpatched; #1). Not checked: how
+  many of these (B) are only (A) (the real #2 might have been next in the search list: the file kept only the top 2).
+  NEXT (2): cheapest fix first = (A): have the search report each row's own-skill share of full DPS (or the top source),
+  and weapon_finalists skip rows whose damage is mostly another row's skill; then re-run Staff + Crossbow + Bow searches
+  with --top 2 and check whether Flameblast / Galvanic / Spiral Volley appear. Only then the round-1 prefilter A/B.
 - **12-07 22:15 UTC (NOTES DAY, read first):** 1.0 notes expected ~23:00 UTC (3 pm Pacific, Kyle's guess) at
   https://pathofexile2.com/community/patch-notes . The server can't read it (JS-only page; forum 403, Reddit 403,
   poe2db no 1.0 page): Kyle messages "notes are out", then the PC worker (session "PC worker [ebc238]", started 12-07
