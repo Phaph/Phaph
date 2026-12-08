@@ -104,6 +104,18 @@ Order (most urgent first):
    then `python tools/lead_builds.py report data/breaker/theories_1_0 > data/breaker/theories_1_0_pc.txt`. 4 leads (Arc,
    Shockburst Rounds, Eye of Winter, Spiral Volley), patched. Commit + push after each lead; pc_report.sh as usual.
    The server builds the other theories_1_0.json leads (Flameblast x2, Lightning Conduit).
+   CANCELLED 12-08: the server built all four (theories_1_0_srv/).
+8. **(added 12-08 ~21:30 UTC by the server) PoB update rehearsal on PoB 0.24.0** (released 12-08; still 0.5 data, newest
+   tree 0_5), so the 1.0 switch is a practised routine. Branch `pc-dec8b` off main. No app, no staging `up`, no tunnel:
+   image + containers only.
+   a. `docker build --build-arg POB_REF=21ac9e2b0a6bef4c2ff5bf0124a442c000b80bcc -t poe2-optimizer:pob024 .`
+      (21ac9e2 = dev head 12-08, Release 0.24.0 + manifest fix). Note the build time.
+   b. In that image (copy the repo's engine/api/tests in as the server's test runs do, incl. engine/data/reveal_1_0):
+      `python tools/preflight.py` -> data/baseline/pob024_preflight.txt; `python tools/catalog_diff.py diff --all`
+      -> data/baseline/pob024_catalog_diff.txt; full suite `python -m pytest -q tests` -> data/baseline/pob024_tests.txt.
+   c. If time is left: `python tools/baseline.py` run on 0.24.0 and `baseline.py compare` against
+      prompts_0.23.1.json (read engine/tools/baseline.py's docstring first for the exact commands) -> data/baseline/.
+   Commit + push each file as it lands; pc_report.sh as usual. The server reviews; switching live is Kyle's call.
 
 Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-provisional: PATCH_1_0_PRECHECK.md
 ("Provisional 1.0 gems").
