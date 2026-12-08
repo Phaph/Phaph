@@ -599,7 +599,38 @@
    "search_seconds": 749
   },
   "Two Hand Mace": {
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Supercharged Slam",
+     "ascendancy": "Titan",
+     "score": 1617404,
+     "spec": {
+      "name": "Supercharged Slam Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Supercharged Slam",
+      "weapon_type": "Two Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Hammer of the Gods",
+     "ascendancy": "Titan",
+     "score": 1514218,
+     "spec": {
+      "name": "Hammer of the Gods Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Hammer of the Gods",
+      "weapon_type": "Two Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "search_seconds": 589
   }
  },
  "patch_file": "data/patches/1_0.json",
