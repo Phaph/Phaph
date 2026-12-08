@@ -6,6 +6,7 @@
   PC worker never answered the 12-07 readiness test (maybe held for Kyle's OK): fallback = Kyle pastes the notes.
   Keepalive fixed 12-07 (idle = screen text unchanged; tmux window_activity had blocked every nudge since 12-05 21:30 UTC).
   Before the notes: read the 12-05 Saturday sweep, write PC job 2 specs (task 75), harden the PC watcher.
+- **12-08 ~03:05 UTC OFFICIAL NOTES LIVE (Kyle: 'deploy phase 2' = the notes-day plan):** https://pathofexile2.com/community/post/683, fetched on the server with headless Chromium (docker mcr.microsoft.com/playwright/python:v1.49.0-noble, ~/notesfetch/get.py; PC fetch cancelled). Saved + split (f13a7da): engine/data/patches/1_0_notes.md, notes_{gems,items,tree,other}.md. 3 writer agents started ~03:10 -> 1_0_{gems,items,tree}.json (told never to use tencent_draft_unused/). Next: checker, merge 1_0.json, validate, commit, PC Dec 7 run with PATCH_FILE=data/patches/1_0.json. NOTE for Kyle: 'The Interludes have been removed' (our 7 stages include Interludes).
 - **12-08 ~00:15 UTC, KYLE: do nothing with the Chinese (Tencent) notes; wait for GGG's official English notes.** The Tencent-based
   files are parked in engine/data/patches/tencent_draft_unused/ (do not use); PC worker told to cancel the patched run (job 2 may run).
   On official notes: redo the notes-day plan from scratch on them.
