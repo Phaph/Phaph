@@ -1,0 +1,584 @@
+{
+ "made": "2026-12-08",
+ "game": "PoE 2 1.0 notes applied to Path of Building 0.23.1 (estimates)",
+ "patch": [
+  {
+   "build": "Comet Infernalist",
+   "clear": [
+    6130388,
+    9630729
+   ],
+   "boss": [
+    6581222,
+    14323190
+   ]
+  },
+  {
+   "build": "Comet Lich",
+   "clear": [
+    3396680,
+    7618150
+   ],
+   "boss": [
+    6364343,
+    11361722
+   ]
+  },
+  {
+   "build": "Armour Piercing Rounds Tactician",
+   "clear": [
+    1265027,
+    1947280
+   ],
+   "boss": [
+    1641705,
+    2450327
+   ]
+  },
+  {
+   "build": "Supercharged Slam Titan",
+   "clear": [
+    3610478,
+    4688806
+   ],
+   "boss": [
+    4776841,
+    6941759
+   ]
+  },
+  {
+   "build": "Bonestorm Lich",
+   "clear": [
+    11810998,
+    13552134
+   ],
+   "boss": [
+    7609815,
+    8730807
+   ]
+  },
+  {
+   "build": "Lightning Spear Amazon",
+   "clear": [
+    1610362,
+    1960640
+   ],
+   "boss": [
+    1453716,
+    1617036
+   ]
+  },
+  {
+   "build": "Skeletal Sniper Lich",
+   "clear": [
+    51583,
+    54318
+   ],
+   "boss": [
+    43684,
+    48135
+   ]
+  },
+  {
+   "build": "Fireball Blood Mage",
+   "clear": [
+    1932186,
+    2116909
+   ],
+   "boss": [
+    1738412,
+    1856906
+   ]
+  },
+  {
+   "build": "Dark Effigy Lich",
+   "clear": [
+    11797023,
+    11884624
+   ],
+   "boss": [
+    811444,
+    848061
+   ]
+  },
+  {
+   "build": "Wind Serpent's Fury Amazon",
+   "clear": [
+    2737594,
+    1217362
+   ],
+   "boss": [
+    1667124,
+    1634542
+   ]
+  },
+  {
+   "build": "Skyfall Infernalist",
+   "clear": [
+    9906248,
+    5041836
+   ],
+   "boss": [
+    11649805,
+    7149877
+   ]
+  },
+  {
+   "build": "Earthquake Titan",
+   "clear": [
+    8794640,
+    4806566
+   ],
+   "boss": [
+    8642885,
+    4676695
+   ]
+  },
+  {
+   "build": "Rain of Arrows Deadeye",
+   "clear": [
+    4458580,
+    4201507
+   ],
+   "boss": [
+    3692727,
+    1675736
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "lead": "Armour Piercing Rounds breaks armour itself (Tactician)",
+   "status": "dead",
+   "vs": "the same build without it",
+   "before": {
+    "clear": 1265027,
+    "boss": 1641705,
+    "base_clear": 1265027,
+    "base_boss": 1642356
+   },
+   "after": {
+    "clear": 1947280,
+    "boss": 2450327,
+    "base_clear": 1947280,
+    "base_boss": 2451164
+   }
+  },
+  {
+   "lead": "Bonestorm at full channel (every caster)",
+   "status": "known",
+   "vs": "Comet Lich",
+   "before": {
+    "clear": 11810998,
+    "boss": 7609815,
+    "base_clear": 3396680,
+    "base_boss": 6364343
+   },
+   "after": {
+    "clear": 13552134,
+    "boss": 8730807,
+    "base_clear": 7618150,
+    "base_boss": 11361722
+   }
+  },
+  {
+   "lead": "Coiling Bolts breaks armour for Bonestorm (Lich)",
+   "status": "dead",
+   "vs": "the same build without it",
+   "before": {
+    "clear": 11950137,
+    "boss": 6485654,
+    "base_clear": 12243638,
+    "base_boss": 6400022
+   },
+   "after": {
+    "clear": 10233055,
+    "boss": 5695761,
+    "base_clear": 13405528,
+    "base_boss": 7162391
+   }
+  },
+  {
+   "lead": "Dark Effigy vs Poisoned",
+   "status": "dead",
+   "vs": "the same build without it",
+   "before": {
+    "clear": 11797023,
+    "boss": 811444,
+    "base_clear": 11797023,
+    "base_boss": 442154
+   },
+   "after": {
+    "clear": 11884624,
+    "boss": 848061,
+    "base_clear": 11884624,
+    "base_boss": 444429
+   }
+  },
+  {
+   "lead": "Earthquake (Titan, One Hand Mace)",
+   "status": "unconfirmed",
+   "vs": "Supercharged Slam Titan",
+   "before": {
+    "clear": 8794640,
+    "boss": 8642885,
+    "base_clear": 3610478,
+    "base_boss": 4776841
+   },
+   "after": {
+    "clear": 4806566,
+    "boss": 4676695,
+    "base_clear": 4688806,
+    "base_boss": 6941759
+   }
+  },
+  {
+   "lead": "Leopold's Applause: penetration below 0%",
+   "status": "dead",
+   "vs": "the same build without it",
+   "before": {
+    "clear": 1932186,
+    "boss": 1738412,
+    "base_clear": 854770,
+    "base_boss": 1090849
+   },
+   "after": {
+    "clear": 2116909,
+    "boss": 1856906,
+    "base_clear": 1165254,
+    "base_boss": 1291872
+   }
+  },
+  {
+   "lead": "Maligaro's Virtuosity + Pinpoint Critical (Skeletal Sniper Lich)",
+   "status": "dead",
+   "vs": "the same build without it",
+   "before": {
+    "clear": 51583,
+    "boss": 43684,
+    "base_clear": 55579,
+    "base_boss": 47110
+   },
+   "after": {
+    "clear": 54318,
+    "boss": 48135,
+    "base_clear": 55152,
+    "base_boss": 50014
+   }
+  },
+  {
+   "lead": "Rain of Arrows (Deadeye)",
+   "status": "unconfirmed",
+   "vs": "Ice Shot Deadeye",
+   "before": {
+    "clear": 4458580,
+    "boss": 3692727,
+    "base_clear": 2829864,
+    "base_boss": 2044944
+   },
+   "after": {
+    "clear": 4201507,
+    "boss": 1675736,
+    "base_clear": 2829864,
+    "base_boss": 2044944
+   }
+  },
+  {
+   "lead": "Skyfall (Infernalist, Wand)",
+   "status": "unconfirmed",
+   "vs": "Comet Infernalist",
+   "before": {
+    "clear": 9906248,
+    "boss": 11649805,
+    "base_clear": 6130388,
+    "base_boss": 6581222
+   },
+   "after": {
+    "clear": 5041836,
+    "boss": 7149877,
+    "base_clear": 9630729,
+    "base_boss": 14323190
+   }
+  },
+  {
+   "lead": "Wind Serpent's Fury (Amazon)",
+   "status": "dead",
+   "vs": "Lightning Spear Amazon",
+   "before": {
+    "clear": 2737594,
+    "boss": 1667124,
+    "base_clear": 1610362,
+    "base_boss": 1453716
+   },
+   "after": {
+    "clear": 1217362,
+    "boss": 1634542,
+    "base_clear": 1960640,
+    "base_boss": 1617036
+   }
+  }
+ ],
+ "theories": [
+  {
+   "lead": "Flameblast no cooldown (Gemling Legionnaire, Crossbow)",
+   "vs": "Rapid Shot Deadeye",
+   "clear": 1152448,
+   "boss": 2159821,
+   "base_clear": 10678553,
+   "base_boss": 8464451,
+   "supports": [
+    "Considered Casting",
+    "Dialla's Desire",
+    "Fire Attunement",
+    "Magnified Area II",
+    "Scouring Flame"
+   ]
+  },
+  {
+   "lead": "Flameblast no cooldown (Infernalist, Staff)",
+   "vs": "Comet Infernalist",
+   "clear": 13129153,
+   "boss": 13902468,
+   "base_clear": 3996625,
+   "base_boss": 5878335,
+   "supports": [
+    "Considered Casting",
+    "Deliberation",
+    "Dialla's Desire",
+    "Magnified Area II",
+    "Scouring Flame"
+   ]
+  },
+  {
+   "lead": "Lightning Conduit no cooldown (Stormweaver, Staff)",
+   "vs": "Spark Stormweaver",
+   "clear": 567346,
+   "boss": 499480,
+   "base_clear": 3506371,
+   "base_boss": 1286352,
+   "supports": [
+    "Dialla's Desire",
+    "Esh's Prowess",
+    "Esh's Radiance",
+    "Extraction",
+    "Magnified Area II"
+   ]
+  },
+  {
+   "lead": "Arc buffed (Stormweaver, Staff)",
+   "vs": "Spark Stormweaver",
+   "clear": 1708656,
+   "boss": 2248398,
+   "base_clear": 3506371,
+   "base_boss": 1286352,
+   "supports": [
+    "Considered Casting",
+    "Deliberation",
+    "Dialla's Desire",
+    "Lightning Attunement",
+    "Pinpoint Critical"
+   ]
+  },
+  {
+   "lead": "Eye of Winter no cooldown (Stormweaver, Staff)",
+   "vs": "Spark Stormweaver",
+   "clear": 713742,
+   "boss": 78172,
+   "base_clear": 3506371,
+   "base_boss": 1286352,
+   "supports": [
+    "Cold Mastery",
+    "Considered Casting",
+    "Deliberation",
+    "Living Lightning II",
+    "Minion Pact II"
+   ]
+  },
+  {
+   "lead": "Shockburst / Galvanic Rounds (Deadeye, Crossbow)",
+   "vs": "Rapid Shot Deadeye",
+   "clear": 9612468,
+   "boss": 7616906,
+   "base_clear": 10678553,
+   "base_boss": 8464451,
+   "supports": [
+    "Deliberation",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Fresh Clip II",
+    "Overextend"
+   ]
+  },
+  {
+   "lead": "Spiral Volley charges (Deadeye, Bow)",
+   "vs": "Ice Shot Deadeye",
+   "clear": 3030757,
+   "boss": 634481,
+   "base_clear": 2829864,
+   "base_boss": 2044944,
+   "supports": [
+    "Charged Shots II",
+    "Elemental Armament II",
+    "Elemental Focus",
+    "Overextend",
+    "Projectile Acceleration III"
+   ]
+  }
+ ],
+ "weapons": [
+  {
+   "build": "Bonestorm Infernalist",
+   "weapon": "Staff",
+   "clear": 14627210,
+   "boss": 9361687,
+   "really": null
+  },
+  {
+   "build": "Snap Infernalist",
+   "weapon": "Staff",
+   "clear": 12405920,
+   "boss": 4508807,
+   "really": "Bonestorm"
+  },
+  {
+   "build": "Bonestorm Infernalist",
+   "weapon": "Wand",
+   "clear": 11693921,
+   "boss": 7526903,
+   "really": null
+  },
+  {
+   "build": "Rapid Shot Deadeye",
+   "weapon": "Crossbow",
+   "clear": 10678553,
+   "boss": 8464451,
+   "really": null
+  },
+  {
+   "build": "Shockburst Rounds Deadeye",
+   "weapon": "Crossbow",
+   "clear": 8180701,
+   "boss": 6606244,
+   "really": "Rapid Shot"
+  },
+  {
+   "build": "Flame Breath Invoker",
+   "weapon": "Talisman",
+   "clear": 5660562,
+   "boss": 5824248,
+   "really": null
+  },
+  {
+   "build": "Hammer of the Gods Titan",
+   "weapon": "One Hand Mace",
+   "clear": 5415114,
+   "boss": 6075960,
+   "really": null
+  },
+  {
+   "build": "Hammer of the Gods Titan",
+   "weapon": "Two Hand Mace",
+   "clear": 4989736,
+   "boss": 10173405,
+   "really": null
+  },
+  {
+   "build": "Supercharged Slam Titan",
+   "weapon": "Two Hand Mace",
+   "clear": 4688806,
+   "boss": 6941759,
+   "really": null
+  },
+  {
+   "build": "Skyfall Infernalist",
+   "weapon": "Wand",
+   "clear": 4372501,
+   "boss": 4913193,
+   "really": null
+  },
+  {
+   "build": "Stampede Titan",
+   "weapon": "One Hand Mace",
+   "clear": 4080574,
+   "boss": 4748788,
+   "really": "Hammer of the Gods"
+  },
+  {
+   "build": "Devour Invoker",
+   "weapon": "Talisman",
+   "clear": 3664900,
+   "boss": 4760347,
+   "really": "Flame Breath"
+  },
+  {
+   "build": "Rain of Arrows Invoker",
+   "weapon": "Bow",
+   "clear": 3287155,
+   "boss": 2005054,
+   "really": null
+  },
+  {
+   "build": "Flicker Strike Amazon",
+   "weapon": "Quarterstaff",
+   "clear": 2601330,
+   "boss": 3482675,
+   "really": null
+  },
+  {
+   "build": "Fragments Of The Past Invoker",
+   "weapon": "Dagger",
+   "clear": 2297473,
+   "boss": 2205565,
+   "really": "Ice Fragments"
+  },
+  {
+   "build": "Unearth Infernalist",
+   "weapon": "Sceptre",
+   "clear": 2143912,
+   "boss": 1734589,
+   "really": "Skyfall"
+  },
+  {
+   "build": "Glacial Cascade Invoker",
+   "weapon": "Quarterstaff",
+   "clear": 1755226,
+   "boss": 4194235,
+   "really": "Flicker Strike"
+  },
+  {
+   "build": "Fangs of Frost Invoker",
+   "weapon": "Spear",
+   "clear": 1528923,
+   "boss": 1534521,
+   "really": null
+  },
+  {
+   "build": "Glacial Lance Invoker",
+   "weapon": "Spear",
+   "clear": 1520211,
+   "boss": 1241201,
+   "really": "Fangs of Frost"
+  },
+  {
+   "build": "Ice Shot Invoker",
+   "weapon": "Bow",
+   "clear": 1504532,
+   "boss": 2378374,
+   "really": "Rain of Arrows"
+  },
+  {
+   "build": "Voltaic Barrier Invoker",
+   "weapon": "Dagger",
+   "clear": 1233500,
+   "boss": 1605548,
+   "really": "Ice Fragments"
+  },
+  {
+   "build": "Skyfall Infernalist",
+   "weapon": "Sceptre",
+   "clear": 1212839,
+   "boss": 1629966,
+   "really": null
+  }
+ ]
+}

@@ -16,6 +16,7 @@ Run:  .venv/bin/uvicorn api.app:app --port 8000
 """
 from __future__ import annotations
 
+import json
 import os
 import sys
 import time
@@ -410,6 +411,18 @@ def lodestone_data():
     and what the server queue is doing. Read from the committed Breaker files (api/lodestone.py)."""
     from api.lodestone import summary
     return summary()
+
+
+@app.get("/lodestone/live")
+def lodestone_live():
+    """The engine room on the Lodestone page: what the server and Kyle's PC are doing now. Written once a minute by
+    engine/tools/live_snapshot.py on the server host (cron) into /data/live.json; counts and job lines only."""
+    f = Path("/data/live.json")
+    if not f.exists():
+        return {"time": None, "containers": [], "server_jobs": [], "pc": [], "tests": [], "commits": []}
+    data = json.loads(f.read_text(encoding="utf-8"))
+    data["age_seconds"] = round(time.time() - f.stat().st_mtime)
+    return data
 
 
 @app.get("/tree.html")

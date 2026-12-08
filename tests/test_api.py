@@ -227,3 +227,12 @@ def test_lodestone_page_and_data(client):
     assert set(d) >= {"leads", "payoffs", "combos", "pairs", "interactions", "queue"}
     assert d["leads"] and all(l["status"] in {"unconfirmed", "to_test", "confirmed", "known", "dead", "fixed"} for l in d["leads"])
     assert d["combos"] and all(c["edge"] > 0 for c in d["combos"])
+
+
+def test_lodestone_live_without_a_snapshot(tmp_path, monkeypatch):
+    """The engine room endpoint answers even before the server's cron has written /data/live.json."""
+    import api.app as A
+    real = A.Path
+    monkeypatch.setattr(A, "Path", lambda p: real(tmp_path / "none.json") if p == "/data/live.json" else real(p))
+    out = A.lodestone_live()
+    assert out["containers"] == [] and out["time"] is None
