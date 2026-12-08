@@ -34,7 +34,8 @@ def apply_patch_file(pob: "PoB") -> list[str]:
     file's number changes applied (runner patch_gem), so every scan and build runs on the patched game before PoB
     itself has it. The file: {"patch": "...", "changes": [{"gem": "Earthquake", "base_multiplier": 1.2,
     "note": "<the patch note line>"}, {"gem": ..., "constant": {stat: value}, "scale": {stat: factor}, "set": 1},
-    {"unique": "Leopold's Applause", "replace": [["old line", "new line"]], "add": ["new line"]}]}."""
+    {"unique": "Leopold's Applause", "replace": [["old line", "new line"]], "add": ["new line"]},
+    {"misc": {"BleedPercentBase": 0.3}} (a game constant in PoB's data.misc)]}."""
     path = os.environ.get("PATCH_FILE")
     if not path:
         return []
@@ -54,6 +55,9 @@ def apply_patch_file(pob: "PoB") -> list[str]:
         elif c.get("passive"):
             r = pob.send("patch_node", name=c["passive"], replace=c.get("replace") or [], add=c.get("add") or [])
             done += [f"{c['passive']}: {x}" for x in r.get("changed") or []]
+        elif c.get("misc"):   # game constants (data.misc), e.g. {"BleedPercentBase": 0.3}
+            r = pob.send("patch_misc", values=c["misc"])
+            done += [f"misc: {x}" for x in r.get("changed") or []]
         elif c.get("unique"):
             r = pob.send("patch_unique", name=c["unique"], replace=c.get("replace") or [], add=c.get("add") or [])
             done += [f"{c['unique']}: {x}" for x in r.get("changed") or []]

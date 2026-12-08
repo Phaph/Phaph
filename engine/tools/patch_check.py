@@ -109,7 +109,7 @@ def validate(file: str) -> tuple[str, int]:
     with pobmod.PoB() as p:
         lines.append(f"PoB {p.version} (data patch {p.patch}); {len(changes)} changes in {file}")
         for i, c in enumerate(changes, 1):
-            what = c.get("gem") or c.get("id") or c.get("base") or c.get("passive") or c.get("unique") or "?"
+            what = c.get("gem") or c.get("id") or c.get("base") or c.get("passive") or c.get("unique") or ("misc" if c.get("misc") else "?")
             with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
                 json.dump({"changes": [c]}, f)
             os.environ["PATCH_FILE"] = f.name

@@ -1469,6 +1469,24 @@ function handlers.patch_base(cmd)
 	return { name = cmd.name, changed = done }
 end
 
+-- Patch-notes mode: a game constant PoB reads at calc time (data.misc), e.g. {BleedPercentBase = 0.30} for "Bleeding
+-- deals 30% of the hit per second (previously 15%)". Only existing keys; undone by patch_reset.
+function handlers.patch_misc(cmd)
+	local done = {}
+	for k, v in pairs(cmd.values or {}) do
+		if data.misc[k] == nil then error("no game constant called " .. tostring(k)) end
+		if data.misc[k] ~= v then
+			remember(data.misc, k)
+			table.insert(done, k .. ": " .. tostring(data.misc[k]) .. " -> " .. tostring(v))
+			data.misc[k] = v
+		end
+	end
+	if #done == 0 then error("nothing changed in the game constants") end
+	build.buildFlag = true
+	frame()
+	return { changed = done }
+end
+
 -- Patch-notes mode: reword a passive node (notable, keystone, ascendancy passive) by name: replace = {{old, new}}
 -- (whole line or part of it), add = {line}. The node is parsed again as PoB does on load. Undone by patch_reset.
 local patchedNodes = {}

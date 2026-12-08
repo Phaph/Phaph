@@ -1,4 +1,5 @@
 """Fixes runner.lua makes to Path of Building's own calculations (lines PoB doesn't support)."""
+import pytest
 
 
 def test_maligaros_stops_inevitable_crits(pob):
@@ -367,3 +368,22 @@ def test_gems_with_a_comma_are_level_capped(pob):
     g = pob.add_skill(["Kelari, the Tainted Sands"])["group"]
     for lv in pob.send("groups")["groups"][g - 1]["levels"]:
         assert lv["req"] <= 72, lv
+
+
+def test_patch_misc_changes_bleed_base_then_resets(pob):
+    """Patch-notes mode (1.0: "base Magnitude of Bleeding ... 30% ... (previously 15%)"): a game constant in data.misc
+    is changed, the bleed numbers follow, and patch_reset puts it back."""
+    from conftest import SPEAR
+    pob.new()
+    pob.set_class("Huntress", "Amazon")
+    pob.set_level(90)
+    pob.add_item(SPEAR)
+    g = pob.add_skill(["Rake"])["group"]
+    before = pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"]
+    assert before > 0
+    r = pob.send("patch_misc", values={"BleedPercentBase": 0.30})
+    assert r["changed"]
+    after = pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"]
+    pob.send("patch_reset")
+    assert after == pytest.approx(before * 2, rel=0.01)
+    assert pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"] == pytest.approx(before)
