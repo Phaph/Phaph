@@ -117,6 +117,9 @@ footer { color: var(--faint); font-size: 14px; }
 .howcard { padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between; }
 .howcard a { font: 600 16px var(--body); }
 @media (max-width: 600px) { .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); } .drow { grid-template-columns: minmax(0, 1fr) 6.8em; } .drow .trk, .drow .wbox { grid-column: 1 / -1; grid-row: 2; } }
+.devstats { font: 13px/1.6 var(--mono); color: var(--faint); display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 10px 0 0; }
+.devstats b { color: var(--brass-hi); font-weight: 600; }
+.devstats .cmd { color: var(--good); }
 </style>
 </head>
 <body>
@@ -130,6 +133,7 @@ footer { color: var(--faint); font-size: 14px; }
     <p class="lede">Every number comes from Path of Building's maths, not from playing the game. Lodestone is an idea generator: most of its
       flags turn out ordinary, and it can't see what Path of Building doesn't calculate. Anything marked
       <span class="chip s-unconfirmed">unconfirmed</span> is an idea, not a result.</p>
+    <p class="devstats" id="devstats" hidden></p>
     <p class="small" id="stamp">Loading…</p>
   </header>
 
@@ -228,7 +232,7 @@ footer { color: var(--faint); font-size: 14px; }
 </div>
 <script>
 (() => {
-  const PAGE_VERSION = "2026-12-08.1";
+  const PAGE_VERSION = "2026-12-08.2";
   const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
     ? "https://api.phaphofbuilding.com" : "";
   const STATUS = { unconfirmed: "unconfirmed", to_test: "to test", confirmed: "confirmed", known: "rediscovered", dead: "explained away", fixed: "bug fixed" };
@@ -395,6 +399,27 @@ footer { color: var(--faint); font-size: 14px; }
     });
     lb.appendChild(el("p", "note", "Open ring: before 1.0. Filled: with the 1.0 changes. Centre line: same as the baseline; the scale stops at ±150%."));
   }).catch(() => { ["pboss", "theories", "weapons", "leadbars"].forEach(id => $(id).replaceChildren(el("p", "muted", "Charts couldn't load."))); });
+})();
+</script>
+<script>
+(() => {
+  // Dev stats under the intro: refreshed by the server once a minute, recomputed on every push to main.
+  const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
+    ? "https://api.phaphofbuilding.com" : "";
+  const fmt = n => Number(n || 0).toLocaleString("en-US");
+  const since = t => { const m = Math.max(0, Math.round((Date.now() / 1000 - t) / 60)); return m < 60 ? m + " min" : m < 1440 ? Math.round(m / 60) + " h" : Math.round(m / 1440) + " d"; };
+  fetch(`${API}/lodestone/live`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
+    const r = d && d.repo, box = document.getElementById("devstats"); if (!r || !box) return;
+    const full = (d.tests || []).map(t => +((t.summary.match(/(\d+) passed/) || [])[1] || 0)).filter(n => n > 200);
+    const passing = full.length ? full[0] : 0;
+    box.replaceChildren(...[["cmd", "$ lodestone --stats"], [fmt(r.lode_lines), "lines of Lodestone code"], [fmt(r.full_builds), "full builds on file"],
+        [fmt(r.patch_changes), "1.0 patch changes modelled"], [fmt(r.leads), "leads tracked"], [fmt(r.lode_commits), "commits"],
+        [r.head, `shipped ${since(r.shipped)} ago`]].map(([v, label]) => {
+      const s = document.createElement("span");
+      if (v === "cmd") { s.className = "cmd"; s.textContent = label; return s; }
+      const b = document.createElement("b"); b.textContent = v; s.append(b, " " + label); return s; }));
+    box.hidden = false;
+  }).catch(() => {});
 })();
 </script>
 </body>

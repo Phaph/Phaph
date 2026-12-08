@@ -118,11 +118,68 @@ def commits(n=10) -> list[dict]:
     return rows
 
 
+CODE = re.compile(r"\.(py|lua|js|html|sh|css)$")
+STATS_CACHE = HOME / "server_jobs" / ".repo_stats.json"
+
+
+def repo_stats() -> dict:
+    """Fun numbers for the header of both pages, recomputed only when main moves (Pages deploys on every push)."""
+    sh(["git", "-C", str(REPO), "fetch", "-q", "origin", "main"], timeout=30)
+    head = sh(["git", "-C", str(REPO), "rev-parse", "--short", "origin/main"]).strip()
+    try:
+        cached = json.loads(STATS_CACHE.read_text())
+        if cached.get("head") == head:
+            return cached
+    except (OSError, ValueError):
+        pass
+    git = lambda *a: sh(["git", "-C", str(REPO), *a])
+    files = [f for f in git("ls-tree", "-r", "--name-only", "origin/main").splitlines()
+             if CODE.search(f) and not f.startswith("engine/vendor/") and "/data/" not in f]
+
+    def lines(fs):
+        n = 0
+        for f in fs:
+            try:
+                n += (REPO / f).read_bytes().count(b"\n")
+            except OSError:
+                pass
+        return n
+    lode = [f for f in files if f.startswith(("engine/breaker", "engine/tools/", "api/lodestone"))]
+    tests = sum(len(re.findall(r"^def test_", (REPO / f).read_text(errors="replace"), re.M))
+                for f in files if f.startswith("tests/test_") and (REPO / f).exists())
+    m = re.search(r'ENGINE_VERSION = "([^"]+)"', (REPO / "api" / "app.py").read_text())
+    pob = re.search(r"PoB ([\d.]+)", (REPO / "engine" / "setup.sh").read_text())
+    br = REPO / "engine" / "data" / "breaker"
+    builds = sum(len(list((br / d).glob("*.json"))) for d in ("lead_builds_1205", "lead_builds_1_0", "theories_1_0", "theories_1_0_srv")
+                 if (br / d).is_dir())
+    for f in br.glob("finalists*.json"):
+        try:
+            builds += sum(len(r.get("finalists") or {}) for r in json.loads(f.read_text())["weapons"].values())
+        except (ValueError, KeyError, AttributeError):
+            pass
+    try:
+        leads = len(json.loads((br / "leads.json").read_text())["leads"])
+        changes = len(json.loads((REPO / "engine" / "data" / "patches" / "1_0.json").read_text())["changes"])
+    except (OSError, ValueError, KeyError):
+        leads = changes = 0
+    stats = {
+        "head": head, "shipped": int(git("log", "-1", "--format=%ct", "origin/main").strip() or 0),
+        "commits": int(git("rev-list", "--count", "origin/main").strip() or 0),
+        "engine": m.group(1) if m else None, "pob": pob.group(1) if pob else None,
+        "lines": lines(files), "files": len(files), "tests": tests,
+        "lode_lines": lines(lode), "lode_commits": int(git("rev-list", "--count", "origin/main", "--", "engine/data/breaker",
+                                                           "engine/breaker.py", "engine/tools", "api/lodestone.py").strip() or 0),
+        "full_builds": builds, "leads": leads, "patch_changes": changes,
+    }
+    STATS_CACHE.write_text(json.dumps(stats))
+    return stats
+
+
 def snapshot() -> dict:
     load = Path("/proc/loadavg").read_text().split()[:3]
     return {"time": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "cores": os.cpu_count(), "load": [float(x) for x in load],
             "containers": containers(), "server_jobs": checkins(HOME / "server_jobs"), "pc": checkins(HOME / "pc_jobs"),
-            "tests": tests(), "player_builds_24h": player_builds(), "commits": commits()}
+            "tests": tests(), "repo": repo_stats(), "player_builds_24h": player_builds(), "commits": commits()}
 
 
 if __name__ == "__main__":

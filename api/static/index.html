@@ -61,7 +61,8 @@ button, select, input, textarea { font: inherit; color: inherit; }
   filter: drop-shadow(0 2px 0 var(--seam)); }
 .mast .sub { color: var(--muted); max-width: 52ch; font-size: 19px; }
 .mast .sub b { color: var(--ink); font-weight: 500; }
-@media (max-width: 560px) { .mast { grid-template-columns: minmax(0, 1fr); } .mark { grid-row: auto; width: 64px; } }
+.mast .devstats { grid-column: 2; margin: 0; }
+@media (max-width: 560px) { .mast { grid-template-columns: minmax(0, 1fr); } .mark { grid-row: auto; width: 64px; } .mast .devstats { grid-column: auto; } }
 
 /* ---------- Forged rule with rivets, instead of boxes ---------- */
 .rule { height: 14px; position: relative; }
@@ -229,7 +230,7 @@ tr.best td { color: var(--brass-hi); }
 .gem[data-gem] { cursor: help; }
 .skillgems { display: grid; gap: 8px; }
 /* The build page: the forge settings step aside; the logo leads home (after offering to save the build). */
-body.viewing #form, body.viewing .mast .sub { display: none; }
+body.viewing #form, body.viewing .mast .sub, body.viewing .devstats { display: none; }
 body.viewing .mast .mark, body.viewing .mast .wordmark { cursor: pointer; }
 .leave { border: 1px solid var(--edge); background: var(--iron2); color: var(--ink); border-radius: 4px; padding: 20px 22px; max-width: 420px; }
 .leave::backdrop { background: rgba(0,0,0,.6); }
@@ -505,6 +506,9 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
 .bugword { cursor: pointer; border-radius: 2px; transition: color .3s, text-shadow .3s; }
 .bugword:hover, .bugword:focus-visible { color: #ffb347; text-shadow: 0 0 8px rgba(255,106,0,.7); outline: none; }
 .bugword.on { color: #ff8a1f; text-shadow: 0 0 10px rgba(255,106,0,.9); }
+.devstats { font: 13px/1.6 var(--mono); color: var(--faint); display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 10px 0 0; }
+.devstats b { color: var(--brass-hi); font-weight: 600; }
+.devstats .cmd { color: var(--good); }
 </style>
 </head>
 <body>
@@ -525,6 +529,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
     </svg>
     <span class="wordmark">Whetstone</span>
     <p class="sub">Say what you want to play. It grinds through <b>every skill, weapon and ascendancy</b> that fits in Path of Building's own damage maths, and hands you the sharpest version for every step of the game: each act of the campaign, early and mid endgame, and the pinnacle bosses. <a class="howlink" href="/how.html">How it works</a> · <a class="howlink" href="/lodestone.html">Lodestone: watch the engine live</a></p>
+    <p class="devstats" id="devstats" hidden></p>
   </header>
 
   <div class="notice" id="notice" hidden role="status"></div>
@@ -590,7 +595,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   // Where the engine lives. On phaphofbuilding.com the page comes from Cloudflare Pages (always up) and the engine
   // from the home PC through the tunnel at api.phaphofbuilding.com. Anywhere else (local runs, tests) the page and
   // the engine share one host.
-  const PAGE_VERSION = "2026-12-08.2";   // shown in the console, so a report can say which page a tab was running
+  const PAGE_VERSION = "2026-12-08.3";   // shown in the console, so a report can say which page a tab was running
   console.info("Whetstone page", PAGE_VERSION);
   const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
     ? "https://api.phaphofbuilding.com" : "";
@@ -2113,6 +2118,26 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   };
   w.addEventListener("click", go);
   w.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+})();
+</script>
+<script>
+(() => {
+  // Dev stats under the intro: refreshed by the server once a minute, recomputed on every push to main.
+  const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
+    ? "https://api.phaphofbuilding.com" : "";
+  const fmt = n => Number(n || 0).toLocaleString("en-US");
+  const since = t => { const m = Math.max(0, Math.round((Date.now() / 1000 - t) / 60)); return m < 60 ? m + " min" : m < 1440 ? Math.round(m / 60) + " h" : Math.round(m / 1440) + " d"; };
+  fetch(`${API}/lodestone/live`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
+    const r = d && d.repo, box = document.getElementById("devstats"); if (!r || !box) return;
+    const full = (d.tests || []).map(t => +((t.summary.match(/(\d+) passed/) || [])[1] || 0)).filter(n => n > 200);
+    const passing = full.length ? full[0] : 0;
+    box.replaceChildren(...[["cmd", "$ whetstone --version"], [r.engine, "engine"], [r.pob, "Path of Building"], [fmt(r.lines), "lines of code"],
+        [fmt(r.commits), "commits"], ...(passing ? [[fmt(passing), "tests passing"]] : []), [r.head, `shipped ${since(r.shipped)} ago`]].map(([v, label]) => {
+      const s = document.createElement("span");
+      if (v === "cmd") { s.className = "cmd"; s.textContent = label; return s; }
+      const b = document.createElement("b"); b.textContent = v; s.append(b, " " + label); return s; }));
+    box.hidden = false;
+  }).catch(() => {});
 })();
 </script>
 </body>
