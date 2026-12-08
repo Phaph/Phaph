@@ -387,7 +387,41 @@
    "search_seconds": 962
   },
   "Sceptre": {
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Skyfall",
+     "ascendancy": "Infernalist",
+     "score": 842744,
+     "spec": {
+      "name": "Skyfall Infernalist",
+      "class": "Witch",
+      "ascendancy": "Infernalist",
+      "skill": "Skyfall",
+      "weapon_type": "Sceptre",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Unearth",
+     "ascendancy": "Infernalist",
+     "score": 276066,
+     "spec": {
+      "name": "Unearth Infernalist",
+      "class": "Witch",
+      "ascendancy": "Infernalist",
+      "skill": "Unearth",
+      "weapon_type": "Sceptre",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Skyfall",
+      "boss_weapon_type": "Sceptre",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 1270
   }
  },
  "patch_file": "data/patches/1_0.json",
