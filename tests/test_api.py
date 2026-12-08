@@ -222,7 +222,9 @@ def test_full_gem_tooltip(client):
 
 def test_lodestone_page_and_data(client):
     page = client.get("/lodestone.html")
-    assert page.status_code == 200 and "noindex" in page.text and "noindex" in page.headers.get("x-robots-tag", "")
+    # Public since 2026-12-08 (Kyle): linked from the home page and indexable, with the live engine room
+    assert page.status_code == 200 and "noindex" not in page.text and "noindex" not in page.headers.get("x-robots-tag", "")
+    assert 'id="room"' in page.text and "/lodestone/live" in page.text
     d = client.get("/lodestone/data").json()
     assert set(d) >= {"leads", "payoffs", "combos", "pairs", "interactions", "queue"}
     assert d["leads"] and all(l["status"] in {"unconfirmed", "to_test", "confirmed", "known", "dead", "fixed"} for l in d["leads"])
