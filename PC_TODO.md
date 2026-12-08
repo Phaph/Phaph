@@ -99,6 +99,12 @@ Order (most urgent first):
 5. **poe.ninja meta pull** in Chrome (`tools/fetch_meta_browser.js`): last pre-1.0 snapshot for the archive.
 6. **Full test suite** on the PC after any engine change from the notes (the 52-minute run, ~2x faster there).
 
+7. **(added 12-08 09:40 UTC by the server) 1.0 theory builds, PC part.** Branch `pc-dec8` off main. In engine/:
+   `PATCH_FILE=data/patches/1_0.json python tools/lead_builds.py run --leads data/breaker/theories_1_0_pc.json --jobs jobs_copy.sqlite3 --orders 3 --workers 6 --out data/breaker/theories_1_0`,
+   then `python tools/lead_builds.py report data/breaker/theories_1_0 > data/breaker/theories_1_0_pc.txt`. 4 leads (Arc,
+   Shockburst Rounds, Eye of Winter, Spiral Volley), patched. Commit + push after each lead; pc_report.sh as usual.
+   The server builds the other theories_1_0.json leads (Flameblast x2, Lightning Conduit).
+
 Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-provisional: PATCH_1_0_PRECHECK.md
 ("Provisional 1.0 gems").
 

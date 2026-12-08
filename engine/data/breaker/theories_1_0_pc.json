@@ -1,0 +1,101 @@
+{
+ "_about": "PC part of the 1.0 theory builds (night 12-08): the server's theories_1_0.json leads it hasn't reached (Arc, Shockburst, Eye of Winter) plus Spiral Volley (60% more per Frenzy Charge consumed, from FINDINGS 5; whether the build keeps charges up is the engine's call, check its conditions). Patched game. Run (in engine/): PATCH_FILE=data/patches/1_0.json python tools/lead_builds.py run --leads data/breaker/theories_1_0_pc.json --jobs jobs_copy.sqlite3 --orders 3 --workers 6 --out data/breaker/theories_1_0, then report into data/breaker/theories_1_0_pc.txt.",
+ "leads": [
+  {
+   "name": "Arc buffed (Stormweaver, Staff)",
+   "build": {
+    "spec": {
+     "name": "Arc Stormweaver",
+     "class": "Sorceress",
+     "ascendancy": "Stormweaver",
+     "skill": "Arc",
+     "weapon_type": "Staff",
+     "support_slots": 5
+    },
+    "vs_spec": {
+     "name": "Spark Stormweaver",
+     "class": "Sorceress",
+     "ascendancy": "Stormweaver",
+     "skill": "Spark",
+     "weapon_type": "Staff",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   }
+  },
+  {
+   "name": "Shockburst / Galvanic Rounds (Deadeye, Crossbow)",
+   "build": {
+    "spec": {
+     "name": "Shockburst Rounds Deadeye",
+     "class": "Ranger",
+     "ascendancy": "Deadeye",
+     "skill": "Shockburst Rounds",
+     "weapon_type": "Crossbow",
+     "support_slots": 5
+    },
+    "vs_spec": {
+     "name": "Rapid Shot Deadeye",
+     "class": "Ranger",
+     "ascendancy": "Deadeye",
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   }
+  },
+  {
+   "name": "Eye of Winter no cooldown (Stormweaver, Staff)",
+   "build": {
+    "spec": {
+     "name": "Eye of Winter Stormweaver",
+     "class": "Sorceress",
+     "ascendancy": "Stormweaver",
+     "skill": "Eye of Winter",
+     "weapon_type": "Staff",
+     "support_slots": 5
+    },
+    "vs_spec": {
+     "name": "Spark Stormweaver",
+     "class": "Sorceress",
+     "ascendancy": "Stormweaver",
+     "skill": "Spark",
+     "weapon_type": "Staff",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   }
+  },
+  {
+   "name": "Spiral Volley charges (Deadeye, Bow)",
+   "build": {
+    "spec": {
+     "name": "Spiral Volley Deadeye",
+     "class": "Ranger",
+     "ascendancy": "Deadeye",
+     "skill": "Spiral Volley",
+     "weapon_type": "Bow",
+     "support_slots": 5
+    },
+    "vs_spec": {
+     "name": "Ice Shot Deadeye",
+     "class": "Ranger",
+     "ascendancy": "Deadeye",
+     "skill": "Ice Shot",
+     "weapon_type": "Bow",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   }
+  }
+ ]
+}
