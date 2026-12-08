@@ -882,6 +882,8 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    10:35 UTC: PC had NOT started job 7 (idle, no pc-dec8; nudged once). Hedge: ~/theories10b.sh (container theories10b,
        4 cpus, log ~/theories10b.log) builds Spiral Volley then Eye of Winter -> data/breaker/theories_1_0_srv/. If the PC
        never starts, Arc + Shockburst are left: run them the same way after theories10 stops (~/theories10b.sh with those names).
+   11:35 UTC: theories10 stopped after 3 leads (LC done). PC still not started. ~/theories10c.sh (3 cpus) builds Shockburst then
+       Arc -> theories_1_0_srv/. LC and Spiral Volley in the report. Left: Eye of Winter (10b), Shockburst + Arc (10c), then final report.
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,

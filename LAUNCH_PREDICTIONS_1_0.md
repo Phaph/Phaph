@@ -77,6 +77,11 @@ instead isn't known). Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lo
 - **Flameblast Gemling (Crossbow, with Oil Grenade): clear 1.15M, boss 2.16M**, up from 0.60M / 0.97M before the patch
   (about 2x), but still far below Rapid Shot Deadeye on the same weapon (10.68M / 8.46M). The 0.5 ladder's favourite stays
   weak in our engine; whether PoB counts Oil Grenade's oil ground for Flameblast is not checked (task 75).
+- **Lightning Conduit Stormweaver (Staff): clear 0.57M, boss 0.50M**, far below Spark Stormweaver (3.51M / 1.29M).
+  Cooldown removal doesn't rescue it in a full build (the scan's +159% was from a small base).
+- **Spiral Volley Deadeye (Bow): clear 3.03M, boss 0.63M** vs Ice Shot Deadeye 2.83M / 2.04M: +7% clear, -69% boss.
+  Not checked: whether the build consumes Frenzy Charges at all (the new 60% more per charge); a weak boss number hints
+  it doesn't, so this is a lower bound.
 Still running:  Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
 Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot.
 
