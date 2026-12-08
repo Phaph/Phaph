@@ -74,7 +74,10 @@ instead isn't known). Crit-heavy builds (Bonestorm Lich, Skyfall, Earthquake) lo
   Flameblast as "at least Comet's level, likely above for mapping", not a 3x. Checked: the build blasts once per full
   channel (1.05 s, 10 stages), so the 12-08 fix is in it. Supports: Considered Casting, Deliberation, Dialla's Desire,
   Magnified Area II, Scouring Flame.
-Still running: Flameblast Gemling (Crossbow) vs Rapid Shot, Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
+- **Flameblast Gemling (Crossbow, with Oil Grenade): clear 1.15M, boss 2.16M**, up from 0.60M / 0.97M before the patch
+  (about 2x), but still far below Rapid Shot Deadeye on the same weapon (10.68M / 8.46M). The 0.5 ladder's favourite stays
+  weak in our engine; whether PoB counts Oil Grenade's oil ground for Flameblast is not checked (task 75).
+Still running:  Flameblast Gemling (Crossbow) vs Rapid Shot, Lightning Conduit / Arc /
 Eye of Winter Stormweaver vs Spark, Shockburst Rounds Deadeye vs Rapid Shot.
 
 ## Not modelled / caveats
