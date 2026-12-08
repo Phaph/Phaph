@@ -1,0 +1,15 @@
+{
+ "_about": "PC_TODO Dec 7 step 4: provisional 1.0 gems (REVEAL_GEMS=1) as full Uber Endgame builds, on the official 1.0 changes file (PATCH_FILE=data/patches/1_0.json), best of 3 orders. Shortlist from PC_TODO; each skill's ascendancy and weapon are its best row in engine/data/reveal_1_0/rank_2026-12-05.json (mapping list, bossing list for Cyclone). Baseline: finalists_1205 #1, Bonestorm Infernalist Wand, rebuilt on the same game. ESTIMATES: only the main hit of a revealed gem is modelled (gems.json not_modelled). Written by the PC worker 12-07.",
+ "leads": [
+  {"name": "Whirling Blades (Infernalist, Dagger)", "build": {"spec": {"name": "Whirling Blades Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Whirling Blades", "weapon_type": "Dagger", "support_slots": 5},
+    "vs_spec": {"name": "Bonestorm Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Bonestorm", "weapon_type": "Wand", "support_slots": 5}, "stages": ["end"]}},
+  {"name": "Viper Strike (Infernalist, Dagger)", "build": {"spec": {"name": "Viper Strike Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Viper Strike", "weapon_type": "Dagger", "support_slots": 5},
+    "vs_spec": {"name": "Bonestorm Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Bonestorm", "weapon_type": "Wand", "support_slots": 5}, "stages": ["end"]}},
+  {"name": "Ethereal Knives (Infernalist, Dagger)", "build": {"spec": {"name": "Ethereal Knives Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Ethereal Knives", "weapon_type": "Dagger", "support_slots": 5},
+    "vs_spec": {"name": "Bonestorm Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Bonestorm", "weapon_type": "Wand", "support_slots": 5}, "stages": ["end"]}},
+  {"name": "Cyclone (Deadeye, One Hand Sword)", "build": {"spec": {"name": "Cyclone Deadeye", "class": "Ranger", "ascendancy": "Deadeye", "skill": "Cyclone", "weapon_type": "One Hand Sword", "support_slots": 5},
+    "vs_spec": {"name": "Bonestorm Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Bonestorm", "weapon_type": "Wand", "support_slots": 5}, "stages": ["end"]}},
+  {"name": "Sword Slash (Infernalist, Two Hand Sword)", "build": {"spec": {"name": "Sword Slash Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Sword Slash", "weapon_type": "Two Hand Sword", "support_slots": 5},
+    "vs_spec": {"name": "Bonestorm Infernalist", "class": "Witch", "ascendancy": "Infernalist", "skill": "Bonestorm", "weapon_type": "Wand", "support_slots": 5}, "stages": ["end"]}}
+ ]
+}

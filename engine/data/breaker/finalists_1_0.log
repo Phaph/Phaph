@@ -1,0 +1,74 @@
+Bow: search 484s -> [('Rain of Arrows', 'Invoker'), ('Ice Shot', 'Invoker')]
+Crossbow: search 635s -> [('Rapid Shot', 'Deadeye'), ('Shockburst Rounds', 'Deadeye')]
+Spear: search 697s -> [('Fangs of Frost', 'Invoker'), ('Glacial Lance', 'Invoker')]
+Quarterstaff: search 733s -> [('Flicker Strike', 'Amazon'), ('Glacial Cascade', 'Invoker')]
+  Bow: Rain of Arrows | Invoker: clear 3287155, boss 2005054 (2206s)
+Staff: search 823s -> [('Flameblast', 'Infernalist'), ('Bonestorm', 'Infernalist')]
+  Bow: Ice Shot | Invoker: clear 1504532, boss 2378374 (3168s)
+Wand: search 962s -> [('Flameblast', 'Blood Mage'), ('Bonestorm', 'Infernalist')]
+  Crossbow: Rapid Shot | Deadeye: clear 10678553, boss 8464451 (3636s)
+Sceptre: search 1270s -> [('Skyfall', 'Infernalist'), ('Unearth', 'Infernalist')]
+Talisman: search 576s -> [('Flame Breath', 'Invoker'), ('Devour', 'Invoker')]
+  Spear: Fangs of Frost | Invoker: clear 1528923, boss 1534521 (3070s)
+One Hand Mace: search 749s -> [('Hammer of the Gods', 'Titan'), ('Stampede', 'Titan')]
+  Crossbow: Shockburst Rounds | Deadeye: clear 8180701, boss 6606244 (4238s)
+Two Hand Mace: search 589s -> [('Supercharged Slam', 'Titan'), ('Hammer of the Gods', 'Titan')]
+Claw: search 893s -> []
+  Spear: Glacial Lance | Invoker: clear 1520211, boss 1241201 (3682s)
+  Quarterstaff: Flicker Strike | Amazon: clear 2601330, boss 3482675 (1764s)
+Dagger: search 415s -> [('Fragments Of The Past', 'Invoker'), ('Voltaic Barrier', 'Invoker')]
+One Hand Sword: search 419s -> [('Fragments Of The Past', 'Invoker'), ('Voltaic Barrier', 'Invoker')]
+  One Hand Sword: Fragments Of The Past | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  One Hand Sword: Voltaic Barrier | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  Quarterstaff: Glacial Cascade | Invoker: clear 1755226, boss 4194235 (2486s)
+Two Hand Sword: search 358s -> [('Fragments Of The Past', 'Invoker'), ('Voltaic Barrier', 'Invoker')]
+  Two Hand Sword: Fragments Of The Past | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  Two Hand Sword: Voltaic Barrier | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  Staff: Flameblast | Infernalist: clear 71352042, boss 97105303 (1484s)
+One Hand Axe: search 444s -> [('Fragments Of The Past', 'Invoker'), ('Voltaic Barrier', 'Invoker')]
+  One Hand Axe: Fragments Of The Past | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  One Hand Axe: Voltaic Barrier | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+Two Hand Axe: search 345s -> [('Fragments Of The Past', 'Invoker'), ('Voltaic Barrier', 'Invoker')]
+  Two Hand Axe: Fragments Of The Past | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  Two Hand Axe: Voltaic Barrier | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+Flail: search 415s -> [('Fragments Of The Past', 'Invoker'), ('Voltaic Barrier', 'Invoker')]
+  Flail: Fragments Of The Past | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  Flail: Voltaic Barrier | Invoker: any-weapon attack, already a finalist on Dagger: not built again
+  Staff: Bonestorm | Infernalist: clear 14627210, boss 10531701 (2558s)
+  Wand: Flameblast | Blood Mage: clear 36976657, boss 51317384 (1845s)
+  Wand: Bonestorm | Infernalist: clear 11693921, boss 11114502 (1896s)
+  Sceptre: Skyfall | Infernalist: clear 1212839, boss 1629966 (2197s)
+  Talisman: Flame Breath | Invoker: clear 5660562, boss 5824248 (2179s)
+  Talisman: Devour | Invoker: clear 3664900, boss 4760347 (2092s)
+  Sceptre: Unearth | Infernalist: clear 2143912, boss 1734589 (4248s)
+  One Hand Mace: Hammer of the Gods | Titan: clear 5415114, boss 6075960 (2239s)
+  Two Hand Mace: Supercharged Slam | Titan: clear 4688806, boss 6941759 (1338s)
+  One Hand Mace: Stampede | Titan: clear 4080574, boss 4748788 (1810s)
+  Two Hand Mace: Hammer of the Gods | Titan: clear 4989736, boss 10173405 (975s)
+  Dagger: Fragments Of The Past | Invoker: clear 2297473, boss 2205565 (1339s)
+  Dagger: Voltaic Barrier | Invoker: clear 1233500, boss 1605548 (1669s)
+Cross-class ranking: each weapon type's best search finalists as full Uber Endgame builds, ranked by mapping clear score (boss DPS, map DPS beside it):
+   1. Flameblast | Infernalist                     Staff           clear   71,352,042  boss   97,105,303  map   59,254,646  best of 3 orders, worst 64,240,706
+   2. Flameblast | Blood Mage                      Wand            clear   36,976,657  boss   51,317,384  map   30,707,442  best of 3 orders, worst 28,953,181
+   3. Bonestorm | Infernalist [Flameblast 100%]    Staff           clear   14,627,210  boss   10,531,701  map    9,603,234  best of 3 orders, worst 7,328,164  (own hits 0%, ailments 0%: check what deals it)
+   4. Bonestorm | Infernalist [Flameblast 100%]    Wand            clear   11,693,921  boss   11,114,502  map    7,680,987  best of 3 orders, worst 10,225,971  (own hits 0%, ailments 0%: check what deals it)
+   5. Rapid Shot | Deadeye                         Crossbow        clear   10,678,553  boss    8,464,451  map    7,550,877  best of 3 orders, worst 9,269,041
+   6. Shockburst Rounds | Deadeye [Rapid Shot 100%] Crossbow        clear    8,180,701  boss    6,606,244  map    5,784,629  best of 3 orders, worst 6,648,301  (own hits 0%, ailments 0%: check what deals it)
+   7. Flame Breath | Invoker                       Talisman        clear    5,660,562  boss    5,824,248  map    5,301,602  best of 3 orders, worst 4,486,694
+   8. Hammer of the Gods | Titan                   One Hand Mace   clear    5,415,114  boss    6,075,960  map    5,244,020  best of 3 orders, worst 2,936,944
+   9. Hammer of the Gods | Titan                   Two Hand Mace   clear    4,989,736  boss   10,173,405  map    7,846,743  best of 3 orders, worst 3,361,978  (own hits 6%, ailments 94%: check what deals it)
+  10. Supercharged Slam | Titan                    Two Hand Mace   clear    4,688,806  boss    6,941,759  map    5,812,190  best of 3 orders, worst 2,484,326  (own hits 35%, ailments 64%: check what deals it)
+  11. Stampede | Titan [Hammer of the Gods 97%]    One Hand Mace   clear    4,080,574  boss    4,748,788  map    3,388,732  best of 3 orders, worst 2,691,088  (own hits 0%, ailments 3%: check what deals it)
+  12. Devour | Invoker [Flame Breath 100%]         Talisman        clear    3,664,900  boss    4,760,347  map    3,043,534  best of 3 orders, worst 2,161,649  (own hits 0%, ailments 0%: check what deals it)
+  13. Rain of Arrows | Invoker                     Bow             clear    3,287,155  boss    2,005,054  map      607,272  best of 3 orders, worst 1,805,798
+  14. Flicker Strike | Amazon                      Quarterstaff    clear    2,601,330  boss    3,482,675  map    1,829,894  best of 3 orders, worst 2,039,899
+  15. Fragments Of The Past | Invoker [Ice Fragments 57%] [Fragments of the Past 43%] Dagger          clear    2,297,473  boss    2,205,565  map    1,907,948  best of 3 orders, worst 1,937,977  (own hits 0%, ailments 0%: check what deals it)
+  16. Unearth | Infernalist [Skyfall 89%]          Sceptre         clear    2,143,912  boss    1,734,589  map    1,473,231  best of 3 orders, worst 1,192,177  (own hits 1%, ailments 10%: check what deals it)
+  17. Glacial Cascade | Invoker [Flicker Strike 100%] Quarterstaff    clear    1,755,226  boss    4,194,235  map    1,391,985  best of 3 orders, worst 1,404,641  (own hits 0%, ailments 0%: check what deals it)
+  18. Fangs of Frost | Invoker                     Spear           clear    1,528,923  boss    1,534,521  map    1,212,515  best of 3 orders, worst 1,242,812
+  19. Glacial Lance | Invoker [Fangs of Frost 100%] Spear           clear    1,520,211  boss    1,241,201  map    1,262,466  best of 3 orders, worst 1,304,239  (own hits 0%, ailments 0%: check what deals it)
+  20. Ice Shot | Invoker [Rain of Arrows 100%]     Bow             clear    1,504,532  boss    2,378,374  map    1,504,532  best of 3 orders, worst 1,396,430  (own hits 0%, ailments 0%: check what deals it)
+  21. Voltaic Barrier | Invoker [Ice Fragments 57%] [Fragments of the Past 33%] [Armour Explosion 10%] Dagger          clear    1,233,500  boss    1,605,548  map    1,024,366  best of 3 orders, worst 1,015,682  (own hits 0%, ailments 0%: check what deals it)
+  22. Skyfall | Infernalist                        Sceptre         clear    1,212,839  boss    1,629,966  map    1,132,658  best of 3 orders, worst 871,000
+Not built again (any-weapon attacks, one build on the first weapon): Fragments Of The Past | Invoker on One Hand Sword (see Dagger); Voltaic Barrier | Invoker on One Hand Sword (see Dagger); Fragments Of The Past | Invoker on Two Hand Sword (see Dagger); Voltaic Barrier | Invoker on Two Hand Sword (see Dagger); Fragments Of The Past | Invoker on One Hand Axe (see Dagger); Voltaic Barrier | Invoker on One Hand Axe (see Dagger); Fragments Of The Past | Invoker on Two Hand Axe (see Dagger); Voltaic Barrier | Invoker on Two Hand Axe (see Dagger); Fragments Of The Past | Invoker on Flail (see Dagger); Voltaic Barrier | Invoker on Flail (see Dagger)
+Game: data/patches/1_0.json
