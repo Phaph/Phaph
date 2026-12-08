@@ -1,4 +1,8 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-08 16:10 UTC: task 76 DONE.** Next most valuable: task 75's round-1 prefilter (it cut Twister AND the direct Flameblast
+  Staff build, 13.1M clear > the ranking's Staff #2). Split: (1) list which skills round 1 cuts that a full build ranks top-3,
+  from finalists_1_0 vs theories_1_0 (no runs); (2) A/B a wider single-weapon prefilter (top N per weapon-skill by a
+  round-2-like score) on Spear + Staff, ranking vs full builds; (3) deploy only if rankings improve. Needs a session with spare usage.
 - **12-07 22:15 UTC (NOTES DAY, read first):** 1.0 notes expected ~23:00 UTC (3 pm Pacific, Kyle's guess) at
   https://pathofexile2.com/community/patch-notes . The server can't read it (JS-only page; forum 403, Reddit 403,
   poe2db no 1.0 page): Kyle messages "notes are out", then the PC worker (session "PC worker [ebc238]", started 12-07
@@ -861,7 +865,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Attrition parry stacking claimed "107% more damage for 6 s" on weapon swap (Reddit, May 2026), and a Sorcery Ward
    re-equip snapshot (a game bug, not PoB-testable). Source: Kyle's Google Doc 1aF-SdU0R_KhEPrE9pPt5l27d7sVcLRH3s1AZpldJtFA.
 
-76. [ ] (added 08:05 UTC 12-08, Kyle going to bed, PC left ON: "I want to see some broken builds and theories in the
+76. [x] (DONE 16:10 UTC 12-08: report, artifact, Acts 5-6 rename live) (added 08:05 UTC 12-08, Kyle going to bed, PC left ON: "I want to see some broken builds and theories in the
    morning! 1.0 launch day predictions.") NIGHT PLAN, in order, each step committed + pushed:
    (a) Server: ~/theories10.sh (container theories10, 2 cpus, started 08:00 UTC, log ~/theories10.log) builds
        data/breaker/theories_1_0.json on the PATCHED game: Flameblast Infernalist Staff vs Comet, Flameblast Gemling Crossbow
