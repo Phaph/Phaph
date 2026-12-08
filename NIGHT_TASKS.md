@@ -887,7 +887,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    12:30 UTC: Eye of Winter done (0.71M clear / 0.08M boss vs Spark 3.51M / 1.29M, weak), committed + in the report.
        theories10c (Shockburst, then Arc) still on Shockburst (started ~11:35; log stays empty until a lead finishes).
    13:35 UTC: Shockburst (9.61M / 7.62M vs Rapid Shot 10.68M / 8.46M) and Arc (1.71M / 2.25M vs Spark 3.51M / 1.29M) done,
-       committed, in the report with a 'Short version' at the top. All theory builds DONE. Left: ping Kyle after 15:00 UTC.
+       committed, in the report with a 'Short version' at the top. All theory builds DONE. Kyle note queued in pending.txt for the 15:00 UTC morning report; keepalive quiet until 15:05 UTC. Next after Kyle reads it: his call (publish? Interludes?).
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
