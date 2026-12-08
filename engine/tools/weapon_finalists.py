@@ -66,6 +66,22 @@ def pick_rows(ranked: list[dict], w: str, top: int) -> list[dict]:
     return rows
 
 
+RESERVE = 3   # task 75 (A): spare search rows per weapon, built when a finalist turns out to be another's build
+
+
+def duplicate_of(key: str, res: dict, skills: set[str]) -> str | None:
+    """The other picked skill a full build's damage mostly comes from, else None. finalists_1_0: Snap's full build was
+    100% Bonestorm (plan_build added Bonestorm as its clear skill), so Staff's second build was Bonestorm again."""
+    me = key.split(" | ")[0]
+    src = res.get("boss_sources") or []
+    own = sum(x["share"] for x in src if x["name"] == me or x["name"].startswith("Best "))
+    top = max((x for x in src if x["name"] != me and not x["name"].startswith("Best ")), key=lambda x: x["share"],
+              default=None)
+    if src and own < 0.5 and top and top["name"] in skills - {me}:
+        return top["name"]
+    return None
+
+
 def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 3, orders: int = 3) -> None:
     """Each weapon's search uses `workers` processes; its finalists' full builds (one process each, the slow part) go to
     a pool of `builds` and run beside the next weapon's search."""
@@ -90,10 +106,20 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
             res = best_of(spec, orders)
         except Exception as e:  # noqa: BLE001
             res = {"error": f"{type(e).__name__}: {e}"}
+        nxt = None
         with lock:
             rec["finalists"][key] = res
+            dup = duplicate_of(key, res, {f["skill"] for f in rec["search"] + rec.get("from_reserve", [])})
+            if dup:
+                rec.setdefault("duplicates", {})[key] = dup
+                if rec.get("reserve"):
+                    nxt = rec["reserve"].pop(0)
+                    rec.setdefault("from_reserve", []).append(nxt)   # not into "search": the main loop reads it
             save()
-        print(f"  {w}: {key}: clear {res.get('clear')}, boss {res.get('boss_dps') or res.get('error')} ({res.get('seconds', 0)}s)", flush=True)
+        print(f"  {w}: {key}: clear {res.get('clear')}, boss {res.get('boss_dps') or res.get('error')} ({res.get('seconds', 0)}s)"
+              f"{f'  = the {dup} build: building the next search row instead' if dup else ''}", flush=True)
+        if nxt:   # in this thread: the pool may already be shutting down
+            build(w, rec, f"{nxt['skill']} | {nxt['ascendancy']}", nxt["spec"])
 
     pool = ThreadPoolExecutor(max_workers=builds)
     sk_weapons = skill_weapons()
@@ -112,10 +138,11 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
                 if w == "Quarterstaff":   # staff spells outscore every attack, so a plain Staff search ranked none
                     req["kinds"] = ["Attack"]
                 res = generate(req, workers=workers, log=lambda *a: None)
-                rows = pick_rows(res["ranked"], w, top)
+                rows = pick_rows(res["ranked"], w, top + RESERVE)
                 found["search"] = [{"skill": r["skill"], "ascendancy": r["ascendancy"], "score": round(r["score"]),
                                   "spec": plan_build(res, ascendancy=r["ascendancy"], skill=r["skill"])["spec"]}
                                  for r in rows]
+                found["search"], found["reserve"] = found["search"][:top], found["search"][top:]
             except Exception as e:  # noqa: BLE001
                 found["search"] = []
                 found["error"] = f"{type(e).__name__}: {e}"
@@ -156,6 +183,8 @@ def report(d: dict) -> str:
                 luck = f"  best of {len(v)} orders, worst {min(v):,}" if v else "  ONE order: luck up to x4"
                 if f.get("boss_sources") and own < 0.5:
                     luck += f"  (own hits {own:.0%}, ailments {dots:.0%}: check what deals it)"
+                if key in (rec.get("duplicates") or {}):
+                    luck += f"  = the {rec['duplicates'][key]} build (next search row built instead)"
                 rows.append((f.get("clear") or 0, f["boss_dps"], f["dps"], w, luck,
                              key + "".join(f" [{x['name']} {x['share']:.0%}]" for x in other)))
     # Ranked by mapping clear (Kyle 2026-12-05: broken AoE mapping first). Files built before 'clear' was saved have

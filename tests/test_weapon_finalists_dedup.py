@@ -38,3 +38,14 @@ def test_pick_rows_skips_a_helper_skills_duplicate():
     assert [r["skill"] for r in wf.pick_rows(ranked, "Staff", 2)] == ["Bonestorm", "Flameblast"]
     # rows without source info (older engines) are kept as before
     assert [r["skill"] for r in wf.pick_rows(ranked[3:] + ranked[:1], "Staff", 2)] == ["Comet", "Bonestorm"]
+
+
+def test_duplicate_of_spots_a_finalist_that_is_another_finalists_build():
+    snap = {"boss_sources": [{"name": "Bonestorm", "share": 1.0}]}
+    assert wf.duplicate_of("Snap | Infernalist", snap, {"Bonestorm", "Snap"}) == "Bonestorm"
+    # its damage is a skill that isn't another finalist: kept (reported with 'check what deals it' as before)
+    assert wf.duplicate_of("Snap | Infernalist", snap, {"Snap", "Flameblast"}) is None
+    own = {"boss_sources": [{"name": "Flameblast", "share": 0.3}, {"name": "Best Ignite", "share": 0.6},
+                            {"name": "Bonestorm", "share": 0.1}]}
+    assert wf.duplicate_of("Flameblast | Infernalist", own, {"Bonestorm", "Flameblast"}) is None
+    assert wf.duplicate_of("X | Y", {}, {"X"}) is None
