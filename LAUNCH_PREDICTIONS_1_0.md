@@ -24,6 +24,23 @@ cast speed it is slower (2.4 s vs 2.0 s), but every bit of cast speed now scales
 Comet takes 1.2 s instead of 1.5 s, and the more cast speed, the bigger the gain. Skyfall got the same change, but its
 build lost more elsewhere (Infernalist's Bringer of Flame is removed in 1.0; not separated line by line).
 
+## 1b. Best build per weapon on the patched game (PC weapon ranking, mapping clear)
+Each weapon's best search finalists as full Uber builds (finalists_1_0.txt). Top of the list:
+1. Bonestorm Infernalist (Staff): 14.6M clear, 9.4M boss (unpatched #2 at 15.4M clear)
+2. Bonestorm Infernalist (Wand): 11.7M clear, 7.5M boss (unpatched #1 at 19.8M: wands lose ground)
+3. Rapid Shot Deadeye (Crossbow): 10.7M clear, 8.5M boss
+4. Flame Breath Invoker (Talisman): 5.7M clear, 5.8M boss
+5. Hammer of the Gods Titan (One Hand Mace): 5.4M clear, 6.1M boss; on a Two Hand Mace: 5.0M clear but **10.2M boss**
+   (94% of it from ailments: the best pure bosser on the list after a check)
+6. Supercharged Slam Titan (Two Hand Mace): 4.7M clear, 6.9M boss
+Skyfall fell from #3 (12.5M unpatched) to 4.4M. Some rows say "Snap" or "Shockburst Rounds" but their damage
+comes from a helper skill (Bonestorm, Rapid Shot), so they aren't separate builds. Flameblast did not make the
+Staff / Wand top 2 after the fix (re-run 12-08).
+
+New 1.0 gems we could model (provisional, main hit only, so low): Whirling Blades 2.0M clear, Viper Strike 1.4M,
+Ethereal Knives 1.4M, Cyclone 1.1M, Sword Slash 0.6M (all Infernalist / Deadeye, vs Bonestorm's 11.7M). Too little is
+modelled to judge them: wait for PoB 1.0.
+
 ## 2. Broken-build theories (from the PC's patch scan, FINDINGS.md on branch pc-dec7)
 
 1. **Flameblast, cooldown removed.** It used to fire one full blast per 10 s cooldown; now you can blast as fast as you
