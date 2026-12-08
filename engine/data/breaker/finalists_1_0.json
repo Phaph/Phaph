@@ -1,0 +1,44 @@
+{
+ "weapons": {
+  "Bow": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Rain of Arrows",
+     "ascendancy": "Invoker",
+     "score": 1714395,
+     "spec": {
+      "name": "Rain of Arrows Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Ice Shot",
+     "ascendancy": "Invoker",
+     "score": 393186,
+     "spec": {
+      "name": "Ice Shot Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Ice Shot",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Rain of Arrows",
+      "boss_weapon_type": "Bow",
+      "boss_weapon_subtype": null,
+      "clear_skill": "Spiral Volley"
+     }
+    }
+   ],
+   "search_seconds": 484
+  }
+ },
+ "patch_file": "data/patches/1_0.json",
+ "reveal_gems": false
+}
