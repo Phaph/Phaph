@@ -888,6 +888,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        theories10c (Shockburst, then Arc) still on Shockburst (started ~11:35; log stays empty until a lead finishes).
    13:35 UTC: Shockburst (9.61M / 7.62M vs Rapid Shot 10.68M / 8.46M) and Arc (1.71M / 2.25M vs Spark 3.51M / 1.29M) done,
        committed, in the report with a 'Short version' at the top. All theory builds DONE. Kyle note queued in pending.txt for the 15:00 UTC morning report; keepalive quiet until 15:05 UTC. Next after Kyle reads it: his call (publish? Interludes?).
+   15:00 UTC, Kyle: (1) report as a private artifact: https://claude.ai/artifact/6Df4oNyydBHKxXV4AvAVBr (design/launch_predictions_1_0.html);
+       (2) rename Interludes -> 'Acts 5-6' (display only, key 'interludes'; 9af8633, page 2026-12-08.1 pushed). Full suite running
+       (~/rename_full_tests.sh -> ~/rename_full_tests.log); if green, deploy the engine (ENGINE_VERSION 2026-12-08.1) for gear.py's name.
+       Not checked: whether the stage's levels (60-62) still fit the end of Act 6 in 1.0. PC: Kyle told it can close (nothing running).
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
