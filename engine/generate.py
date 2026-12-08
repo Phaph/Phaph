@@ -99,6 +99,8 @@ class Candidate:
     meta: float = 1.0          # off-meta toggle: the popularity factor the score was multiplied by
     anchor_unique: str | None = None   # random builds: the unique this one was built around
     partner: dict | None = None        # partners.py: a setup skill used before this one (Whirling Slash -> Twister)
+    top_source: str | None = None      # round 2: the skill dealing most of Full DPS (Snap's is Bonestorm), None if unknown
+    own_share: float | None = None     # round 2: share of Full DPS from this skill itself plus its ailments ("Best ...")
 
     def spec(self) -> dict:
         return {"class": self.cls, "ascendancy": self.ascendancy, "skill": self.skill,
@@ -445,6 +447,17 @@ def _evaluate_once(c: Candidate, stage: Stage, req: dict, tree: bool, supports: 
         c.supports, c.score, c.dps = best.supports, _score(out, req), total_dps(out)
         c.clear, c.ehp = clear_score(out), out.get("TotalEHP") or 0
         c.boss = score_of(out, metric_for("bossing", req.get("ailment")))
+        if tree:
+            # Task 75 (A): a skill whose damage is really a helper's (Snap = 100% Bonestorm) is the same build under
+            # another name; weapon_finalists skips it. One extra PoB call per round-2 build.
+            try:
+                src = p.dps_sources()
+            except PoBError:
+                src = []
+            if src:
+                c.top_source = src[0]["name"]
+                c.own_share = round(sum(x["share"] for x in src
+                                        if x["name"] == c.skill or x["name"].startswith("Best ")), 3)
         if req.get("off_meta"):
             c.meta = meta_factor(skill=c.skill, ascendancy=c.ascendancy)
             c.score *= c.meta

@@ -46,6 +46,26 @@ def built_on(skill: str, weapon: str, weapons_done: dict, sk_weapons: dict) -> s
     return None
 
 
+def pick_rows(ranked: list[dict], w: str, top: int) -> list[dict]:
+    """The search's top `top` rows for weapon `w`: one per skill, skipping a row whose damage is mostly another
+    picked row's skill (task 75 (A): Snap at 100% Bonestorm is the Bonestorm build again)."""
+    pob_w = "Staff" if w == "Quarterstaff" else w
+    rows, seen = [], set()
+    for r in ranked:
+        if pob_w == "Staff" and (r.get("weapon_subtype") == "Warstaff") != (w == "Quarterstaff"):
+            continue
+        if r.get("weapon_type") != pob_w:   # no skill uses this weapon: the search dropped the weapon (Claw)
+            continue
+        if r.get("own_share") is not None and r["own_share"] < 0.5 and r.get("top_source") in seen:
+            continue
+        if r["skill"] not in seen:   # different skills (each on its best ascendancy): two Rapid Shots waste a build
+            seen.add(r["skill"])
+            rows.append(r)
+        if len(rows) >= top:
+            break
+    return rows
+
+
 def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 3, orders: int = 3) -> None:
     """Each weapon's search uses `workers` processes; its finalists' full builds (one process each, the slow part) go to
     a pool of `builds` and run beside the next weapon's search."""
@@ -92,18 +112,7 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
                 if w == "Quarterstaff":   # staff spells outscore every attack, so a plain Staff search ranked none
                     req["kinds"] = ["Attack"]
                 res = generate(req, workers=workers, log=lambda *a: None)
-                rows, seen = [], set()
-                for r in res["ranked"]:
-                    if pob_w == "Staff" and (r.get("weapon_subtype") == "Warstaff") != (w == "Quarterstaff"):
-                        continue
-                    if r.get("weapon_type") != pob_w:   # no skill uses this weapon: the search dropped the weapon (Claw)
-                        continue
-                    key = r["skill"]   # different skills (each on its best ascendancy): two Rapid Shots waste a build
-                    if key not in seen:
-                        seen.add(key)
-                        rows.append(r)
-                    if len(rows) >= top:
-                        break
+                rows = pick_rows(res["ranked"], w, top)
                 found["search"] = [{"skill": r["skill"], "ascendancy": r["ascendancy"], "score": round(r["score"]),
                                   "spec": plan_build(res, ascendancy=r["ascendancy"], skill=r["skill"])["spec"]}
                                  for r in rows]

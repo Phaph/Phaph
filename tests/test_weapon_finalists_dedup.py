@@ -27,3 +27,14 @@ def test_weapon_skills_and_spells_keep_one_build_per_weapon():
 def test_report_lists_what_was_not_built_again():
     d = {"weapons": {"Dagger": {"finalists": {}}, "Two Hand Axe": {"finalists": {}, "same_as": {"Voltaic Barrier | Invoker": "Dagger"}}}}
     assert "Voltaic Barrier | Invoker on Two Hand Axe (see Dagger)" in wf.report(d)
+
+
+def test_pick_rows_skips_a_helper_skills_duplicate():
+    """Task 75 (A): finalists_1_0 spent Staff's second build on Snap, whose damage was 100% Bonestorm."""
+    ranked = [{"skill": "Bonestorm", "weapon_type": "Staff", "top_source": "Bonestorm", "own_share": 1.0},
+              {"skill": "Snap", "weapon_type": "Staff", "top_source": "Bonestorm", "own_share": 0.0},
+              {"skill": "Flameblast", "weapon_type": "Staff", "top_source": "Flameblast", "own_share": 0.9},
+              {"skill": "Comet", "weapon_type": "Staff"}]
+    assert [r["skill"] for r in wf.pick_rows(ranked, "Staff", 2)] == ["Bonestorm", "Flameblast"]
+    # rows without source info (older engines) are kept as before
+    assert [r["skill"] for r in wf.pick_rows(ranked[3:] + ranked[:1], "Staff", 2)] == ["Comet", "Bonestorm"]
