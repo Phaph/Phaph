@@ -1,0 +1,32 @@
+{
+ "patch": "1.0.0 official, Player Changes ailment constants (server session)",
+ "_not_expressed": "Exposure -30% default (PoB keeps exposure values on each skill/mod, not one constant); Fully Broken Armour 25% / Sundered Armour (20% hard-coded in PoB's CalcPerform); Critical Weakness rework; Withered rework; Armour Break duration; Arcane Surge duration; Impale limit 20 / poison-extract explosion; Necrotic Poison and gas-cloud rules; Freeze/Pin consume rules; Volatility removed; Wildfire spread 0.5 s; Jagged Ground; Corrupted Blood rework; Decay, Opening Blows (new mechanics).",
+ "changes": [
+  {
+   "misc": {
+    "BleedPercentBase": 0.3
+   },
+   "note": "The base Magnitude of Bleeding is now Physical damage per second equal to 30% of the Pre-mitigation Physical damage of the Hit that inflicted it (previously 15%)."
+  },
+  {
+   "misc": {
+    "BleedDurationBase": 8
+   },
+   "note": "Bleeding now has a base duration of 8 seconds on Monsters (previously 5 seconds). Players and Minions are not affected by this change.",
+   "_reading": "Monsters only; our bleed numbers are always on enemies"
+  },
+  {
+   "misc": {
+    "PoisonDurationBase": 4
+   },
+   "note": "Poison now has a base duration of 4 seconds (previously 2).",
+   "_reading": "stacking poison: about twice the poisons up at once, so poison DPS ~x2 where the stack limit allows"
+  },
+  {
+   "misc": {
+    "IgniteDurationBase": 5
+   },
+   "note": "The base duration of Ignite is now 5 seconds (previously 4 seconds)."
+  }
+ ]
+}
