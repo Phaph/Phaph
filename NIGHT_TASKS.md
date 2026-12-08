@@ -16,6 +16,11 @@
   NEXT (2): cheapest fix first = (A): have the search report each row's own-skill share of full DPS (or the top source),
   and weapon_finalists skip rows whose damage is mostly another row's skill; then re-run Staff + Crossbow + Bow searches
   with --top 2 and check whether Flameblast / Galvanic / Spiral Volley appear. Only then the round-1 prefilter A/B.
+  (2)(A) CODE DONE 35fed18 (not deployed): Candidate.top_source / own_share from dps_sources in round 2;
+  weapon_finalists.pick_rows skips a row <50% own damage whose top source is already picked. Check running:
+  ~/ab75/run.sh (container ab75, 6 cpus, patched) searches Staff, Crossbow, Bow -> ~/ab75/<weapon>.json (ranked rows with
+  top_source / own_share), log ~/ab75/run.log. Read: does pick_rows give a real #2 (Flameblast? Comet?) and is own_share
+  filled at all (dps_sources is empty without Full DPS: if None everywhere, the filter does nothing).
 - **12-07 22:15 UTC (NOTES DAY, read first):** 1.0 notes expected ~23:00 UTC (3 pm Pacific, Kyle's guess) at
   https://pathofexile2.com/community/patch-notes . The server can't read it (JS-only page; forum 403, Reddit 403,
   poe2db no 1.0 page): Kyle messages "notes are out", then the PC worker (session "PC worker [ebc238]", started 12-07
