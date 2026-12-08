@@ -422,6 +422,43 @@
     }
    ],
    "search_seconds": 1270
+  },
+  "Talisman": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Flame Breath",
+     "ascendancy": "Invoker",
+     "score": 1196967,
+     "spec": {
+      "name": "Flame Breath Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Flame Breath",
+      "weapon_type": "Talisman",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Devour",
+     "ascendancy": "Invoker",
+     "score": 742136,
+     "spec": {
+      "name": "Devour Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Devour",
+      "weapon_type": "Talisman",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Flame Breath",
+      "boss_weapon_type": "Talisman",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 576
   }
  },
  "patch_file": "data/patches/1_0.json",
