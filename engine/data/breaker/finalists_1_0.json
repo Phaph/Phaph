@@ -222,7 +222,41 @@
    "search_seconds": 733
   },
   "Staff": {
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Flameblast",
+     "ascendancy": "Infernalist",
+     "score": 24313805,
+     "spec": {
+      "name": "Flameblast Infernalist",
+      "class": "Witch",
+      "ascendancy": "Infernalist",
+      "skill": "Flameblast",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "ascendancy": "Infernalist",
+     "score": 6560267,
+     "spec": {
+      "name": "Bonestorm Infernalist",
+      "class": "Witch",
+      "ascendancy": "Infernalist",
+      "skill": "Bonestorm",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null,
+      "boss_skill": "Flameblast",
+      "boss_weapon_type": "Staff",
+      "boss_weapon_subtype": "none"
+     }
+    }
+   ],
+   "search_seconds": 823
   }
  },
  "patch_file": "data/patches/1_0.json",
