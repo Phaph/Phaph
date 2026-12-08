@@ -199,7 +199,34 @@
    "focus": {},
    "total_dps": 1581876,
    "off_theme": []
+  },
+  "spear attack speed build": {
+   "prompt": "spear attack speed build",
+   "read_as": [
+    "Focus: Attack / cast speed",
+    "Weapon: Spear"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Fangs of Frost",
+   "ascendancy": "Ritualist",
+   "weapon": "Spear",
+   "seconds": 1429,
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Overabundance II",
+    "Spear Stab + Blazing Critical, Ancestral Call II, Barbs II, Behead II, Practiced Combo",
+    "Spear Throw + Projectile Acceleration III, Spectral Volley, Caltrops, Heightened Charges, Perpetual Charge"
+   ],
+   "focus": {
+    "speed": {
+     "value": 3.9,
+     "target": null
+    }
+   },
+   "total_dps": 902043,
+   "off_theme": []
   }
  },
- "updated": "2026-12-08 22:52"
+ "updated": "2026-12-08 23:16"
 }
