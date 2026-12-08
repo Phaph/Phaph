@@ -35,7 +35,8 @@ Each weapon's best search finalists as full Uber builds (finalists_1_0.txt). Top
 6. Supercharged Slam Titan (Two Hand Mace): 4.7M clear, 6.9M boss
 Skyfall fell from #3 (12.5M unpatched) to 4.4M. Some rows say "Snap" or "Shockburst Rounds" but their damage
 comes from a helper skill (Bonestorm, Rapid Shot), so they aren't separate builds. Flameblast did not make the
-Staff / Wand top 2 after the fix (re-run 12-08).
+Staff / Wand top 2 after the fix (re-run 12-08), yet the direct Flameblast Staff build (section 4: 13.1M clear) beats
+the ranking's Staff #2: the search's first round cut it (same known weakness as Twister, task 75; not checked for Flameblast).
 
 New 1.0 gems we could model (provisional, main hit only, so low): Whirling Blades 2.0M clear, Viper Strike 1.4M,
 Ethereal Knives 1.4M, Cyclone 1.1M, Sword Slash 0.6M (all Infernalist / Deadeye, vs Bonestorm's 11.7M). Too little is
