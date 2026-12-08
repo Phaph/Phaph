@@ -74,6 +74,43 @@
     }
    ],
    "search_seconds": 635
+  },
+  "Spear": {
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Fangs of Frost",
+     "ascendancy": "Invoker",
+     "score": 279172,
+     "spec": {
+      "name": "Fangs of Frost Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Fangs of Frost",
+      "weapon_type": "Spear",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Glacial Lance",
+     "ascendancy": "Invoker",
+     "score": 248440,
+     "spec": {
+      "name": "Glacial Lance Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Glacial Lance",
+      "weapon_type": "Spear",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Fangs of Frost",
+      "boss_weapon_type": "Spear",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "search_seconds": 697
   }
  },
  "patch_file": "data/patches/1_0.json",
