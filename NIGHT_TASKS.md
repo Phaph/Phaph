@@ -879,6 +879,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        (PC_TODO, theories_1_0_pc.json: Arc, Shockburst, Eye of Winter, Spiral Volley -> theories_1_0/ on branch pc-dec8),
        message sent. Server: ~/theories10_stop.sh stops theories10 after its 3rd lead (Flameblast x2 + Lightning Conduit);
        then commit theories_1_0/ and run the report (lead_builds.py report). Merge pc-dec8 when the PC is done.
+   10:35 UTC: PC had NOT started job 7 (idle, no pc-dec8; nudged once). Hedge: ~/theories10b.sh (container theories10b,
+       4 cpus, log ~/theories10b.log) builds Spiral Volley then Eye of Winter -> data/breaker/theories_1_0_srv/. If the PC
+       never starts, Arc + Shockburst are left: run them the same way after theories10 stops (~/theories10b.sh with those names).
    (c) MORNING REPORT by ~14:00 UTC (7 am Mazatlan): LAUNCH_PREDICTIONS_1_0.md at repo root, plain words for Kyle:
        top predicted strong builds (with numbers, patched vs unpatched, each labelled estimate), the broken-build theories
        from pc-dec7 FINDINGS.md (Flameblast, Galvanic Rounds, Coward's Legacy + Pain Attunement, Spell Totem, Spiral Volley,
