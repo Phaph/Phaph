@@ -1,4 +1,9 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-09 ~00:50 UTC, Kyle: "make things accurate + optimise class build finding time". Live: engine 2026-12-09.1,
+  page 2026-12-09.1 (18f862a, suite 289 passed).** Wait texts are measured ranges (generate 20-60 min, guide 5-35).
+  Round 1 full support pass only for the class's own weapons; no-class-weapon requests relax at once. NOT measured yet:
+  the real time saved on a class prompt. Next speedup idea: the generate "Endgame check" took ~30+ of 55 min on Ranger.
+  ab75fin: Snap = Bonestorm and Plasma Blast = Rapid Shot both flagged, reserve rows building; then commit + report.
 - **12-08 ~22:10 UTC, Kyle: Lodestone visuals on the site, linked from home, indexable; main visual = the engine working live
   (server + PC: research, search, build, compare, tests, numbers).** Built, committed 6c8ed3f, NOT PUSHED (push deploys the page,
   which needs the API endpoint live first): /lodestone/live (api/app.py) fed by engine/tools/live_snapshot.py (cron every
