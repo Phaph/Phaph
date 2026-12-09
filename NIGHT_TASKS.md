@@ -1013,6 +1013,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        pins the exact base ('Base Type Id' line, in newItem) when parsing; checked: each of the 3 sceptres equips its own
        base on pobdev and latest. 'equipped' also returns base_id / base_implicit. Full suites: pobdev 291 passed,
        latest 291 passed. Committed (not deployed: no change on the live PoB except the sceptre names stay as before).
+   00:00 UTC 12-10, rate gap (probe9/10 in ~/trig): PoB's energy per crit = min(power x crit damage / ailment threshold,
+       power), same shape as ours; rate = Speed x DpsMultiplier, same as our hits/s (Rolling Slam 1.336 both). Difference:
+       PoB uses the UNMITIGATED per-type crit average (<Type>StoredCritAvg); we use mitigated AverageDamage. Rolling Slam vs
+       boss: unmitigated combined avg 1,325 vs AverageDamage 651 (x2.0 of the x5.9 gap). Does NOT explain Lightning Spear
+       (PoB x0.85 of ours though unmitigated is ~x2 higher): rest unexplained (gem-level energy? StoredCritAvg not readable
+       via calc; 'outputs' shows <Type>StoredCombinedAvg on 0.23.1). Stopped here: mid-gear rates are ~0.001-0.006 casts/s.
    Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle
