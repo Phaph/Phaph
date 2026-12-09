@@ -343,16 +343,19 @@ def _round1(req: dict, pool, stage: Stage, cands: list, scored, log, allowed=Non
     sup = base_supports(req)
     base = _prefilter(cands, pool, lambda c: evaluate(c, stage, req, tree=False, supports=sup))
     ok = [c for c in base if not c.error and c.score > 0]
-    keep = {id(c) for c in sorted(ok, key=lambda c: -c.score)[:keep_n]}
-    if allowed:
-        keep |= {id(c) for c in sorted((c for c in ok if allowed(c)), key=lambda c: -c.score)[:keep_n]}
-    keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.boss or 0))[:PREFILTER_ROLE]}
-    keep |= {id(c) for c in sorted(ok, key=lambda c: -(c.clear or 0))[:PREFILTER_ROLE]}
+    # With the class-weapon rule only the class's own weapons get the full search (2026-12-09: a Ranger search spent
+    # half its full passes on wands and staves it could never use). The others keep their no-support score, which
+    # is enough for the off-meta hint (it compares no-support scores, see _pre).
+    mine = [c for c in ok if allowed(c)] if allowed else ok
+    keep = {id(c) for c in sorted(mine, key=lambda c: -c.score)[:keep_n]}
+    keep |= {id(c) for c in sorted(mine, key=lambda c: -(c.boss or 0))[:PREFILTER_ROLE]}
+    keep |= {id(c) for c in sorted(mine, key=lambda c: -(c.clear or 0))[:PREFILTER_ROLE]}
     log(f"Round 1 prefilter: {len(keep)} of {len(cands)} options get the full support search")
     again = [Candidate(c.skill, c.weapon_type, c.weapon_subtype, c.offhand_type, c.cls, is_minion=c.is_minion,
                        totem=c.totem) for c in base if id(c) in keep]
     for a, c in zip(again, (c for c in base if id(c) in keep)):
         a._gear = None if getattr(c, "_gear_shared", False) else getattr(c, "_gear", None)
+        a._pre = c.score   # its no-support score
     # Options left out keep their no-support score: lower than a full one, so they rank below, never in place of, one.
     return list(pool.map(full, again)) + [c for c in base if id(c) not in keep]
 
@@ -668,7 +671,7 @@ def generate(req: dict, workers: int = 4, top_skills: int = 4, log=print, progre
         if result.get("off_meta_best"):
             o = result["off_meta_best"]
             about.append(f"Kept to the class's usual weapons. Off-meta would pick {o['skill']} with a {o['weapon']} "
-                         f"(about {o['gain']:.0%} more damage before passives): tick Off-meta to allow any weapon.")
+                         f"(about {o['gain']:.0%} more damage before passives and supports): tick Off-meta to allow any weapon.")
         result["searched"] = {k: v for k, v in tried.items() if not k.startswith("_")}
         result["relaxed"] = notes
         result["about"] = about
@@ -746,6 +749,10 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
     lock_req = {**req, "_class_close": True}   # the close weapons too: round 1 falls back to them when nothing else fits
     allowed = (lambda c: any(weapon_ok(lock_req, cl, a, c.weapon_type, c.weapon_subtype) for cl, a in ascs)) \
         if class_locked(req) else None
+    if allowed and not any(allowed(c) for c in round1):
+        # None of the matching skills can use the class's weapons: say so now, so the request is loosened at once
+        # (2026-12-09: "fire minion Ranger" scored 4 sceptre/wand options, then found no pairs in round 2).
+        raise ValueError(f"None of the matching skills use {base_class or 'the class'}'s weapons.")
     round1 = _round1(req, pool, stage, round1, scored, log, allowed)
     ok1 = sorted((c for c in round1 if not c.error and c.score > 0), key=lambda c: -c.score)
     # Class weapons (data/class_weapons.json): without Off-meta each class keeps to its own weapons. Round 1 keeps
@@ -757,9 +764,15 @@ def _search(req: dict, pool: ThreadPoolExecutor, top_skills: int, log, progress)
         if not kept:   # nothing on the intended weapons: allow the close ones as the main weapon
             req = {**req, "_class_close": True}
             kept = [c for c in ok1 if any(weapon_ok(req, cl, a, c.weapon_type, c.weapon_subtype) for cl, a in ascs)]
-        if kept and ok1 and ok1[0] not in kept and ok1[0].score > kept[0].score * 1.1:
-            off_meta_best = {"skill": ok1[0].skill, "weapon": weapon_key(ok1[0].weapon_type, ok1[0].weapon_subtype),
-                             "gain": round(ok1[0].score / kept[0].score - 1, 2)}
+        # Off-meta hint: the best option the rule kept out against the best kept one, both on their no-support
+        # score (_pre), since options the rule keeps out don't get the full search.
+        pre = lambda c: getattr(c, "_pre", None) or c.score
+        out = [c for c in ok1 if c not in kept]
+        if kept and out:
+            o, k = max(out, key=pre), max(kept, key=pre)
+            if pre(o) > pre(k) * 1.1:
+                off_meta_best = {"skill": o.skill, "weapon": weapon_key(o.weapon_type, o.weapon_subtype),
+                                 "gain": round(pre(o) / pre(k) - 1, 2)}
         ok1 = kept or ok1
     for c in ok1[:8]:
         log(f"  {c.skill:<26} {c.weapon_type:<14} {c.score:>12,.0f}")

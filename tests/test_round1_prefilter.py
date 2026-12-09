@@ -55,6 +55,7 @@ def test_class_weapons_get_their_own_cut(monkeypatch):
         generate._round1({}, pool, None, cands, lambda c, r: c, lambda *a: None, allowed=lambda c: c.weapon_type == "Bow")
     full = {k for k, s in calls if s is None}
     assert {f"s{i}" for i in range(10, 60)} <= full     # the best 50 bows
+    assert not any(cands[int(k[1:])].weapon_type == "Staff" for k in full)   # only the class's weapons (2026-12-09)
 
 
 def test_crashed_pob_gets_one_retry(monkeypatch):

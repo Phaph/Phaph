@@ -595,7 +595,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   // Where the engine lives. On phaphofbuilding.com the page comes from Cloudflare Pages (always up) and the engine
   // from the home PC through the tunnel at api.phaphofbuilding.com. Anywhere else (local runs, tests) the page and
   // the engine share one host.
-  const PAGE_VERSION = "2026-12-08.3";   // shown in the console, so a report can say which page a tab was running
+  const PAGE_VERSION = "2026-12-09.1";   // shown in the console, so a report can say which page a tab was running
   console.info("Whetstone page", PAGE_VERSION);
   const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
     ? "https://api.phaphofbuilding.com" : "";
@@ -1335,7 +1335,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
     try {
       let job = await api("/generate", req);
       if (!job.cached) work.startSearch();
-      job = await waitFor(job, job.cached ? "Loading" : req.deep ? "Deep search: about 10-15 minutes" : req.random ? "Rolling a random build: about 2 minutes" : "About 2-4 minutes for a new idea",
+      job = await waitFor(job, job.cached ? "Loading" : req.deep ? "Deep search: usually 15-45 minutes" : req.random ? "Rolling a random build: usually under 10 minutes" : "A new idea usually takes 20-60 minutes",
         (t, status) => { work.clock(t); setStatus(status === "queued" ? t : "", status === "queued"); },
         e => e.step === "round" ? work.round(e) : e.step === "candidate" ? work.candidate(e) : e.step === "relaxed" && work.relaxed(e));
       work.hide(); setStatus("");
@@ -1409,7 +1409,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
     };
     liveGuide = false; stagePicked = false;
     try {
-      job = await waitFor(job, job.cached ? "Loading guide" : "A few minutes",
+      job = await waitFor(job, job.cached ? "Loading guide" : "The guide usually takes 5-35 minutes; stages appear as they finish",
         (t, status) => { work.clock(t); setStatus(status === "queued" ? t : "", status === "queued"); },
         e => e.step === "stage_result" ? onStage(e) : work.guideEvent(e));
     } finally { work.hide(); }
@@ -1492,7 +1492,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
           blurb: "Each build gets its own Uber Endgame gear, passives, supports and spirit, so the fight is fair.", brain: false });
         heat(true);
         try {
-          job = await waitFor(job, job.cached ? "Loading" : "A few minutes",
+          job = await waitFor(job, job.cached ? "Loading" : "Usually 5-15 minutes",
             (t, status) => { work.clock(t); setStatus(status === "queued" ? t : "", status === "queued"); },
             e => work.guideEvent(e));
         } finally { work.hide(); heat(false); }
