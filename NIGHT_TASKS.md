@@ -1,5 +1,5 @@
 # START HERE (handoff, updated 2026-11-22 evening)
-- **12-09 10:40 UTC: task 75 (A) done (see task 75); PC work still PAUSED by Kyle. Next: next unticked task.**
+- **12-09 10:40 UTC: task 75 (A) done (see task 75); PC work still PAUSED by Kyle.** 10:50 UTC: 75 (B) started: ~/ab75b/run.sh (container ab75b, 6 cpus, patched 1_0) runs Spear normal, Spear deep, Staff deep searches -> ~/ab75b/<weapon>_<mode>.json, log ~/ab75b/run.log ('finished' at the end). Staff normal baseline = ~/ab75/Staff.json. Read: does deep (round 1b: 24 skills re-scored with trees) rank Twister (Spear) / Flameblast (Staff, own) in its top rows, and how much longer it takes. If yes: weapon_finalists searches with deep=True (tools only), no engine change needed.
 - **12-09 ~00:50 UTC, Kyle: "make things accurate + optimise class build finding time". Live: engine 2026-12-09.1,
   page 2026-12-09.1 (18f862a, suite 289 passed).** Wait texts are measured ranges (generate 20-60 min, guide 5-35).
   Round 1 full support pass only for the class's own weapons; no-class-weapon requests relax at once. NOT measured yet:
