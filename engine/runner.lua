@@ -484,12 +484,29 @@ function handlers.add_item(cmd)
 	return { name = name }
 end
 
+-- Item bases were keyed by display name up to PoB 0.24.0; PoB dev from 2026-12-09 (PoB #2652, "same name base
+-- types") keys them by GGG's base id, gives each a .name, and adds data.getItemBase(name) / data.itemBasesByName.
+-- These helpers work with both. For a name several bases share, only PoB's default one (first in its list) is listed.
+local function itemBaseByName(name)
+	if data.getItemBase then return data.getItemBase(name) end
+	return data.itemBases[name]
+end
+local function eachItemBase()
+	local out = {}
+	for key, base in pairs(data.itemBases) do
+		local name = base.name or key
+		local list = data.itemBasesByName and data.itemBasesByName[name]
+		if not list or list[1] == base then out[name] = base end
+	end
+	return pairs(out)
+end
+
 -- Item bases. types: list of item types ("Boots", "Ring", "One Handed Mace"...); max_level filters by level req.
 function handlers.bases(cmd)
 	local want = {}
 	for _, t in ipairs(cmd.types or {}) do want[t] = true end
 	local list = {}
-	for name, base in pairs(data.itemBases) do
+	for name, base in eachItemBase() do
 		local lvl = base.req and base.req.level or 0
 		if (not cmd.types or want[base.type]) and lvl <= (cmd.max_level or 100) and not base.hidden then
 			local tags = {}
@@ -507,7 +524,7 @@ end
 -- Affixes that can roll on a base, up to item level max_level.
 -- Weight rule: the first weightKey present in the base's tags decides the weight.
 function handlers.affixes(cmd)
-	local base = data.itemBases[cmd.base]
+	local base = itemBaseByName(cmd.base)
 	if not base then error("unknown base: " .. tostring(cmd.base)) end
 	local list = {}
 	local pool = base.type == "Jewel" and data.itemMods.Jewel or data.itemMods.Item
@@ -1471,7 +1488,7 @@ end
 -- CritChanceBase = .., AttackRateBase = ..}; req = {str = .., level = ..}. Items built afterwards use the new numbers.
 -- Undone by patch_reset.
 function handlers.patch_base(cmd)
-	local b = data.itemBases[cmd.name]
+	local b = itemBaseByName(cmd.name)
 	if not b then error("no base item called " .. tostring(cmd.name)) end
 	local done = {}
 	for _, part in ipairs({ "armour", "weapon", "req", "flask", "charm" }) do
@@ -2918,7 +2935,7 @@ function handlers.catalog_snapshot(cmd)
 	for _, item in pairs(main.uniqueDB.list) do
 		table.insert(uniques, { name = item.name, text = item.raw or "" })
 	end
-	for name, base in pairs(data.itemBases) do
+	for name, base in eachItemBase() do
 		if not base.hidden then
 			table.insert(bases, { name = name, type = base.type, subType = base.subType, text = ser(base) or "" })
 		end

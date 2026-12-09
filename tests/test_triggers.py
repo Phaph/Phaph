@@ -47,6 +47,24 @@ def test_energy_maths_bossing():
     assert e["estimate"] is True
 
 
+class TriggerAwarePoB(FakePoB):
+    """A PoB that models triggers itself (PoB #2589): the spell's damage already has the meta gem's 20% less."""
+    def calc(self, fields):
+        out = super().calc(fields)
+        if self.main == (2, 2):
+            # Firestorm-like: a DPS PoB didn't scale by its tiny trigger rate must not become a huge hit per cast
+            out = {"TotalDPS": 1200, "Speed": 0.0002, "AverageDamage": 800, "SkillTriggerRate": 0.0002}
+        return out
+
+
+def test_less_damage_not_taken_twice_when_pob_models_triggers():
+    e = cast_on_crit(TriggerAwarePoB(), 1, 2, mode="bossing", gem_level=20, rules=load_rules())
+    comet = e["spells"][0]
+    assert comet["damage_per_cast"] == pytest.approx(800)   # PoB's 800 as is, not 800 x 0.8
+    assert comet["pob_casts_per_sec"] == pytest.approx(0.0002)
+    assert e["casts_per_sec"] == pytest.approx(2 * 15.7 / 100)   # our energy maths unchanged
+
+
 def test_cooldown_caps_casts_and_mapping_uses_normal_monsters():
     rules = load_rules()
     rules["monster_power"]["unique_boss"] = 2000   # absurd energy: the cooldown must cap it

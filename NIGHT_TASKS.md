@@ -1,4 +1,5 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-09 18:55 UTC: task 77 (next-PoB readiness) started**: PoB dev (12-09) re-keys item bases (our crafting broke; fixed in runner.lua) and models triggers itself (triggers.py took the 20% less twice; fixed). Both fixed + committed (suites: pobdev 290/1 fail -> fixed, latest 291 passed). deepall (task 75) still running. pc-dec8b (job 8, 0.24.0 rehearsal) merged.
 - **12-09 10:40 UTC: task 75 (A) done (see task 75); PC work still PAUSED by Kyle.** 16:10 UTC: 75 (B) done: deep finalists better on Spear + Staff (Flameblast Gemling Staff #1, 38.1M boss, rests on the 'cooldown removed' reading); weapon_finalists deep by default. 16:25 UTC: RUNNING ~/ab75b/deepall.sh (container deepall, 6 cpus): deep finalists for every other weapon, resuming finalists_1_0_deep.json (saves per weapon; resumable if stopped), log ~/ab75b/deepall.log ('deepall exited' at the end). Guess ~20-30 h (~50 min search + ~2 h builds, 2 at a time, per weapon; not measured). Read each weapon as it lands; flag rows <50% own damage (ailments count as own) and any 'cooldown removed' skill.
 - **12-09 ~00:50 UTC, Kyle: "make things accurate + optimise class build finding time". Live: engine 2026-12-09.1,
   page 2026-12-09.1 (18f862a, suite 289 passed).** Wait texts are measured ranges (generate 20-60 min, guide 5-35).
@@ -974,6 +975,27 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        Stone of Lazhwar + Bloodbarrier block), losers (Infernalist -80%+, crit off the tree), what was NOT modelled
        (new tree / classes / gems, notes with no numbers, Interludes removed). Ask Kyle before publishing it anywhere
        (a private artifact is fine to offer). No ntfy before 8 am Mazatlan (15:00 UTC); one short ping after if done.
+
+77. [ ] (added 18:55 UTC 12-09, server) **Next-PoB readiness (the 1.0 PoB will likely carry PoB dev's 12-09 changes).**
+   PoB released nothing with 1.0 data yet (newest 0.24.0, 12-08). Image poe2-optimizer:pobdev = PoB dev 0ed218c (12-09 10:08 UTC).
+   Found by running our engine on it (~/trig/probe*.py):
+   (a) PoB #2652 ("same name base types", 12-09): item bases keyed by GGG id, not name. Our gear crafting died on it
+       ("could not parse item base": runner listed 'Metadata/.../FourQuarterstaff8Endgame' as a base name). FIXED in
+       runner.lua (itemBaseByName / eachItemBase, works on both layouts; one base per name, PoB's default).
+   (b) PoB #2589 (triggers, 12-09): PoB now models Cast on Crit / Thundergod / Cast on Elemental Ailment / support triggers
+       itself. The triggered spell's damage already has the 20% less, and triggers.py took it again (Comet per cast 387.03
+       -> 309.62). FIXED: no second 20% when PoB reports SkillTriggerRate; PoB's rate kept as pob_casts_per_sec. One
+       crit attack compared (Lightning Spear, mid gear): PoB 0.626 trigger DPS vs ours 0.694 (both 0.002 casts/s; tiny sample).
+       Not decided: switch to PoB's own trigger DPS instead of our energy estimate (Kyle-facing numbers; compare on real builds first).
+   (c) Same PR: ignite chance now counts flammability (Ice Strike attack 0.44% -> 10.52%), shock chance after mitigation
+       (lower). Builds near 100% ignite chance from other sources: not checked.
+   Full suite on pobdev (with (a) + first (b)): 290 passed, 1 failed: test_cast_on_crit_setup_is_kept_or_cleanly_removed. Cause:
+       with PoB's trigger rate as Speed, TotalDPS / Speed gave Firestorm 4,957,186 per cast (PoB doesn't scale its DPS by
+       the rate), so a +1015% Cast on Crit setup. FIXED: on a trigger-aware PoB, per cast = PoB's AverageDamage (equals
+       TotalDPS / rate for Snap, Comet; low for multi-hit spells). Now both PoBs pick Snap + Detonate Dead +2.4% on the
+       test Monk; test_triggers + that test pass on both (11 passed each).
+   Full suite on latest (0.23.1): 291 passed. COMMITTED (not deployed: on 0.23.1 both fixes take the old path).
+   Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber

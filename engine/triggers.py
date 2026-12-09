@@ -8,7 +8,8 @@ module adds the energy maths on top of PoB's own numbers:
     threshold ratio     = crit damage / enemy ailment threshold, at most the cap  (PoB gives both numbers)
     energy to fire      = 100 per second of base cast time, summed over the socketed spells
     casts per second    = crits per second x energy per crit / energy to fire  (cooldowns still apply)
-    trigger damage      = casts per second x each spell's damage per cast x 20% less (PoB, the spell)
+    trigger damage      = casts per second x each spell's damage per cast x 20% less (PoB, the spell; a PoB that
+                          models triggers itself already has the 20% less in the spell: it isn't taken twice)
 
 Every number that isn't PoB's lives in engine/data/trigger_rules.json with its source and a "verified" flag, so an
 in-game check (tools/trigger_check.py) can correct it without touching code. Results are Whetstone's estimate,
@@ -32,7 +33,8 @@ HIT_METAS = {"Thundergod's Wrath", "Fire Spell on Melee Hit"}
 # Where each of those comes from: the build must have it (2026-11-28: every sweep build got Fire Spell on Melee Hit).
 GRANTED_BY = {"Thundergod's Wrath": ("item", "Mjölner"),          # unique Torment Club
               "Fire Spell on Melee Hit": ("node", 22541)}         # Smith of Kitava's Heat of the Forge (0_4 and 0_5 trees)
-SPELL_FIELDS = ["TotalDPS", "Speed", "AverageDamage", "TotalDotDPS"]
+# SkillTriggerRate: PoB's own trigger rate, only in PoB versions that model triggers (PoB #2589, dev 2026-12-09 on).
+SPELL_FIELDS = ["TotalDPS", "Speed", "AverageDamage", "TotalDotDPS", "SkillTriggerRate"]
 
 
 def load_rules() -> dict:
@@ -117,13 +119,23 @@ def cast_on_crit(pob: PoB, attack_group: int, coc_group: int, mode: str = "bossi
     for s in spells:
         pob.send("set_main", group=coc_group, skill=actives.index(s) + 1)
         o = pob.calc(SPELL_FIELDS)
-        per_cast = (o.get("TotalDPS") or 0) / o["Speed"] if o.get("Speed") else (o.get("AverageDamage") or 0)
-        per_cast *= more
+        pob_rate = o.get("SkillTriggerRate")
+        if pob_rate is None:
+            # Older PoB scores the spell as cast by hand: damage per cast from its DPS, plus the meta gem's less damage.
+            per_cast = (o.get("TotalDPS") or 0) / o["Speed"] if o.get("Speed") else (o.get("AverageDamage") or 0)
+            per_cast *= more
+        else:
+            # A PoB that models triggers (PoB #2589) already has the less damage in the spell, and its Speed is its own
+            # tiny trigger rate. TotalDPS / that rate blows up for spells whose DPS PoB doesn't scale by it (Firestorm:
+            # 4,957,186 per cast, checked 12-09), so take the hit damage per cast (equal for Snap and Comet; low for
+            # spells with several hits per cast: the safe side).
+            per_cast = o.get("AverageDamage") or 0
         cd = info[s].get("cooldown")
         rate = min(casts_per_sec, 1 / cd) if cd else casts_per_sec
         trigger_dps += rate * per_cast
         per_spell.append({"spell": s, "base_cast_time": info[s]["cast_time"], "cooldown": cd,
-                          "damage_per_cast": per_cast, "casts_per_sec": rate, "dps": rate * per_cast})
+                          "damage_per_cast": per_cast, "casts_per_sec": rate, "dps": rate * per_cast,
+                          "pob_casts_per_sec": pob_rate})
     pob.send("set_main", group=attack_group)
     attack_dps = a.get("FullDPS") or a.get("TotalDPS") or 0
     return {
