@@ -1,30 +1,36 @@
-# Morning report, Tuesday 2026-12-08 (8 am Mazatlan)
+# Morning report: Wednesday 2026-12-09 (08:00 Mazatlan)
 
-## Your 1.0 predictions are ready
-The overnight plan (task 76) is done. **LAUNCH_PREDICTIONS_1_0.md** (repo root, "Short version" at the top) has the
-launch-day predictions. All numbers are estimates: old passive tree, no new classes or gems, notes without numbers left out.
-- Best for mapping: Bonestorm Infernalist / Lich (11.7-14.6M), Flameblast Infernalist 13.1M (one run), Rapid Shot Deadeye 10.7M.
-- Best for bosses: Comet Infernalist 14.3M, Flameblast Infernalist 13.9M, Comet Lich 11.4M.
-- Patch winners: Comet (boss about x2), Flameblast. Losers: Skyfall and Earthquake (about half), crit-ignite Infernalists.
-- Theories that flopped: Eye of Winter, Lightning Conduit, Flameblast on Gemling, Spiral Volley for bosses.
+## Night tasks (server session)
+- **Finished:** Task 75 part A. Staff and Crossbow now each have a real second-best build instead of a copy of the top one:
+  Snap Infernalist (Staff, boss 17.3M) and Shockburst Deadeye (Crossbow). Part B's search comparison
+  (normal search vs a deeper one, Spear and Staff) is done too.
+- **Running now:** the full builds for part B's deeper search. So far it has finished 2 Spear builds (Shield Wall Gemling:
+  1.83M clear / 2.02M boss; Wind Serpent's Fury Gemling: 1.87M clear / 3.50M boss). The Staff builds (Bonestorm Infernalist,
+  Flameblast Gemling) aren't done yet. Its result file isn't committed yet.
+- **PC work is still paused** (your call from 12-09 ~01:35 UTC). The PC's PoB 0.24.0 rehearsal (job 8) was told to stop; no reply seen.
+- **Waiting for Kyle:** nothing is blocked. Two open questions, both old: (1) build guides several times in different
+  orders for up to 39% more boss damage, at ~3x the time (Claude suggests: not by default); (2) whether Whetstone's
+  "classes keep their own weapons" rule should change once its cost is measured.
 
-## Server and PC overnight
-- The PC finished its whole patched run and the Flameblast re-run; that work is merged into main.
-- The PC never started its second job (job 7), so the server built those 4 theory builds itself. Nothing is running for task 76 now.
-- Waiting for Kyle: nothing blocking. Your call when you've read the report: publish it anywhere?
+## Messages held overnight
+- 11:12 (as written in the message): "Breaker queue finished: sweep (0 failed)." The queue log says the sweep ended at 10:12 UTC.
 
-## Nightly sweep (5 builds, today's game, not the 1.0 patch)
-- **5 of 5 finished, 0 of 5 passed every check.** No crashes, no timeouts.
-- Most common failure: "slow", all 5 (37-63 minutes per build; the target is 20). They were about 9-10% slower than
-  the same 5 builds on 12-03. My guess, not checked: the theory builds were running on the server at the same time.
-- Lich used only 5 skills at endgame and Shaman only 4. The Saturday sweep showed the same; nobody has looked into it yet.
-- Possible bug: the Amazon (Wind Serpent's Fury) went from 1.20M to 1.48M damage since 12-03 (+24%), while the
-  other 4 builds matched 12-03 exactly. Not checked why. It might be the Flameblast fix or another engine change.
+## Nightly sweep (4 builds, old 0.5 game data, PoB 0.23.1)
+- **4 of 4 finished, 0 crashed, 0 hung (no timeouts).** 0 of 4 passed every check.
+- **Only failure: "too slow"**, every build (37 to 63 minutes; the goal is 20).
+- Same 4 builds as last Thursday (12-04): Bonestorm Abyssal Lich 2.94M, Supercharged Slam Smith of Kitava 1.47M, Wind Serpent's Fury
+  Spirit Walker 1.41M: same damage as 12-04. Flicker Strike Martial Artist 1.12M, about 2% below 12-04's 1.14M (12-04 was only
+  written down rounded, so the exact change isn't known).
+- Build times went down 5% to 16% vs 12-04 (Lich 42 -> 40 min, Smith 43 -> 37, Spirit Walker 66 -> 63, Martial Artist 44 -> 37).
+- The sweep started 3 hours late (07:14 UTC) because it waited for a Breaker scan to finish.
+
+## Bugs or Lodestone leads
+- No new bug seen in the sweep. No new Lodestone lead last night; the deeper-search builds will say whether a deeper search finds
+  better Spear or Staff builds (not yet known).
 
 ## 3 most useful next steps
-1. Read the Short version of LAUNCH_PREDICTIONS_1_0.md and decide: keep it private, or publish (and where).
-2. Commit the "Interludes" to "Acts 5-6" rename. The edits are on the server but haven't been committed yet.
-3. Find out why the Amazon build's damage changed and why Lich and Shaman use fewer skills.
+1. When the deeper-search builds finish, compare them with the current Staff and Spear picks and decide whether the deeper search is worth its extra time.
+2. Decide when PC work resumes (it's paused). Job 8 (PoB 0.24.0 rehearsal) isn't finished or merged.
+3. Build speed is still the one check every build fails. The biggest known chunk is the endgame check (~30 of 55 min on a Ranger build).
 
-Not done this morning: `git pull` was blocked by this session's permissions, so this report may not include anything
-pushed after this machine last pulled.
+Not checked this morning: whether the PC replied to the pause, and the newest server commits (git pull was not allowed in this run).
