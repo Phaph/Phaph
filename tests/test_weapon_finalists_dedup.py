@@ -49,3 +49,11 @@ def test_duplicate_of_spots_a_finalist_that_is_another_finalists_build():
                             {"name": "Bonestorm", "share": 0.1}]}
     assert wf.duplicate_of("Flameblast | Infernalist", own, {"Bonestorm", "Flameblast"}) is None
     assert wf.duplicate_of("X | Y", {}, {"X"}) is None
+
+
+def test_without_above_drops_higher_picked_skills():
+    ranked = [{"skill": "Bonestorm"}, {"skill": "Snap"}, {"skill": "Bonestorm"}, {"skill": "Flameblast"}]
+    rows = [ranked[0], ranked[1], ranked[3]]
+    assert [r["skill"] for r in wf.without_above({"ranked": ranked}, rows, 0)["ranked"]] == \
+        ["Bonestorm", "Snap", "Bonestorm", "Flameblast"]
+    assert [r["skill"] for r in wf.without_above({"ranked": ranked}, rows, 2)["ranked"]] == ["Flameblast"]

@@ -11,6 +11,12 @@
   'fin exited' in ~/ab75/fin.log. PC job 8 (pc-dec8b) also still running (15/15 started both PoB versions), not merged.
   **~01:35 UTC 12-09, KYLE: PAUSE ALL PC WORK.** Sent to PC worker [901607] (stop job 8, push finished results, start
   nothing new). No reply seen yet. Send the PC nothing until Kyle says resume.
+  03:10 UTC 12-09: fin.log adds APR (Crossbow) and Coiling Bolts (Staff): ALL reserve rows fold into #1. Cause: plan_build
+  puts the #1 skill in as boss_skill (Bonestorm / Rapid Shot) on every lower row. FIX (tools only, 6 dedup tests pass):
+  weapon_finalists.without_above plans row i from the ranking minus the picked skills above it (checked on ~/ab75 searches:
+  Snap / Flameblast / Shockburst / Plasma Blast lose the borrowed boss skill). QUEUED: ~/ab75/fin2.sh (container ab75fin2,
+  starts when ab75fin exits) -> data/breaker/finalists_1_0_noborrow.json, log ~/ab75/fin2.log. Read: Staff #2 (Snap or
+  Flameblast alone) and Crossbow #2 as their own builds; then commit both .json files + reports, tick 75 (A).
 - **12-08 ~22:10 UTC, Kyle: Lodestone visuals on the site, linked from home, indexable; main visual = the engine working live
   (server + PC: research, search, build, compare, tests, numbers).** Built, committed 6c8ed3f, NOT PUSHED (push deploys the page,
   which needs the API endpoint live first): /lodestone/live (api/app.py) fed by engine/tools/live_snapshot.py (cron every

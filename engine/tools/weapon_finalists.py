@@ -69,6 +69,14 @@ def pick_rows(ranked: list[dict], w: str, top: int) -> list[dict]:
 RESERVE = 3   # task 75 (A): spare search rows per weapon, built when a finalist turns out to be another's build
 
 
+def without_above(res: dict, rows: list[dict], i: int) -> dict:
+    """The search result with the skills of the picked rows above row i taken out, so plan_build can't add them as
+    row i's boss / clear skill. finalists_1_0_reserve (12-09): every Staff row after Bonestorm got boss_skill Bonestorm
+    and came out mostly Bonestorm damage (Snap, Flameblast, Coiling Bolts), every Crossbow row after Rapid Shot the same."""
+    above = {r["skill"] for r in rows[:i]}
+    return {**res, "ranked": [r for r in res["ranked"] if r["skill"] not in above]}
+
+
 def duplicate_of(key: str, res: dict, skills: set[str]) -> str | None:
     """The other picked skill a full build's damage mostly comes from, else None. finalists_1_0: Snap's full build was
     100% Bonestorm (plan_build added Bonestorm as its clear skill), so Staff's second build was Bonestorm again."""
@@ -140,8 +148,9 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
                 res = generate(req, workers=workers, log=lambda *a: None)
                 rows = pick_rows(res["ranked"], w, top + RESERVE)
                 found["search"] = [{"skill": r["skill"], "ascendancy": r["ascendancy"], "score": round(r["score"]),
-                                  "spec": plan_build(res, ascendancy=r["ascendancy"], skill=r["skill"])["spec"]}
-                                 for r in rows]
+                                  "spec": plan_build(without_above(res, rows, i), ascendancy=r["ascendancy"],
+                                                     skill=r["skill"])["spec"]}
+                                 for i, r in enumerate(rows)]
                 found["search"], found["reserve"] = found["search"][:top], found["search"][top:]
             except Exception as e:  # noqa: BLE001
                 found["search"] = []
