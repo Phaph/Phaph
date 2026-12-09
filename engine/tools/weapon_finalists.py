@@ -102,7 +102,11 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
     was = {"patch_file": done.get("patch_file"), "reveal_gems": bool(done.get("reveal_gems"))}   # files before 12-05: neither key
     if done["weapons"] and was != game:   # resuming must not mix patched and unpatched builds in one file
         sys.exit(f"{out} was built on {was}, this run is {game}: use another --out")
-    done.update(game)
+    from lead_builds import pob_version
+    pob = pob_version()
+    if done["weapons"] and done.get("pob_version", pob) != pob:   # our own 1.0 export vs PoB's 1.0: never one file
+        sys.exit(f"{out} was built on PoB {done.get('pob_version')}, this run is PoB {pob}: use another --out")
+    done.update(game, pob_version=pob)
     lock = threading.Lock()
 
     def save():

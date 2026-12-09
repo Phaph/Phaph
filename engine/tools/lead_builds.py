@@ -31,6 +31,16 @@ LEADS = ENGINE / "data" / "breaker" / "leads.json"
 OUT = ENGINE / "data" / "breaker" / "lead_builds"
 
 
+def pob_version() -> str | None:
+    """The PoB version the engine runs (PoB's manifest), None if it can't start."""
+    try:
+        from pob import PoB
+        with PoB() as p:
+            return p.version
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")[:60]
 
@@ -101,6 +111,7 @@ def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1,
         rec["updated"] = time.strftime("%Y-%m-%d %H:%M")
         rec["patch_file"] = os.environ.get("PATCH_FILE") or None   # which game the numbers are for (Dec 7: patched vs not)
         rec["reveal_gems"] = os.environ.get("REVEAL_GEMS") == "1"
+        rec["pob_version"] = pob_version()   # which PoB: our 1.0 export vs PoB's own 1.0 must stay apart
         path.write_text(json.dumps(rec, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
