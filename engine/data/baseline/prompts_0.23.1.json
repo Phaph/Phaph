@@ -270,7 +270,38 @@
    "focus": {},
    "total_dps": 3666068,
    "off_theme": []
+  },
+  "block energy shield build": {
+   "prompt": "block energy shield build",
+   "read_as": [
+    "Focus: Energy shield",
+    "Focus: Block chance"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Infernalist",
+   "weapon": "Wand",
+   "seconds": 1072,
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Despair + Dialla's Desire, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Demon Form + Helbrym's Hide, Second Wind III, Cooldown Recovery II, Uhtred's Rite",
+    "Spellslinger + Energy Capacitor, Boundless Energy II, Energy Retention, Fluke, Cooldown Recovery II"
+   ],
+   "focus": {
+    "es": {
+     "value": 8624,
+     "target": 1000
+    },
+    "block": {
+     "value": 32,
+     "target": 30
+    }
+   },
+   "total_dps": 1798960,
+   "off_theme": []
   }
  },
- "updated": "2026-12-08 23:47"
+ "updated": "2026-12-09 00:05"
 }
