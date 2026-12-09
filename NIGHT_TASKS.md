@@ -17,6 +17,10 @@
   Snap / Flameblast / Shockburst / Plasma Blast lose the borrowed boss skill). QUEUED: ~/ab75/fin2.sh (container ab75fin2,
   starts when ab75fin exits) -> data/breaker/finalists_1_0_noborrow.json, log ~/ab75/fin2.log. Read: Staff #2 (Snap or
   Flameblast alone) and Crossbow #2 as their own builds; then commit both .json files + reports, tick 75 (A).
+  04:00 UTC: ab75fin stopped by me (last row Crossbow Ice Shards already borrowed Rapid Shot: known result); its 9 builds
+  committed as finalists_1_0_reserve.json/.txt (every non-#1 row = the #1 build). ab75fin2 STARTED 04:01 UTC (~6-9 h: 2 searches
+  ~1 h + 4 builds ~1-2 h each, 2 at a time). Note: Flameblast's MAP dps 15,545,166 > Bonestorm's 9,603,234 (dup check reads
+  boss sources only; its boss skill was Bonestorm): the no-borrow run shows Flameblast alone.
 - **12-08 ~22:10 UTC, Kyle: Lodestone visuals on the site, linked from home, indexable; main visual = the engine working live
   (server + PC: research, search, build, compare, tests, numbers).** Built, committed 6c8ed3f, NOT PUSHED (push deploys the page,
   which needs the API endpoint live first): /lodestone/live (api/app.py) fed by engine/tools/live_snapshot.py (cron every
