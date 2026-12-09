@@ -1008,6 +1008,11 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        one name 'Shrine Sceptre' now: eachItemBase keeps only PoB's default of the three; not handled). catalog_diff said
        1502 of 1510 bases reworked (PoB adds id / name / implicitLines): catalog_snapshot leaves those out -> 12 real
        (8 new Runeforged bases + Shrine Sceptre). Latest still 0 reworked. Files in data/baseline/pobdev_1209/.
+   22:50 UTC: same-name bases. Older PoBs kept one base per name (Lua table) except Shrine Sceptre's 3 suffixed ones;
+       pobdev lost 2 of those 3. runner.lua now lists same-name bases that differ by implicit as 'Name (implicit)' and
+       pins the exact base ('Base Type Id' line, in newItem) when parsing; checked: each of the 3 sceptres equips its own
+       base on pobdev and latest. 'equipped' also returns base_id / base_implicit. Full suites: pobdev 291 passed,
+       latest 291 passed. Committed (not deployed: no change on the live PoB except the sceptre names stay as before).
    Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle

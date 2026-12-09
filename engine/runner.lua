@@ -251,7 +251,9 @@ local function setMainGroup(index)
 end
 
 -- Older PoB versions (old-patch grading, task 40) parse the item in new(); newer ones in a method.
+local pinBase   -- set with the item base helpers below (a suffixed base name gets its "Base Type Id" line)
 local function newItem(raw)
+	if pinBase and raw then raw = pinBase(raw) end
 	local item = new("Item")
 	if item.Item then return item:Item(raw) end
 	return new("Item", raw)
@@ -486,19 +488,62 @@ end
 
 -- Item bases were keyed by display name up to PoB 0.24.0; PoB dev from 2026-12-09 (PoB #2652, "same name base
 -- types") keys them by GGG's base id, gives each a .name, and adds data.getItemBase(name) / data.itemBasesByName.
--- These helpers work with both. For a name several bases share, only PoB's default one (first in its list) is listed.
+-- These helpers work with both. Bases sharing a name that differ in their implicit (Shrine Sceptre: Purity of Fire /
+-- Ice / Lightning) are listed as "Name (implicit)", as older PoBs named them; for other shared names (older PoBs kept
+-- only one of them anyway) PoB's default (first in its list) is listed under the plain name.
+local suffixedCache
+local function suffixedBases()
+	if suffixedCache then return suffixedCache end
+	suffixedCache = {}
+	if data.itemBasesByName and data.getItemBaseDistinction then
+		for name, list in pairs(data.itemBasesByName) do
+			local visible = {}
+			for _, b in ipairs(list) do
+				if not b.hidden then table.insert(visible, b) end
+			end
+			if #visible > 1 then
+				for _, b in ipairs(visible) do
+					local d = data.getItemBaseDistinction(b, visible)
+					if d and not d:find("^Level ") and not d:find("^#") then suffixedCache[name .. " (" .. d .. ")"] = b end
+				end
+			end
+		end
+	end
+	return suffixedCache
+end
 local function itemBaseByName(name)
+	local s = suffixedBases()[name]
+	if s then return s end
 	if data.getItemBase then return data.getItemBase(name) end
 	return data.itemBases[name]
 end
 local function eachItemBase()
-	local out = {}
+	local out, taken = {}, {}
+	for sname, base in pairs(suffixedBases()) do
+		out[sname] = base
+		taken[base] = true
+	end
 	for key, base in pairs(data.itemBases) do
 		local name = base.name or key
 		local list = data.itemBasesByName and data.itemBasesByName[name]
-		if not list or list[1] == base then out[name] = base end
+		if (not list or list[1] == base) and not taken[base] then out[name] = base end
 	end
 	return pairs(out)
+end
+-- Item text naming a suffixed base ("Shrine Sceptre (Purity of Ice)"): PoB drops the suffix and would guess the base
+-- from the implicits; a "Base Type Id" line pins the exact one.
+pinBase = function(raw)
+	local s = suffixedBases()
+	if not next(s) then return raw end
+	local out, pinned = {}, false
+	for line in (raw .. "\n"):gmatch("([^\n]*)\n") do
+		table.insert(out, line)
+		if not pinned and s[line] and s[line].id then
+			table.insert(out, "Base Type Id: " .. s[line].id)
+			pinned = true
+		end
+	end
+	return table.concat(out, "\n")
 end
 
 -- Item bases. types: list of item types ("Boots", "Ring", "One Handed Mace"...); max_level filters by level req.
@@ -699,7 +744,8 @@ function handlers.equipped(cmd)
 		local item = slot.selItemId and build.itemsTab.items[slot.selItemId]
 		if item and not slot.nodeId then
 			slots[name] = { name = item.name, base = item.baseName, type = item.type, rarity = item.rarity, raw = item.raw,
-				subType = item.base and item.base.subType }
+				subType = item.base and item.base.subType, base_id = item.base and item.base.id,
+				base_implicit = item.base and item.base.implicit }
 		end
 	end
 	return { slots = slots }
