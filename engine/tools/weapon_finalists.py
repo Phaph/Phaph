@@ -4,7 +4,7 @@ shortlists its best TOP skill + ascendancy pairs (any class may use the weapon: 
 lock), and the finalists are ranked by full Uber Endgame builds. The answer to "what is the strongest build in the
 game", with every weapon given a fair chance. Weekly (server free time or the PC). Resumable.
 
-  python tools/weapon_finalists.py run [--only Bow,Staff] [--top 2] [--workers 6] [--builds 3] [--orders 3] [--out data/breaker/finalists.json]
+  python tools/weapon_finalists.py run [--only Bow,Staff] [--top 2] [--workers 6] [--builds 3] [--orders 3] [--deep] [--out data/breaker/finalists.json]
   python tools/weapon_finalists.py report data/breaker/finalists.json
 """
 from __future__ import annotations
@@ -90,9 +90,12 @@ def duplicate_of(key: str, res: dict, skills: set[str]) -> str | None:
     return None
 
 
-def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 3, orders: int = 3) -> None:
+def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 3, orders: int = 3,
+        deep: bool = False) -> None:
     """Each weapon's search uses `workers` processes; its finalists' full builds (one process each, the slow part) go to
-    a pool of `builds` and run beside the next weapon's search."""
+    a pool of `builds` and run beside the next weapon's search. `deep`: generate's deep search (round 1b re-scores 24
+    skills with trees; task 75 (B): it found Flameblast Gemling and Hexblast on Staff, Shield Wall / Wind Serpent's Fury
+    on Spear, all cut by the normal search)."""
     import threading
     from concurrent.futures import ThreadPoolExecutor
     from generate import generate, plan_build
@@ -104,9 +107,11 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
         sys.exit(f"{out} was built on {was}, this run is {game}: use another --out")
     from lead_builds import pob_version
     pob = pob_version()
+    if done["weapons"] and bool(done.get("deep")) != deep:   # deep and normal searches rank differently
+        sys.exit(f"{out} was searched with deep={bool(done.get('deep'))}, this run is deep={deep}: use another --out")
     if done["weapons"] and done.get("pob_version", pob) != pob:   # our own 1.0 export vs PoB's 1.0: never one file
         sys.exit(f"{out} was built on PoB {done.get('pob_version')}, this run is PoB {pob}: use another --out")
-    done.update(game, pob_version=pob)
+    done.update(game, pob_version=pob, deep=deep)
     lock = threading.Lock()
 
     def save():
@@ -146,7 +151,7 @@ def run(only: set[str] | None, top: int, workers: int, out: Path, builds: int = 
             try:
                 # PoB has no "Quarterstaff" type: it's a Staff with the Warstaff subtype. Search Staff, keep one kind.
                 pob_w = "Staff" if w == "Quarterstaff" else w
-                req = {"weapons": [pob_w], "_class_unlocked": True}
+                req = {"weapons": [pob_w], "_class_unlocked": True, **({"deep": True} if deep else {})}
                 if w == "Quarterstaff":   # staff spells outscore every attack, so a plain Staff search ranked none
                     req["kinds"] = ["Attack"]
                 res = generate(req, workers=workers, log=lambda *a: None)
@@ -214,7 +219,7 @@ def report(d: dict) -> str:
     if same:
         out.append("Not built again (any-weapon attacks, one build on the first weapon): "
                    + "; ".join(f"{k} on {w} (see {first})" for w, k, first in same))
-    out.append(f"Game: {d.get('patch_file') or 'unpatched'}{', REVEAL_GEMS' if d.get('reveal_gems') else ''}")
+    out.append(f"Game: {d.get('patch_file') or 'unpatched'}{', REVEAL_GEMS' if d.get('reveal_gems') else ''}{', deep search' if d.get('deep') else ''}")
     return "\n".join(out)
 
 
@@ -226,7 +231,8 @@ if __name__ == "__main__":
             int(a[a.index("--workers") + 1]) if "--workers" in a else 4,
             Path(a[a.index("--out") + 1]) if "--out" in a else OUT,
             int(a[a.index("--builds") + 1]) if "--builds" in a else 3,
-            int(a[a.index("--orders") + 1]) if "--orders" in a else 3)
+            int(a[a.index("--orders") + 1]) if "--orders" in a else 3,
+            "--deep" in a)
     elif a and a[0] == "report":
         print(report(json.loads(Path(a[1] if len(a) > 1 else OUT).read_text(encoding="utf-8"))))
     else:
