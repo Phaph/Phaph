@@ -9,6 +9,8 @@
   AND Flameblast (10,411,092, boss 839,094) both flagged = the Bonestorm build: plan_build adds Bonestorm as the clear skill
   to other Staff Infernalist builds, so the reserve thread may never find a non-Bonestorm #2 (finding, not fixed). Wait for
   'fin exited' in ~/ab75/fin.log. PC job 8 (pc-dec8b) also still running (15/15 started both PoB versions), not merged.
+  **~01:35 UTC 12-09, KYLE: PAUSE ALL PC WORK.** Sent to PC worker [901607] (stop job 8, push finished results, start
+  nothing new). No reply seen yet. Send the PC nothing until Kyle says resume.
 - **12-08 ~22:10 UTC, Kyle: Lodestone visuals on the site, linked from home, indexable; main visual = the engine working live
   (server + PC: research, search, build, compare, tests, numbers).** Built, committed 6c8ed3f, NOT PUSHED (push deploys the page,
   which needs the API endpoint live first): /lodestone/live (api/app.py) fed by engine/tools/live_snapshot.py (cron every
