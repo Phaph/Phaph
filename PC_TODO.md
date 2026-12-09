@@ -105,7 +105,7 @@ Order (most urgent first):
    Shockburst Rounds, Eye of Winter, Spiral Volley), patched. Commit + push after each lead; pc_report.sh as usual.
    The server builds the other theories_1_0.json leads (Flameblast x2, Lightning Conduit).
    CANCELLED 12-08: the server built all four (theories_1_0_srv/).
-8. **(added 12-08 ~21:30 UTC by the server) PoB update rehearsal on PoB 0.24.0** (released 12-08; still 0.5 data, newest
+8. **DONE (PC, pushed 12-09 01:39 UTC before the pause; merged by the server 12-09 18:45 UTC): suite 288 passed on 0.24.0, preflight ok (5 warnings), 14 of 15 prompts compared: no new failures (3 FAILs fail the same on 0.23.1), DPS moved on 3: tanky ignite Flameblast +14.2%, spear attack speed Fangs +11.0%, block ES Bonestorm -32.8% with ES 8,624 -> 12,382 (+44%; the optimiser traded damage for ES differently, my reading, not checked). Files: engine/data/baseline/pob024_*.txt.** (added 12-08 ~21:30 UTC by the server) PoB update rehearsal on PoB 0.24.0 (released 12-08; still 0.5 data, newest
    tree 0_5), so the 1.0 switch is a practised routine. Branch `pc-dec8b` off main. No app, no staging `up`, no tunnel:
    image + containers only.
    a. `docker build --build-arg POB_REF=21ac9e2b0a6bef4c2ff5bf0124a442c000b80bcc -t poe2-optimizer:pob024 .`
