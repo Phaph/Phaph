@@ -1,0 +1,16 @@
+Side by side, same engine code, PoB 0.23.1 (601768b) vs 0.24.0 (21ac9e2). 14 of 15 prompts (the 15th, 'highest dps build possible', still running at 01:40 UTC).
+The 3 FAILs in pob024_compare_14of15.txt fail the same way on 0.23.1: not caused by 0.24.0.
+crossbow crit bleed build        0.23.1 ok   Flash Grenade Gemling Legionnaire 512,005 | 0.24.0 ok   Flash Grenade Gemling Legionnaire 512,005 | +0.0%
+lightning minion build           0.23.1 ok   Skeletal Storm Mage Lich 48,847 | 0.24.0 ok   Skeletal Storm Mage Lich 48,847 | +0.0%
+dagger bleed build               0.23.1 FAIL Fragments Of The Past Invoker 1,571,350 | 0.24.0 FAIL Fragments Of The Past Invoker 1,571,350 | +0.0%
+cast on crit fire spells         0.23.1 FAIL Snap Infernalist 4,418,643 | 0.24.0 FAIL Snap Infernalist 4,418,643 | +0.0%
+poison bow build                 0.23.1 FAIL Rain of Arrows Amazon 569,048 | 0.24.0 FAIL Rain of Arrows Amazon 569,105 | +0.0%
+tanky ignite build               0.23.1 ok   Flameblast Infernalist 4,813,030 | 0.24.0 ok   Flameblast Infernalist 5,497,899 | +14.2%
+cold spell build                 0.23.1 ok   Skyfall Infernalist 10,694,822 | 0.24.0 ok   Skyfall Infernalist 10,694,822 | +0.0%
+two hand mace slam warrior       0.23.1 ok   Earthquake Titan 1,581,876 | 0.24.0 ok   Earthquake Titan 1,581,876 | +0.0%
+spear attack speed build         0.23.1 ok   Fangs of Frost Ritualist 902,043 | 0.24.0 ok   Fangs of Frost Ritualist 1,001,258 | +11.0%
+chaos damage over time witch     0.23.1 ok   Essence Drain Blood Mage 1,163,308 | 0.24.0 ok   Essence Drain Blood Mage 1,163,308 | +0.0%
+warcry build                     0.23.1 ok   Bonestorm Infernalist 3,666,068 | 0.24.0 ok   Bonestorm Infernalist 3,666,068 | +0.0%
+block energy shield build        0.23.1 ok   Bonestorm Infernalist 1,798,960 | 0.24.0 ok   Bonestorm Infernalist 1,208,463 | -32.8%
+lightning arrow with heralds     0.23.1 ok   Lightning Arrow Deadeye 538,227 | 0.24.0 ok   Lightning Arrow Deadeye 538,227 | +0.0%
+minion build for a new player    0.23.1 ok   Skyfall Infernalist 10,694,822 | 0.24.0 ok   Skyfall Infernalist 10,694,822 | +0.0%

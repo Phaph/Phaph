@@ -1,0 +1,9 @@
+PoB 0.24.0: 395 skills, 567 supports, 1505 bases, 441 uniques, 8 classes
+data files: trade check Forbidden Rites 2026-11-15, prices Forbidden Rites 2026-11-14T06:12Z (refresh both for a new league)
+WARN  data/class_weapons.json: classes PoB doesn't have: Shadow
+WARN  unique prices: 1 names PoB doesn't have (Mjölner). Run tools/fetch_prices.py.
+WARN  base pictures: 2 names PoB doesn't have (Fists of Stone, Shrine Sceptre). Run tools/fetch_bases.py.
+WARN  gem pictures: 47 names PoB doesn't have (Companion: Antlion Charger, Companion: Blood-fevered Tuskbeast, Companion: Bloodthief Wasp, Companion: Bramble Ape, Companion: Bramble Hulk, Companion: Bramble Rhoa, Companion: Brimstone Crab, Companion: Brine Maiden ...). Run tools/fetch_icons.py.
+WARN  unique pictures: 4 names PoB doesn't have (Bluetongue, Mjölner, Redbeak, Winter's Bite). Run tools/fetch_icons.py.
+preflight: ok (0 errors, 5 warnings)
+exit=0

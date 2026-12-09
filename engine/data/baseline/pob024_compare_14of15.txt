@@ -1,0 +1,20 @@
+PoB 0.23.1 -> 0.24.0
+ok   crossbow crit bleed build: Flash Grenade Gemling Legionnaire
+ok   lightning minion build: Skeletal Storm Mage Lich
+FAIL dagger bleed build: Fragments Of The Past Invoker
+       bleed only 0% of damage
+       relaxed: ['No build got most of its damage from bleed, so builds where bleed is a smaller part were allowed.', "No bleed build worked with these choices, so bleed isn't required."]
+FAIL cast on crit fire spells: Snap Infernalist
+       relaxed: ["Cast on Critical is kept with the main spell socketed in it. How often it triggers isn't modelled yet, so the damage shown is the spell cast normally."]
+FAIL poison bow build: Rain of Arrows Amazon
+       relaxed: ['No build got most of its damage from poison, so builds where poison is a smaller part were allowed.']
+ok   tanky ignite build: Flameblast Infernalist
+ok   cold spell build: Skyfall Infernalist
+ok   two hand mace slam warrior: Earthquake Titan
+ok   spear attack speed build: Fangs of Frost Ritualist
+ok   chaos damage over time witch: Essence Drain Blood Mage
+ok   warcry build: Bonestorm Infernalist
+ok   block energy shield build: Bonestorm Infernalist
+ok   lightning arrow with heralds: Lightning Arrow Deadeye
+ok   minion build for a new player: Skyfall Infernalist
+3 of 14 prompts don't deliver what was asked
