@@ -1004,6 +1004,10 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        setup to replay (checked the jobs DB). Recommendation (Claude's, not decided): when the 1.0 PoB lands, show PoB's
        own trigger rate (maintained, checked against the wiki by PoB's devs; ours has unverified rules) and keep ours as
        the fallback for older PoBs. Not built yet: the multi-hit gap (Galvanic / Rolling Slam) is not explained.
+   21:00 UTC: preflight on pobdev ok (0 errors, 6 warnings; new: 3 'Shrine Sceptre (Purity of X)' trade-check names are
+       one name 'Shrine Sceptre' now: eachItemBase keeps only PoB's default of the three; not handled). catalog_diff said
+       1502 of 1510 bases reworked (PoB adds id / name / implicitLines): catalog_snapshot leaves those out -> 12 real
+       (8 new Runeforged bases + Shrine Sceptre). Latest still 0 reworked. Files in data/baseline/pobdev_1209/.
    Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle

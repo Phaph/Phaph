@@ -2937,7 +2937,13 @@ function handlers.catalog_snapshot(cmd)
 	end
 	for name, base in eachItemBase() do
 		if not base.hidden then
-			table.insert(bases, { name = name, type = base.type, subType = base.subType, text = ser(base) or "" })
+			-- PoB #2652 adds id / name / implicitLines to every base: left out, so a snapshot from an older PoB
+			-- doesn't read as 1,500 reworked bases (only real number changes should show).
+			local plain = {}
+			for k, v in pairs(base) do
+				if k ~= "id" and k ~= "name" and k ~= "implicitLines" then plain[k] = v end
+			end
+			table.insert(bases, { name = name, type = base.type, subType = base.subType, text = ser(plain) or "" })
 		end
 	end
 	local tree = build.spec.tree

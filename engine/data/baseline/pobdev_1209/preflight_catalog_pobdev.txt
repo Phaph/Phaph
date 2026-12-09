@@ -1,0 +1,37 @@
+PoB 0.24.0: 395 skills, 567 supports, 1510 bases, 441 uniques, 8 classes
+data files: trade check Forbidden Rites 2026-11-15, prices Forbidden Rites 2026-11-14T06:12Z (refresh both for a new league)
+WARN  data/class_weapons.json: classes PoB doesn't have: Shadow
+WARN  unique prices: 1 names PoB doesn't have (Mjölner). Run tools/fetch_prices.py.
+WARN  base pictures: 1 names PoB doesn't have (Fists of Stone). Run tools/fetch_bases.py.
+WARN  gem pictures: 47 names PoB doesn't have (Companion: Antlion Charger, Companion: Blood-fevered Tuskbeast, Companion: Bloodthief Wasp, Companion: Bramble Ape, Companion: Bramble Hulk, Companion: Bramble Rhoa, Companion: Brimstone Crab, Companion: Brine Maiden ...). Run tools/fetch_icons.py.
+WARN  unique pictures: 4 names PoB doesn't have (Bluetongue, Mjölner, Redbeak, Winter's Bite). Run tools/fetch_icons.py.
+WARN  trade check: 3 names PoB doesn't have (Shrine Sceptre (Purity of Cold), Shrine Sceptre (Purity of Fire), Shrine Sceptre (Purity of Lighting)). Run tools/fetch_bases.py.
+preflight: ok (0 errors, 6 warnings)
+exit=0
+PoB 0.23.1 (snapshot 2026-11-15)  ->  PoB 0.24.0 (installed)
+
+== skill gems: 0 new, 1 removed, 1 reworked
+  removed: Unleash
+
+== support gems: 1 new, 0 removed, 0 reworked
+  new: Unleash
+
+== uniques: 0 new, 0 removed, 274 reworked
+
+== item bases: 8 new, 3 removed, 1502 reworked
+  new: Runeforged Crescent Quarterstaff, Runeforged Fur Plate, Runeforged Gothic Quarterstaff, Runeforged Lace Hood, Runeforged Long Quarterstaff, Runeforged Steelpoint Quarterstaff, Runeforged Wrapped Quarterstaff, Shrine Sceptre
+  removed: Shrine Sceptre (Purity of Cold), Shrine Sceptre (Purity of Fire), Shrine Sceptre (Purity of Lighting)
+
+== tree notables, keystones, ascendancy nodes: 0 new, 0 removed, 0 reworked
+
+== skill tag changes (4): Artillery Ballista: ['Area', 'Attack', 'AttackInPlace', 'AttackInPlaceIsDefault', 'Bow', 'GroundTargetedProjectile', 'ProjectileNoCollision', 'ProjectileNumber', 'ProjectileSpeed', 'Rain', 'RangedAttack', 'Sustained', 'UsedByProxy', 'UsedByTotem']; Dark Effigy: ['Area', 'AreaSpell', 'AttackInPlace', 'Damage', 'Projectile', 'ProjectileNoCollision', 'ProjectilesNumberModifiersNotApplied', 'Spell', 'UsedByProxy', 'UsedByTotem']; Shockwave Totem: ['Area', 'Attack', 'AttackInPlace', 'Melee', 'Nova', 'Slam', 'UsedByProxy', 'UsedByTotem']; Siege Ballista: ['Area', 'Attack', 'AttackInPlace', 'AttackInPlaceIsDefault', 'Barrageable', 'CannotChain', 'Fire', 'Projectile', 'RangedAttack', 'Sustained', 'UsedByProxy', 'UsedByTotem']
+
+== classes and ascendancies
+
+== tree 0_5 -> 0_5: node counts {'AscendClassStart': 22, 'ClassStart': 6, 'Keystone': 33, 'Normal': 3274, 'Notable': 1193, 'OnlyImage': 368, 'Socket': 18} -> {'AscendClassStart': 22, 'ClassStart': 6, 'Keystone': 33, 'Normal': 3274, 'Notable': 1193, 'OnlyImage': 368, 'Socket': 18}
+
+== for our code
+  new skill tags no prompt word reaches (generate.KIND_TYPES / prompt.KINDS): ['UsedByProxy', 'UsedByTotem']
+  skill tags gone: none
+  run tools/preflight.py for every name the engine uses
+exit=0
