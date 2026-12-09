@@ -4,6 +4,11 @@
   Round 1 full support pass only for the class's own weapons; no-class-weapon requests relax at once. NOT measured yet:
   the real time saved on a class prompt. Next speedup idea: the generate "Endgame check" took ~30+ of 55 min on Ranger.
   ab75fin: Snap = Bonestorm and Plasma Blast = Rapid Shot both flagged, reserve rows building; then commit + report.
+  01:30 UTC 12-09 (still running, 7 h): fin.log so far: Crossbow Rapid Shot Deadeye clear 10,678,553; Shockburst (8,180,701)
+  AND Plasma Blast (7,242,037) both flagged = the Rapid Shot build. Staff Bonestorm Infernalist 14,627,210; Snap (12,405,920)
+  AND Flameblast (10,411,092, boss 839,094) both flagged = the Bonestorm build: plan_build adds Bonestorm as the clear skill
+  to other Staff Infernalist builds, so the reserve thread may never find a non-Bonestorm #2 (finding, not fixed). Wait for
+  'fin exited' in ~/ab75/fin.log. PC job 8 (pc-dec8b) also still running (15/15 started both PoB versions), not merged.
 - **12-08 ~22:10 UTC, Kyle: Lodestone visuals on the site, linked from home, indexable; main visual = the engine working live
   (server + PC: research, search, build, compare, tests, numbers).** Built, committed 6c8ed3f, NOT PUSHED (push deploys the page,
   which needs the API endpoint live first): /lodestone/live (api/app.py) fed by engine/tools/live_snapshot.py (cron every
