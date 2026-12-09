@@ -4,7 +4,7 @@ shortlists its best TOP skill + ascendancy pairs (any class may use the weapon: 
 lock), and the finalists are ranked by full Uber Endgame builds. The answer to "what is the strongest build in the
 game", with every weapon given a fair chance. Weekly (server free time or the PC). Resumable.
 
-  python tools/weapon_finalists.py run [--only Bow,Staff] [--top 2] [--workers 6] [--builds 3] [--orders 3] [--deep] [--out data/breaker/finalists.json]
+  python tools/weapon_finalists.py run [--only Bow,Staff] [--top 2] [--workers 6] [--builds 3] [--orders 3] [--normal] [--out data/breaker/finalists.json]
   python tools/weapon_finalists.py report data/breaker/finalists.json
 """
 from __future__ import annotations
@@ -232,7 +232,7 @@ if __name__ == "__main__":
             Path(a[a.index("--out") + 1]) if "--out" in a else OUT,
             int(a[a.index("--builds") + 1]) if "--builds" in a else 3,
             int(a[a.index("--orders") + 1]) if "--orders" in a else 3,
-            "--deep" in a)
+            "--normal" not in a)   # deep by default since task 75 (B), 12-09: better finalists on Spear and Staff
     elif a and a[0] == "report":
         print(report(json.loads(Path(a[1] if len(a) > 1 else OUT).read_text(encoding="utf-8"))))
     else:
