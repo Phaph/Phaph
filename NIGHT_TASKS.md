@@ -997,6 +997,13 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Full suite on latest (0.23.1): 291 passed. COMMITTED (not deployed: on 0.23.1 both fixes take the old path).
    NOTE: commit 5552fc0's message says 'pobdev 291 after fix': wrong, only 11 trigger tests were re-run on pobdev after the
    Firestorm fix. Full pobdev re-run (19:02-19:42 UTC, all fixes): 291 passed, 0 failed.
+   20:40 UTC RATE CHECK (data/baseline/pobdev_1209/rates_pobdev.jsonl, probe6.py): Cast on Crit + Comet on 12 attacks,
+       crafted mid gear (crit 5-12%), PoB dev's own trigger rate / ours: bossing x0.66-x1.86 on 8, x5.76 Galvanic Shards,
+       x5.90 Rolling Slam; mapping x0.38-x1.94. Two quarterstaff attacks 0 crit: real data (Dreaming Quarterstaff
+       CritChanceBase 0; the crafter picks it when crit isn't scored), not a bug. No saved live guide has a Cast on X
+       setup to replay (checked the jobs DB). Recommendation (Claude's, not decided): when the 1.0 PoB lands, show PoB's
+       own trigger rate (maintained, checked against the wiki by PoB's devs; ours has unverified rules) and keep ours as
+       the fallback for older PoBs. Not built yet: the multi-hit gap (Galvanic / Rolling Slam) is not explained.
    Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle
