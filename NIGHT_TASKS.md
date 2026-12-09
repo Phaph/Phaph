@@ -996,7 +996,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        test Monk; test_triggers + that test pass on both (11 passed each).
    Full suite on latest (0.23.1): 291 passed. COMMITTED (not deployed: on 0.23.1 both fixes take the old path).
    NOTE: commit 5552fc0's message says 'pobdev 291 after fix': wrong, only 11 trigger tests were re-run on pobdev after the
-   Firestorm fix. Full pobdev re-run started ~19:05 UTC -> ~/trig/suite_pobdev.log.
+   Firestorm fix. Full pobdev re-run (19:02-19:42 UTC, all fixes): 291 passed, 0 failed.
    Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle
