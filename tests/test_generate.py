@@ -85,6 +85,25 @@ def test_conditions_follow_what_the_build_does(pob):
     assert "conditionKilledRecently" in {a["var"] for a in pob.auto_config("mapping")}
 
 
+def test_ailment_uptime_is_a_share_of_time_not_expected_applications(pob):
+    """A 23% shock at 0.58 uses/s lasting 8 s is up ~70% (1 - 0.77^4.6), not 'c x n' = 106% (Skyfall, 2026-12-10)."""
+    pob.new()
+    pob.set_class("Huntress", "Amazon")
+    pob.set_level(90)
+    pob.add_item(SPEAR)
+    pob.add_skill(["Rake"])
+    pob.auto_config("bossing")
+    r = pob.send("ailment_rates")
+    checked = 0
+    for name, a in r["ailments"].items():
+        c, n = min(a["chance"] / 100, 1), r["speed"] * a["duration"]
+        want = 0 if c <= 0 or n <= 0 else min(n, 1) if c >= 1 else 1 - (1 - c) ** n
+        assert a["uptime"] == pytest.approx(want, abs=1e-6), name
+        assert a["uptime"] <= 1
+        checked += c > 0
+    assert checked, "Rake should have some ailment chance to check"
+
+
 def test_spirit_adds_a_buff_within_budget(pob, monk, catalog):
     before = pob.calc(["FullDPS", "TotalDPS", "SpiritUnreserved"])
     chosen = optimise_spirit(pob, catalog, log=lambda *a: None)

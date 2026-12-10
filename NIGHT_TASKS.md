@@ -1104,7 +1104,17 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        Likely (guess, not checked) the re-keyed base list (eachItemBase) gives the crafter different base candidates on
        pobdev, and the 0.23.1 crafter misses better bases it could use. Why 0.23.1 didn't take Demon Form: not checked.
        So for 1.0: same build = same numbers; expect different (here better) build choices, not a math change.
-   Left: why the 0.23.1 crafter/setup search misses this build (worth ~2.4x on Skyfall; next step: craft gear for the
+       00:00 UTC 12-11 CAUSE of the rest (probe14-16, files in data/baseline/pobdev_1209/): swapping parts of the pobdev
+       build into the 0.23.1 one: items x1.04, tree x1.15, CONFIG x1.36 = 'enemy Shocked' assumed on pobdev only. Rule
+       bug: auto_config kept an ailment 'up' when chance x uses/s x duration >= 0.9 (expected applications, not uptime):
+       23% shock x 0.578/s x 8 s = 1.06 -> 'up 100%', really 1 - 0.77^4.62 = 70%. FIXED in runner.lua (ailmentUptime:
+       1 - (1-c)^n, or min(1, n) when every hit applies it; ailment_rates returns uptime) + test. pobdev Skyfall build
+       25,193,577 -> 16,795,718. Effect on 171 saved builds (uptime_fix_saved_builds.txt): 140 same, 31 lose a condition,
+       17 lose DPS x0.68-x0.97 (13 of them Shock, x0.68-x0.89). CAVEAT: the rate is still uses/s x chance per hit; a
+       skill hitting several times per use gets more chances than counted (old and new rule alike), so for multi-hit
+       skills the new rule may be too strict. Not checked: a hits-per-use field in PoB output. Suites latest 297, pobdev 297
+       passed; LIVE as engine 2026-12-11.1.
+   Left: multi-hit skills' ailment rate (see caveat); why the 0.23.1 crafter/setup search misses this build (worth ~2.4x on Skyfall; next step: craft gear for the
    latest spec on both PoBs and diff the base candidates); Spellslinger kept with 0 DPS; decide PoB's trigger DPS vs ours
    on real builds (on the 1.0 PoB).
 

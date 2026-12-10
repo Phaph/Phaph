@@ -1830,6 +1830,17 @@ local MANAGED_VARS = {
 }
 for _, vars in pairs(AILMENT_VARS) do for _, v in ipairs(vars) do table.insert(MANAGED_VARS, v) end end
 
+-- Share of the time an ailment is up: n = uses per second x duration hits land while one application lasts, each
+-- applying it with chance c. Sure every hit (c >= 100%): up min(1, n). Otherwise up 1 - (1 - c)^n, the chance that at
+-- least one of the last n hits applied it. Before 2026-12-10 this was c x n (the expected applications per duration),
+-- which called a 23% shock at 0.58 casts/s and 8 s "up 100%" (really ~70%): Skyfall Infernalist got Shocked for free.
+local function ailmentUptime(chancePct, speed, duration)
+	local c, n = math.min((chancePct or 0) / 100, 1), (speed or 0) * (duration or 0)
+	if c <= 0 or n <= 0 then return 0 end
+	if c >= 1 then return math.min(n, 1) end
+	return 1 - (1 - c) ^ n
+end
+
 local function buildText()
 	-- Everything the build "says": allocated passives, equipped item mods, gem descriptions.
 	local parts = {}
@@ -1861,7 +1872,8 @@ function handlers.ailment_rates(cmd)
 	for _, a in ipairs({ "Shock", "Poison", "Ignite", "Chill", "Bleed" }) do
 		local chance = hand[a .. "ChancePerHit"] or hand[a .. "ChanceOnHit"] or hand[a .. "Chance"]
 			or out[a .. "ChancePerHit"] or out[a .. "ChanceOnHit"] or out[a .. "Chance"] or 0
-		res.ailments[a] = { chance = chance, duration = hand[a .. "Duration"] or out[a .. "Duration"] or AILMENT_DEFAULT_DURATION[a] }
+		local duration = hand[a .. "Duration"] or out[a .. "Duration"] or AILMENT_DEFAULT_DURATION[a]
+		res.ailments[a] = { chance = chance, duration = duration, uptime = ailmentUptime(chance, hand.Speed or out.Speed or 0, duration) }
 	end
 	if cmd.debug then
 		res.keys = {}
@@ -1918,7 +1930,8 @@ function handlers.auto_config(cmd)
 				local chance = src[ailment .. "ChancePerHit"] or src[ailment .. "ChanceOnHit"] or 0
 				local perSec = chance / 100 * (src.Speed or 0)
 				local duration = src[ailment .. "Duration"] or AILMENT_DEFAULT_DURATION[ailment]
-				if perSec * duration > uptime then uptime, rate = perSec * duration, perSec end
+				local up = ailmentUptime(chance, src.Speed or 0, duration)
+				if up > uptime then uptime, rate = up, perSec end
 			end
 			if uptime >= 0.9 then
 				for _, v in ipairs(vars) do
