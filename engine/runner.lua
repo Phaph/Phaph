@@ -398,7 +398,10 @@ end
 -- counts it as a steady hit: in a saved Earthquake Titan (finalists_67) it was as big as Earthquake itself (162,971
 -- vs 165,197 DPS, 38% of the total), in 27 saved builds. Being hit isn't something a build keeps up (only kept-up
 -- conditions count), so it does no damage here; Wind Dancer's evasion still counts (defence.py).
-for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer" }) do
+-- Magma Barrier's Magma Spray: fires only on a shield block once the shield is fully imbued (being hit again), but PoB
+-- lists it as a damage source (up to 18% of saved builds' DPS, 12-10 audit). Zeroed for the same reason; the block
+-- chance still counts.
+for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer" }) do
 	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
 		set.baseMods = set.baseMods or {}
 		local m = modLib.createMod("Damage", "MORE", -100)

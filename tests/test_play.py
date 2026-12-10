@@ -92,6 +92,15 @@ def test_gale_force_is_not_dps(pob, two):
     assert "Gale Force" not in {x["name"] for x in pob.dps_sources()}
 
 
+def test_magma_spray_is_not_dps(pob, two):
+    # Magma Barrier's Magma Spray fires only when you block with the shield fully imbued: runner.lua zeroes it
+    # (its block chance still counts).
+    pob.add_item("Rarity: Rare\nTest Shield\nBraced Tower Shield\n+100 to Armour")
+    pob.add_skill(["Magma Barrier"], main=False, full_dps=True)
+    pob.use_full_dps()
+    assert "Magma Spray" not in {x["name"] for x in pob.dps_sources()}
+
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")

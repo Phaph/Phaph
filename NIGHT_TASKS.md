@@ -25,6 +25,11 @@
   In the game (game data, not tested): 1 volcano, a fire every 0.5 s, +2 fragments per eruption. If the interval doesn't scale
   with attack speed, PoB overrates the steady part ~2.2x; the eruption fragments on recast (2.697 casts/s x 2) are not counted by
   PoB at all, which could cancel some of it. NOT CHANGED: needs the 1.0 PoB / game rule before zeroing or re-rating.
+  14:25 UTC Magma Spray (Magma Barrier, fires only on a shield block when fully imbued = being hit, like Gale Force):
+  zeroed in runner.lua (MagmaSprayPlayer) + test_magma_spray_is_not_dps (failed before the fix: PoB listed it as a source).
+  Suites latest 294 passed, pobdev 294 passed; LIVE as engine 2026-12-10.3 (14:40 UTC, /health checked).
+  Still open: Caltrops (enemy steps on it; on a boss the projectiles hit instead of ending flight: rate unknown), Armour
+  Explosion (once per FULL armour break: rate depends on break time, engine has handlers.armour_break; not wired).
   'dagger bleed build' FAIL (0% bleed on 0.23.1, 0.24.0 and pobdev alike): no dagger-own skill in the 0.x data (all 20
   dagger skills allow 11+ weapon types), so it can't pass until 1.0 data. Not an engine bug.
   base77 given 6 cpus at 11:00 UTC (4 of 15 prompts done in 3 h 10 min on 3 cpus).
