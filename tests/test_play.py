@@ -85,6 +85,13 @@ def test_voltaic_barrier_beam_is_not_dps(pob, two):
     assert "Voltaic Barrier" in names and "" not in names
 
 
+def test_gale_force_is_not_dps(pob, two):
+    # Wind Dancer's Gale Force fires only when you are hit: runner.lua zeroes it (its evasion buff still counts).
+    pob.add_skill(["Wind Dancer"], main=False, full_dps=True)
+    pob.use_full_dps()
+    assert "Gale Force" not in {x["name"] for x in pob.dps_sources()}
+
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")

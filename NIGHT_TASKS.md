@@ -7,6 +7,11 @@
   Dagger row's boss DPS; it fires only on projectiles shot through the wall (melee build: none). Now zeroed like Fiery
   Death. Row's boss without it ~461,660 (estimate, not rebuilt). Suites latest 292 passed, pobdev 292 passed;
   LIVE as engine 2026-12-10.1 (08:20 UTC, /health checked).
+  09:30 UTC: audit of triggered sub-skills in saved builds' sources (data/breaker/*.json): Gale Force (Wind Dancer,
+  fires only when you're hit) counted as steady DPS in 27 builds, up to 38% (Earthquake Titan, finalists_67: probe
+  428,806 -> 222,089 without it). Zeroed like the Voltaic beam (runner.lua + test). Suites latest + pobdev 293 passed; LIVE as engine 2026-12-10.2.
+  Left unchecked (need game-rate facts): Ice Fragments from Fragments of the Past (up to 63%, PoB rate not checked),
+  Armour Explosion (on full armour break, up to 18%), Caltrops (enemy-triggered hazard, 17%), Magma Spray (18%).
   ALSO RUNNING: ~/base77/run.sh (container base77, pobdev, 3 cpus): task 77 baseline prompts -> ~/base77/prompts_pobdev.json;
   then `baseline.py compare data/baseline/prompts_0.23.1.json <that>` and copy both into data/baseline/.
 - **12-10 00:40 UTC: deepall progress, partial results committed** (finalists_1_0_deep.json/.txt). Built: Bow, Crossbow,

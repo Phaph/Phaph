@@ -394,12 +394,17 @@ end
 -- you shoot passes through the wall and hits. PoB counts it in Full DPS at 1 per second whatever the build does: on
 -- the 12-10 deep finalists' Dagger Invoker (a melee build, no projectiles) it was 58% of boss DPS. The engine can't
 -- tell what passes through the wall, so it does no damage here (a bow build could gain some: not counted).
-for _, set in ipairs(data.skills.VoltaicBarrierTriggeredChainLightningPlayer
-		and data.skills.VoltaicBarrierTriggeredChainLightningPlayer.statSets or {}) do
-	set.baseMods = set.baseMods or {}
-	local m = modLib.createMod("Damage", "MORE", -100)
-	m.source = "Skill:VoltaicBarrierTriggeredChainLightningPlayer"
-	table.insert(set.baseMods, m)
+-- Wind Dancer's Gale Force: fires only when an enemy hits you, and spends the stages the buff gains over time. PoB
+-- counts it as a steady hit: in a saved Earthquake Titan (finalists_67) it was as big as Earthquake itself (162,971
+-- vs 165,197 DPS, 38% of the total), in 27 saved builds. Being hit isn't something a build keeps up (only kept-up
+-- conditions count), so it does no damage here; Wind Dancer's evasion still counts (defence.py).
+for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer" }) do
+	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
+		set.baseMods = set.baseMods or {}
+		local m = modLib.createMod("Damage", "MORE", -100)
+		m.source = "Skill:" .. id
+		table.insert(set.baseMods, m)
+	end
 end
 
 local handlers = {}
