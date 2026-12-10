@@ -5,8 +5,8 @@
   rows (known: no Claw-own skill). Swords/Axes/Flail: only the any-weapon attacks (built once, on Dagger).
   FOUND + FIXED (runner.lua, test_play.py): Voltaic Barrier's hidden chain-lightning beam (PoB name "") was 58% of the
   Dagger row's boss DPS; it fires only on projectiles shot through the wall (melee build: none). Now zeroed like Fiery
-  Death. Row's boss without it ~461,660 (estimate, not rebuilt). Full suites (latest + pobdev) RUNNING via
-  ~/trig/suites.sh -> ~/trig/suite_<img>.log, ~/trig/suites.done. Then commit + deploy (engine change).
+  Death. Row's boss without it ~461,660 (estimate, not rebuilt). Suites latest 292 passed, pobdev 292 passed;
+  LIVE as engine 2026-12-10.1 (08:20 UTC, /health checked).
   ALSO RUNNING: ~/base77/run.sh (container base77, pobdev, 3 cpus): task 77 baseline prompts -> ~/base77/prompts_pobdev.json;
   then `baseline.py compare data/baseline/prompts_0.23.1.json <that>` and copy both into data/baseline/.
 - **12-10 00:40 UTC: deepall progress, partial results committed** (finalists_1_0_deep.json/.txt). Built: Bow, Crossbow,
