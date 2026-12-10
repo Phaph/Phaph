@@ -1095,7 +1095,18 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        22:20 UTC FIXED side finding (2): 'minion' requests skip Skyfall and Unearth (PoB tags both Minion; the player's
        spell does the damage) in generate.main_skills + 2 tests. Suites latest 296 passed, pobdev 296 passed; LIVE as engine
        2026-12-10.5 (/health checked).
-   Left: p11l (engine change vs pobdev data); decide PoB's trigger DPS vs ours on real builds.
+       22:42 UTC p11l RESULT: today's code on 0.23.1 gives Skyfall 10,694,822 = the 12-09 baseline exactly, so our engine
+       changes since then are not the cause: the engine BUILDS differently on pobdev's data. probe12 (both builds on 0.23.1,
+       probe11/12.py in data/baseline/pobdev_1209/): Demon Form is x1.35 of the pobdev build (25,193,577 -> 18,705,521
+       without it); Spellslinger adds 0 (dead setup: kept though it does nothing; not looked into); the rest x1.75
+       (18.7M vs 10.7M) is gear / jewels / tree: different bases (Dueling Wand vs Acrid Wand, Tasalian vs Leyline Focus, Jade
+       vs Stellar Amulet, other helmet / gloves / body), 7 jewels vs 6, ignite 22.0M vs 9.0M at crit 47.7% vs 59.6%.
+       Likely (guess, not checked) the re-keyed base list (eachItemBase) gives the crafter different base candidates on
+       pobdev, and the 0.23.1 crafter misses better bases it could use. Why 0.23.1 didn't take Demon Form: not checked.
+       So for 1.0: same build = same numbers; expect different (here better) build choices, not a math change.
+   Left: why the 0.23.1 crafter/setup search misses this build (worth ~2.4x on Skyfall; next step: craft gear for the
+   latest spec on both PoBs and diff the base candidates); Spellslinger kept with 0 DPS; decide PoB's trigger DPS vs ours
+   on real builds (on the 1.0 PoB).
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
