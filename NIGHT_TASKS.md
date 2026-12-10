@@ -1084,8 +1084,18 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        Side findings: (1) the cast-on-crit relaxed note still says 'How often it triggers isn't modelled yet' on pobdev,
        where PoB models it: stale text on the 1.0 PoB. (2) 'minion build for a new player' gives Skyfall Infernalist (not a
        minion skill) on BOTH PoBs: off-theme, not flagged by compare. Not looked into yet.
-       RUNNING ~/trig/p11.sh: Skyfall rebuilt on pobdev with sources + code, then the same code loaded on 0.23.1 -> ~/trig/p11/.
-   Left: Skyfall x2.36 cause (p11); decide PoB's trigger DPS vs ours on real builds.
+       21:49 UTC: 15th prompt done: 'highest dps build possible' -> Bonestorm Infernalist Staff 8,602,632 (5,990 s; read as
+       deep search + bossing). Yet 'cold spell' on the same PoB found Skyfall Infernalist boss 21,390,458: the deep search
+       picks by its search score, not the full build (the known task 38/75 search-vs-build gap; run had no log, so where
+       Skyfall fell out is not known). Not changed.
+       21:51 UTC p11 RESULT: the pobdev Skyfall build loaded on 0.23.1 gives IDENTICAL numbers (FullDPS 25,193,577, ignite
+       22,002,449 + Skyfall 3,191,128, crit 47.74%, ignite chance 100%). So the x2.36 is NOT PoB math: the engine chose a
+       different build (Spellslinger + Demon Form setups etc.). Whether from pobdev's data or our engine changes since the
+       12-09 01:13 baseline: RUNNING ~/trig/p11l.sh (cold spell on 0.23.1 with today's code -> ~/trig/p11/latest_build.json).
+       22:20 UTC FIXED side finding (2): 'minion' requests skip Skyfall and Unearth (PoB tags both Minion; the player's
+       spell does the damage) in generate.main_skills + 2 tests. Suites latest 296 passed, pobdev 296 passed; LIVE as engine
+       2026-12-10.5 (/health checked).
+   Left: p11l (engine change vs pobdev data); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
