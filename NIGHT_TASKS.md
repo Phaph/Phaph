@@ -28,7 +28,11 @@
   14:25 UTC Magma Spray (Magma Barrier, fires only on a shield block when fully imbued = being hit, like Gale Force):
   zeroed in runner.lua (MagmaSprayPlayer) + test_magma_spray_is_not_dps (failed before the fix: PoB listed it as a source).
   Suites latest 294 passed, pobdev 294 passed; LIVE as engine 2026-12-10.3 (14:40 UTC, /health checked).
-  Still open: Caltrops (enemy steps on it; on a boss the projectiles hit instead of ending flight: rate unknown).
+  17:10 UTC Caltrops: NOT CHANGED. Seen in 1 saved build (finalists.json Glacial Lance Invoker, boss 212,400 = 17.2%).
+  Web (poe2wiki / poe2db search summary, pages not opened): created at the end of a projectile's flight, land within
+  3 m of the impact, set off when an enemy touches one (each once, max 20, 8 s). So a moving boss does set them off: no
+  'being hit' condition. PoB's count (one per attack) is an upper bound, not a clear error. How often a boss walks into
+  them: not known.
   15:45 UTC Armour Explosion: probe (Boneshatter + Armour Explosion Titan, test mace) PoB counts it on EVERY hit even
   with 0 armour break ('can' false): 38 of 263 Full DPS (14.5%). Game: only on a Full Break; Fully Broken ~12 s (our
   combo_scan reading), so <= ~1 per 12+ s on a boss. Zeroed (ArmourExplosionPlayer) + test_armour_explosion_is_not_dps.
