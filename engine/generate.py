@@ -188,6 +188,8 @@ def main_skills(catalog: list[dict], req: dict) -> list[dict]:
             continue
         if any(k not in types for k in want_kinds):
             continue
+        if "Minion" in want_kinds and types & {"Damage", "Attack"}:
+            continue   # Skyfall, Unearth: tagged Minion, but the player's own spell does the damage
         if req.get("_totem_gem") and "SummonsTotem" in want_kinds and s.get("totem") != req["_totem_gem"]:
             continue   # "Spell Totem build": only skills that totem gem places
         if types & avoid:

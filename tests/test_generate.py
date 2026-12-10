@@ -25,6 +25,7 @@ def test_theme_filters(catalog):
     assert "Elemental Weakness" not in lightning, "curses are not main skills"
     minions = names(main_skills(catalog, {"kinds": ["minion"]}))
     assert "Skeletal Storm Mage" in minions and "Spark" not in minions
+    assert "Skyfall" not in minions and "Unearth" not in minions, "tagged Minion, but the player's spell hits"
     bleed = names(main_skills(catalog, {"ailment": "bleed", "kinds": ["melee"]}))
     assert "Rake" in bleed and "Parry" not in bleed
 
@@ -316,6 +317,14 @@ def test_avoid_keeps_kind_out_of_main_skills():
            {"name": "Fireball", "types": ["Spell", "Fire", "Projectile"], "weapons": []}]
     assert [s["name"] for s in main_skills(cat, {"avoid": ["minion"]})] == ["Fireball"]
     assert [s["name"] for s in main_skills(cat, {"avoid": ["fire"]})] == ["Raise Zombie"]
+
+
+def test_minion_request_skips_player_damage_skills_tagged_minion():
+    from generate import main_skills
+    cat = [{"name": "Raise Zombie", "types": ["Minion", "Physical"], "weapons": []},
+           {"name": "Skyfall", "types": ["Spell", "Damage", "Minion", "CreatesMinion", "Cold"], "weapons": []}]
+    assert [s["name"] for s in main_skills(cat, {"kinds": ["minion"]})] == ["Raise Zombie"]
+    assert "Skyfall" in [s["name"] for s in main_skills(cat, {"kinds": ["spell"]})]
 
 
 def test_totem_means_a_skill_that_summons_a_totem():
