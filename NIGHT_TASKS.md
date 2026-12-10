@@ -1074,7 +1074,18 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        boss: unmitigated combined avg 1,325 vs AverageDamage 651 (x2.0 of the x5.9 gap). Does NOT explain Lightning Spear
        (PoB x0.85 of ours though unmitigated is ~x2 higher): rest unexplained (gem-level energy? StoredCritAvg not readable
        via calc; 'outputs' shows <Type>StoredCombinedAvg on 0.23.1). Stopped here: mid-gear rates are ~0.001-0.006 casts/s.
-   Left: baseline.py prompts on pobdev vs 0.23.1 when CPU is free (after deepall); decide PoB's trigger DPS vs ours on real builds.
+   21:05 UTC 12-10 BASELINE on pobdev (base77, 14 of 15 prompts; 'highest dps build possible' still running after ~1 h, and
+       0.23.1's run never finished it either): data/baseline/pobdev_1209/compare_0.23.1_vs_pobdev.txt. NO NEW FAILURES: the 3
+       FAILs (dagger bleed 0%, cast on crit relaxed, poison bow relaxed) are FAILs on 0.23.1 with the same reasons. Same skill +
+       ascendancy on all 14 (poison bow: Amazon -> Deadeye). DPS moves: cold spell / minion-for-new-player Skyfall Infernalist
+       10,694,822 -> 25,193,577 (x2.36; setups now Spellslinger + Energy Capacitor and Demon Form, not on 0.23.1), Block ES
+       Bonestorm x1.55, Lightning Arrow x1.60, Skeletal Storm Mage x1.19; Essence Drain 1,163,308 -> 853,699 (-27%), Flameblast
+       ignite 4,813,030 -> 3,915,469 (-19%). Seconds not comparable (3 cpus + deepall running vs the 0.23.1 run).
+       Side findings: (1) the cast-on-crit relaxed note still says 'How often it triggers isn't modelled yet' on pobdev,
+       where PoB models it: stale text on the 1.0 PoB. (2) 'minion build for a new player' gives Skyfall Infernalist (not a
+       minion skill) on BOTH PoBs: off-theme, not flagged by compare. Not looked into yet.
+       RUNNING ~/trig/p11.sh: Skyfall rebuilt on pobdev with sources + code, then the same code loaded on 0.23.1 -> ~/trig/p11/.
+   Left: Skyfall x2.36 cause (p11); decide PoB's trigger DPS vs ours on real builds.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
