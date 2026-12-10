@@ -401,7 +401,12 @@ end
 -- Magma Barrier's Magma Spray: fires only on a shield block once the shield is fully imbued (being hit again), but PoB
 -- lists it as a damage source (up to 18% of saved builds' DPS, 12-10 audit). Zeroed for the same reason; the block
 -- chance still counts.
-for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer" }) do
+-- Armour Explosion (support): fires when a hit FULLY breaks an enemy's armour. PoB counts it on every hit of the
+-- supported attack, even on a build that breaks no armour (probe 12-10: Boneshatter Titan, 0 armour break, explosion
+-- 14.5% of Full DPS). A boss stays Fully Broken ~12 s (combo_scan's cycle), so at best ~1 explosion per 12+ s; on
+-- maps most enemies die before a full break. Too small to count: no damage here.
+for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer",
+	"ArmourExplosionPlayer" }) do
 	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
 		set.baseMods = set.baseMods or {}
 		local m = modLib.createMod("Damage", "MORE", -100)

@@ -101,6 +101,14 @@ def test_magma_spray_is_not_dps(pob, two):
     assert "Magma Spray" not in {x["name"] for x in pob.dps_sources()}
 
 
+def test_armour_explosion_is_not_dps(pob, two):
+    # Armour Explosion fires only on a Full Armour Break (at most ~1 per 12 s on a boss); PoB counted it on every hit.
+    main = two[0]
+    pob.try_skill(main, ["Boneshatter", "Armour Explosion"], ["TotalDPS"])
+    pob.use_full_dps()
+    assert "Armour Explosion" not in {x["name"] for x in pob.dps_sources()}
+
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")

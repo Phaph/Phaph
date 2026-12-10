@@ -28,8 +28,11 @@
   14:25 UTC Magma Spray (Magma Barrier, fires only on a shield block when fully imbued = being hit, like Gale Force):
   zeroed in runner.lua (MagmaSprayPlayer) + test_magma_spray_is_not_dps (failed before the fix: PoB listed it as a source).
   Suites latest 294 passed, pobdev 294 passed; LIVE as engine 2026-12-10.3 (14:40 UTC, /health checked).
-  Still open: Caltrops (enemy steps on it; on a boss the projectiles hit instead of ending flight: rate unknown), Armour
-  Explosion (once per FULL armour break: rate depends on break time, engine has handlers.armour_break; not wired).
+  Still open: Caltrops (enemy steps on it; on a boss the projectiles hit instead of ending flight: rate unknown).
+  15:45 UTC Armour Explosion: probe (Boneshatter + Armour Explosion Titan, test mace) PoB counts it on EVERY hit even
+  with 0 armour break ('can' false): 38 of 263 Full DPS (14.5%). Game: only on a Full Break; Fully Broken ~12 s (our
+  combo_scan reading), so <= ~1 per 12+ s on a boss. Zeroed (ArmourExplosionPlayer) + test_armour_explosion_is_not_dps.
+  Suites latest 295 passed, pobdev 295 passed; LIVE as engine 2026-12-10.4 (/health checked).
   'dagger bleed build' FAIL (0% bleed on 0.23.1, 0.24.0 and pobdev alike): no dagger-own skill in the 0.x data (all 20
   dagger skills allow 11+ weapon types), so it can't pass until 1.0 data. Not an engine bug.
   base77 given 6 cpus at 11:00 UTC (4 of 15 prompts done in 3 h 10 min on 3 cpus).
