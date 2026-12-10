@@ -1,4 +1,11 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-10 00:40 UTC: deepall progress, partial results committed** (finalists_1_0_deep.json/.txt). Built: Bow, Crossbow,
+  Quarterstaff, Wand (+ Spear, Staff from 12-09). Searched, builds pending: Sceptre, Talisman, One Hand Mace, Two Hand Mace;
+  Claw searching; Dagger, both Swords, both Axes, Flail left. New: WAND #1 = Flameblast Gemling clear 20,616,897 / boss
+  37,119,693 (96% ailments = its own ignite; a 'cooldown removed' skill, same risk as Staff), Bonestorm Infernalist 11,693,921 /
+  7,526,903. Flag check on all 12 built rows: no row <50% own (ailments counted as own), no duplicates; 'cooldown removed'
+  rows: Flameblast Staff + Wand only. Glacial Cascade Quarterstaff is best of 2 orders (one order missing: not looked into).
+  Task 77's last items (baseline.py on pobdev, PoB trigger DPS on real builds) wait for free CPU = after deepall.
 - **12-09 18:55 UTC: task 77 (next-PoB readiness) started**: PoB dev (12-09) re-keys item bases (our crafting broke; fixed in runner.lua) and models triggers itself (triggers.py took the 20% less twice; fixed). Both fixed + committed (suites: pobdev 290/1 fail -> fixed, latest 291 passed). deepall (task 75) still running. pc-dec8b (job 8, 0.24.0 rehearsal) merged.
 - **12-09 10:40 UTC: task 75 (A) done (see task 75); PC work still PAUSED by Kyle.** 16:10 UTC: 75 (B) done: deep finalists better on Spear + Staff (Flameblast Gemling Staff #1, 38.1M boss, rests on the 'cooldown removed' reading); weapon_finalists deep by default. 16:25 UTC: RUNNING ~/ab75b/deepall.sh (container deepall, 6 cpus): deep finalists for every other weapon, resuming finalists_1_0_deep.json (saves per weapon; resumable if stopped), log ~/ab75b/deepall.log ('deepall exited' at the end). Guess ~20-30 h (~50 min search + ~2 h builds, 2 at a time, per weapon; not measured). Read each weapon as it lands; flag rows <50% own damage (ailments count as own) and any 'cooldown removed' skill.
 - **12-09 ~00:50 UTC, Kyle: "make things accurate + optimise class build finding time". Live: engine 2026-12-09.1,
