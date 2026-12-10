@@ -77,6 +77,14 @@ def test_on_death_explosions_are_not_dps(pob, two):
     assert "Fiery Death" not in {x["name"] for x in pob.dps_sources()}
 
 
+def test_voltaic_barrier_beam_is_not_dps(pob, two):
+    # Its hidden chain lightning (PoB name "") fires only on projectiles shot through the wall: runner.lua zeroes it.
+    pob.add_skill(["Voltaic Barrier"], full_dps=True)
+    pob.use_full_dps()
+    names = {x["name"] for x in pob.dps_sources()}
+    assert "Voltaic Barrier" in names and "" not in names
+
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")

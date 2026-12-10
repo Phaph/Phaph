@@ -390,6 +390,18 @@ for _, id in ipairs({ "TriggeredFieryDeathPlayer", "PlagueBurstPlayer" }) do
 	end
 end
 
+-- Voltaic Barrier's chain lightning beam (a hidden second skill of the gem, PoB name "") fires only when a projectile
+-- you shoot passes through the wall and hits. PoB counts it in Full DPS at 1 per second whatever the build does: on
+-- the 12-10 deep finalists' Dagger Invoker (a melee build, no projectiles) it was 58% of boss DPS. The engine can't
+-- tell what passes through the wall, so it does no damage here (a bow build could gain some: not counted).
+for _, set in ipairs(data.skills.VoltaicBarrierTriggeredChainLightningPlayer
+		and data.skills.VoltaicBarrierTriggeredChainLightningPlayer.statSets or {}) do
+	set.baseMods = set.baseMods or {}
+	local m = modLib.createMod("Damage", "MORE", -100)
+	m.source = "Skill:VoltaicBarrierTriggeredChainLightningPlayer"
+	table.insert(set.baseMods, m)
+end
+
 local handlers = {}
 
 -- Armour Break amounts. PoB turns "Break Armour equal to X% of Physical damage dealt" into a flag only (the enemy can
