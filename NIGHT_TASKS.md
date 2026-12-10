@@ -1,4 +1,14 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-10 07:50 UTC: deepall (task 75) FINISHED 06:21 UTC**, all weapons in finalists_1_0_deep.json/.txt (22 builds).
+  Top: Flameblast Gemling Staff 23.7M clear / 38.1M boss, Wand 20.6M / 37.1M, Bonestorm Infernalist Staff / Wand, Rapid
+  Shot + Shockburst Deadeye Crossbow, Hammer of the Gods Invoker 1H Mace 7.0M, Oil Barrage MA Talisman 6.8M. Claw: no
+  rows (known: no Claw-own skill). Swords/Axes/Flail: only the any-weapon attacks (built once, on Dagger).
+  FOUND + FIXED (runner.lua, test_play.py): Voltaic Barrier's hidden chain-lightning beam (PoB name "") was 58% of the
+  Dagger row's boss DPS; it fires only on projectiles shot through the wall (melee build: none). Now zeroed like Fiery
+  Death. Row's boss without it ~461,660 (estimate, not rebuilt). Full suites (latest + pobdev) RUNNING via
+  ~/trig/suites.sh -> ~/trig/suite_<img>.log, ~/trig/suites.done. Then commit + deploy (engine change).
+  ALSO RUNNING: ~/base77/run.sh (container base77, pobdev, 3 cpus): task 77 baseline prompts -> ~/base77/prompts_pobdev.json;
+  then `baseline.py compare data/baseline/prompts_0.23.1.json <that>` and copy both into data/baseline/.
 - **12-10 00:40 UTC: deepall progress, partial results committed** (finalists_1_0_deep.json/.txt). Built: Bow, Crossbow,
   Quarterstaff, Wand (+ Spear, Staff from 12-09). Searched, builds pending: Sceptre, Talisman, One Hand Mace, Two Hand Mace;
   Claw searching; Dagger, both Swords, both Axes, Flail left. New: WAND #1 = Flameblast Gemling clear 20,616,897 / boss

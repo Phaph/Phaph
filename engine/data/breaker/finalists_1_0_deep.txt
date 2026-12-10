@@ -5,10 +5,31 @@ Cross-class ranking: each weapon type's best search finalists as full Uber Endga
    4. Bonestorm | Infernalist                      Wand            clear   11,693,921  boss    7,526,903  map    7,680,987  best of 3 orders, worst 10,225,971
    5. Rapid Shot | Deadeye                         Crossbow        clear   10,678,553  boss    8,464,451  map    7,550,877  best of 3 orders, worst 9,269,041
    6. Shockburst Rounds | Deadeye                  Crossbow        clear    9,612,468  boss    7,616,906  map    6,797,041  best of 3 orders, worst 7,720,879
-   7. Rain of Arrows | Invoker                     Bow             clear    3,287,155  boss    2,005,054  map      607,272  best of 3 orders, worst 1,805,798
-   8. Wind Serpent's Fury | Gemling Legionnaire    Spear           clear    1,871,138  boss    3,504,670  map    2,729,242  best of 3 orders, worst 941,541  (own hits 8%, ailments 89%: check what deals it)
-   9. Glacial Cascade | Invoker                    Quarterstaff    clear    1,834,469  boss    2,102,645  map    1,454,829  best of 2 orders, worst 1,569,168
-  10. Shield Wall | Gemling Legionnaire            Spear           clear    1,830,447  boss    2,022,976  map    2,391,745  best of 3 orders, worst 807,573  (own hits 9%, ailments 83%: check what deals it)
-  11. Ice Shot | Invoker                           Bow             clear    1,504,532  boss    1,474,981  map    1,504,532  best of 3 orders, worst 1,394,287
-  12. Flicker Strike | Gemling Legionnaire         Quarterstaff    clear    1,284,959  boss    2,137,102  map      899,666  best of 3 orders, worst 1,067,315
+   7. Hammer of the Gods | Invoker                 One Hand Mace   clear    6,999,792  boss    6,928,609  map    5,551,196  best of 3 orders, worst 4,169,389
+   8. Oil Barrage | Martial Artist                 Talisman        clear    6,780,965  boss    4,007,341  map    3,104,790  best of 3 orders, worst 4,018,139
+   9. Flame Breath | Invoker                       Talisman        clear    5,641,694  boss    5,804,791  map    5,283,931  best of 3 orders, worst 4,486,694
+  10. Stampede | Invoker                           One Hand Mace   clear    5,300,124  boss    5,280,341  map    4,401,514  best of 3 orders, worst 3,510,263
+  11. Supercharged Slam | Ritualist                Two Hand Mace   clear    3,315,262  boss    6,423,936  map    4,745,393  best of 3 orders, worst 2,191,870  (own hits 15%, ailments 84%: check what deals it)
+  12. Rain of Arrows | Invoker                     Bow             clear    3,287,155  boss    2,005,054  map      607,272  best of 3 orders, worst 1,805,798
+  13. Hammer of the Gods | Smith of Kitava         Two Hand Mace   clear    2,493,354  boss    4,598,591  map    3,761,593  best of 3 orders, worst 490,769  (own hits 6%, ailments 94%: check what deals it)
+  14. Fragments Of The Past | Invoker [Ice Fragments 57%] [Fragments of the Past 43%] Dagger          clear    2,297,473  boss    2,205,565  map    1,907,948  best of 3 orders, worst 1,937,977  (own hits 0%, ailments 0%: check what deals it)
+  15. Wind Serpent's Fury | Gemling Legionnaire    Spear           clear    1,871,138  boss    3,504,670  map    2,729,242  best of 3 orders, worst 941,541  (own hits 8%, ailments 89%: check what deals it)
+  16. Glacial Cascade | Invoker                    Quarterstaff    clear    1,834,469  boss    2,102,645  map    1,454,829  best of 2 orders, worst 1,569,168
+  17. Shield Wall | Gemling Legionnaire            Spear           clear    1,830,447  boss    2,022,976  map    2,391,745  best of 3 orders, worst 807,573  (own hits 9%, ailments 83%: check what deals it)
+  18. Ice Shot | Invoker                           Bow             clear    1,504,532  boss    1,474,981  map    1,504,532  best of 3 orders, worst 1,394,287
+  19. Flicker Strike | Gemling Legionnaire         Quarterstaff    clear    1,284,959  boss    2,137,102  map      899,666  best of 3 orders, worst 1,067,315
+  20. Skyfall | Infernalist                        Sceptre         clear    1,212,839  boss    1,629,966  map    1,132,658  best of 3 orders, worst 871,000
+  21. Voltaic Barrier | Invoker [ 58%] [Armour Explosion 13%] Dagger          clear    1,162,503  boss    1,106,988  map      965,406  best of 3 orders, worst 960,749  (own hits 29%, ailments 0%: check what deals it)
+  22. Unearth | Infernalist                        Sceptre         clear      170,106  boss      199,502  map      143,255  best of 3 orders, worst 119,561
+Not built again (any-weapon attacks, one build on the first weapon): Fragments Of The Past | Invoker on One Hand Sword (see Dagger); Voltaic Barrier | Invoker on One Hand Sword (see Dagger); Fragments Of The Past | Invoker on Two Hand Sword (see Dagger); Voltaic Barrier | Invoker on Two Hand Sword (see Dagger); Fragments Of The Past | Invoker on One Hand Axe (see Dagger); Voltaic Barrier | Invoker on One Hand Axe (see Dagger); Fragments Of The Past | Invoker on Two Hand Axe (see Dagger); Voltaic Barrier | Invoker on Two Hand Axe (see Dagger); Fragments Of The Past | Invoker on Flail (see Dagger); Voltaic Barrier | Invoker on Flail (see Dagger)
 Game: /app/engine_src/data/patches/1_0.json, deep search
+
+Notes (server, 2026-12-10, after the run):
+- Row 21 Voltaic Barrier Dagger: the unnamed source ("" 58% of boss DPS, 645,328) is the gem's hidden chain lightning beam
+  (VoltaicBarrierTriggeredChainLightningPlayer), which fires only on projectiles shot through the wall. This build is
+  melee (no projectiles), so that damage can't happen. Without it, boss DPS = 1,106,988 - 645,328 = 461,660 (estimate:
+  the tree and gear were picked with the beam counted; not rebuilt). runner.lua now gives the beam no damage.
+- Claw: the search returned no rows (4,329 s). Known: pick_rows drops rows whose weapon_type isn't Claw (no skill on this
+  PoB uses Claw as its own weapon). Not looked into further.
+- Swords, Axes, Flail: only the any-weapon attacks (Fragments Of The Past, Voltaic Barrier) ranked, so nothing was
+  built for them beyond the Dagger rows.
