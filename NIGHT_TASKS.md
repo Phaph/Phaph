@@ -16,7 +16,8 @@
   vs Fragments' own 2.697 casts/s. Game data: 1 volcano allowed, 'ice_volcano_fires_projectiles_every_x_ms' 500 (= 2/s
   if attack speed doesn't scale it). If it doesn't, Ice Fragments is overrated ~2.2x. NOT CHANGED: whether the interval
   scales with attack speed is not known (4.494 / 2 = 2.25 looks like an attack-speed multiplier: a guess). Check on poe2db /
-  wiki when a session has web access, or the 1.0 PoB.
+  wiki when a session has web access, or the 1.0 PoB. 11:25 web search: poe2db + Mobalytics both say 'every 0.5 seconds' for 8 s,
+  nothing on attack-speed scaling (pages not opened, search summary only): still open.
   'dagger bleed build' FAIL (0% bleed on 0.23.1, 0.24.0 and pobdev alike): no dagger-own skill in the 0.x data (all 20
   dagger skills allow 11+ weapon types), so it can't pass until 1.0 data. Not an engine bug.
   base77 given 6 cpus at 11:00 UTC (4 of 15 prompts done in 3 h 10 min on 3 cpus).
