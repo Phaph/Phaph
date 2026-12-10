@@ -37,6 +37,11 @@
   with 0 armour break ('can' false): 38 of 263 Full DPS (14.5%). Game: only on a Full Break; Fully Broken ~12 s (our
   combo_scan reading), so <= ~1 per 12+ s on a boss. Zeroed (ArmourExplosionPlayer) + test_armour_explosion_is_not_dps.
   Suites latest 295 passed, pobdev 295 passed; LIVE as engine 2026-12-10.4 (/health checked).
+  18:05 UTC effect of today's zeroings on saved 1.0 finalists (shares from the saved sources; estimates by subtraction,
+  NOT rebuilt: a rebuild could pick other supports): deep Spear #2 Shield Wall Gemling had Magma Spray 18.1% clear / 8.4%
+  boss -> ~1,499,000 clear / ~1,853,000 boss, i.e. no longer above normal's Fangs of Frost Invoker (1,528,923 clear): the
+  12-09 'deep +20% on Spear #2' claim no longer holds for clear. Voltaic Barrier Invoker (Dagger) also loses Armour Explosion
+  10.5-13.8% (and the beam already). Rest lose 0.5-9% (Gale Force), no order change. Re-check on the next finalists run.
   'dagger bleed build' FAIL (0% bleed on 0.23.1, 0.24.0 and pobdev alike): no dagger-own skill in the 0.x data (all 20
   dagger skills allow 11+ weapon types), so it can't pass until 1.0 data. Not an engine bug.
   base77 given 6 cpus at 11:00 UTC (4 of 15 prompts done in 3 h 10 min on 3 cpus).
