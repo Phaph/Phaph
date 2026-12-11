@@ -13,6 +13,10 @@
   (overrates Flameblast ~19% at base cast speed: estimate; whether cast speed scales the 0.6 s is not known). Without
   the release time, PoB says 3 stages beats 10 (407 vs 320 DPS, naked level 70); with it, 10 stages win. Fix =
   count the release in hit time; it would cut the top 1.0 theory build (Flameblast Gemling). Not done yet.
+  PoB models no release time for any of its 7 channel-release skills (only minChannelTime), so it's PoB-wide.
+  20:40 UTC FACTORY STARTED (task 81, server only: PC1 + PC2 offline): ~/s10/f10.sh, container s10f10, pob10 =
+  PoB dev 591a6aab, 26 ascendancies, top 2, 1 order, 2 builds, 2 cpus, 6g -> ~/s10/out/factory_1_0_dev.json, log
+  ~/s10/f10.log. Resumable (re-run the script). Shadow / Duelist rows: underrated (PoB parses part of their lines).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
