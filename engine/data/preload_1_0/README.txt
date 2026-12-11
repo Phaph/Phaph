@@ -32,3 +32,15 @@ Extractor (job 9b), set up 2026-12-11 ~06:00 UTC, PAUSED (Kyle playing on the PC
 - Not done yet: stat description files (Metadata/StatDescriptions/*.csd) for stat text, the passive tree layout file,
   the summary script. Note: unique -> mod lists are not in the dat files (PoB keeps them by hand); the dats give unique
   names (Words / UniqueStashLayout) and unique mods (Mods, GenerationType unique) only.
+
+Check 2: 2026-12-11 06:56 UTC (resumed 06:55 UTC): still buildid 26744644 (0.5), nothing in downloading/.
+
+9b progress, 07:05 UTC:
+- engine/tools/preload/ggfiles.mjs (run in node:20-alpine with pathofexile-dat installed beside it): lists every path in
+  the bundle index (0.5: 4,325,204 paths) or extracts files by regex. Paths in the index are lower case.
+- Stat descriptions are data/statdescriptions/*.csd (+ specific_skill_stat_descriptions/*.csd): plain UTF-16 text,
+  readable as is. 0.5: 405 English files, 56 MB. Tree layout: metadata/passiveskillgraph.psg (binary, PoB's
+  Export/Scripts/passivetree.lua reads it).
+- PoB's exporter (src/Export) has a "datPath" mode that reads already-extracted files from a folder, so
+  bun_extract_file.exe isn't needed. It wants ~250 tables (GGPKData:GetNeededFiles) + the .csd files, with Windows
+  paths (backslashes, ). Next: try running it headless in a Linux container on the 0.5 files (job 9d prep).
