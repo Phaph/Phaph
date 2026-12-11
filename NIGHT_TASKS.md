@@ -1173,6 +1173,11 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Defaults until Kyle says otherwise: ranked by Uber Endgame boss DPS (engine numbers, PoB 1.0), each with its toughness
    (EHP) shown; 3 per class = 3 different main skills; every number labelled as the engine's PoB number, not tested in game.
    Page can be built tonight (not linked, not filled); going live with builds = after the 1.0 builds exist.
+   07:20 UTC 12-11 LIVE (Kyle: "start using the page now", placeholders OK if labelled untested): page 2026-12-11.1,
+   a0b0060. Kyle's rail: jump-to-class + ascendancy filter. RULE (Kyle): after EVERY engine / PoB update and whenever a
+   stronger guide is saved, re-run tools/top_builds.py (export + build) and push, so the page always holds the best
+   builds. Pre-11-18 Hexblast guides are left out (usage-limit bug); other pre-11-18 guides show "Older engine".
+   API routes /top-builds + /top_builds.json in app.py go live with the next engine deploy (Pages serves it already).
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
