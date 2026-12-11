@@ -1200,7 +1200,8 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    asc_parse): Assassin 9/24, Infiltrator 9/28, Knight 6/16, Master at Arms 20/64, Martial Artist 12/27, Spirit Walker
    18/35 (rest >= 60%). So Shadow / Duelist searches on it rank generic skills (Bonestorm Staff tops Knight and Master
    at Arms, and the Assassin dry run). blind search on the 4 new ascendancies stopped after 2 of 4 (results in
-   ~/s10/out/blind_new4.json; not worth more CPU). Preflight now WARNs per ascendancy under 60% parsed. When PoB's
+   ~/s10/out/blind_new4.json; not worth more CPU). Factory DRY RUN OK 09:11 UTC: Assassin search 2611 s -> Bonestorm
+   Staff built in 1187 s (1 order), boss 1,986,792 / clear 2,285,450, stage (81 KB) + spec saved, handoff.py lists it 'ready'. Preflight now WARNs per ascendancy under 60% parsed. When PoB's
    parser catches up (release), the factory's Shadow / Duelist rows mean something; until then label them underrated.
    Time guess (not measured for factory): search ~45 min per ascendancy (2711 s Master at Arms in blind), build ~25 min
    per order -> 26 ascendancies x top 2 x 1 order ~ 13 h on the server at 3 at once; split with PCs.
