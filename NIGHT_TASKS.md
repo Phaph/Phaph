@@ -1179,6 +1179,18 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    builds. Pre-11-18 Hexblast guides are left out (usage-limit bug); other pre-11-18 guides show "Older engine".
    API routes /top-builds + /top_builds.json in app.py go live with the next engine deploy (Pages serves it already).
 
+81. [ ] (added 07:45 UTC 12-11, Kyle: "full reign over the next 3 days, I want this machine pumping out builds")
+   **1.0 build factory.** The moment PoB has 1.0 GEMS (dev or release; the watcher must also trigger on a dev gem-count
+   change, not only tree/classes): (1) blind search, deep, all 26 ascendancies (Lodestone: no class rules) ->
+   (2) weapon_finalists deep, every weapon -> (3) Lodestone scans (combo / stack) for off-meta breakers -> (4) full
+   guides for the top candidates through the app queue (real /?b= links; raise JOB_WORKERS for the window, keep 1 slot
+   for friends) -> (5) /top-builds: "10 most broken" = the strongest proven builds nobody would think of (flag which
+   are off-meta vs known), then 3 per class (Whetstone class-weapon rule) -> push. Use every core: server 8 + PC1
+   (14:00 UTC stop today) + PC2 when online. Usage: no throttle until ~12-14 (memory usage-budget).
+   Prep now: the factory script (~/routines/factory_1_0.sh), watcher trigger on gems, dry run on pob10.
+   Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats
+   (test_every_unique_shows_its_stats added; newest guides checked: every item has stats).
+
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.
