@@ -10178,12 +10178,166 @@
   },
   "Infiltrator": {
    "class": "Shadow",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2348979,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1482226,
+     "spec": {
+      "name": "Plasma Blast Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
+     "score": 1274946,
+     "spec": {
+      "name": "Supercharged Slam Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Supercharged Slam",
+      "weapon_type": "Two Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 889303,
+     "spec": {
+      "name": "Rain of Arrows Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2348979.23167497,
+     "dps": 2793422.8153015,
+     "boss": 2793422.8153015,
+     "clear": 1975248.2154209074
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2068382.7796321854,
+     "dps": 2459735.5180877,
+     "boss": 2459735.5180877,
+     "clear": 1739295.6647652185
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1482225.5861492,
+     "dps": 1482225.5861492,
+     "boss": 1482225.5861492,
+     "clear": 1482225.5861492
+    },
+    {
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
+     "score": 1274946.149655597,
+     "dps": 1516175.03241576,
+     "boss": 1516175.03241576,
+     "clear": 1072097.6468869175
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 889303.388932824,
+     "dps": 407510.85789636,
+     "boss": 407510.85789636,
+     "clear": 1940710.2957942311
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 813386.2664461005,
+     "dps": 936112.66585393,
+     "boss": 936112.66585393,
+     "clear": 706749.5639957101
+    },
+    {
+     "skill": "Sunder",
+     "weapon_type": "One Hand Mace",
+     "score": 718693.1420353046,
+     "dps": 838388.01393206,
+     "boss": 838388.01393206,
+     "clear": 616086.8521796823
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 582401.8100663695,
+     "dps": 670276.51376692,
+     "boss": 670276.51376692,
+     "clear": 506047.6704790721
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Wand",
+     "score": 324596.0500628892,
+     "dps": 337265.52482994203,
+     "boss": 337265.52482994203,
+     "clear": 312402.5076964394
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Wand",
+     "score": 321422.2689127167,
+     "dps": 335655.98316923,
+     "boss": 335655.98316923,
+     "clear": 307792.14473561494
+    },
+    {
+     "skill": "Ember Fusillade",
+     "weapon_type": "Wand",
+     "score": 223727.87568112984,
+     "dps": 228130.146916058,
+     "boss": 228130.146916058,
+     "clear": 219410.55591924398
+    }
+   ],
+   "search_seconds": 1167
   }
  },
  "pob_version": "0.24.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-11 16:22:20"
+ "updated": "2026-12-11 16:31:58"
 }
