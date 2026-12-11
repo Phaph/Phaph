@@ -1,0 +1,153 @@
+-- Run PoB-PoE2's Dat View exporter (src/Export) headless on Linux (PC_TODO job 9d).
+-- The GUI app needs Windows (bun_extract_file.exe, `dir /b`, backslash paths); this skips all that:
+-- game files are extracted beforehand (engine/tools/preload/ggfiles.mjs, lower-case paths) into GGPK_DIR, which
+-- must be ./ggpk/ (a writable copy or link: enums.lua writes generated tables there, as on Windows).
+--   cd <copy of PoB src>/Export && LUA_PATH="../../runtime/lua/?.lua;;" luajit export_headless.lua <GGPK_DIR> [script ...]
+-- Scripts default to PoB's "Run All" order: statdesc first, then the rest. Output goes to ../Data, ../TreeData etc.
+local ggpkDir = arg[1]:gsub("/?$", "/")
+local scripts = { select(2, unpack(arg)) }
+
+dofile("../_SimpleGraphic.def.lua")
+function GetVirtualScreenSize() return 1920, 1080 end
+-- The real PLoadModule returns a load error (skills.lua relies on it to try a second folder); the stub throws
+function PLoadModule(modName, ...)
+	if not modName:match("%.lua") then modName = modName .. ".lua" end
+	local func, err = loadfile(modName)
+	if not func then return "PLoadModule() error loading '" .. modName .. "': " .. tostring(err) end
+	return PCall(func, ...)
+end
+function GetWorkDir() return "." end
+function IsKeyDown() return false end
+local function listDir(dir, pattern)
+	local t = { }
+	local p = io.popen('ls -1 "' .. dir .. '" 2>/dev/null')
+	for f in p:lines() do
+		if not pattern or f:match(pattern) then t[#t + 1] = f end
+	end
+	p:close()
+	return t
+end
+-- PoB's NewFileSearch is used for "Scripts/*.lua" and a few folder scans
+function NewFileSearch(spec, dirs)
+	local dir, pat = spec:match("^(.-)/?([^/]*)$")
+	pat = "^" .. pat:gsub("%.", "%%."):gsub("%*", ".*") .. "$"
+	local files = listDir(dir ~= "" and dir or ".", pat)
+	if #files == 0 then return nil end
+	local i = 1
+	return {
+		GetFileName = function() return files[i] end,
+		NextFile = function() i = i + 1; return files[i] ~= nil end,
+		GetFileModifiedTime = function() return 0 end,
+		GetFileSize = function() return 0 end,
+	}
+end
+-- Windows `dir "X" /b [/ad]` (statdesc.lua scandir, GGPKData scanDir) -> ls
+local l_popen = io.popen
+io.popen = function(cmd, mode)
+	local dir, flags = cmd:match('^dir "([^"]*)"%s*(.*)$')
+	if dir then
+		dir = dir:gsub("\\", "/")
+		if flags:match("/ad") then
+			return l_popen('find "' .. dir .. '" -mindepth 1 -maxdepth 1 -type d -printf "%f\\n" 2>/dev/null', mode)
+		end
+		return l_popen('ls -1 "' .. dir .. '" 2>/dev/null', mode)
+	end
+	return l_popen(cmd, mode)
+end
+-- log writes that fail (a path the Linux file system doesn't have)
+local l_open = io.open
+io.open = function(path, mode)
+	local fh, err = l_open(path, mode)
+	if not fh and mode and mode:match("w") then io.stderr:write("open for write failed: " .. tostring(path) .. ": " .. tostring(err) .. "\n") end
+	return fh, err
+end
+local l_require = require
+function require(name)
+	if name == "lcurl.safe" then return end
+	return l_require(name)
+end
+
+-- Mixed-case paths the scripts use (Windows is case-insensitive) -> links to the lower-case extraction
+for _, pair in ipairs({ { "Data", "data" }, { "Metadata", "metadata" }, { "data/Balance", "balance" },
+		{ "data/StatDescriptions", "statdescriptions" },
+		{ "data/statdescriptions/Specific_Skill_Stat_Descriptions", "specific_skill_stat_descriptions" } }) do
+	os.execute(string.format('[ -e "%s%s" ] || ln -s "%s" "%s%s"', ggpkDir, pair[1], pair[2], ggpkDir, pair[1]))
+end
+
+-- statdesc.lua writes non-folder skill files to ../Data/StatDescriptions/specific_skill_stat_descriptions/ (lower case)
+os.execute('[ -e ../Data/StatDescriptions/specific_skill_stat_descriptions ] || ln -s Specific_Skill_Stat_Descriptions ../Data/StatDescriptions/specific_skill_stat_descriptions')
+
+-- Settings.xml makes main:LoadSettings pick our folder as a "datFilePath" source (no extraction step)
+local f = assert(io.open("Settings.xml", "w"))
+f:write('<?xml version="1.0"?><DatView><DatSource label="headless" ggpkPath="-" datFilePath="' .. ggpkDir .. '" spec="spec"/></DatView>')
+f:close()
+
+-- The launch object Main expects
+launch = { devMode = true, subScripts = { } }
+function launch:ShowErrMsg(fmt, ...) io.stderr:write(string.format(fmt, ...), "\n") end
+SetMainObject(launch)
+
+LoadModule("Main")
+-- GGPKData on Linux: lower-case paths with "/" (as extracted), not "Data\Balance\X.datc64"
+local GGPK = common.classes and common.classes.GGPKData
+local GGPKClass = GGPK or getmetatable(new("GGPKData"))
+local origInit = GGPKClass.GGPKData
+function GGPKClass:GGPKData(path, datPath, reExport)
+	self.oozPath = ggpkDir
+	self.dat, self.txt, self.ot = { }, { }, { }
+	-- enums.lua writes the enum tables (ModDomains, ModGenerationTypes, ...) into ./ggpk/data/balance/ first
+	os.execute('mkdir -p ./ggpk/data/balance')
+	local errMsg = PLoadModule("Scripts/enums.lua")
+	if errMsg then print(errMsg) end
+	local missing = 0
+	for _, fname in ipairs(self:GetNeededFiles()) do
+		local rel = (fname .. "c64"):lower()
+		local fh = io.open(ggpkDir .. rel, "rb")
+		if not fh then  -- enums.lua's own files keep their case (modDomains.datc64)
+			local base = fname:match("([^/]+)$")
+			for _, n in ipairs(listDir(ggpkDir .. "data/balance")) do
+				if n:lower() == (base .. "c64"):lower() then fh = io.open(ggpkDir .. "data/balance/" .. n, "rb") break end
+			end
+		end
+		if fh then
+			table.insert(self.dat, { name = rel:match("([^/]+)$"), data = fh:read("*all") })
+			fh:close()
+		else
+			missing = missing + 1
+			io.stderr:write("missing dat: " .. rel .. "\n")
+		end
+	end
+	io.stderr:write(string.format("loaded %d dat files, %d missing\n", #self.dat, missing))
+	return self
+end
+
+local errMsg = PCall(main.Init, main)
+if errMsg then error("main:Init: " .. errMsg) end
+-- main:Init redefines print() to fill its GUI output list; send it to stdout too
+local guiPrint = print
+function print(text)
+	io.stdout:write(tostring(text), "\n")
+end
+function printf(...) print(string.format(...)) end
+
+if #scripts == 0 then
+	scripts = { "statdesc" }
+	for _, s in ipairs(main.scriptList) do
+		if s ~= "statdesc" then scripts[#scripts + 1] = s end
+	end
+end
+local failed = 0
+for _, s in ipairs(scripts) do
+	local t0 = os.clock()
+	local err = PLoadModule("Scripts/" .. s .. ".lua")
+	if err then
+		failed = failed + 1
+		print(string.format("SCRIPT %s FAILED (%.1fs): %s", s, os.clock() - t0, err))
+	else
+		print(string.format("SCRIPT %s ok (%.1fs)", s, os.clock() - t0))
+	end
+end
+for _, line in ipairs(main.scriptOutput or { }) do
+	io.stdout:write((line[1] or ""):gsub("%^%d", ""), "\n")
+end
+os.exit(failed == 0 and 0 or 1)

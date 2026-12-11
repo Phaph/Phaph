@@ -58,3 +58,17 @@ Check 2: 2026-12-11 06:56 UTC (resumed 06:55 UTC): still buildid 26744644 (0.5),
 - PoB's own exporter (9d): C:\AI\pob-export (Windows Dat View, 12-01 dry run). PoB dev head 9749e7f hasn't touched
   src/Export/spec.lua or Scripts/skills.lua since 601768b, so its table layouts are still 0.5. If 1.0 changes the
   gem tables, PoB's export reads junk until PoB updates spec.lua; the community schema here may update sooner.
+
+9d ready, 07:20 UTC: PoB's own exporter runs HEADLESS on Linux (no Windows GUI, no bun_extract_file.exe).
+- engine/tools/preload/export_headless.lua drives src/Export/Main.lua with stubs (dir /b -> ls, case links for the
+  lower-case extraction, enums before tables, PLoadModule returning errors as the real runtime does).
+- engine/tools/preload/pob_export.sh <work dir> [base image] [tag]: extract inputs (4,700 files, ~2 min) -> run all
+  export scripts in the base image (~30 s) -> image <tag> = base + exported src/Data (tree stays the base PoB's).
+  Default base poe2-optimizer:dev9749 (PoB dev 9749e7f, 1.0 tree with Shadow + Duelist), default tag own10.
+- On 0.5.5h: 22 of 24 scripts ok (assets = icons, passivetree = needs GIMP; neither needed). Data diff vs PoB dev's
+  shipped data: 6 files, 103 lines (Gems.lua: Empowered Sparks II is in PoB, not in the 0.5 game data; one 0.5.5h
+  stat text; Minions/Spectres/WorldAreas/ModScalability small). Same quality as the 12-01 Windows dry run.
+- Test image poe2-optimizer:own05test (dev9749 + 0.5 export): tools/preflight.py ok, 0 errors, same 6 warnings as
+  dev9749; 395 skills, 567 supports (568 on dev9749: Empowered Sparks II), 1528 bases, 441 uniques, 10 classes.
+- 1.0 ascendancies in PoB dev's 1_0 tree: Assassin, Infiltrator, Knight, Master at Arms (+ the old ones).
+- Steam: the manifest was touched at ~07:13 UTC (download counters reset) but buildid is still 26744644 (0.5).
