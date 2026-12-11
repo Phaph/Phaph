@@ -4916,12 +4916,149 @@
   },
   "Deadeye": {
    "class": "Ranger",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2341601,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Deadeye",
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1445198,
+     "spec": {
+      "name": "Plasma Blast Deadeye",
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
+     "score": 936432,
+     "spec": {
+      "name": "Supercharged Slam Deadeye",
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "skill": "Supercharged Slam",
+      "weapon_type": "Two Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2341600.509902624,
+     "dps": 2784647.9868702,
+     "boss": 2784647.9868702,
+     "clear": 1969043.4747333867
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2258643.5797017193,
+     "dps": 2685995.0152365,
+     "boss": 2685995.0152365,
+     "clear": 1899285.2895069935
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1445198.4946312,
+     "dps": 1445198.4946312,
+     "boss": 1445198.4946312,
+     "clear": 1445198.4946312
+    },
+    {
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
+     "score": 936432.3765816432,
+     "dps": 1128705.5127887,
+     "boss": 1128705.5127887,
+     "clear": 776912.6543413155
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 917236.8378002245,
+     "dps": 420310.97071907,
+     "boss": 420310.97071907,
+     "clear": 2001668.9433026584
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 906735.7466170696,
+     "dps": 1057748.20616021,
+     "boss": 1057748.20616021,
+     "clear": 777283.0144310223
+    },
+    {
+     "skill": "Sunder",
+     "weapon_type": "One Hand Mace",
+     "score": 710799.1340632417,
+     "dps": 845287.38756578,
+     "boss": 845287.38756578,
+     "clear": 597708.4437992244
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 609221.3676798174,
+     "dps": 710684.24424866,
+     "boss": 710684.24424866,
+     "clear": 522244.1299934123
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Wand",
+     "score": 338733.4159970629,
+     "dps": 355428.81229542603,
+     "boss": 355428.81229542603,
+     "clear": 322822.24497227644
+    },
+    {
+     "skill": "Ember Fusillade",
+     "weapon_type": "Wand",
+     "score": 258147.8028378,
+     "dps": 263542.440112222,
+     "boss": 263542.440112222,
+     "clear": 252863.592222971
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Wand",
+     "score": 184697.84617694173,
+     "dps": 201199.852493237,
+     "boss": 201199.852493237,
+     "clear": 169549.3011534285
+    }
+   ],
+   "search_seconds": 1178
   }
  },
  "pob_version": "0.24.0",
  "top": 1,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-11 18:56:10"
+ "updated": "2026-12-11 19:10:46"
 }
