@@ -28,12 +28,14 @@ def build(spec: dict, order: str, stage: str = "end") -> dict:
         items = {"as is": items, "reversed": items[::-1], "rotated": items[2:] + items[:2]}[order]
         d.clear()
         d.update(items)
+    from dataclasses import asdict
     from guide import build_stage
     t0 = time.time()
     g = build_stage(spec, stage)
     return {"boss_dps": round(g.boss_dps), "dps": round(g.dps), "clear": round(g.clear), "code": g.code, "sources": g.sources, "boss_sources": g.boss_sources,
             "seconds": round(time.time() - t0),
-            "supports": g.supports, "notes": g.notes}
+            "supports": g.supports, "notes": g.notes,
+            "stage": asdict(g), "spec": spec}   # the whole Uber stage + its spec: the Whetstone handoff (task 82)
 
 
 def best_of(spec: dict, orders: int = 3, stage: str = "end", workers: int = 1, by: str | None = None) -> dict:

@@ -206,6 +206,14 @@ def run_guide(req: dict, progress=None) -> dict:
 
     spec = {k: v for k, v in req["spec"].items() if k != "budget"}
     stages = list(req["stages"] or [])
+    if req.get("end_stage") and "end" in stages:
+        # Lodestone handoff (task 82): the Uber stage exactly as Lodestone built and tested it; the rest is built here.
+        from guide import keep_prebuilt, stage_from_dict
+        g = stage_from_dict(req["end_stage"])
+        src = req.get("source") or "Lodestone"
+        if not any(n.startswith("Uber Endgame from ") for n in g.notes):
+            g.notes.append(f"Uber Endgame from {src}: the exact build it tested (other stages built by Whetstone).")
+        keep_prebuilt(spec, "end", g)
     # Leveling skills for the campaign stages (leveling.py, Kyle 2026-11-22): the endgame skill from Act 1 when it
     # works, else up to 3 same-theme skills. The endgame stages don't use the plan and are the slowest, so they build
     # while the plan is made and the campaign stages follow it (2026-11-23: ~6 min off a 76 min build).
@@ -551,6 +559,24 @@ def create_guide(req: GuideRequest, request: Request):
     validate_spec(req.spec, request.app.state.catalog)
     payload = {"spec": req.spec.as_engine_spec(), "stages": req.stages}
     return _submit(request, "guide", payload)
+
+
+class HandoffRequest(BaseModel):
+    """Lodestone -> Whetstone (task 82): a build Lodestone confirmed, as a full guide with its Uber stage unchanged."""
+    spec: BuildSpec
+    end_stage: dict
+    source: str = "Lodestone"
+    stages: list[StageKey] = Field(default_factory=lambda: list(STAGE_DEFS))
+
+
+@app.post("/guides/handoff")
+def create_handoff_guide(req: HandoffRequest, request: Request):
+    _local_only(request)   # a saved stage is trusted as is: never from the public site
+    validate_spec(req.spec, request.app.state.catalog)
+    payload = {"spec": req.spec.as_engine_spec(), "stages": req.stages, "end_stage": req.end_stage,
+               "source": req.source[:80]}
+    return request.app.state.jobs.submit("guide", payload, "handoff") if not request.app.state.jobs.cached("guide", payload) \
+        else request.app.state.jobs.cached("guide", payload)
 
 
 @app.post("/compare")

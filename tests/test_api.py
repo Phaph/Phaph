@@ -238,3 +238,17 @@ def test_lodestone_live_without_a_snapshot(tmp_path, monkeypatch):
     monkeypatch.setattr(A, "Path", lambda p: real(tmp_path / "none.json") if p == "/data/live.json" else real(p))
     out = A.lodestone_live()
     assert out["containers"] == [] and out["time"] is None
+
+
+def test_handoff_guide_is_local_only_and_carries_the_stage(client):
+    """Task 82: Lodestone hands Whetstone its tested Uber stage. Only from the server itself (a saved stage is trusted
+    as is), and the job gets the stage, not a prompt to build it again."""
+    stage = {"stage": "end", "name": "Uber Endgame", "level": 95, "dps": 123.0, "boss_dps": 456.0}
+    body = {"spec": SPEC, "end_stage": stage, "source": "Lodestone finalists"}
+    r = client.post("/guides/handoff", json=body, headers={"cf-connecting-ip": "203.0.113.7"})
+    assert r.status_code == 404
+    j = client.post("/guides/handoff", json=body).json()
+    client.release.set()
+    done = wait(client, j["id"])
+    assert done["status"] == "done"
+    assert client.calls[-1]["end_stage"] == stage and client.calls[-1]["source"] == "Lodestone finalists"

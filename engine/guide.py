@@ -789,6 +789,19 @@ def prebuilt_key(spec: dict, stage_key: str) -> str:
     return stage_key + "|" + _json.dumps(core, sort_keys=True, default=str)
 
 
+def stage_from_dict(d: dict) -> StageGuide:
+    """A StageGuide saved as JSON (asdict) back as one: the Lodestone handoff (task 82) gives Whetstone the exact Uber
+    stage Lodestone built and tested, instead of a prompt to build again (a rebuild can land elsewhere: task 42)."""
+    from dataclasses import fields
+    names = {f.name for f in fields(StageGuide)}
+    slot_names = {f.name for f in fields(SlotPlan)}
+    kw = {k: v for k, v in d.items() if k in names}
+    for k in ("gear", "jewels"):
+        kw[k] = [x if isinstance(x, SlotPlan) else SlotPlan(**{a: b for a, b in x.items() if a in slot_names})
+                 for x in kw.get(k) or []]
+    return StageGuide(**kw)
+
+
 def keep_prebuilt(spec: dict, stage_key: str, g: StageGuide) -> None:
     if len(_PREBUILT) > 50:
         _PREBUILT.clear()

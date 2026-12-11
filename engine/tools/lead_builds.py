@@ -101,6 +101,7 @@ def run(db: str, out: Path, only: str | None, orders: int = 3, workers: int = 1,
                 g0 = best_of(plain, orders, key, workers)   # the same build without the pieces, on today's engine
                 rec["stages"][key] = {"dps": g["dps"], "boss_dps": g["boss_dps"], "clear": g.get("clear"), "code": g["code"], "orders": g["orders"],
                                       "supports": g["supports"], "notes": g["notes"],
+                                      "stage": g.get("stage"), "spec": g.get("spec"),   # Whetstone handoff (task 82)
                                       "baseline": {"dps": round(base.get("dps") or 0),
                                                    "boss_dps": round(base.get("boss_dps") or 0),
                                                    "now": {k: g0.get(k) for k in ("dps", "boss_dps", "clear", "orders", "code")}},
