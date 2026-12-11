@@ -1152,9 +1152,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Gemling 'Neurological Implants' gone in 1.0 (stale test; 8 points spent fine), Abyssal Lich spends 0 points (1.0 tree:
    13 own nodes 'Abyssal Lich', Lich 19 separate; cause not found yet), Megalomaniac lists 0 notables (not looked at).
    These would also block the auto-switch on the 1.0 release: fix before it lands. Image poe2-optimizer:pob10 = that dev.
-   07:58 UTC RUNNING ~/s10/blind.sh (container s10blind, pob10, 4 cpus): skill search for the 4 new ascendancies ->
+   06:58 UTC RUNNING ~/s10/blind.sh (container s10blind, pob10, 4 cpus): skill search for the 4 new ascendancies ->
    ~/s10/out/blind_new4.json, log ~/s10/blind.log. PROVISIONAL (0.5 gems on the 1.0 tree).
-   (engine 2026-12-11.4 LIVE 07:35 UTC: tree optimiser prices skill-granting passives; suites latest + pobdev 297 passed.)
+   (engine 2026-12-11.4 LIVE 06:35 UTC: tree optimiser prices skill-granting passives; suites latest + pobdev 297 passed.)
 79. [ ] (added 06:20 UTC 12-11, Kyle: "start on Shadow and Duelist builds with just our game files before PoB")
    No real DPS without PoB having the classes: the engine prices everything through PoB. Two parts:
    (a) SERVER, now: from data/reveal_1_0/skills.json (poe2db 1.0 text, shown_on Shadow / Duelist): list each class's

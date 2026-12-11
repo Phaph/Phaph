@@ -400,6 +400,17 @@ def treeview_js():
     return FileResponse(STATIC / "treeview.js", media_type="text/javascript", headers={"Cache-Control": "public, max-age=3600"})
 
 
+@app.get("/top-builds")
+@app.get("/top-builds.html")
+def top_builds_page():
+    return FileResponse(STATIC / "top-builds.html")   # Kyle 2026-12-11; data from engine/tools/top_builds.py
+
+
+@app.get("/top_builds.json")
+def top_builds_data():
+    return FileResponse(STATIC / "top_builds.json", headers={"Cache-Control": "no-store"})
+
+
 @app.get("/lodestone.html")
 def lodestone_page():
     return FileResponse(STATIC / "lodestone.html")   # indexable since 12-08 (Kyle: link it from the home page)
