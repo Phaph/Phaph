@@ -1,5 +1,16 @@
 # START HERE (handoff, updated 2026-11-22 evening)
-- **12-11 13:10 UTC**: 79 (a) done (data/shadow_duelist_1_0). dev_45fa3421 baselines still running (3 shards, ~4 h).
+- **12-11 12:25 UTC: RUNIC WARD + GLORY FOUND (task 83 side finding).** Live /top-builds #1 Skyfall Infernalist (15.5M boss,
+  guide bd67dabf, pre-11-18) costs 899 Runic Ward a cast with 0 Ward and 0 Ward regen: PoB never checks a cost can be paid,
+  so the build can't cast its skill. Also Ward-cost: Voltaic Barrier (108), Fragments of the Past, 21 more (list in
+  tools/top_builds.py WARD_COST). Glory: PoB has NO Glory model (0 hits in Modules); Hammer of the Gods (20 Glory, 1 per
+  Heavy Stun x monster power), Spear of Solaris, Walking Calamity, Starborn Onslaught, Apocalypse, Archon, Ancestral Cry
+  are priced as spammed. Page fix LIVE 9ba3e1b (Skyfall + HotG rows off). Engine fix in the working tree (runner.lua
+  wardLimit: uses/s <= Ward regen / max(Ward cost, Glory from Ward spent); 0 with no Ward; PoB gives Ward 5% base regen)
+  + rotation handler (task 83); suites running (~/rot83/suite_*.log), deploy as 2026-12-11.6 when green.
+  NOT DONE: a Glory rule for Heavy-Stun / freeze / hit Glory (needs the boss's monster power + stun rate: unknown).
+  Leads affected (not rebuilt): leads.json Skyfall Infernalist 32.0M (task 34), Dagger deep Fragments Of The Past
+  Invoker, Voltaic Barrier Invoker, finalists HotG Invoker / Smith / Titan.
+- **12-11 12:05 UTC** (was written as 13:10: server clock is Berlin): 79 (a) done (data/shadow_duelist_1_0). dev_45fa3421 baselines still running (3 shards, ~4 h).
   PoB v0.25.0 tag not out yet (watcher holds dev runs on the release commit). Next: 83 design (rotations) while waiting.
 - **12-11 08:30 UTC (Kyle asleep until 7 am MST = 14:00 UTC; full power OK to ~12-14).** Order: 82 handoff -> 81 factory
   (fires when PoB dev gets 1.0 GEMS: watcher now every 5 min, 'dev_new_gems' in ~/launch10/watch.json counts 6 1.0-only
@@ -1184,7 +1195,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (b) PC1, after the 07:00 UTC patch download: try PoB-PoE2's own exporter (src/Export) on the 1.0 files to make our
        own provisional 1.0 PoB data (tree with Shadow / Duelist, gems, bases). If it works: provisional builds on it,
        labelled PROVISIONAL (new ascendancy lines PoB can't parse count as 0), never live. If not: say why, stop.
-   13:10 UTC 12-11 (a) DONE: engine/data/shadow_duelist_1_0/plan.md + specs.json (60 skills, 58 lead_builds specs:
+   12:05 UTC 12-11 (a) DONE: engine/data/shadow_duelist_1_0/plan.md + specs.json (60 skills, 58 lead_builds specs:
    24 normal, 26 ambush/payoff/shade = expect underrated, 8 traps with a placeholder weapon). Checked on p25 (PoB
    0.25.0 release commit): 59 of 60 Shadow / Duelist skills NOT in its Gems.lua (Heavy Swing only); asc_parse unchanged
    from dev (Assassin 9/24, Infiltrator 9/28, Knight 6/16, MaA 20/64). Gaps: no Ambush mod in PoB, PoB impale = PoE 1
