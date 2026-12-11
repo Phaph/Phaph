@@ -24,6 +24,9 @@ def rows(path: Path) -> dict[str, dict]:
     for w, rec in (d.get("weapons") or {}).items():
         for key, r in (rec.get("finalists") or {}).items():
             out[f"{w}: {key}"] = r
+    for asc, rec in (d.get("ascendancies") or {}).items():   # tools/factory.py
+        for key, r in (rec.get("finalists") or {}).items():
+            out[f"{asc}: {key}"] = r
     for name, rec in (d.get("leads") or {}).items() if isinstance(d.get("leads"), dict) else []:
         for key, r in (rec.get("stages") or {}).items():
             out[f"{name}: {key}"] = r

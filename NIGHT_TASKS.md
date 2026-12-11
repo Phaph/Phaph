@@ -1193,6 +1193,11 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    are off-meta vs known), then 3 per class (Whetstone class-weapon rule) -> push. Use every core: server 8 + PC1
    (14:00 UTC stop today) + PC2 when online. Usage: no throttle until ~12-14 (memory usage-budget).
    Prep now: the factory script (~/routines/factory_1_0.sh), watcher trigger on gems, dry run on pob10.
+   ~08:50 UTC: tools/factory.py (per ascendancy: unlocked search -> top N skills -> full Uber builds with stage + spec;
+   resumable; --only splits over processes / PCs; report ranks every row). Watcher gem trigger done (every 5 min).
+   Dry run RUNNING: Assassin, top 1, 1 order, pob10 -> ~/s10/out/factory_dry.json, log ~/s10/fdry.log.
+   Time guess (not measured for factory): search ~45 min per ascendancy (2711 s Master at Arms in blind), build ~25 min
+   per order -> 26 ascendancies x top 2 x 1 order ~ 13 h on the server at 3 at once; split with PCs.
    Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats
    (test_every_unique_shows_its_stats added; newest guides checked: every item has stats).
 
@@ -1203,6 +1208,11 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (c) tools/handoff.py submits it through the app queue -> real /?b= link; /top-builds marks it a Lodestone find.
    Numbers must match Lodestone's to the digit (test). Old Lodestone rows (summary + code only): not backfilled.
    Needed before the factory's step 4.
+   ~08:40 UTC 12-11 BUILT (448df9f): path_luck.best_of rows carry "stage" + "spec"; POST /guides/handoff (local only);
+   run_guide uses the stage as the Uber stage exactly + a note; tools/handoff.py list/send. Tests 30 passed (handoff,
+   api, run_guide_leveling). Full suites running (~/trig/suite_*.log); endpoint goes live with the next engine deploy.
+   LIMIT: a handoff builds the other 6 stages on the LIVE app's PoB, so a Shadow / Duelist handoff needs the site on a
+   PoB that has them (1.0 release). Not yet tested end to end on the live app.
 83. [ ] (added 08:05 UTC 12-11, Kyle) **Rotation builds**: endgame builds that use several damage skills together
    (set-up skill + payoff skill, 3-4 damage skills in a rotation). The engine has boss skill on set 2, triggers,
    kept-up conditions, but no multi-damage-skill rotation. Look at how strong 1.0 builds do it (Mobalytics / poe.ninja
