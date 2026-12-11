@@ -1134,9 +1134,29 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    bases; see LAUNCH_1.0.md), commit, push, rerun by hand: `~/routines/launch_pipeline.sh <sha> release rel_<tag>b`.
    When dev_classes gains Shadow / Duelist: write the PC2 job list (PC_TODO job 10): best build per ascendancy.
    PC: job 9 (preload extraction, PC worker, overnight), job 10 (PC2, after Kyle sets it up).
-   NOT in the image yet: ~/wip/grants_skill_tree_fix.patch (tree optimiser prices skill-granting nodes with a real
-   allocation; Demonic Possession scored 0, +34% when allocated) - untested; test before it goes in.
+   05:35 UTC 12-11: PC1 PAUSED for Kyle's gaming (stop message sent to PC worker [58b1f1]); Kyle: PC1 may resume at 11 pm
+   Mazatlan = 06:00 UTC 12-11. 05:55 UTC: Kyle says PC1 ready; resume message sent. Steam auto-downloads the 1.0 patch at
+   07:00 UTC (midnight MST) on PC1: job 9b can start after that.
+   06:05 UTC: Kyle still gaming: PC1 light checks only until 06:55 UTC; full power 06:55-14:00 UTC (Kyle logs in 7 am MST);
+   heavy work stopped + pushed by 14:00 UTC. Message sent. PC2 session 'PC2 worker' exists but was offline at 05:30 UTC.
+   04:40 UTC 12-11: ~/wip/grants_skill_tree_fix.patch as written was far too slow: probe21 (fresh tree on the 0.23.1 Skyfall
+   Infernalist, 1 cpu) old code 471 s, patched still running after 2 h 08 min (stopped). Reworked in runner.lua: one real
+   rebuild per skill-granting node per pass, later scans scale the what-if score by the measured ratio. probe22: 361 s,
+   FullDPS 24,057,221 and Demonic Possession taken = identical to the old code (old code already took it, as ascendancy
+   filler). So on this build no gain; the fix matters only when ascendancy points run out before the filler. No test
+   that shows the difference yet. Full suites (pobdev + latest) running on it (~/trig/suite_*.log).
    combo_scan.py DpsMultiplier change: suites latest 297, pobdev 297 passed; LIVE as engine 2026-12-11.3 (02:25 UTC).
+
+79. [ ] (added 06:20 UTC 12-11, Kyle: "start on Shadow and Duelist builds with just our game files before PoB")
+   No real DPS without PoB having the classes: the engine prices everything through PoB. Two parts:
+   (a) SERVER, now: from data/reveal_1_0/skills.json (poe2db 1.0 text, shown_on Shadow / Duelist): list each class's
+       skills + supports with weapons and tags; check which mechanics the engine can't handle yet (Darkness / Ambush /
+       Stealth, Impale extraction, traps, Ready Stance, remnants...) and fix or flag them now; write ready-to-run build
+       specs + the PC2 / server job list (best build per ascendancy) so builds start the minute PoB has the classes.
+       Output: data/shadow_duelist_1_0/ (plan.md + specs.json).
+   (b) PC1, after the 07:00 UTC patch download: try PoB-PoE2's own exporter (src/Export) on the 1.0 files to make our
+       own provisional 1.0 PoB data (tree with Shadow / Duelist, gems, bases). If it works: provisional builds on it,
+       labelled PROVISIONAL (new ascendancy lines PoB can't parse count as 0), never live. If not: say why, stop.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
