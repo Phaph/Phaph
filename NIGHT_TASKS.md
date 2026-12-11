@@ -7,6 +7,8 @@
   are priced as spammed. Page fix LIVE 9ba3e1b (Skyfall + HotG rows off). Engine fix in the working tree (runner.lua
   wardLimit: uses/s <= Ward regen / max(Ward cost, Glory from Ward spent); 0 with no Ward; PoB gives Ward 5% base regen)
   + rotation handler (task 83); suites running (~/rot83/suite_*.log), deploy as 2026-12-11.6 when green.
+  NOTE: the engine change went to main by mistake in 6863d89 (message says 'NIGHT_TASKS: time'; a git commit -a),
+  pushed BEFORE the suites finished. Not deployed. If a suite fails: fix forward on main.
   NOT DONE: a Glory rule for Heavy-Stun / freeze / hit Glory (needs the boss's monster power + stun rate: unknown).
   Leads affected (not rebuilt): leads.json Skyfall Infernalist 32.0M (task 34), Dagger deep Fragments Of The Past
   Invoker, Voltaic Barrier Invoker, finalists HotG Invoker / Smith / Titan.
