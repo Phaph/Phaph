@@ -595,7 +595,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   // Where the engine lives. On phaphofbuilding.com the page comes from Cloudflare Pages (always up) and the engine
   // from the home PC through the tunnel at api.phaphofbuilding.com. Anywhere else (local runs, tests) the page and
   // the engine share one host.
-  const PAGE_VERSION = "2026-12-11.2";   // shown in the console, so a report can say which page a tab was running
+  const PAGE_VERSION = "2026-12-11.4";   // shown in the console, so a report can say which page a tab was running
   console.info("Whetstone page", PAGE_VERSION);
   const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
     ? "https://api.phaphofbuilding.com" : "";
@@ -1024,9 +1024,10 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   }
 
   // The tree data, loaded once when it's first needed (about 150 KB over the wire).
-  let treeData = null;
-  const loadTree = () => treeData ? Promise.resolve(treeData)
-    : fetch(API + "/tree/data").then(r => r.json()).then(d => (treeData = d)).catch(() => null);
+  // By tree version: a build is drawn on the tree it was built on (1.0 builds on the 1.0 tree). r= busts browser caches.
+  const treeCache = {};
+  const loadTree = (v) => treeCache[v || ""] ||= fetch(`${API}/tree/data?v=${encodeURIComponent(v || "")}&r=2`)
+    .then(r => r.json()).catch(() => { delete treeCache[v || ""]; return null; });
   let brain = null, fire = null;
   // The live stage cards. A full guide's seven stages sit in two labelled rows, Campaign over Endgame; anything else
   // (comparing builds) is one row.
@@ -1616,7 +1617,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
     // (revealNext, set at the top of renderGuide, makes the first stage's numbers count up.)
     miniTree?.stop(); miniTree = null;
     const mini = $("guide").querySelector(".mini-tree canvas");
-    if (mini) loadTree().then(d => { if (d && mini.isConnected) { miniTree = TreeView(mini, d, { reduceMotion: REDUCE }); miniTree.reveal(end.tree_nodes); } });
+    if (mini) loadTree(end.tree_version || (state.guide?.stages || []).map(x => x.tree_version).find(Boolean)).then(d => { if (d && mini.isConnected) { miniTree = TreeView(mini, d, { reduceMotion: REDUCE }); miniTree.reveal(end.tree_nodes); } });
     if (!REDUCE) {
       const fl = document.createElement("div"); fl.className = "forge-flash"; document.body.appendChild(fl);
       setTimeout(() => fl.remove(), 1400);

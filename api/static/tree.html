@@ -368,7 +368,8 @@ canvas.dragging { cursor: grabbing; }
       if (!job || job.kind !== "guide" || job.status !== "done") { msg("That build link isn't finished or doesn't exist."); return; }
       guide = job.result;
       const ver = (guide.stages.find(s => s.tree_version) || {}).tree_version;
-      tree = await fetch(`${API}/tree/data${ver ? `?v=${encodeURIComponent(ver)}` : ""}`).then(r => r.json());
+      // r= busts browser caches: until 2026-12-11 18:40 UTC the server answered ?v=1_0 with the 0.5 tree (cached a day).
+      tree = await fetch(`${API}/tree/data?v=${encodeURIComponent(ver || "")}&r=2`).then(r => r.json());
       index();
       $("sub").textContent = `${guide.spec.skill} · ${guide.spec.ascendancy}`;
       document.title = `${guide.spec.skill} ${guide.spec.ascendancy} · passive tree · Whetstone`;
