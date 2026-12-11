@@ -1160,6 +1160,16 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    06:58 UTC RUNNING ~/s10/blind.sh (container s10blind, pob10, 4 cpus): skill search for the 4 new ascendancies ->
    ~/s10/out/blind_new4.json, log ~/s10/blind.log. PROVISIONAL (0.5 gems on the 1.0 tree).
    (engine 2026-12-11.4 LIVE 06:35 UTC: tree optimiser prices skill-granting passives; suites latest + pobdev 297 passed.)
+   10:55 UTC: PoB dev 9a094f80 (09:46 UTC) = "Release 0.25.0 (#2712)": CHANGELOG v0.25.0 dated 2026/12/11, 1.0 passive
+   tree, THIRD WEAPON SET, many 1.0 mods. Tag/GitHub release NOT out yet (latest still v0.24.0 from 12-08, 0.5 tree).
+   Gems.lua still 0.5 (dev_new_gems 0). launch_watch.py now holds dev runs while the dev head is a "Release ..."
+   commit (backup .bak-1211b), so the v0.25.0 release run (switches live if all gates pass) isn't stuck behind a
+   dev run. dev_45fa3421 still on baselines (suite 299 passed / 2 skipped); release waits for its lock (est. ~1 h).
+   RISK, not checked: the third weapon set may break runner.lua's weapon set code; the release suite will show it.
+   PC1: Steam installed 1.0 by itself (build 27308842; 08:23 UTC queued, 09:13 downloaded 101.1 GiB, 09:29
+   installed); job 9b exported raw 1.0 data to pc-preload (6761725, 09:31 UTC): 1398 named gems (323 new vs 0.5),
+   Shadow Assassin/Infiltrator, Duelist Master at Arms/Knight. Job 9d (own10 image from PoB's exporter on the 1.0
+   files) NOT started: PC1 + PC2 offline in ListAgents since ~09:31 UTC. Needs Kyle to bring PC1 back.
 79. [ ] (added 06:20 UTC 12-11, Kyle: "start on Shadow and Duelist builds with just our game files before PoB")
    No real DPS without PoB having the classes: the engine prices everything through PoB. Two parts:
    (a) SERVER, now: from data/reveal_1_0/skills.json (poe2db 1.0 text, shown_on Shadow / Duelist): list each class's
