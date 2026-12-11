@@ -161,6 +161,8 @@ def test_ascendancy_points_are_spent(pob, cls, asc, skill):
     """Regression (2026-11-25): options of choice passives were never tried (Gemling's +2 skill levels) and points PoB
     sees no gain for stayed unspent (a Deadeye guide took 1-2 of 8). Abyssal Lich took none: its passives carry Lich's name."""
     pob.new()
+    if not any(asc in c["ascendancies"] for c in pob.send("list_classes")["classes"]):
+        pytest.skip(f"{asc} can't be taken on this PoB's tree (no start node: PoB dev's 1.0 tree has none for Abyssal Lich)")
     pob.set_class(cls, asc)
     pob.set_level(90)
     pob.add_skill([skill])
@@ -169,7 +171,8 @@ def test_ascendancy_points_are_spent(pob, cls, asc, skill):
     assert sum(s["cost"] for s in res["steps"]) == res["ascendancy_used"]
     if asc == "Gemling Legionnaire":
         names = [s["node"] for s in res["steps"]]
-        assert "Neurological Implants" in names
+        if pob.send("allocated")["version"] < "1_0":   # the 1.0 tree removed Neurological Implants
+            assert "Neurological Implants" in names
         assert "Bolstering Implants" not in names    # one option per choice
 
 

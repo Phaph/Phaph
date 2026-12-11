@@ -1147,6 +1147,14 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    that shows the difference yet. Full suites (pobdev + latest) running on it (~/trig/suite_*.log).
    combo_scan.py DpsMultiplier change: suites latest 297, pobdev 297 passed; LIVE as engine 2026-12-11.3 (02:25 UTC).
 
+   06:13 UTC 12-11 PIPELINE RAN on PoB dev be5bcfba: dev tree 1_0 with SHADOW (Assassin, Infiltrator) + DUELIST (Knight,
+   Master at Arms) since 05:30 UTC; gems still 0.5 data (0 new skill gems). Preflight ok; suite 3 failed / 294 passed:
+   Gemling 'Neurological Implants' gone in 1.0 (stale test; 8 points spent fine), Abyssal Lich spends 0 points (1.0 tree:
+   13 own nodes 'Abyssal Lich', Lich 19 separate; cause not found yet), Megalomaniac lists 0 notables (not looked at).
+   These would also block the auto-switch on the 1.0 release: fix before it lands. Image poe2-optimizer:pob10 = that dev.
+   07:58 UTC RUNNING ~/s10/blind.sh (container s10blind, pob10, 4 cpus): skill search for the 4 new ascendancies ->
+   ~/s10/out/blind_new4.json, log ~/s10/blind.log. PROVISIONAL (0.5 gems on the 1.0 tree).
+   (engine 2026-12-11.4 LIVE 07:35 UTC: tree optimiser prices skill-granting passives; suites latest + pobdev 297 passed.)
 79. [ ] (added 06:20 UTC 12-11, Kyle: "start on Shadow and Duelist builds with just our game files before PoB")
    No real DPS without PoB having the classes: the engine prices everything through PoB. Two parts:
    (a) SERVER, now: from data/reveal_1_0/skills.json (poe2db 1.0 text, shown_on Shadow / Duelist): list each class's

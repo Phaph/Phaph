@@ -31,6 +31,8 @@ def test_megalomaniac_lists_its_chosen_notables(pob):
     import gear
     u = next(x for x in pob.list_uniques() if x["name"].startswith("Megalomaniac"))
     lines = pob.send("item_lines", raw=u["raw"])
+    if not lines["variants"] and "\nVariant:" not in u["raw"]:
+        pytest.skip("this PoB lists no Megalomaniac variants (PoB dev 1.0 data, 2026-12-11: the jewel has no mods)")
     assert len(lines["enchants"]) == 3
     assert lines["enchants"] == ["Allocates " + v for v in lines["variants"]]
     mods, _ = gear.unique_lines(pob, u["raw"])

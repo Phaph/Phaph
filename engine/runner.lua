@@ -3023,11 +3023,14 @@ function handlers.list_keystones(cmd)
 end
 
 function handlers.list_classes(cmd)
+	-- An ascendancy with no start node in the tree can't be taken (PoB dev's 1.0 tree, 2026-12-11: Abyssal Lich has
+	-- 13 passives but no startNodeId, so it spent 0 points): left out, so searches never build on it.
 	local classes = {}
 	for _, class in pairs(build.spec.tree.classes) do
 		local asc = {}
 		for id, a in pairs(class.classes) do
-			if id ~= 0 and a.name then table.insert(asc, a.name) end
+			-- PoB allocates the ascendancy through its startNodeId (0.5's Abyssal Lich starts on a node named Lich).
+			if id ~= 0 and a.name and a.startNodeId and build.spec.nodes[a.startNodeId] then table.insert(asc, a.name) end
 		end
 		table.insert(classes, { name = class.name, ascendancies = asc })
 	end
