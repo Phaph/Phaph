@@ -186,6 +186,8 @@ def main_skills(catalog: list[dict], req: dict) -> list[dict]:
             continue
         if not want_damage <= types:
             continue
+        if req.get("_damage_any") and not types & {d.capitalize() for d in req["_damage_any"]}:
+            continue   # "lightning cold crossbow": no skill has both, so a skill with either one
         if any(k not in types for k in want_kinds):
             continue
         if "Minion" in want_kinds and types & {"Damage", "Attack"}:
@@ -581,11 +583,15 @@ def _relax_steps(req: dict) -> list[tuple[str, dict]]:
                       {"_min_share": 0.0}))
     if ail:
         steps.append((f"No {ail} build worked with these choices, so {ail} isn't required.", {"ailment": None}))
+    if len(req.get("damage") or []) > 1:
+        # Before giving up the player's weapon: "lightning cold crossbow" rarely means one skill tagged both.
+        steps.append((f"No single skill is {' and '.join(req['damage'])} with these choices, so skills with any one of "
+                      f"them were allowed.", {"damage": [], "_damage_any": list(req["damage"])}))
     if req.get("weapons") and not req.get("_weapon_anchor"):
         steps.append((f"Nothing worked with {' or '.join(req['weapons'])}, so any weapon was allowed.", {"weapons": []}))
     if req.get("damage"):
         steps.append((f"No {'/'.join(req['damage'])} skill worked with these choices, so any damage type was allowed.",
-                      {"damage": []}))
+                      {"damage": [], "_damage_any": None}))
     if req.get("kinds"):
         steps.append((f"No {'/'.join(req['kinds'])} skill worked with these choices, so any kind of skill was allowed.",
                       {"kinds": []}))

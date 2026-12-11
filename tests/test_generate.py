@@ -469,3 +469,19 @@ def test_finalists_on_other_weapons_get_their_own_ascendancies(monkeypatch):
     built = {(r["skill"], r["ascendancy"]) for r in out["ranked"]}
     assert ("SpearSkill", "H2") in built
     assert out["ranked"][0]["skill"] == "SpearSkill"
+
+
+def test_two_elements_relax_to_either_before_the_weapon():
+    """'lightning cold crossbow' (Kyle 2026-12-12): no skill is tagged both, and the search dropped the crossbow first,
+    then every element. Now 'either element, same weapon' is tried before the weapon is given up."""
+    from generate import _relax_steps
+    steps = _relax_steps({"damage": ["cold", "lightning"], "weapons": ["Crossbow"]})
+    assert steps[0][1] == {"damage": [], "_damage_any": ["cold", "lightning"]}
+    assert steps[1][1] == {"weapons": []}
+    assert steps[2][1]["_damage_any"] is None          # 'any damage type' really is any
+    assert _relax_steps({"damage": ["cold"], "weapons": ["Bow"]})[0][1] == {"weapons": []}
+    cat = [{"name": "Galvanic Shards", "types": ["Attack", "Lightning", "Projectile"], "weapons": ["Crossbow"]},
+           {"name": "Glacial Bolt", "types": ["Attack", "Cold", "Projectile"], "weapons": ["Crossbow"]},
+           {"name": "Incendiary Shot", "types": ["Attack", "Fire", "Projectile"], "weapons": ["Crossbow"]}]
+    assert not names(main_skills(cat, {"damage": ["cold", "lightning"]}))
+    assert names(main_skills(cat, {"_damage_any": ["cold", "lightning"]})) == {"Galvanic Shards", "Glacial Bolt"}
