@@ -61,6 +61,24 @@ def export() -> None:
     json.dump(out, sys.stdout)
 
 
+# Guides saved before the engine told caster staffs from quarterstaffs say "Staff" for both: these attacks need a
+# quarterstaff, so they are read as one.
+QUARTERSTAFF_ATTACKS = {"Flicker Strike", "Killing Palm", "Tempest Flurry", "Whirling Assault", "Falling Thunder",
+                        "Ice Strike", "Glacial Cascade", "Tempest Bell", "Wind Blast", "Charged Staff", "Staggering Palm"}
+
+
+def weapon_ok(g: dict) -> bool:
+    if g.get("weapon") == "Staff" and g.get("skill") in QUARTERSTAFF_ATTACKS:
+        g["weapon"] = "Quarterstaff"
+    rules = json.loads((ROOT / "engine" / "data" / "class_weapons.json").read_text())
+    cls = g.get("cls") or CLASS_OF.get(g.get("asc"))
+    r = rules["classes"].get(cls)
+    if not r:
+        return True
+    ok = set(r["intended"]) | set(r.get("close") or []) | set((rules.get("ascendancies", {}).get(g.get("asc")) or {}).get("extra") or [])
+    return g.get("weapon") in ok
+
+
 def _entry(g: dict) -> dict:
     return {"kind": "guide", "link": f"/?b={g['id']}", "class": g["cls"] or CLASS_OF.get(g["asc"]), "ascendancy": g["asc"],
             "skill": g["skill"], "weapon": g["weapon"], "boss_dps": round(g["boss"] or 0), "clear_dps": round(g["clear"] or 0) or None,
@@ -101,6 +119,8 @@ def build(guides_file: str) -> None:
     for g in guides:
         if not g.get("asc") or not g.get("skill"):
             continue
+        if not weapon_ok(g):
+            continue   # Whetstone's class-weapon rule (data/class_weapons.json): guides saved before it (2026-11-18) may break it
         if not g.get("engine") and g["skill"] in KNOWN_WRONG_BEFORE_1118:
             continue   # saved before the fix that changed its numbers: known to be wrong, not just old
         k = (g["asc"], g["skill"], g["weapon"])

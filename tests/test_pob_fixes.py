@@ -407,3 +407,15 @@ def test_patch_misc_changes_bleed_base_then_resets(pob):
     pob.send("patch_reset")
     assert after == pytest.approx(before * 2, rel=0.01)
     assert pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"] == pytest.approx(before)
+
+
+def test_every_unique_shows_its_stats(pob):
+    """Kyle 2026-12-11: no guide item without stats. Old guides (before 2026-11-18) showed uniques like Mageblood with
+    no lines at all. Every unique PoB lists must come out of gear.unique_lines with at least one line to show."""
+    import gear
+    empty = []
+    for u in pob.list_uniques():
+        mods, _ = gear.unique_lines(pob, u["raw"])
+        if not [m for m in mods if m.strip()]:
+            empty.append(u["name"])
+    assert not empty, f"uniques with no lines to show: {empty[:20]}"
