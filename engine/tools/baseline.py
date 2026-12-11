@@ -52,7 +52,10 @@ def run(out_path: Path | None) -> None:
     done = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else {}
     if done.get("pob_version") != version:
         done = {"pob_version": version, "results": {}}
-    for text in PROMPTS:
+    # BASELINE_SHARD=i/n: only prompts i, i+n, i+2n... (parallel containers, each with its own out file; merge after).
+    shard = os.environ.get("BASELINE_SHARD")
+    prompts = PROMPTS[int(shard.split("/")[0])::int(shard.split("/")[1])] if shard else PROMPTS
+    for text in prompts:
         key = text
         if key in done["results"]:
             continue   # resumes where it stopped
