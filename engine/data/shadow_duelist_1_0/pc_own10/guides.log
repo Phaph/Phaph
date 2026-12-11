@@ -121,3 +121,16 @@ Traceback (most recent call last):
     return io.open(self, mode, buffering, encoding, errors, newline)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'engine/data/shadow_duelist_1_0/pc_own10/factory_rest.json'
+Traceback (most recent call last):
+  File "/app/engine/tools/provisional.py", line 204, in <module>
+    local_guides(a[1], a[2], a[3], int(a[a.index("--workers") + 1]) if "--workers" in a else 3)
+  File "/app/engine/tools/provisional.py", line 127, in local_guides
+    f = json.loads(Path(factory).read_text())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'engine/data/shadow_duelist_1_0/pc_own10/factory_rest.json'
