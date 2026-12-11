@@ -1158,6 +1158,14 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        own provisional 1.0 PoB data (tree with Shadow / Duelist, gems, bases). If it works: provisional builds on it,
        labelled PROVISIONAL (new ascendancy lines PoB can't parse count as 0), never live. If not: say why, stop.
 
+80. [ ] (added 06:45 UTC 12-11, Kyle) **/top-builds page**: Whetstone build links (/?b=<job id>), linked from the home page.
+   Sections: "10 most broken builds", then 3 builds per class. Fill only with builds proven on the 1.0 PoB.
+   Plan: api/static/top-builds.html + top_builds.json (hand-kept list: job id, class, ascendancy, skill, boss / clear DPS,
+   one line why), same look as index.html; empty-state text until filled; home-page link added only once it has builds.
+   Defaults until Kyle says otherwise: ranked by Uber Endgame boss DPS (engine numbers, PoB 1.0), each with its toughness
+   (EHP) shown; 3 per class = 3 different main skills; every number labelled as the engine's PoB number, not tested in game.
+   Page can be built tonight (not linked, not filled); going live with builds = after the 1.0 builds exist.
+
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.
