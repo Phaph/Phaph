@@ -139,6 +139,43 @@ def theory_rows() -> list[dict]:
     return out[:THEORY_N]
 
 
+PROVISIONAL = ROOT / "engine" / "data" / "breaker" / "provisional_1_0.json"
+
+
+def provisional_rows(theory: list[dict]) -> list[dict]:
+    """Theory rows + every other provisional 1.0 build (tools/provisional.py), each with its Whetstone guide once built
+    (Kyle 2026-12-11: every new build gets a guide page). A built row shows the guide's own numbers (one gear-slot
+    order, so they can differ from the Lodestone search's best-of-3 theory number, kept as search_boss_dps)."""
+    prov = json.loads(PROVISIONAL.read_text())["builds"] if PROVISIONAL.exists() else {}
+    out, used = [], set()
+    for r in theory:
+        key = f"{r['skill']} | {r['ascendancy']} | {r['weapon']}"
+        b = prov.get(key)
+        if b:
+            used.add(key)
+            r = {**r, **_prov_fields(b), "search_boss_dps": r["boss_dps"]}
+            if b.get("status") == "imported":
+                r.update(boss_dps=b.get("boss_dps"), clear_dps=b.get("clear_dps") or None, ehp=b.get("ehp"))
+        out.append(r)
+    for key, b in prov.items():
+        if key in used:
+            continue
+        s = b["spec"]
+        weapon = "Quarterstaff" if s.get("weapon_subtype") == "Warstaff" else s["weapon_type"]
+        out.append({"kind": "provisional", "class": s["class"], "ascendancy": s["ascendancy"], "skill": s["skill"],
+                    "weapon": weapon, "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps") or None,
+                    "ehp": b.get("ehp"), **_prov_fields(b)})
+    out.sort(key=lambda x: -(x.get("boss_dps") or 0))
+    return out
+
+
+def _prov_fields(b: dict) -> dict:
+    done = b.get("status") == "imported"
+    return {"link": b.get("link") if done else None, "pending": not done and b.get("status") != "failed",
+            "data": b.get("data"), "engine": b.get("engine") or "", "provisional": True,
+            "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"}
+
+
 def build(guides_file: str) -> None:
     guides = json.loads(Path(guides_file).read_text())
     best: dict[tuple, dict] = {}
@@ -167,7 +204,7 @@ def build(guides_file: str) -> None:
                 break
         by_class[cls] = picked
     out = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "min_ehp": MIN_EHP,
-           "classes": CLASSES, "top": top, "by_class": by_class, "theory": theory_rows(),
+           "classes": CLASSES, "top": top, "by_class": by_class, "theory": provisional_rows(theory_rows()),
            "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides "
                    "are replaced as 1.0 builds are proven."}
     OUT.write_text(json.dumps(out, indent=1) + "\n")
