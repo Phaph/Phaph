@@ -21,6 +21,7 @@ import json
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -71,7 +72,11 @@ def submit(spec: dict, key: str, source: str, d: dict) -> None:
     if key in d["builds"] and d["builds"][key].get("status") != "failed" and d["builds"][key].get("data") == DATA:
         print(f"{key}: already {d['builds'][key].get('status')}")
         return
-    job = _post("/guides", {"spec": spec})
+    try:
+        job = _post("/guides", {"spec": spec})
+    except urllib.error.HTTPError as e:   # e.g. a skill the 1.0 data removed (Shockburst Rounds)
+        print(f"{key}: refused by {BUILDER}: HTTP {e.code} {e.read()[:200]!r}")
+        return
     if key in d["builds"] and d["builds"][key].get("status") == "imported":   # keep the older guide listed until this one is done
         d["builds"][key]["replaced_by"] = {"job": job["id"], "builder": BUILDER, "data": DATA}
         print(f"{key}: rebuild {job['id']} on {BUILDER} ({job['status']}); old guide stays until it is done")
