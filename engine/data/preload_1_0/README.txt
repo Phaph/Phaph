@@ -81,3 +81,21 @@ so only stats PoB's generic stat map knows count (base damage, multiplier, speed
   (dev9749: 395 / 568). Smoke (engine/tools/preload/smoke_new_classes.py, level 90, one rare weapon, no tree):
   Infiltrator Spinning Inferno (not in PoB, auto-added) 200.6 DPS; Master at Arms Sword Slash 459.9; Knight
   Boneshatter 575.8; Assassin Dagger Stab (dagger) no output, not looked into.
+
+== 1.0 installed (12-11) ==
+Steam update ran by itself (nothing clicked). Watcher log: steam_watch.log (15-min checks, so times are +-15 min).
+  08:23 UTC first seen queued: build 26744644 -> 27308842, 108,600,729,728 bytes to download
+  09:13 UTC download complete (108,600,729,728 bytes = 101.1 GiB)
+  09:29 UTC installed (StateFlags 4). SizeOnDisk 154,342,928,603 bytes.
+
+== 9b done on 1.0: v1_0/ ==
+The community dat-schema (fetched live from its 'latest' release) was rebuilt 09:23 UTC 12-11, apparently for 1.0.
+Three columns we asked for are gone from it, none used by summarize.py, so they were dropped from export_config.json:
+GrantedEffectsPerLevel.EffectOnPlayer, PassiveSkills.ReminderStrings, Mods.IsEssenceOnlyModifier.
+Result (v1_0/summary.txt): 1492 gem rows (1398 named), 708 supports, 690 skills; 10948 passives (793 ascendancy
+nodes); 1863 unique names, 11691 unique mods; 5921 bases. Junk-looking rows: none.
+Shadow: Assassin, Infiltrator (47 ascendancy nodes). Duelist: Master at Arms, Knight (121 ascendancy nodes).
+(The 47 vs 121 gap is not checked yet.)
+vs 0.5 baseline: 323 gems added, 64 removed, 856 changed. 8 of 91 reveal_1_0 skills not found by name:
+Ambushing, Darkness, Fan The Flames, Galvanising Blades, Living Lightning, Rending Blade, Shade, Stealth
+(some may be renamed or numbered, e.g. "Fan The Flames I" exists; not checked one by one).

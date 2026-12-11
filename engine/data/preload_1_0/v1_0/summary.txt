@@ -1,0 +1,418 @@
+Tables: C:/AI/preload_1_0_work/tables/English
+Gems: 1492 rows, 1398 named and not [DNT], 708 supports, 690 skills
+Passives: 10948 (793 ascendancy nodes, 165 keystones, 2491 notables)
+Uniques: 1863 names, 11691 unique mods. Bases: 5921
+Classes and ascendancies:
+  Marauder: [DNT-UNUSED] Bait Fisher, [DNT-UNUSED] Handliner, [DNT-UNUSED] Rodman
+  Witch: Infernalist, Blood Mage, Lich, Abyssal Lich
+  Ranger: Deadeye, [DNT-UNUSED] Piscator (disabled), Pathfinder
+  Duelist: Master at Arms, Knight, [DNT-UNUSED] Waterman (disabled)
+  Shadow: Assassin, Infiltrator, [DNT-UNUSED] Dredger (disabled)
+  Templar: [DNT-UNUSED] Seaman, [DNT-UNUSED] Trawler, [DNT-UNUSED] Boatman
+  Warrior: Titan, Warbringer, Smith of Kitava
+  Sorceress: Stormweaver, Chronomancer, Disciple of Varashta
+  Huntress: Amazon, Spirit Walker, Ritualist
+  Mercenary: Tactician, Witchhunter, Gemling Legionnaire
+  Monk: Martial Artist, Invoker, Acolyte of Chayula
+  Druid: Oracle, Shaman, [DNT-UNUSED] Wildfowler (disabled)
+  Shadow ascendancy nodes (non-placeholder): 47
+  Duelist ascendancy nodes (non-placeholder): 121
+reveal_1_0 skills not found in these gems: 8 of 91
+  Ambushing
+  Darkness
+  Fan The Flames
+  Galvanising Blades
+  Living Lightning
+  Rending Blade
+  Shade
+  Stealth
+vs baseline C:/AI/Phaph of Building/engine/data/preload_1_0/baseline_0_5/gems.json: 323 gems added, 64 removed, 856 changed
+  + Abundant Remnants I  [in reveal_1_0]
+  + Abundant Remnants II
+  + Acute Affliction
+  + Ahuana's Aid
+  + Ambrosia I
+  + Amplification  [in reveal_1_0]
+  + Ancestral Advantage
+  + Ancestral Crescendo  [in reveal_1_0]
+  + Ancestral Inferno
+  + Anchor Drop
+  + Arcane Parry  [in reveal_1_0]
+  + Arctic Cyclone
+  + Arctic Tomb
+  + Armour Break
+  + Armour Implosion
+  + Arohongui's Bloodmoon
+  + Assassin's Mark
+  + Atmospheric Mana
+  + Avowed Inexorable Critical
+  + Ballistics
+  + Bastion of Light
+  + Batwing Brume
+  + Beetle Swarm
+  + Beguiling Shades
+  + Blade Conduit  [in reveal_1_0]
+  + Blade Eruption
+  + Blade Plunge  [in reveal_1_0]
+  + Blade Vortex  [in reveal_1_0]
+  + Blade of Night  [in reveal_1_0]
+  + Blades of the Blackguard
+  + Blazing Glare
+  + Blazing Vortex
+  + Blessing of Lunaris
+  + Blinding Potency
+  + Blood Nova
+  + Blood Pool
+  + Blood Rage  [in reveal_1_0]
+  + Blood Reave
+  + Blood Reservoir
+  + Blood Sacrifice
+  + Blood of the Arena
+  + Bloodied Blade  [in reveal_1_0]
+  + Bloodmoon Crystals
+  + Bloodstalker
+  + Bloodthirst
+  + Bolstered Bulwark
+  + Bonespear Field
+  + Bounty
+  + Breaking Pin
+  + Bunkerbuster
+  + Buried Blade
+  + Burning Effigy
+  + Burst Nova
+  + Cadigan's Masterwork
+  + Calculated Traps
+  + Candlemaker's Incinerate
+  + Chain Reaction
+  + Charge Inhibitor
+  + Charged Slash  [in reveal_1_0]
+  + Charged Sparks
+  + Chargedflame
+  + Chayula's Grasp
+  + Cleaving Stance
+  + Cloak of Darkness  [in reveal_1_0]
+  + Cloud Of Vipers
+  + Cluster Trap  [in reveal_1_0]
+  + Cobra Lash
+  + Cold Inhibitor
+  + Combustion
+  + Compound Fracture
+  + Conceal  [in reveal_1_0]
+  + Concussive Trap  [in reveal_1_0]
+  + Conduit
+  + Conduit of the Stormy Seas
+  + Contingency Plan  [in reveal_1_0]
+  + Covenant of Beidat
+  + Covenant of Ghorr
+  + Covenant of K'Tash
+  + Crushing Earth
+  + Curtain Call
+  + Cyclone  [in reveal_1_0]
+  + Dancing Mirages
+  + Dark Torture
+  + Darktongue's Reproach
+  + Dart Traps  [in reveal_1_0]
+  + Dead Ringer
+  + Deatheater
+  + Decay
+  + Defensive Stance
+  + Detonate  [in reveal_1_0]
+  + Dismember I
+  + Dismember II
+  + Dominate
+  + Dreamer's Path
+  + Duplicity  [in reveal_1_0]
+  + Durability I
+  + Durability II
+  + Earthrend  [in reveal_1_0]
+  + Echoing Strikes  [in reveal_1_0]
+  + Eclipse  [in reveal_1_0]
+  + Electrocution Trap  [in reveal_1_0]
+  + Elemental Confluence
+  + Elemental Penetration  [in reveal_1_0]
+  + Empower Medallion
+  + Enduring Legacy
+  + Engage  [in reveal_1_0]
+  + Engulf in Darkness  [in reveal_1_0]
+  + Eroding Sands  [in reveal_1_0]
+  + Escalating Totems
+  + Eternal Screams
+  + Ethereal Knives  [in reveal_1_0]
+  + Eviscerate
+  + Excision
+  + Explosive Retreat
+  + Ezomyte Standard  [in reveal_1_0]
+  + Fan The Flames I
+  + Fangs of Agnar
+  + Feasting Blade
+  + Fervent Cry
+  + Find Weakness
+  + Fire Inhibitor
+  + Fire Trap  [in reveal_1_0]
+  + Flamewalker
+  + Flesh Chunks
+  + Font of Anger
+  + Forge of the Molten One
+  + Frantic Rapid Attacks
+  + Freezing Trap  [in reveal_1_0]
+  + Frenzied Slicing
+  + Fresh Clip
+  + From the Icy Brink  [in reveal_1_0]
+  + Frostflame
+  + Fungal Terrain
+  + Galvanic Rounds
+  + Galvanising Blades I
+  + Galvanising Blades II
+  + Geyser
+  + Gladiator's Prowess
+  + Glorious Carnage  [in reveal_1_0]
+  + Gouge  [in reveal_1_0]
+  + Graven Stakes
+  + Greatwolf's Bane
+  + Grim Bargain  [in reveal_1_0]
+  + Grounding Rod
+  + Growing Storm
+  + Guillotine  [in reveal_1_0]
+  + Haemorrhage  [in reveal_1_0]
+  + Heavy Projectiles I
+  + Heavy Projectiles II
+  + Herald of Chayula
+  + Holyflame Link
+  + Honourbound Blade  [in reveal_1_0]
+  + Hyrri's Draw
+  + Idle Hands
+  + Imminent Doom
+  + Impaling Blade
+  + Impaling Blade I
+  + Impaling Blade II  [in reveal_1_0]
+  + Impaling Blade III
+  + Inexorable Critical
+  + Infernal Empowerment  [in reveal_1_0]
+  + Infernal Step  [in reveal_1_0]
+  + Inferno
+  + Infusion Inhibitor
+  + Inner Rage
+  + Innocence's Ambition
+  + Intimidate  [in reveal_1_0]
+  + Into The Shadows
+  + Izaro's Prototype
+  + Jagged Edge
+  + Jagged Ground
+  + Kalguuran Standard
+  + Karui Standard  [in reveal_1_0]
+  + Keeper of the Flame
+  + Kelari's Judgement
+  + Kinetic Overload
+  + Liberator's Chariot  [in reveal_1_0]
+  + Lightless Stalker
+  + Lightning Inhibitor
+  + Living Lightning I
+  + Lunar Bombardment
+  + Lundara's Gale
+  + Maligaro's Extraction
+  + Malignant Growth  [in reveal_1_0]
+  + Mana Battery
+  + Mana Burst
+  + Maraketh Standard  [in reveal_1_0]
+  + Mark for Death I
+  + Mark of Siphoning I
+  + Master's Will
+  + Measured Ammo Conservation
+  + Meginord's Pride
+  + Molten Forge  [in reveal_1_0]
+  + Moonbeams
+  + Mountain's Wake
+  + Multitrap
+  + Ngamahu's Fire
+  + Nightmare  [in reveal_1_0]
+  + Nova Projectiles
+  + Null Trap  [in reveal_1_0]
+  + Oaksworn Flame
+  + Open Wound  [in reveal_1_0]
+  + Open Wound II  [in reveal_1_0]
+  + Overamplification
+  + Overchannel  [in reveal_1_0]
+  + Overpowering Fury
+  + Perfect Draw
+  + Perfect Squall
+  + Perforate  [in reveal_1_0]
+  + Pervasive Profanity
+  + Pestilent Volley  [in reveal_1_0]
+  + Phasing
+  + Pin
+  + Pinned
+  + Planned Fuse
+  + Poison Trap  [in reveal_1_0]
+  + Polar Sparks
+  + Power Leylines
+  + Practical Magic
+  + Profanity
+  + Projected Mirage
+  + Projectile Acceleration
+  + Prolonged Electrocution
+  + Puppet Master I
+  + Puppet Master II
+  + Pure Brutality
+  + Pyromantic Pact
+  + Quench
+  + Radiance
+  + Rain of Steel  [in reveal_1_0]
+  + Raise Husk
+  + Rapid Clip
+  + Rapid Reposition
+  + Redirection
+  + Reflection
+  + Release Toxins
+  + Relentless Stun
+  + Remnant Potency
+  + Remnant Resonance
+  + Rending Dash  [in reveal_1_0]
+  + Reprieve
+  + Resilient Shades I
+  + Resilient Shades II
+  + Ruzhan's Gambit
+  + Sand Blink
+  + Sand Scour  [in reveal_1_0]
+  + Sand and Death
+  + Sand of the Dunes
+  + Sandblast
+  + Sandstorm  [in reveal_1_0]
+  + Scapegoat  [in reveal_1_0]
+  + Scrap Collector  [in reveal_1_0]
+  + Searing Flame III
+  + Seething Metal
+  + Seismic Upheaval
+  + Self Sacrifice
+  + Serpent Bearer
+  + Sevira's Devotion
+  + Sevira's Malice
+  + Shadow Assault  [in reveal_1_0]
+  + Shadow Extraction  [in reveal_1_0]
+  + Shadow Illusion
+  + Shadowstep
+  + Shard of Winter
+  + Sharpened Blades
+  + Shattering Parry  [in reveal_1_0]
+  + Shield Throw
+  + Shifting Rapid Casting
+  + Shock Conduction I
+  + Shock and Awe
+  + Shockburst Shards
+  + Shrapnel Trap  [in reveal_1_0]
+  + Siege of Sands
+  + Siege of Time
+  + Silas' Hunger
+  + Sin's Lament
+  + Siren's Scales
+  + Sitting Duck
+  + Skewer
+  + Skitterbots
+  + Skittering Stone
+  + Slicing Winds  [in reveal_1_0]
+  + Solerai's Spite
+  + Soul Extraction  [in reveal_1_0]
+  + Spectral Staggershot
+  + Spectral Twinshot
+  + Spiralling Conspiracy
+  + Spirit of Ngamahu
+  + Spirits of Solerai
+  + Splintering Ice
+  + Stone Ward
+  + Storm Caster
+  + Stormhunt
+  + Stunforged
+  + Subjugation
+  + Sulphite Grenade
+  + Summon Squire  [in reveal_1_0]
+  + Surprise Attack  [in reveal_1_0]
+  + Suspend in Time
+  + Tasalio's Charge
+  + Tear Through Reality
+  + Tectonic Ground
+  + Tempest of the Snowy Peaks
+  + Thrill of the Kill I
+  + Thunderous Impact
+  + Toxic Pustules
+  + Transience
+  + Unstable Ground
+  + Upheaval
+  + Vaal Standard  [in reveal_1_0]
+  + Vampirism  [in reveal_1_0]
+  + Viper Strike  [in reveal_1_0]
+  + Viper's Bite
+  + Viridi's Lead
+  + Volatile Shades  [in reveal_1_0]
+  + Warmth
+  + Wasting Hex
+  + Weaver's Trap
+  + Werewolf Pack
+  + Whirling Blades  [in reveal_1_0]
+  + Whispers of the Damned  [in reveal_1_0]
+  + Wind Blades  [in reveal_1_0]
+  + Worldcutter  [in reveal_1_0]
+  - Accelerated Growth II
+  - Ambrosia
+  - Ambush
+  - Ammo Conservation III
+  - Ancestral Call III
+  - Armour Break I
+  - Bidding III
+  - Blind I
+  - Blind II
+  - Bounty I
+  - Brutality III
+  - Cold Penetration
+  - Crescendo III
+  - Durability
+  - Elemental Armament III
+  - Empowered Sparks I
+  - Empowered Sparks II
+  - Eternal Flame III
+  - Fan The Flames
+  - Fire Penetration I
+  - Flamepierce
+  - Freezefork
+  - Fresh Clip I
+  - Fresh Clip II
+  - Galvanic Shards
+  - Inexorable Critical I
+  - Inexorable Critical II
+  - Inhibitor
+  - Jagged Ground I
+  - Jagged Ground II
+  - Kelari's Judgment
+  - Kinetic Bash
+  - Lightning Penetration
+  - Living Lightning
+  - Mark for Death
+  - Mark of Siphoning
+  - Mirage Archer
+  - Nova Projectiles I
+  - Nova Projectiles II
+  - Overcharge
+  - Pin I
+  - Practical Magic I
+  - Profanity I
+  - Profanity II
+  - Projectile Acceleration I
+  - Projectile Acceleration II
+  - Projectile Acceleration III
+  - Projectile Deceleration I
+  - Projectile Deceleration II
+  - Rapid Attacks III
+  - Rapid Casting III
+  - Refraction III
+  - Remnant Potency I
+  - Remnant Potency II
+  - Rupture
+  - Ruzhan's Trap
+  - Shock Conduction
+  - Shockburst Rounds
+  - Spiraling Conspiracy
+  - Stun III
+  - Swift Affliction III
+  - Thrill of the Kill
+  - Upheaval I
+  - Upheaval II
+  changed: Abiding Hex, Abyssal Pact, Accelerated Growth, Acidic Concoction, Acrimony, Adhesive Grenades I, Adhesive Grenades II, Adhesive Grenades III, Admixture, Advancing Storm, Aftershock III, Ahn's Citadel, Ailith's Chimes, Alchemist's Boon, Alignment I, Alignment II, Amanamu's Tithe, Ambrosia II, Ammo Conservation I, Ammo Conservation II, Ancestral Aid, Ancestral Call I, Ancestral Call II, Ancestral Cry, Ancestral Warrior Totem, Apocalypse, Arakaali's Lust, Arbiter's Ignition, Arbiter's Reach, Arc, Arcane Surge, Archon of Chayula, Arctic Armour, Arctic Howl, Armour Break II, Armour Break III, Armour Breaker, Armour Demolisher I, Armour Demolisher II, Armour Explosion, Armour Piercing Rounds, Arms Length, Artillery Ballista, Astral Projection, Atalui's Bloodletting, Atziri's Allure, Atziri's Call, Atziri's Impatience, Auto Reload, Axe Slash, Azmerian Wolf, Ball Lightning, Barbs I, Barbs II, Barbs III, Barrage, Barrier Invocation, Battershout, Behead I, Behead II, Bhatair's Vengeance, Biting Frost I, Biting Frost II, Bitter Dead, Black Powder Blitz, Blasphemy, Blazing Critical, Bleed I, Bleed II, Bleed III, Bleed IV, Bleeding Concoction, Blindside, Blink, Blood Boil, Blood Hunt, Bloodhound's Mark, Bloodlust, Bone Blast, Bone Cage, Bone Offering, Bone Shrapnel, Boneshatter, Bonestorm, Bounty II, Bow Shot, Brambleslam, Branching Fissures I, Branching Fissures II, Breachlord's Amalgam, Breachlord's Rift, Break Endurance, Break Posture, Briarpatch, Brink I, Brink II, Brittle Armour, Brutality I, Brutality II, Brutus' Brain, Burning Inscription, Bursting Fen Toad, Bursting Plague, Cackling Companions, Called Shots, Caltrops, Cast on Block, Cast on Charm Use, Cast on Critical, Cast on Death, Cast on Dodge, Cast on Elemental Ailment, Cast on Freeze, Cast on Ignite, Cast on Melee Kill, Cast on Melee Stun, Cast on Minion Death, Cast on Shock, Cast when Damage Taken, Cast when Stunned, Cast while Channelling, Catalysing Elements, Catha's Brilliance, Catharsis, Chain I, Chain II, Chain III, Chaos Attunement, Chaos Bolt, Chaos Mastery, Chaotic Freeze, Chaotic Surge, Charge Profusion I, Charge Profusion II, Charge Regulation, Charged Mark, Charged Shots I, Charged Shots II, Charged Staff, Charm Bounty, Clash, Claw Stab, Close Combat I, Close Combat II, Cluster Grenade, Coiling Bolts, Cold Attunement, Cold Exposure, Cold Mastery, Combo Finisher I, Combo Finisher II, Comet, Commandment, Commiserate, Companion: {0}, Compressed Duration I, Compressed Duration II, Concentrated Area, Concoct I, Concoct II, Concussive Runes, Concussive Spells, Conductive Runes, Conductivity, Considered Casting, Contagion, Controlled Destruction, Convalescence, Cooldown Recovery I, Cooldown Recovery II, Corpse Conservation, Corrosion, Corrupting Cry I, Corrupting Cry II, Coursing Current, Crackling Palm, Crater, Crazed Minions, Creeping Chill, Crescendo II, Cross Slash, Crossbow Shot, Crushing Fear, Crystalline Shards, Cull The Weak, Culling Strike I, Culling Strike II, Culmination I, Culmination II, Curse on Block, Cursed Ground, Dagger Stab, Dark Effigy, Dark Pact, Dauntless, Daze, Dazing Cry, Dazzle, Deadly Herald, Deadly Poison I, Deadly Poison II, Deadly Resolve, Deathmarch, Decaying Hex, Decompose, Deep Cuts I, Deep Cuts II, Deep Freeze, Defiance Banner, Defy I, Defy II, Delayed Gratification, Delayed Reaction, Deliberation, Demon Form, Demon Magus, Derange, Despair, Desperation, Detonate Dead, Detonate Living, Detonate Minion, Detonating Arrow, Devastate, Devour, Direstrike I, Direstrike II, Disengage, Doedre's Undoing, Dominus' Grasp, Double Barrel I, Double Barrel II, Double Barrel III, Drain Ailments, Dread Banner, Dreamer's Knell, Earthquake, Earthshatter, Efficiency I, Efficiency II, Einhar's Beastrite, Electrocute, Electrocuting Arrow, Electromagnetism, Elemental Armament I, Elemental Armament II, Elemental Army, Elemental Discharge, Elemental Expression, Elemental Focus, Elemental Invocation, Elemental Siphon, Elemental Storm, Elemental Sundering, Elemental Surge, Elemental Weakness, Ember Fusillade, Embitter, Emergency Reload, Encroaching Ground, Enduring Impact I, Enduring Impact II, Energy Barrier, Energy Retention, Enervating Nova, Enervation, Enfeeble, Enraged Warcry I, Enraged Warcry II, Entangle, Eonyr's Thunder, Escalating Poison, Escape Shot, Esh's Radiance, Essence Drain, Eternal Flame I, Eternal Flame II, Excise, Excoriate, Execrate, Execute I, Execute II, Execute III, Expand, Expanse, Exploit Weakness, Explosive Concoction, Explosive Grenade, Explosive Shot, Explosive Spear, Explosive Transmutation, Exposing Cry, Exsanguinate, Extraction, Eye of Winter, Falling Thunder, Fan The Flames II, Fangs of Frost, Feeding Frenzy I, Feeding Frenzy II, Feral Invocation, Ferocious Roar, Ferocity, Fiery Death, Fire Attunement, Fire Exposure, Fire Mastery, Fire Penetration II, Fire Spell on Hit, Fireball, Firebolt, Firestorm, First Blood, Fist Of Kalguur, Fist of War III, Flail Strike, Flame Breath, Flame Pillar, Flame Wall, Flameblast, Flammability, Flash Grenade, Flicker Strike, Fluke, Focused Curse, Font of Blood, Font of Mana, Font of Rage, Forge Hammer, Fork, Fortifying Cry, Fortress I, Fortress II, Fragmentation Rounds, Fragments Of The Past, Freeze, Freezing Mark, Freezing Salvo, Freezing Shards, Frenzied Riposte, Frost Bomb, Frost Darts, Frost Nexus, Frost Wall, Frostbolt, Frostfire, Frostflame Nova, Frozen Locus, Frozen Spite, Frozen Vortex, Fulminating Concoction, Fulmination, Furious Slam, Fury of the Mountain, Future-Past, Galvanic Field, Gambleshot, Garukhan's Resolve, Gas Arrow, Gas Grenade, Gathering Storm, Gelid Palm, Gemini Surge, Glacial Bolt, Glacial Cascade, Glacial Lance, Gorge, Greatwood II, Grenade, Grim Feast, Grim Pillars, Guatelitzi's Ablation, Haemocrystals, Hailstorm Rounds, Hammer of the Gods, Hand of Chayula, Harbinger of Madness, Harmonic Remnants I, Harmonic Remnants II, Hayoxi's Fulmination, Heart of Ice, Heft, Heightened Accuracy I, Heightened Accuracy II, Heightened Charges, Her Declaration, Herald of Ash, Herald of Blood, Herald of Ice, Herald of Thunder, Herald of the Royal Queen, Hex Bloom, Hexblast, High Velocity Rounds, Hinder, His Foul Emergence, His Grave Command, His Scattering Calamity, His Vile Intrusion, His Winnowing Flame, Hit and Run, Hoarfrost, Hobble, Hollow Focus, Hollow Form, Hollow Resonance, Hollow Shell, Holy Descent, Hourglass, Hulking Minions, Hypothermia, Ice Bite I, Ice Bite II, Ice Fragments, Ice Nova, Ice Shards, Ice Shot, Ice Strike, Ice-Tipped Arrows, Icestorm, Ignite I, Ignite II, Ignite III, Immolate, Impact Shockwave, Impale, Impending Doom, Incendiary Shot, Incinerate, Incision, Inevitable Agony, Infernal Cry, Infernal Legion I, Infernal Legion II, Infernal Legion III, Innervate, Intense Agony, Invocation, Iron Ward, Ixchel's Torment, Kalisa's Crescendo, Kelari's Deception, Kelari's Malediction, Kelari, the Tainted Sands, Killing Palm, Knockback, Kurgal's Leash, Last Gasp, Lasting Ground, Lasting Shock, Leap Slam, Leverage, Leylines, Life Bounty, Life Drain, Life Leech I, Life Leech II, Life Leech III, Life Remnants, Lifetap, Lightning Arrow, Lightning Attunement, Lightning Bolt, Lightning Conduit, Lightning Exposure, Lightning Mastery, Lightning Rod, Lightning Spear, Lightning Warp, Lingering Illusion, Living Bomb, Living Lightning II, Lockdown, Long Fuse I, Long Fuse II, Longshot I, Longshot II, Loyalty, Lunar Assault, Lunar Blessing, Mace Strike, Magma Barrier, Magnetic Salvo, Magnified Area I, Magnified Area II, Maim, Malady, Mana Bounty, Mana Drain, Mana Flare, Mana Leech, Mantra of Destruction, Mark for Death II, Mark of Siphoning II, Maul, Meat Shield I, Meat Shield II, Meditate, Medved's Felling, Midnight Zenith, Minion Instability, Minion Mastery, Minion Pact I, Minion Pact II, Mirage Deadeye, Mirror of Refraction, Mist Raven, Mobility, Molten Blast, Molten Crash, Molten Shower, Moment of Vulnerability, Momentum, Morgana's Tempest, Mortar Cannon, Multishot I, Multishot II, Murderous Intent, Muster, Mysticism I, Mysticism II, Mórrigan's Insight, Navira's Fracturing, Navira's Oasis, Navira's Well, Navira, the Last Mirage, Neural Overload, Nimble Reload, Oil Barrage, Oil Grenade, Oisín's Oath, Olroth's Conviction, Olroth's Hubris, Opening Move, Orb of Storms, Outmaneuver, Overabundance I, Overabundance II, Overabundance III, Overextend, Overreach, Overwhelming Presence, Paquate's Pact, Parry, Payload, Perfect Strike, Perfected Endurance, Perfection, Permafrost Bolts, Perpetual Charge, Persistent Ground III, Phantasmal Arrow, Physical Mastery, Pierce I, Pierce II, Pierce III, Pin II, Pin III, Pinnacle of Power, Pinpoint Critical, Plague Bearer, Plasma Blast, Playtest Attack, Playtest Slam, Playtest Spell, Poison I, Poison II, Poison III, Poison Spores, Poisonburst Arrow, Potent Exposure, Potential, Pounce, Power Siphon, Practical Magic II, Practiced Combo, Premeditation, Primal Bounty, Primal Strikes, Profane Ritual, Prolonged Duration I, Prolonged Duration II, Prolonged Duration III, Prototype Seventeen, Punch, Punch Through, Pursuit I, Pursuit II, Pursuit III, Quarterstaff Strike, Queen's Procession, Quill Burst, Rage I, Rage II, Rage III, Rageforged I, Rageforged II, Raging Cry, Raging Spirits, Rain of Arrows, Rain of Blades, Raise Shield, Raise Zombie, Rake, Rakiata's Flow, Rally, Rampage, Rapid Assault, Rapid Attacks II, Rapid Shot, Ratha's Assault, Ravenous Swarm, Reap, Reaper's Invocation, Rearm I, Rearm II, Refraction I, Refraction II, Refutation, Reinforced Totems I, Relentless Rage, Remnant Potency III, Remnants of Kalguur, Rend, Rending Apex, Repulsion, Requiem, Resonating Shield, Retaliate I, Retaliate II, Retreat I, Retreat II, Retreat III, Reverberate, Rhoa Mount, Ricochet I, Ricochet II, Righteous Descent, Rigwald's Ferocity, Rime, Rip, Rising Tempest, Rite of Restoration, Ritual Sacrifice, Ritualistic Curse, Rolling Magma, Rolling Slam, Romira's Requital, Runeforged Blades, Runic Extraction, Runic Reprieve, Runic Tempering, Rusted Spikes, Ruthless, Ruzhan's Fury, Ruzhan's Reckoning, Ruzhan, the Blazing Sword, Sacrifice, Sacrificial Offering, Salvo, Scouring Flame, Searing Flame I, Searing Flame II, Second Wind I, Second Wind II, Second Wind III, See Red, Seismic Cry, Seraph's Heart, Shard Scavenger, Shattering Concoction, Shattering Palm, Shattering Spite, Shield Charge, Shield Wall, Shock, Shock Conduction II, Shock Siphon, Shockchain Arrow, Shocking Leap, Shockwave Totem, Short Fuse I, Short Fuse II, Shred, Shroud, Siege Ballista, Siege Cascade, Sigil of Power, Siphoning Strike, Skeletal Arsonist, Skeletal Brute, Skeletal Cleric, Skeletal Frost Mage, Skeletal Reaver, Skeletal Sniper, Skeletal Storm Mage, Skeletal Warrior, Skittering Stone I, Skittering Stone II, Skyfall, Slow Potency, Smash to Smithereens, Snap, Snipe, Sniper's Mark, Soaring Midnight, Solar Orb, Sorcery Ward, Soul Crystal: {0}, Soul Drain, Soulbreaker, Soulrend, Spar, Spark, Spear Stab, Spear Throw, Spear of Solaris, Spearfield, Spectral Volley, Spectre: {0}, Spell Totem, Spellslinger, Spinning Inferno, Spiral Volley, Spirit Vessel, Splinter Totem I, Splinter Totem II, Spreading Frost, Staggering Palm, Stampede, Starborn Onslaught, Static Shocks, Steadfast II, Stoicism I, Stoicism II, Stomping Ground, Storm Lance, Storm Wave, Stormblast Bolts, Stormcaller Arrow, Stormchain, Stormfire, Streamlined Rounds, Stun I, Stun II, Styrn's Mountain, Summon Companion, Summon Infernal Hound, Sunder, Supercharged Slam, Supercritical, Swift Affliction I, Swift Affliction II, Sword Slash, Syzygy, Tacati's Ire, Tangmazu's Thurible, Tasalio's Rhythm, Tawhoa's Tending, Tear, Tecrod's Revenge, Tectonic Slams, Temper Weapon, Tempest Bell, Tempest Flurry, Temporal Chains, The Stars Answer, Thornskin I, Thornskin II, Thrashing Vines, Thrill of the Kill II, Thundergod's Wrath, Thunderous Leap, Thunderstorm, Tireless, Tornado, Tornado Shot, Toxic Domain, Toxic Growth, Trail of Caltrops, Tremors, Trickster's Shard, Triskelion Cascade, Tul's Avalanche, Tul's Stillness, Tumult, Twister, Uhtred's Augury, Uhtred's Constellation, Uhtred's Exodus, Uhtred's Omen, Uhtred's Rite, Unabating, Unbending, Unbound Avatar, Unbreakable, Undermine, Unearth, Unerring Power, Unleash, Unsteady Tempo, Untether, Untouchable, Unyielding, Upwelling I, Upwelling II, Uruk's Smelting, Uul-Netol's Embrace, Valako's Charge, Vanguard I, Vanguard II, Varashta's Blessing, Vaulting Impact, Verglas, Verisium Manifestations, Vilenta's Propulsion, Vine Arrow, Vivid Stampede, Void Illusion, Volatile Dead, Volatile Power, Volatility, Volcanic Eruption, Volcanic Fissure, Volcano, Volt, Voltaic Barrier, Voltaic Grenade, Voltaic Mark, Vorana's Siege, Vruun's Aftermath, Vruun's Inevitability, Vulnerability, Walking Calamity, War Banner, Wardbound Minions, Wave of Frost, Whirling Assault, Whirling Slash, Whirlwind Lance, Wildfire, Wind Blast, Wind Dancer, Wind Serpent's Fury, Wind Wave, Window of Opportunity I, Window of Opportunity II, Wing Blast, Withering Touch, Wolf Pack, Xibaqua's Rending, Xoph's Pyre, Zarokh's Refrain, Zarokh's Revolt, Zenith I, Zenith II
+Junk-looking rows (schema mismatch?): none

@@ -1,661 +1,658 @@
 {
- "steam": "/game/Path of Exile 2",
- "translations": [
-  "English"
- ],
- "tables": [
-  {
-   "name": "SkillGems",
-   "columns": [
-    "BaseItemType",
-    "StrengthRequirementPercent",
-    "DexterityRequirementPercent",
-    "IntelligenceRequirementPercent",
-    "VaalVariant_BaseItemType",
-    "IsVaalVariant",
-    "GlobalSkillLevelStat",
-    "GemType",
-    "RegisterPrimaryGrantedEffect",
-    "RegisterSecondaryGrantedEffect",
-    "AwakenedVariant",
-    "RegularVariant",
-    "GemColour",
-    "MinLevelReq",
-    "ItemExperienceType",
-    "CraftingTypes",
-    "MtxSlotTypes",
-    "GemEffects",
-    "TutorialVideo",
-    "UI_Image",
-    "CraftingLevel",
-    "SearchTerms",
-    "Tier",
-    "GroundEffect",
-    "BaseSkillGem"
-   ]
-  },
-  {
-   "name": "GemEffects",
-   "columns": [
-    "Id",
-    "Name",
-    "GrantedEffect",
-    "SupportText",
-    "SupportName",
-    "GemTags",
-    "Consumed_Mod",
-    "ItemColor",
-    "AdditionalGrantedEffects"
-   ]
-  },
-  {
-   "name": "BaseItemTypes",
-   "columns": [
-    "Id",
-    "ItemClass",
-    "Width",
-    "Height",
-    "Name",
-    "InheritsFrom",
-    "DropLevel",
-    "FlavourText",
-    "Implicit_Mods",
-    "SizeOnGround",
-    "SoundEffect",
-    "Tags",
-    "ModDomain",
-    "ItemVisualIdentity",
-    "HASH32",
-    "VendorRecipe_AchievementItems",
-    "Inflection",
-    "Equip_AchievementItem",
-    "IsCorrupted",
-    "Identify_AchievementItems",
-    "IdentifyMagic_AchievementItems",
-    "FragmentBaseItemType",
-    "UncutGemSoundEffect",
-    "ItemStance",
-    "Unmodifiable",
-    "Achievement",
-    "ShopTag"
-   ]
-  },
-  {
-   "name": "ItemClasses",
-   "columns": [
-    "Id",
-    "Name",
-    "ItemClassCategory",
-    "RemovedIfLeavesArea",
-    "IdentifyAchievements",
-    "AllocateToMapOwner",
-    "AlwaysAllocate",
-    "CanHaveVeiledMods",
-    "PickedUpQuest",
-    "AlwaysShow",
-    "CanBeCorrupted",
-    "CanHaveIncubators",
-    "CanHaveInfluence",
-    "CanBeDoubleCorrupted",
-    "CanHaveAspects",
-    "ItemStance",
-    "CanScourge",
-    "CanUpgradeRarity",
-    "ItemClassFlags",
-    "Unmodfiable",
-    "CanBeFractured",
-    "EquipAchievement",
-    "UsableInMapDevice"
-   ]
-  },
-  {
-   "name": "ItemClassCategories",
-   "columns": [
-    "Id",
-    "Text"
-   ]
-  },
-  {
-   "name": "ActiveSkills",
-   "columns": [
-    "Id",
-    "DisplayedName",
-    "Description",
-    "ActionType",
-    "Icon_DDSFile",
-    "ActiveSkillTargetTypes",
-    "ActiveSkillTypes",
-    "WebsiteDescription",
-    "WebsiteImage",
-    "HideOnWebsite",
-    "GrantedEffect",
-    "SkillTotemId",
-    "IsManuallyCasted",
-    "Input_Stats",
-    "Output_Stats",
-    "MinionActiveSkillTypes",
-    "IsGem",
-    "SecondarySkillSpecificStats",
-    "SkillMine",
-    "AlternateSkillTargetingBehaviour",
-    "AIFile",
-    "StatContextFlags",
-    "ShapeShiftForm",
-    "VideoClip",
-    "CharacterAudioEvent",
-    "AiScript",
-    "AudioEvent",
-    "ShortDescription",
-    "StatDescriptionType",
-    "StatDescription",
-    "WeaponRequirements"
-   ]
-  },
-  {
-   "name": "ActiveSkillType",
-   "columns": [
-    "Id",
-    "FlagStat"
-   ]
-  },
-  {
-   "name": "GrantedEffects",
-   "columns": [
-    "Id",
-    "IsSupport",
-    "AllowedActiveSkillTypes",
-    "SupportGemLetter",
-    "AddedActiveSkillTypes",
-    "ExcludedActiveSkillTypes",
-    "SupportsGemsOnly",
-    "HASH32",
-    "CannotBeSupported",
-    "LifeLeech",
-    "CastTime",
-    "ActiveSkill",
-    "IgnoreMinionTypes",
-    "CooldownNotRecoverDuringActive",
-    "AddedMinionActiveSkillTypes",
-    "Animation",
-    "MultiPartAchievement",
-    "RegularVariant",
-    "SkillID",
-    "StatSet",
-    "AdditionalStatSets",
-    "Audio",
-    "CostTypes",
-    "SupportWeaponRestrictions",
-    "MinionType"
-   ]
-  },
-  {
-   "name": "GrantedEffectsPerLevel",
-   "columns": [
-    "GrantedEffect",
-    "Level",
-    "CostMultiplier",
-    "StoredUses",
-    "Cooldown",
-    "CooldownBypassType",
-    "VaalSouls",
-    "VaalStoredUses",
-    "CooldownGroup",
-    "PvPDamageMultiplier",
-    "SoulGainPreventionDuration",
-    "AttackSpeedMultiplier",
-    "AttackTime",
-    "Reservation",
-    "CostAmounts",
-    "ActorLevel",
-    "EffectOnPlayer"
-   ]
-  },
-  {
-   "name": "GrantedEffectStatSets",
-   "columns": [
-    "Id",
-    "Label",
-    "ImplicitStats",
-    "ConstantStats",
-    "ConstantStatsValues",
-    "BaseEffectiveness",
-    "IncrementalEffectiveness",
-    "DamageIncrementalEffectiveness",
-    "IgnoredStats"
-   ]
-  },
-  {
-   "name": "GrantedEffectStatSetsPerLevel",
-   "columns": [
-    "StatSet",
-    "GemLevel",
-    "SpellCritChance",
-    "AttackCritChance",
-    "BaseResolvedValues",
-    "AdditionalStatsValues",
-    "GrantedEffects",
-    "AdditionalFlags",
-    "FloatStats",
-    "InterpolationBases",
-    "AdditionalStats",
-    "StatInterpolations",
-    "FloatStatsValues",
-    "ActorLevel",
-    "BaseMultiplier"
-   ]
-  },
-  {
-   "name": "GrantedEffectQualityStats",
-   "columns": [
-    "GrantedEffect",
-    "Stats",
-    "StatsValuesPermille",
-    "AddTypes",
-    "AddMinionTypes",
-    "ApplyToStatSets",
-    "AltStats",
-    "AltStatValuesPermille",
-    "AltApplyToStatSets"
-   ]
-  },
-  {
-   "name": "Stats",
-   "columns": [
-    "Id",
-    "IsPublic",
-    "IsLocal",
-    "IsWeaponLocal",
-    "Semantic",
-    "IsParty",
-    "IsVirtual",
-    "MainHandAlias_Stat",
-    "OffHandAlias_Stat",
-    "IsProxied",
-    "HASH32",
-    "BelongsActiveSkills",
-    "Category",
-    "IsApplyDamageFunctionStat",
-    "IsScalable",
-    "ContextFlags",
-    "DotFlag",
-    "WeaponHandCheck"
-   ]
-  },
-  {
-   "name": "Tags",
-   "columns": [
-    "Id",
-    "HASH32",
-    "DisplayString",
-    "UiHints"
-   ]
-  },
-  {
-   "name": "GemTags",
-   "columns": [
-    "Id",
-    "Name",
-    "LocalLevelStat",
-    "LocalQualityStat",
-    "GlobalSpellLevelStat"
-   ]
-  },
-  {
-   "name": "PassiveSkills",
-   "columns": [
-    "Id",
-    "Icon_DDSFile",
-    "Stats",
-    "Stat1Value",
-    "Stat2Value",
-    "Stat3Value",
-    "Stat4Value",
-    "PassiveSkillGraphId",
-    "Name",
-    "Characters",
-    "IsKeystone",
-    "IsNotable",
-    "FlavourText",
-    "IsJustIcon",
-    "AchievementItem",
-    "IsJewelSocket",
-    "Ascendancy",
-    "IsAscendancyStartingNode",
-    "ReminderStrings",
-    "SkillPointsGranted",
-    "IsMultipleChoice",
-    "IsMultipleChoiceOption",
-    "Stat5Value",
-    "PassiveSkillBuffs",
-    "IsAnointmentOnly",
-    "IsExpansion",
-    "IsProxyPassive",
-    "SkillType",
-    "MasteryGroup",
-    "Group",
-    "SoundEffect",
-    "AtlasNodeGroup",
-    "AudioEvent",
-    "IsAttribute",
-    "AtlasSubTree",
-    "IsRootOfAtlasTree",
-    "GrantedSkill",
-    "WeaponPointsGranted",
-    "IsFree",
-    "UnlockedBy",
-    "VisibleForAscendancy",
-    "NodeFrameArt",
-    "BrequelTree",
-    "Stat6Value",
-    "Stat7Value",
-    "VariantType",
-    "QuestFlag",
-    "Requirement"
-   ]
-  },
-  {
-   "name": "PassiveSkillTrees",
-   "columns": [
-    "Id",
-    "PassiveSkillGraph",
-    "Name",
-    "UIArt"
-   ]
-  },
-  {
-   "name": "PassiveSkillMasteryGroups",
-   "columns": [
-    "Id",
-    "MasteryEffects",
-    "SoundEffect",
-    "MasteryCountStat",
-    "Art"
-   ]
-  },
-  {
-   "name": "PassiveTreeExpansionJewels",
-   "columns": [
-    "BaseItemTypesKey",
-    "PassiveTreeExpansionJewelSizesKey",
-    "MinNodes",
-    "MaxNodes",
-    "SmallIndices",
-    "NotableIndices",
-    "SocketIndices",
-    "TotalIndices"
-   ]
-  },
-  {
-   "name": "Ascendancy",
-   "columns": [
-    "Id",
-    "ClassNo",
-    "Character",
-    "CoordinateRect",
-    "RGBFlavourTextColour",
-    "Name",
-    "FlavourText",
-    "OGGFile",
-    "PassiveTreeImage",
-    "TreeRegionVector",
-    "TreeRegionAngle",
-    "BackgroundImage",
-    "Disabled",
-    "BaseAscendancy",
-    "UIArt",
-    "SelectSound",
-    "ConfirmDownSound",
-    "ConfirmUpSound"
-   ]
-  },
-  {
-   "name": "Characters",
-   "columns": [
-    "Id",
-    "Name",
-    "AOFile",
-    "ACTFile",
-    "BaseMaxLife",
-    "BaseMaxMana",
-    "WeaponSpeed",
-    "MinDamage",
-    "MaxDamage",
-    "MaxAttackDistance",
-    "Icon",
-    "IntegerId",
-    "BaseStrength",
-    "BaseDexterity",
-    "BaseIntelligence",
-    "StartingSkill",
-    "Description",
-    "StartSkillGem",
-    "WeaponSoundType",
-    "CharacterSize",
-    "IntroSoundFile",
-    "StartWeapons",
-    "Gender",
-    "TraitDescription",
-    "LevelUpEffect",
-    "PassiveTreeImage",
-    "AttrsAsId",
-    "LoginScreen",
-    "PlayerCritter",
-    "PlayerEffect",
-    "AfterImage",
-    "Mirage",
-    "CloneImmobile",
-    "ReplicateClone",
-    "LightningClone",
-    "SkillTreeBackground",
-    "Clone",
-    "MirageWarrior",
-    "DoubleTwo",
-    "DarkExile",
-    "Attr",
-    "AttrLowercase",
-    "Script",
-    "GhostArmMtx",
-    "BaseClass",
-    "StartingPassive",
-    "StartingWeapon",
-    "CreationIcons",
-    "GemCuttingIcon",
-    "Portrait"
-   ]
-  },
-  {
-   "name": "Mods",
-   "columns": [
-    "Id",
-    "HASH16",
-    "ModType",
-    "Level",
-    "Stat1",
-    "Stat2",
-    "Stat3",
-    "Stat4",
-    "Domain",
-    "Name",
-    "GenerationType",
-    "Families",
-    "Stat1Value",
-    "Stat2Value",
-    "Stat3Value",
-    "Stat4Value",
-    "SpawnWeight_Tags",
-    "Tags",
-    "GrantedEffectsPerLevel",
-    "AuraFlags",
-    "MonsterMetadata",
-    "MonsterKillAchievements",
-    "ChestModType",
-    "Stat5Value",
-    "Stat5",
-    "FullAreaClear_AchievementItems",
-    "AchievementItems",
-    "GenerationWeight_Tags",
-    "GenerationWeight_Values",
-    "ModifyMapsAchievements",
-    "Stat6Value",
-    "Stat6",
-    "MaxLevel",
-    "CraftingItemClassRestrictions",
-    "MonsterOnDeath",
-    "HeistAchievements",
-    "Stat7Value",
-    "Stat7",
-    "Stat8",
-    "Stat8Value",
-    "InfluenceType",
-    "ImplicitTags",
-    "HasHardmodeStatValues",
-    "Stat1MinHardmode",
-    "Stat1MaxHardmode",
-    "Stat2MinHardmode",
-    "Stat2MaxHardmode",
-    "Stat3MinHardmode",
-    "Stat3MaxHardmode",
-    "Stat4MinHardmode",
-    "Stat4MaxHardmode",
-    "Stat5MinHardmode",
-    "Stat5MaxHardmode",
-    "Stat6MinHardmode",
-    "Stat6MaxHardmode",
-    "Stat7MinHardmode",
-    "Stat7MaxHardmode",
-    "Stat8MinHardmode",
-    "Stat8MaxHardmode",
-    "BuffTemplate",
-    "ArchnemesisMinionMod",
-    "HASH32",
-    "BuffTemplate2",
-    "RadiusJewelType",
-    "IsEssenceOnlyModifier",
-    "SpawnLevel_Override",
-    "SpawnWeight_Values"
-   ]
-  },
-  {
-   "name": "ModType",
-   "columns": [
-    "Name",
-    "Stat"
-   ]
-  },
-  {
-   "name": "ModFamily",
-   "columns": [
-    "Id"
-   ]
-  },
-  {
-   "name": "Words",
-   "columns": [
-    "Wordlist",
-    "Text",
-    "SpawnWeight_Tags",
-    "SpawnWeight_Values",
-    "HASH32",
-    "Text2",
-    "Inflection"
-   ]
-  },
-  {
-   "name": "UniqueStashLayout",
-   "columns": [
-    "WordsKey",
-    "ItemVisualIdentityKey",
-    "UniqueStashTypesKey",
-    "OverrideWidth",
-    "OverrideHeight",
-    "ShowIfEmptyChallengeLeague",
-    "ShowIfEmptyStandard",
-    "RenamedVersion",
-    "BaseVersion",
-    "IsAlternateArt"
-   ]
-  },
-  {
-   "name": "UniqueStashTypes",
-   "columns": [
-    "Id",
-    "Order",
-    "Width",
-    "Height",
-    "TotalCount",
-    "Name",
-    "StandardCount",
-    "Image",
-    "ChallengeLeagueCount",
-    "IsDisabled"
-   ]
-  },
-  {
-   "name": "ArmourTypes",
-   "columns": [
-    "BaseItemType",
-    "Armour",
-    "Evasion",
-    "EnergyShield",
-    "IncreasedMovementSpeed",
-    "Ward"
-   ]
-  },
-  {
-   "name": "WeaponTypes",
-   "columns": [
-    "BaseItemType",
-    "CritChance",
-    "WeaponClass",
-    "Speed",
-    "DamageMin",
-    "DamageMax",
-    "RangeMax",
-    "ReloadTime"
-   ]
-  },
-  {
-   "name": "ShieldTypes",
-   "columns": [
-    "BaseItemType",
-    "Block"
-   ]
-  },
-  {
-   "name": "SupportGems",
-   "columns": [
-    "SkillGem",
-    "Icon",
-    "Family",
-    "IsLineage",
-    "FlavourText",
-    "VisualIdentity"
-   ]
-  },
-  {
-   "name": "SkillGemSupports",
-   "columns": [
-    "SkillGem",
-    "Supports"
-   ]
-  },
-  {
-   "name": "ItemSpirit",
-   "columns": [
-    "BaseItemType",
-    "SpiritGranted"
-   ]
-  },
-  {
-   "name": "ClientStrings",
-   "columns": [
-    "Id",
-    "Text",
-    "XBoxText",
-    "XBoxText2",
-    "HASH32",
-    "PlaystationText"
-   ]
-  }
- ]
+  "steam": "/game/Path of Exile 2",
+  "translations": [
+    "English"
+  ],
+  "tables": [
+    {
+      "name": "SkillGems",
+      "columns": [
+        "BaseItemType",
+        "StrengthRequirementPercent",
+        "DexterityRequirementPercent",
+        "IntelligenceRequirementPercent",
+        "VaalVariant_BaseItemType",
+        "IsVaalVariant",
+        "GlobalSkillLevelStat",
+        "GemType",
+        "RegisterPrimaryGrantedEffect",
+        "RegisterSecondaryGrantedEffect",
+        "AwakenedVariant",
+        "RegularVariant",
+        "GemColour",
+        "MinLevelReq",
+        "ItemExperienceType",
+        "CraftingTypes",
+        "MtxSlotTypes",
+        "GemEffects",
+        "TutorialVideo",
+        "UI_Image",
+        "CraftingLevel",
+        "SearchTerms",
+        "Tier",
+        "GroundEffect",
+        "BaseSkillGem"
+      ]
+    },
+    {
+      "name": "GemEffects",
+      "columns": [
+        "Id",
+        "Name",
+        "GrantedEffect",
+        "SupportText",
+        "SupportName",
+        "GemTags",
+        "Consumed_Mod",
+        "ItemColor",
+        "AdditionalGrantedEffects"
+      ]
+    },
+    {
+      "name": "BaseItemTypes",
+      "columns": [
+        "Id",
+        "ItemClass",
+        "Width",
+        "Height",
+        "Name",
+        "InheritsFrom",
+        "DropLevel",
+        "FlavourText",
+        "Implicit_Mods",
+        "SizeOnGround",
+        "SoundEffect",
+        "Tags",
+        "ModDomain",
+        "ItemVisualIdentity",
+        "HASH32",
+        "VendorRecipe_AchievementItems",
+        "Inflection",
+        "Equip_AchievementItem",
+        "IsCorrupted",
+        "Identify_AchievementItems",
+        "IdentifyMagic_AchievementItems",
+        "FragmentBaseItemType",
+        "UncutGemSoundEffect",
+        "ItemStance",
+        "Unmodifiable",
+        "Achievement",
+        "ShopTag"
+      ]
+    },
+    {
+      "name": "ItemClasses",
+      "columns": [
+        "Id",
+        "Name",
+        "ItemClassCategory",
+        "RemovedIfLeavesArea",
+        "IdentifyAchievements",
+        "AllocateToMapOwner",
+        "AlwaysAllocate",
+        "CanHaveVeiledMods",
+        "PickedUpQuest",
+        "AlwaysShow",
+        "CanBeCorrupted",
+        "CanHaveIncubators",
+        "CanHaveInfluence",
+        "CanBeDoubleCorrupted",
+        "CanHaveAspects",
+        "ItemStance",
+        "CanScourge",
+        "CanUpgradeRarity",
+        "ItemClassFlags",
+        "Unmodfiable",
+        "CanBeFractured",
+        "EquipAchievement",
+        "UsableInMapDevice"
+      ]
+    },
+    {
+      "name": "ItemClassCategories",
+      "columns": [
+        "Id",
+        "Text"
+      ]
+    },
+    {
+      "name": "ActiveSkills",
+      "columns": [
+        "Id",
+        "DisplayedName",
+        "Description",
+        "ActionType",
+        "Icon_DDSFile",
+        "ActiveSkillTargetTypes",
+        "ActiveSkillTypes",
+        "WebsiteDescription",
+        "WebsiteImage",
+        "HideOnWebsite",
+        "GrantedEffect",
+        "SkillTotemId",
+        "IsManuallyCasted",
+        "Input_Stats",
+        "Output_Stats",
+        "MinionActiveSkillTypes",
+        "IsGem",
+        "SecondarySkillSpecificStats",
+        "SkillMine",
+        "AlternateSkillTargetingBehaviour",
+        "AIFile",
+        "StatContextFlags",
+        "ShapeShiftForm",
+        "VideoClip",
+        "CharacterAudioEvent",
+        "AiScript",
+        "AudioEvent",
+        "ShortDescription",
+        "StatDescriptionType",
+        "StatDescription",
+        "WeaponRequirements"
+      ]
+    },
+    {
+      "name": "ActiveSkillType",
+      "columns": [
+        "Id",
+        "FlagStat"
+      ]
+    },
+    {
+      "name": "GrantedEffects",
+      "columns": [
+        "Id",
+        "IsSupport",
+        "AllowedActiveSkillTypes",
+        "SupportGemLetter",
+        "AddedActiveSkillTypes",
+        "ExcludedActiveSkillTypes",
+        "SupportsGemsOnly",
+        "HASH32",
+        "CannotBeSupported",
+        "LifeLeech",
+        "CastTime",
+        "ActiveSkill",
+        "IgnoreMinionTypes",
+        "CooldownNotRecoverDuringActive",
+        "AddedMinionActiveSkillTypes",
+        "Animation",
+        "MultiPartAchievement",
+        "RegularVariant",
+        "SkillID",
+        "StatSet",
+        "AdditionalStatSets",
+        "Audio",
+        "CostTypes",
+        "SupportWeaponRestrictions",
+        "MinionType"
+      ]
+    },
+    {
+      "name": "GrantedEffectsPerLevel",
+      "columns": [
+        "GrantedEffect",
+        "Level",
+        "CostMultiplier",
+        "StoredUses",
+        "Cooldown",
+        "CooldownBypassType",
+        "VaalSouls",
+        "VaalStoredUses",
+        "CooldownGroup",
+        "PvPDamageMultiplier",
+        "SoulGainPreventionDuration",
+        "AttackSpeedMultiplier",
+        "AttackTime",
+        "Reservation",
+        "CostAmounts",
+        "ActorLevel"
+      ]
+    },
+    {
+      "name": "GrantedEffectStatSets",
+      "columns": [
+        "Id",
+        "Label",
+        "ImplicitStats",
+        "ConstantStats",
+        "ConstantStatsValues",
+        "BaseEffectiveness",
+        "IncrementalEffectiveness",
+        "DamageIncrementalEffectiveness",
+        "IgnoredStats"
+      ]
+    },
+    {
+      "name": "GrantedEffectStatSetsPerLevel",
+      "columns": [
+        "StatSet",
+        "GemLevel",
+        "SpellCritChance",
+        "AttackCritChance",
+        "BaseResolvedValues",
+        "AdditionalStatsValues",
+        "GrantedEffects",
+        "AdditionalFlags",
+        "FloatStats",
+        "InterpolationBases",
+        "AdditionalStats",
+        "StatInterpolations",
+        "FloatStatsValues",
+        "ActorLevel",
+        "BaseMultiplier"
+      ]
+    },
+    {
+      "name": "GrantedEffectQualityStats",
+      "columns": [
+        "GrantedEffect",
+        "Stats",
+        "StatsValuesPermille",
+        "AddTypes",
+        "AddMinionTypes",
+        "ApplyToStatSets",
+        "AltStats",
+        "AltStatValuesPermille",
+        "AltApplyToStatSets"
+      ]
+    },
+    {
+      "name": "Stats",
+      "columns": [
+        "Id",
+        "IsPublic",
+        "IsLocal",
+        "IsWeaponLocal",
+        "Semantic",
+        "IsParty",
+        "IsVirtual",
+        "MainHandAlias_Stat",
+        "OffHandAlias_Stat",
+        "IsProxied",
+        "HASH32",
+        "BelongsActiveSkills",
+        "Category",
+        "IsApplyDamageFunctionStat",
+        "IsScalable",
+        "ContextFlags",
+        "DotFlag",
+        "WeaponHandCheck"
+      ]
+    },
+    {
+      "name": "Tags",
+      "columns": [
+        "Id",
+        "HASH32",
+        "DisplayString",
+        "UiHints"
+      ]
+    },
+    {
+      "name": "GemTags",
+      "columns": [
+        "Id",
+        "Name",
+        "LocalLevelStat",
+        "LocalQualityStat",
+        "GlobalSpellLevelStat"
+      ]
+    },
+    {
+      "name": "PassiveSkills",
+      "columns": [
+        "Id",
+        "Icon_DDSFile",
+        "Stats",
+        "Stat1Value",
+        "Stat2Value",
+        "Stat3Value",
+        "Stat4Value",
+        "PassiveSkillGraphId",
+        "Name",
+        "Characters",
+        "IsKeystone",
+        "IsNotable",
+        "FlavourText",
+        "IsJustIcon",
+        "AchievementItem",
+        "IsJewelSocket",
+        "Ascendancy",
+        "IsAscendancyStartingNode",
+        "SkillPointsGranted",
+        "IsMultipleChoice",
+        "IsMultipleChoiceOption",
+        "Stat5Value",
+        "PassiveSkillBuffs",
+        "IsAnointmentOnly",
+        "IsExpansion",
+        "IsProxyPassive",
+        "SkillType",
+        "MasteryGroup",
+        "Group",
+        "SoundEffect",
+        "AtlasNodeGroup",
+        "AudioEvent",
+        "IsAttribute",
+        "AtlasSubTree",
+        "IsRootOfAtlasTree",
+        "GrantedSkill",
+        "WeaponPointsGranted",
+        "IsFree",
+        "UnlockedBy",
+        "VisibleForAscendancy",
+        "NodeFrameArt",
+        "BrequelTree",
+        "Stat6Value",
+        "Stat7Value",
+        "VariantType",
+        "QuestFlag",
+        "Requirement"
+      ]
+    },
+    {
+      "name": "PassiveSkillTrees",
+      "columns": [
+        "Id",
+        "PassiveSkillGraph",
+        "Name",
+        "UIArt"
+      ]
+    },
+    {
+      "name": "PassiveSkillMasteryGroups",
+      "columns": [
+        "Id",
+        "MasteryEffects",
+        "SoundEffect",
+        "MasteryCountStat",
+        "Art"
+      ]
+    },
+    {
+      "name": "PassiveTreeExpansionJewels",
+      "columns": [
+        "BaseItemTypesKey",
+        "PassiveTreeExpansionJewelSizesKey",
+        "MinNodes",
+        "MaxNodes",
+        "SmallIndices",
+        "NotableIndices",
+        "SocketIndices",
+        "TotalIndices"
+      ]
+    },
+    {
+      "name": "Ascendancy",
+      "columns": [
+        "Id",
+        "ClassNo",
+        "Character",
+        "CoordinateRect",
+        "RGBFlavourTextColour",
+        "Name",
+        "FlavourText",
+        "OGGFile",
+        "PassiveTreeImage",
+        "TreeRegionVector",
+        "TreeRegionAngle",
+        "BackgroundImage",
+        "Disabled",
+        "BaseAscendancy",
+        "UIArt",
+        "SelectSound",
+        "ConfirmDownSound",
+        "ConfirmUpSound"
+      ]
+    },
+    {
+      "name": "Characters",
+      "columns": [
+        "Id",
+        "Name",
+        "AOFile",
+        "ACTFile",
+        "BaseMaxLife",
+        "BaseMaxMana",
+        "WeaponSpeed",
+        "MinDamage",
+        "MaxDamage",
+        "MaxAttackDistance",
+        "Icon",
+        "IntegerId",
+        "BaseStrength",
+        "BaseDexterity",
+        "BaseIntelligence",
+        "StartingSkill",
+        "Description",
+        "StartSkillGem",
+        "WeaponSoundType",
+        "CharacterSize",
+        "IntroSoundFile",
+        "StartWeapons",
+        "Gender",
+        "TraitDescription",
+        "LevelUpEffect",
+        "PassiveTreeImage",
+        "AttrsAsId",
+        "LoginScreen",
+        "PlayerCritter",
+        "PlayerEffect",
+        "AfterImage",
+        "Mirage",
+        "CloneImmobile",
+        "ReplicateClone",
+        "LightningClone",
+        "SkillTreeBackground",
+        "Clone",
+        "MirageWarrior",
+        "DoubleTwo",
+        "DarkExile",
+        "Attr",
+        "AttrLowercase",
+        "Script",
+        "GhostArmMtx",
+        "BaseClass",
+        "StartingPassive",
+        "StartingWeapon",
+        "CreationIcons",
+        "GemCuttingIcon",
+        "Portrait"
+      ]
+    },
+    {
+      "name": "Mods",
+      "columns": [
+        "Id",
+        "HASH16",
+        "ModType",
+        "Level",
+        "Stat1",
+        "Stat2",
+        "Stat3",
+        "Stat4",
+        "Domain",
+        "Name",
+        "GenerationType",
+        "Families",
+        "Stat1Value",
+        "Stat2Value",
+        "Stat3Value",
+        "Stat4Value",
+        "SpawnWeight_Tags",
+        "Tags",
+        "GrantedEffectsPerLevel",
+        "AuraFlags",
+        "MonsterMetadata",
+        "MonsterKillAchievements",
+        "ChestModType",
+        "Stat5Value",
+        "Stat5",
+        "FullAreaClear_AchievementItems",
+        "AchievementItems",
+        "GenerationWeight_Tags",
+        "GenerationWeight_Values",
+        "ModifyMapsAchievements",
+        "Stat6Value",
+        "Stat6",
+        "MaxLevel",
+        "CraftingItemClassRestrictions",
+        "MonsterOnDeath",
+        "HeistAchievements",
+        "Stat7Value",
+        "Stat7",
+        "Stat8",
+        "Stat8Value",
+        "InfluenceType",
+        "ImplicitTags",
+        "HasHardmodeStatValues",
+        "Stat1MinHardmode",
+        "Stat1MaxHardmode",
+        "Stat2MinHardmode",
+        "Stat2MaxHardmode",
+        "Stat3MinHardmode",
+        "Stat3MaxHardmode",
+        "Stat4MinHardmode",
+        "Stat4MaxHardmode",
+        "Stat5MinHardmode",
+        "Stat5MaxHardmode",
+        "Stat6MinHardmode",
+        "Stat6MaxHardmode",
+        "Stat7MinHardmode",
+        "Stat7MaxHardmode",
+        "Stat8MinHardmode",
+        "Stat8MaxHardmode",
+        "BuffTemplate",
+        "ArchnemesisMinionMod",
+        "HASH32",
+        "BuffTemplate2",
+        "RadiusJewelType",
+        "SpawnLevel_Override",
+        "SpawnWeight_Values"
+      ]
+    },
+    {
+      "name": "ModType",
+      "columns": [
+        "Name",
+        "Stat"
+      ]
+    },
+    {
+      "name": "ModFamily",
+      "columns": [
+        "Id"
+      ]
+    },
+    {
+      "name": "Words",
+      "columns": [
+        "Wordlist",
+        "Text",
+        "SpawnWeight_Tags",
+        "SpawnWeight_Values",
+        "HASH32",
+        "Text2",
+        "Inflection"
+      ]
+    },
+    {
+      "name": "UniqueStashLayout",
+      "columns": [
+        "WordsKey",
+        "ItemVisualIdentityKey",
+        "UniqueStashTypesKey",
+        "OverrideWidth",
+        "OverrideHeight",
+        "ShowIfEmptyChallengeLeague",
+        "ShowIfEmptyStandard",
+        "RenamedVersion",
+        "BaseVersion",
+        "IsAlternateArt"
+      ]
+    },
+    {
+      "name": "UniqueStashTypes",
+      "columns": [
+        "Id",
+        "Order",
+        "Width",
+        "Height",
+        "TotalCount",
+        "Name",
+        "StandardCount",
+        "Image",
+        "ChallengeLeagueCount",
+        "IsDisabled"
+      ]
+    },
+    {
+      "name": "ArmourTypes",
+      "columns": [
+        "BaseItemType",
+        "Armour",
+        "Evasion",
+        "EnergyShield",
+        "IncreasedMovementSpeed",
+        "Ward"
+      ]
+    },
+    {
+      "name": "WeaponTypes",
+      "columns": [
+        "BaseItemType",
+        "CritChance",
+        "WeaponClass",
+        "Speed",
+        "DamageMin",
+        "DamageMax",
+        "RangeMax",
+        "ReloadTime"
+      ]
+    },
+    {
+      "name": "ShieldTypes",
+      "columns": [
+        "BaseItemType",
+        "Block"
+      ]
+    },
+    {
+      "name": "SupportGems",
+      "columns": [
+        "SkillGem",
+        "Icon",
+        "Family",
+        "IsLineage",
+        "FlavourText",
+        "VisualIdentity"
+      ]
+    },
+    {
+      "name": "SkillGemSupports",
+      "columns": [
+        "SkillGem",
+        "Supports"
+      ]
+    },
+    {
+      "name": "ItemSpirit",
+      "columns": [
+        "BaseItemType",
+        "SpiritGranted"
+      ]
+    },
+    {
+      "name": "ClientStrings",
+      "columns": [
+        "Id",
+        "Text",
+        "XBoxText",
+        "XBoxText2",
+        "HASH32",
+        "PlaystationText"
+      ]
+    }
+  ]
 }
