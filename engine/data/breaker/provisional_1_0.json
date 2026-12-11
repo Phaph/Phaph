@@ -418,7 +418,27 @@
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-11 18:52 UTC"
+  },
+  "Arohongui's Bloodmoon | Blood Mage | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Blood Mage",
+    "class": "Witch",
+    "ascendancy": "Blood Mage",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "65cef5a5022a4d3fb92c29296e8d767d",
+   "status": "imported",
+   "link": "/?b=65cef5a5022a4d3fb92c29296e8d767d",
+   "engine": "2026-12-11.6",
+   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
+   "boss_dps": 12612454,
+   "clear_dps": 10777835,
+   "ehp": 19910
   }
  },
- "updated": "2026-12-11 18:52 UTC"
+ "updated": "2026-12-11 19:00 UTC"
 }
