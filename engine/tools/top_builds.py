@@ -39,6 +39,11 @@ OLD_ENGINE = "before 2026-11-18"
 KNOWN_WRONG_BEFORE_1118 = {"Hexblast"}
 
 
+def _num(v):
+    """Stage "clear" is the clear DPS when the build has no separate clear skill (clear_dps 0)."""
+    return v if isinstance(v, (int, float)) else None
+
+
 def export() -> None:
     """Runs inside the app container: every finished guide's Uber Endgame numbers."""
     import sqlite3
@@ -55,7 +60,7 @@ def export() -> None:
         e = end[0]
         st = e.get("stats") or {}
         out.append({"id": jid, "cls": sp.get("class"), "asc": sp.get("ascendancy"), "skill": sp.get("skill"),
-                    "weapon": sp.get("weapon_type"), "boss": e.get("boss_dps") or e.get("dps"), "clear": e.get("clear_dps"),
+                    "weapon": sp.get("weapon_type"), "boss": e.get("boss_dps") or e.get("dps"), "clear": e.get("clear_dps") or _num(e.get("clear")),
                     "ehp": st.get("TotalEHP"), "life": st.get("Life"), "es": st.get("EnergyShield"),
                     "boss_skill": e.get("boss_skill"), "engine": ev, "pob": pv, "patch": gp, "finished": fin,
                     "source": q.get("source")})   # set on Lodestone handoffs (task 82)

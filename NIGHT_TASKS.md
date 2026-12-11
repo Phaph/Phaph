@@ -1224,8 +1224,8 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (search 2307 s, build 1415 s) -> Bonestorm | Staff boss 8,516,819 / clear 13,300,798 -> handoff.py send -> guide
    c587c6fc74044e35bae69f397b7ff234 done in ~20 min. Its Uber stage equals the factory stage field for field (dps
    8743023.03, PoB code, gear raw, supports, notables: no field differs). Every item in all 7 stages shows stats.
-   /top-builds: #2, "Lodestone find" chip (cc2f804). Page shows Clear DPS "-" for it (guide has no clear number in
-   the field the page reads; same as most older guides; not fixed yet).
+   /top-builds: #2, "Lodestone find" chip (cc2f804). Clear DPS "-" on most cards fixed: builds with no separate clear
+   skill keep it in stage "clear", not "clear_dps"; export now reads both.
 83. [ ] (added 08:05 UTC 12-11, Kyle) **Rotation builds**: endgame builds that use several damage skills together
    (set-up skill + payoff skill, 3-4 damage skills in a rotation). The engine has boss skill on set 2, triggers,
    kept-up conditions, but no multi-damage-skill rotation. Look at how strong 1.0 builds do it (Mobalytics / poe.ninja
