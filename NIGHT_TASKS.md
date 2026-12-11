@@ -23,7 +23,7 @@
   Next: give PC2 a factory share (--only subset, branch pc2-factory), restart server f10 with the rest.
   21:40 UTC the watcher started dev_dcfa74d1 (PoB dev 21:22 UTC) ALONGSIDE my hand-run dev_591a6aab (a hand run takes
   no pipeline.lock): memory 22/23 GB. Stopped dcfa74d1 at its suite 21:53; lock now written by hand for dev_591a6aab
-  (REMOVE ~/launch10/pipeline.lock when it ends: no wrapper will). Factory s10f10 stopped too (memory: paused prov10
+  (a waiter removes ~/launch10/pipeline.lock when pid 1513010 ends). Factory s10f10 stopped too (memory: paused prov10
   holds 10.8 GB); it had Infernalist searched only (4461 s on 2 cpus -> 26 ascendancies ~32 h at that rate: PC2 needed).
   Resume: ~/s10/f10.sh (keeps the Infernalist search). Release: still v0.25.0 (12:29 UTC) at 21:53 UTC.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
