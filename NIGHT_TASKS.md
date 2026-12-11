@@ -1165,7 +1165,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Gems.lua still 0.5 (dev_new_gems 0). launch_watch.py now holds dev runs while the dev head is a "Release ..."
    commit (backup .bak-1211b), so the v0.25.0 release run (switches live if all gates pass) isn't stuck behind a
    dev run. dev_45fa3421 still on baselines (suite 299 passed / 2 skipped); release waits for its lock (est. ~1 h).
-   Third weapon set: CountAllocNodes only appends a 7th value (ws1/ws2 positions unchanged). Pre-check 11:35 UTC,
+   Third weapon set: CountAllocNodes only appends a 7th value (ws1/ws2 positions unchanged). Pre-check 11:21 UTC,
    image poe2-optimizer:p25 (PoB 9a094f80): test_engine, pob_fixes, tree, triggers, items = 78 passed, 2 skipped
    (31 min on 2 cpus). Full suite not run yet (the release pipeline runs it).
    PC1: Steam installed 1.0 by itself (build 27308842; 08:23 UTC queued, 09:13 downloaded 101.1 GiB, 09:29
