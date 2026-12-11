@@ -1,0 +1,2186 @@
+{
+ "_about": "NIGHT_TASKS 79 (a), 2026-12-11. Shadow + Duelist skills from data/reveal_1_0/skills.json (poe2db 1.0 tooltips) cross-checked with PC1's 1.0 game-data export (pc-preload 6761725, engine/data/preload_1_0/v1_0/gems.json). 'leads' are lead_builds.py specs, ready for when PoB has the 1.0 gems: python tools/lead_builds.py run --jobs /data/jobs.sqlite3 --leads data/shadow_duelist_1_0/specs.json --orders 1 --workers 3 --out data/shadow_duelist_1_0/built. Every spec is UNBUILT; gap flags are from text matching on the tooltips (may miss or over-flag).",
+ "gap_notes": {
+  "ambush": "Ambush / Stealth / Darkness: PoB 0.25.0 has InStealth + StealthBrokenRecently config flags but no Ambush mod (0 ModParser hits); engine auto_config never sets stealth. Ambush-only damage = 0 until modelled.",
+  "impale": "Impale: PoB's impale is the PoE 1 stored-damage model, stacks from config (engine leaves 0), so impale/extraction damage counts as 0 (underrated, not overrated).",
+  "trap": "Trap with cooldown uses: PoB prices trap throws; not checked on a 1.0 trap. \"Requires: Trap\" = a trap item/tool, not a weapon: which slot is not known yet.",
+  "hazard": "Hazard (set off when an enemy touches it, like Caltrops): PoB count per throw is an upper bound on a boss.",
+  "remnant": "Remnant: pickup-based effects are not counted by the engine (optimize.py note).",
+  "shade": "Shades (Duplicity, Shade, Volatile Shades): 0 PoB support; copies of your Ambush attacks are not counted.",
+  "channel": "Channelling: PoB prices it; engine fine (Blade Vortex also extracts Impale: see impale).",
+  "payoff": "Payoff skill: needs a set-up skill (task 83 rotations); priced alone it is underrated or zero.",
+  "glory": "Glory / Valour (Knight): Glory generation lines unparsed in PoB 0.25.0; Glory skills may be priced as never usable.",
+  "parry": "Parry debuff (enemies take 50% more attack damage): PoB has config 'parryActive', engine never sets it; it needs a block/parry rate rule (being hit), like Gale Force: keep off."
+ },
+ "skills": [
+  {
+   "name": "Ambushing",
+   "class": "Shadow",
+   "kind": "mechanic",
+   "requires": "Dagger",
+   "tags": [
+    "Any Hit from an Ambushing Attack is an Ambushing Hit. If you deal an Ambushing Hit to a target",
+    "you have Ambushed that target."
+   ],
+   "in_1_0_game_data": false,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale",
+    "trap",
+    "shade"
+   ]
+  },
+  {
+   "name": "Amplification",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [
+    "Lightning"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Blade Conduit",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Lightning",
+    "Duration",
+    "Nova"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Blade Plunge",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "Single Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Channelling"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Blade Vortex",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Sustained",
+    "Physical",
+    "Duration",
+    "Channelling"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "impale"
+   ]
+  },
+  {
+   "name": "Blade of Night",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Trigger",
+    "Duration",
+    "Remnant"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale",
+    "remnant"
+   ]
+  },
+  {
+   "name": "Blood Rage",
+   "class": "Duelist",
+   "kind": "Buff",
+   "requires": null,
+   "tags": [
+    "Conditional"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Bloodied Blade",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": null,
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Channelling"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Charged Slash",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Projectile",
+    "Lightning"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Cloak of Darkness",
+   "class": "Shadow",
+   "kind": "Buff",
+   "requires": null,
+   "tags": [
+    "Persistent"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Cluster Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Projectile",
+    "Trigger",
+    "Physical",
+    "Hazard"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ]
+  },
+  {
+   "name": "Conceal",
+   "class": "Shadow",
+   "kind": "Support",
+   "requires": null,
+   "tags": [],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Concussive Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Duration",
+    "Payoff",
+    "Hazard",
+    "Wind"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "trap",
+    "hazard",
+    "payoff"
+   ]
+  },
+  {
+   "name": "Contingency Plan",
+   "class": "Shadow",
+   "kind": "Buff",
+   "requires": "Dagger",
+   "tags": [],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "trap"
+   ]
+  },
+  {
+   "name": "Cyclone",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "Dual Swords, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained",
+    "Channelling",
+    "Wind"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Darkness",
+   "class": "Shadow",
+   "kind": "mechanic",
+   "requires": "Dagger",
+   "tags": [
+    "Darkness and Rage fight for control of your emotions. Gaining Darkness while have Rage will cause you to lose Rage if there isn't space for both",
+    "and vice versa."
+   ],
+   "in_1_0_game_data": false,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale",
+    "trap",
+    "hazard",
+    "remnant",
+    "shade",
+    "glory",
+    "parry"
+   ]
+  },
+  {
+   "name": "Detonate",
+   "class": "Shadow",
+   "kind": "Detonator",
+   "requires": "Trap",
+   "tags": [],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "trap"
+   ]
+  },
+  {
+   "name": "Duplicity",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger & Parrying Shield, Dual Daggers",
+   "tags": [
+    "AoE",
+    "Trigger",
+    "Duration",
+    "Channelling",
+    "Remnant"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale",
+    "remnant",
+    "shade"
+   ]
+  },
+  {
+   "name": "Earthrend",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Sustained",
+    "Duration"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Echoing Strikes",
+   "class": "Duelist",
+   "kind": "Spell",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "Buff",
+    "Duration"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Eclipse",
+   "class": "Shadow",
+   "kind": "Spell",
+   "requires": "Any Martial Weapon, Unarmed",
+   "tags": [
+    "Buff",
+    "Conditional"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "shade",
+    "glory"
+   ]
+  },
+  {
+   "name": "Electrocution Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Lightning",
+    "Hazard"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ]
+  },
+  {
+   "name": "Engage",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Eroding Sands",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Ethereal Knives",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "Projectile",
+    "Physical",
+    "Chaos"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale"
+   ]
+  },
+  {
+   "name": "Fire Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Fire",
+    "Detonator",
+    "Hazard"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "trap",
+    "hazard"
+   ]
+  },
+  {
+   "name": "Freezing Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Projectile",
+    "Trigger",
+    "Cold",
+    "Hazard",
+    "[Fragment]"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ]
+  },
+  {
+   "name": "Galvanising Blades",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [],
+   "in_1_0_game_data": false,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Gouge",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [
+    "Fragment",
+    "Attack",
+    "AoE",
+    "Projectile",
+    "Trigger",
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Grim Bargain",
+   "class": "Shadow",
+   "kind": "Buff",
+   "requires": null,
+   "tags": [
+    "Persistent"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Haemorrhage",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Payoff"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Heavy Swing",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [
+    "Attack",
+    "Melee",
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": true,
+   "gaps": []
+  },
+  {
+   "name": "Infernal Step",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Fire"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Intimidate",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": null,
+   "tags": [
+    "Warcry",
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Nova"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Nightmare",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Duration",
+    "Conditional"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "shade",
+    "glory"
+   ]
+  },
+  {
+   "name": "Null Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Chaos",
+    "Duration",
+    "Hazard"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "trap",
+    "hazard",
+    "remnant"
+   ]
+  },
+  {
+   "name": "Perforate",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained",
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Pestilent Volley",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Projectile",
+    "Chaos",
+    "Duration",
+    "Payoff"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Poison Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Fire",
+    "Chaos",
+    "Detonator",
+    "Hazard"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "trap",
+    "hazard"
+   ]
+  },
+  {
+   "name": "Rain of Steel",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Projectile",
+    "Trigger",
+    "Sustained",
+    "Duration",
+    "Conditional"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "glory"
+   ]
+  },
+  {
+   "name": "Rending Dash",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Physical",
+    "Travel",
+    "Payoff"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Sand Scour",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": null,
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained",
+    "Channelling"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Scapegoat",
+   "class": "Shadow",
+   "kind": "Buff",
+   "requires": null,
+   "tags": [
+    "Persistent",
+    "Trigger",
+    "Duration"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "shade"
+   ]
+  },
+  {
+   "name": "Scrap Collector",
+   "class": "Shadow",
+   "kind": "Buff",
+   "requires": null,
+   "tags": [
+    "Persistent",
+    "Remnant"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "trap",
+    "remnant"
+   ]
+  },
+  {
+   "name": "Shade",
+   "class": "Shadow",
+   "kind": "mechanic",
+   "requires": "Dagger & Parrying Shield, Dual Daggers",
+   "tags": [
+    "Shades cannot move and will not act on their own",
+    "but Ambushing with a Melee Attack will cause your Shades to also peform that Attack if they are in range of a target."
+   ],
+   "in_1_0_game_data": false,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "shade",
+    "glory"
+   ]
+  },
+  {
+   "name": "Shadow Assault",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shadow Extraction",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shattering Parry",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Shrapnel Trap",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Trap",
+   "tags": [
+    "AoE",
+    "Trap",
+    "Trigger",
+    "Hazard"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ]
+  },
+  {
+   "name": "Shroud",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Trigger",
+    "Duration",
+    "Travel"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Slicing Winds",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "One Hand Sword, Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Physical",
+    "Wind"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Stealth",
+   "class": "Shadow",
+   "kind": "mechanic",
+   "requires": null,
+   "tags": [
+    "While you are in Stealth",
+    "enemy Detection Ranges will be visible. When you enter an enemy's Detection Range",
+    "a cone extends from the enemy towards you. If it touches you before you leave their Detection Range",
+    "the enemy will detect you and break your Stealth. If you are Sprinting",
+    "the enemy will detect you immediately. Larger enemies have larger Detection Ranges and Unique Monsters have extremely large Detection Ranges. Blinding an enemy dramatically reduces its Detection Range."
+   ],
+   "in_1_0_game_data": false,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale",
+    "trap",
+    "remnant",
+    "shade",
+    "glory",
+    "parry"
+   ]
+  },
+  {
+   "name": "Surprise Attack",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Sword Slash",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Sustained"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Viper Strike",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Trigger",
+    "Chaos"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Volatile Shades",
+   "class": "Shadow",
+   "kind": "Support",
+   "requires": null,
+   "tags": [],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "shade"
+   ]
+  },
+  {
+   "name": "Whirling Blades",
+   "class": "Shadow",
+   "kind": "Attack",
+   "requires": "Dagger",
+   "tags": [
+    "Projectile",
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush",
+    "impale"
+   ]
+  },
+  {
+   "name": "Whispers of the Damned",
+   "class": "Shadow",
+   "kind": "Warcry",
+   "requires": "Dagger",
+   "tags": [
+    "AoE",
+    "Chaos",
+    "Duration",
+    "Spread"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Wind Blades",
+   "class": "Duelist",
+   "kind": "Support",
+   "requires": null,
+   "tags": [
+    "Attack",
+    "Melee",
+    "Physical"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  },
+  {
+   "name": "Worldcutter",
+   "class": "Duelist",
+   "kind": "Attack",
+   "requires": "Two Hand Sword",
+   "tags": [
+    "AoE",
+    "Melee",
+    "Strike",
+    "Duration",
+    "Channelling",
+    "Staged"
+   ],
+   "in_1_0_game_data": true,
+   "in_pob_0_25_0": false,
+   "gaps": []
+  }
+ ],
+ "leads": [
+  {
+   "name": "Blade Conduit Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Blade Conduit Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Blade Conduit",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Blade Conduit Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Blade Conduit Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Blade Conduit",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Blade Plunge Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Blade Plunge Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Blade Plunge",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Blade Plunge Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Blade Plunge Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Blade Plunge",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Blade Vortex Assassin",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Blade Vortex Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Blade Vortex",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "impale"
+   ]
+  },
+  {
+   "name": "Blade Vortex Infiltrator",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Blade Vortex Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Blade Vortex",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "impale"
+   ]
+  },
+  {
+   "name": "Blade of Night Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Blade of Night Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Blade of Night",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale",
+    "remnant"
+   ]
+  },
+  {
+   "name": "Blade of Night Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Blade of Night Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Blade of Night",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale",
+    "remnant"
+   ]
+  },
+  {
+   "name": "Charged Slash Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Charged Slash Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Charged Slash",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Charged Slash Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Charged Slash Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Charged Slash",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Cluster Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Cluster Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Cluster Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Concussive Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Concussive Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Concussive Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "trap",
+    "hazard",
+    "payoff"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Cyclone Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Cyclone Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Cyclone",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Cyclone Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Cyclone Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Cyclone",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Duplicity Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Duplicity Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Duplicity",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale",
+    "remnant",
+    "shade"
+   ]
+  },
+  {
+   "name": "Duplicity Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Duplicity Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Duplicity",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale",
+    "remnant",
+    "shade"
+   ]
+  },
+  {
+   "name": "Earthrend Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Earthrend Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Earthrend",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Earthrend Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Earthrend Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Earthrend",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Electrocution Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Electrocution Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Electrocution Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Engage Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Engage Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Engage",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Engage Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Engage Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Engage",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Ethereal Knives Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Ethereal Knives Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Ethereal Knives",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale"
+   ]
+  },
+  {
+   "name": "Ethereal Knives Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Ethereal Knives Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Ethereal Knives",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale"
+   ]
+  },
+  {
+   "name": "Fire Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Fire Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Fire Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "trap",
+    "hazard"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Freezing Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Freezing Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Freezing Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Haemorrhage Master at Arms",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Haemorrhage Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Haemorrhage",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Haemorrhage Knight",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Haemorrhage Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Haemorrhage",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Infernal Step Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Infernal Step Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Infernal Step",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Infernal Step Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Infernal Step Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Infernal Step",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Nightmare Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Nightmare Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Nightmare",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "shade",
+    "glory"
+   ]
+  },
+  {
+   "name": "Nightmare Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Nightmare Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Nightmare",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "shade",
+    "glory"
+   ]
+  },
+  {
+   "name": "Null Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Null Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Null Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "trap",
+    "hazard",
+    "remnant"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Perforate Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Perforate Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Perforate",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Perforate Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Perforate Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Perforate",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Pestilent Volley Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Pestilent Volley Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Pestilent Volley",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Pestilent Volley Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Pestilent Volley Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Pestilent Volley",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Poison Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Poison Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Poison Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "trap",
+    "hazard"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Rain of Steel Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Rain of Steel Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Rain of Steel",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "glory"
+   ]
+  },
+  {
+   "name": "Rain of Steel Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Rain of Steel Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Rain of Steel",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "glory"
+   ]
+  },
+  {
+   "name": "Rending Dash Master at Arms",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Rending Dash Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Rending Dash",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Rending Dash Knight",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Rending Dash Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Rending Dash",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "payoff"
+   ]
+  },
+  {
+   "name": "Shadow Assault Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Shadow Assault Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Shadow Assault",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shadow Assault Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Shadow Assault Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Shadow Assault",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shadow Extraction Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Shadow Extraction Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Shadow Extraction",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shadow Extraction Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Shadow Extraction Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Shadow Extraction",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shrapnel Trap Infiltrator",
+   "priority": "trap slot unknown",
+   "build": {
+    "spec": {
+     "name": "Shrapnel Trap Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Shrapnel Trap",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "impale",
+    "trap",
+    "hazard"
+   ],
+   "note": "weapon_type Dagger is a placeholder: trap item slot not known"
+  },
+  {
+   "name": "Shroud Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Shroud Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Shroud",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Shroud Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Shroud Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Shroud",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "shade"
+   ]
+  },
+  {
+   "name": "Slicing Winds Master at Arms",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Slicing Winds Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Slicing Winds",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Slicing Winds Knight",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Slicing Winds Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Slicing Winds",
+     "weapon_type": "One Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Sword Slash Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Sword Slash Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Sword Slash",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Sword Slash Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Sword Slash Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Sword Slash",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Viper Strike Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Viper Strike Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Viper Strike",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Viper Strike Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Viper Strike Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Viper Strike",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush"
+   ]
+  },
+  {
+   "name": "Whirling Blades Assassin",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Whirling Blades Assassin",
+     "class": "Shadow",
+     "ascendancy": "Assassin",
+     "skill": "Whirling Blades",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale"
+   ]
+  },
+  {
+   "name": "Whirling Blades Infiltrator",
+   "priority": "payoff/ambush (needs task 83 or PoB)",
+   "build": {
+    "spec": {
+     "name": "Whirling Blades Infiltrator",
+     "class": "Shadow",
+     "ascendancy": "Infiltrator",
+     "skill": "Whirling Blades",
+     "weapon_type": "Dagger",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": [
+    "ambush",
+    "impale"
+   ]
+  },
+  {
+   "name": "Worldcutter Master at Arms",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Worldcutter Master at Arms",
+     "class": "Duelist",
+     "ascendancy": "Master at Arms",
+     "skill": "Worldcutter",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  },
+  {
+   "name": "Worldcutter Knight",
+   "priority": "normal",
+   "build": {
+    "spec": {
+     "name": "Worldcutter Knight",
+     "class": "Duelist",
+     "ascendancy": "Knight",
+     "skill": "Worldcutter",
+     "weapon_type": "Two Hand Sword",
+     "support_slots": 5
+    },
+    "stages": [
+     "end"
+    ]
+   },
+   "gaps": []
+  }
+ ]
+}

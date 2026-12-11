@@ -1,4 +1,6 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 13:10 UTC**: 79 (a) done (data/shadow_duelist_1_0). dev_45fa3421 baselines still running (3 shards, ~4 h).
+  PoB v0.25.0 tag not out yet (watcher holds dev runs on the release commit). Next: 83 design (rotations) while waiting.
 - **12-11 08:30 UTC (Kyle asleep until 7 am MST = 14:00 UTC; full power OK to ~12-14).** Order: 82 handoff -> 81 factory
   (fires when PoB dev gets 1.0 GEMS: watcher now every 5 min, 'dev_new_gems' in ~/launch10/watch.json counts 6 1.0-only
   gems in PoB dev's Gems.lua, 0 at 9749e7f0; when > 0 a dev pipeline starts at once) -> 83 rotations. Shadow/Duelist
@@ -1182,6 +1184,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (b) PC1, after the 07:00 UTC patch download: try PoB-PoE2's own exporter (src/Export) on the 1.0 files to make our
        own provisional 1.0 PoB data (tree with Shadow / Duelist, gems, bases). If it works: provisional builds on it,
        labelled PROVISIONAL (new ascendancy lines PoB can't parse count as 0), never live. If not: say why, stop.
+   13:10 UTC 12-11 (a) DONE: engine/data/shadow_duelist_1_0/plan.md + specs.json (60 skills, 58 lead_builds specs:
+   24 normal, 26 ambush/payoff/shade = expect underrated, 8 traps with a placeholder weapon). Checked on p25 (PoB
+   0.25.0 release commit): 59 of 60 Shadow / Duelist skills NOT in its Gems.lua (Heavy Swing only); asc_parse unchanged
+   from dev (Assassin 9/24, Infiltrator 9/28, Knight 6/16, MaA 20/64). Gaps: no Ambush mod in PoB, PoB impale = PoE 1
+   model with 0 stacks, Shades none, Glory lines unparsed: all count as 0 (under, not over). Trap item slot not known.
+   Job list in plan.md (factory --only the 4 new, then specs). (b) waits on PC1 (offline).
 
 80. [ ] (added 06:45 UTC 12-11, Kyle) **/top-builds page**: Whetstone build links (/?b=<job id>), linked from the home page.
    Sections: "10 most broken builds", then 3 builds per class. Fill only with builds proven on the 1.0 PoB.
