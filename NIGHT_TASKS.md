@@ -1,4 +1,9 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 08:30 UTC (Kyle asleep until 7 am MST = 14:00 UTC; full power OK to ~12-14).** Order: 82 handoff -> 81 factory
+  (fires when PoB dev gets 1.0 GEMS: watcher now every 5 min, 'dev_new_gems' in ~/launch10/watch.json counts 6 1.0-only
+  gems in PoB dev's Gems.lua, 0 at 9749e7f0; when > 0 a dev pipeline starts at once) -> 83 rotations. Shadow/Duelist
+  search on pob10 running (~/s10/blind.log). PC1 heavy until 14:00 UTC (job 9d: PoB exporter on the 1.0 files, branch
+  pc-preload); PC2 offline. Re-run tools/top_builds.py after every update (task 80 rule).
 - **12-10 07:50 UTC: deepall (task 75) FINISHED 06:21 UTC**, all weapons in finalists_1_0_deep.json/.txt (22 builds).
   Top: Flameblast Gemling Staff 23.7M clear / 38.1M boss, Wand 20.6M / 37.1M, Bonestorm Infernalist Staff / Wand, Rapid
   Shot + Shockburst Deadeye Crossbow, Hammer of the Gods Invoker 1H Mace 7.0M, Oil Barrage MA Talisman 6.8M. Claw: no
