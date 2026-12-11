@@ -119,6 +119,10 @@ Order (most urgent first):
 
 9. **(added 12-11 ~03:15 UTC by the server; Kyle OK'd 12-11) 1.0 PRELOAD files -> raw 1.0 data. PC worker, overnight.**
    Branch `pc-preload` off main. Read only from the game folder; never change, move or launch the game; no logins.
+   STEAM (Kyle 2026-12-11 ~01:30 MST): if the PoE 2 update is queued or paused in Steam (other games are paused in his
+   queue too), you MAY start / resume the PoE 2 update only (nothing else in Steam: no other games, no launching, no
+   settings, no logins). If it starts on its own, let it run. Either way report to the server: started (when) and done
+   downloading (when, size). GGG servers are down until ~11 am Pacific (19:00 UTC) 12-11, so the patch may land late.
    a. Find the install and whether the 1.0 preload is readable yet: Steam (`steamapps/common/Path of Exile 2`, and
       `steamapps/downloading/<appid>` while a preload is staged) or the standalone client (`Content.ggpk`). Write what
       you find (paths, sizes, dates, whether the files are 1.0 or still 0.5) to `engine/data/preload_1_0/README.txt`.
