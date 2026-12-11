@@ -26,11 +26,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 LIST = ROOT / "engine" / "data" / "breaker" / "provisional_1_0.json"
-PROV = "http://127.0.0.1:8002"
 LIVE_CONTAINER = "phaph-app-1"
-PROV_CONTAINER = "prov"
 PATCH_LABEL = "1_0_provisional"
-DATA = "PoB 0.23.1 (0.5 game data) with our 1.0 patch-notes changes applied; before PoB's 1.0 release"
+# Builder apps: (url, container, data label). New submissions go to BUILDER; older entries keep the builder they used.
+BUILDERS = {
+    "prov": ("http://127.0.0.1:8002", "prov",
+             "PoB 0.23.1 (0.5 game data) with our 1.0 patch-notes changes applied; before PoB's 1.0 release"),
+    "prov10": ("http://127.0.0.1:8003", "prov10",
+               "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"),
+}
+BUILDER = "prov10"
+PROV, PROV_CONTAINER, DATA = BUILDERS[BUILDER]
 
 
 def _load() -> dict:
@@ -42,14 +48,14 @@ def _save(d: dict) -> None:
     LIST.write_text(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
 
 
-def _post(path: str, body: dict) -> dict:
-    req = urllib.request.Request(PROV + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+def _post(path: str, body: dict, base: str = PROV) -> dict:
+    req = urllib.request.Request(base + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read())
 
 
-def _get(path: str) -> dict:
-    with urllib.request.urlopen(PROV + path, timeout=60) as r:
+def _get(path: str, base: str = PROV) -> dict:
+    with urllib.request.urlopen(base + path, timeout=60) as r:
         return json.loads(r.read())
 
 
@@ -62,11 +68,15 @@ def spec_for(cls: str, asc: str, skill: str, weapon: str) -> dict:
 
 
 def submit(spec: dict, key: str, source: str, d: dict) -> None:
-    if key in d["builds"] and d["builds"][key].get("status") != "failed":
+    if key in d["builds"] and d["builds"][key].get("status") != "failed" and d["builds"][key].get("data") == DATA:
         print(f"{key}: already {d['builds'][key].get('status')}")
         return
     job = _post("/guides", {"spec": spec})
-    d["builds"][key] = {"spec": spec, "source": source, "job": job["id"], "status": job["status"], "data": DATA,
+    if key in d["builds"] and d["builds"][key].get("status") == "imported":   # keep the older guide listed until this one is done
+        d["builds"][key]["replaced_by"] = {"job": job["id"], "builder": BUILDER, "data": DATA}
+        print(f"{key}: rebuild {job['id']} on {BUILDER} ({job['status']}); old guide stays until it is done")
+        return
+    d["builds"][key] = {"spec": spec, "source": source, "job": job["id"], "status": job["status"], "data": DATA, "builder": BUILDER,
                         "submitted": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}
     print(f"{key}: job {job['id']} ({job['status']})")
 
@@ -89,24 +99,40 @@ def _live_sql(script: str, payload: str) -> str:
 def do_import() -> None:
     d = _load()
     for key, b in d["builds"].items():
+        if b.get("status") == "imported" and b.get("replaced_by"):   # a rebuild on newer data: swap in when done
+            rb = b["replaced_by"]
+            st = _get(f"/jobs/{rb['job']}", BUILDERS[rb["builder"]][0])["status"]
+            if st == "done":
+                b.update(job=rb["job"], builder=rb["builder"], data=rb["data"], status="done", replaced_by=None)
+            elif st == "failed":
+                print(f"{key}: rebuild on {rb['builder']} FAILED; old guide kept")
+                continue
+            else:
+                print(f"{key}: rebuild {st}")
+                continue
         if b.get("status") == "imported":
             continue
-        job = _get(f"/jobs/{b['job']}")
+        url, cont, data = BUILDERS[b.get("builder") or "prov"]
+        try:
+            job = _get(f"/jobs/{b['job']}", url)
+        except OSError as e:
+            print(f"{key}: builder {b.get('builder') or 'prov'} unreachable ({e})")
+            continue
         b["status"] = job["status"]
         if job["status"] != "done":
             print(f"{key}: {job['status']}")
             continue
-        row = subprocess.run(["docker", "exec", PROV_CONTAINER, "python", "-c",
+        row = subprocess.run(["docker", "exec", cont, "python", "-c",
                               "import sqlite3,json,sys;c=sqlite3.connect('/data/jobs.sqlite3');c.row_factory=sqlite3.Row;"
                               f"print(json.dumps(dict(c.execute('select * from jobs where id=?',('{b['job']}',)).fetchone())))"],
                              capture_output=True, text=True, check=True).stdout
         r = json.loads(row)
-        r.update(game_patch=PATCH_LABEL, pob_version="provisional: " + DATA, client="provisional")
+        r.update(game_patch=PATCH_LABEL, pob_version="provisional: " + data, client="provisional")
         _live_sql("import sqlite3,json,sys;r=json.load(sys.stdin);c=sqlite3.connect('/data/jobs.sqlite3');"
                   "c.execute('insert or replace into jobs ('+','.join(r)+') values ('+','.join('?'*len(r))+')',list(r.values()));"
                   "c.commit();print('ok')", json.dumps(r))
         end = [s for s in json.loads(r["result"])["stages"] if s.get("stage") == "end"]
-        b.update(status="imported", link=f"/?b={b['job']}", engine=r["engine_version"],
+        b.update(status="imported", data=data, link=f"/?b={b['job']}", engine=r["engine_version"],
                  boss_dps=round(end[0].get("boss_dps") or end[0].get("dps") or 0) if end else None,
                  clear_dps=round(end[0].get("clear_dps") or (end[0].get("clear") if isinstance(end[0].get("clear"), (int, float)) else 0) or 0) if end else None,
                  ehp=round((end[0].get("stats") or {}).get("TotalEHP") or 0) if end else None)

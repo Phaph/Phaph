@@ -9,17 +9,46 @@ from __future__ import annotations
 
 import json
 import math
+import re
+import subprocess
 from functools import lru_cache
 from pathlib import Path
 
-from pob import VENDOR
+from pob import LUAJIT, VENDOR
 
 TREE_DIR = VENDOR / "PathOfBuilding-PoE2" / "src" / "TreeData"
 
 
 def versions() -> list[str]:
-    return sorted((p.name for p in TREE_DIR.iterdir() if (p / "tree.json").exists()),
+    """Tree versions on disk. PoB ships 1.0 as tree.lua only (no tree.json), so either file counts."""
+    return sorted((p.name for p in TREE_DIR.iterdir() if (p / "tree.json").exists() or (p / "tree.lua").exists()),
                   key=lambda v: [int(x) if x.isdigit() else x for x in v.split("_")])
+
+
+def default_version() -> str:
+    """The newest tree this PoB lists in GameVersions.lua (what new builds use), else the newest on disk. A folder that
+    PoB does not list yet (a tree copied in ahead of the PoB update) never becomes the default."""
+    have = versions()
+    try:
+        src = (TREE_DIR.parent / "GameVersions.lua").read_text(encoding="utf-8")
+        listed = re.findall(r'"([0-9_]+)"', re.search(r"treeVersionList\s*=\s*{([^}]*)}", src).group(1))
+        listed = [v for v in listed if v in have]
+        if listed:
+            return listed[-1]
+    except (OSError, AttributeError):
+        pass
+    return have[-1]
+
+
+def _load(version: str) -> dict:
+    j = TREE_DIR / version / "tree.json"
+    if j.exists():
+        return json.loads(j.read_text(encoding="utf-8"))
+    pob = TREE_DIR.parents[1]   # PathOfBuilding-PoE2: tree.lua -> JSON with PoB's own dkjson
+    code = (f'package.path="{pob}/runtime/lua/?.lua;"..package.path; '
+            f'io.write(require("dkjson").encode(dofile("{TREE_DIR / version / "tree.lua"}")))')
+    out = subprocess.run([str(LUAJIT), "-e", code], capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
 
 
 def _kind(n: dict) -> str:
@@ -40,8 +69,8 @@ def _kind(n: dict) -> str:
 
 @lru_cache(maxsize=4)
 def compact(version: str | None = None) -> dict:
-    version = version if version in versions() else versions()[-1]
-    t = json.loads((TREE_DIR / version / "tree.json").read_text(encoding="utf-8"))
+    version = version if version in versions() else default_version()
+    t = _load(version)
     consts, groups, raw = t["constants"], t["groups"], t["nodes"]
     radii, angles = consts["orbitRadii"], consts["orbitAnglesByOrbit"]
 
