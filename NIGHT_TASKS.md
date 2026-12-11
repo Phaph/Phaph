@@ -26,6 +26,11 @@
   (a waiter removes ~/launch10/pipeline.lock when pid 1513010 ends). Factory s10f10 stopped too (memory: paused prov10
   holds 10.8 GB); it had Infernalist searched only (4461 s on 2 cpus -> 26 ascendancies ~32 h at that rate: PC2 needed).
   Resume: ~/s10/f10.sh (keeps the Infernalist search). Release: still v0.25.0 (12:29 UTC) at 21:53 UTC.
+  ~22:10 UTC PC2 WORKS: pob10 at 591a6aab built (106 s), suite 301 passed / 4 skipped in 14:50 (PC1 ~52 min), branch
+  pc2-1211 (70e986c, not pushed: Git Credential Manager sign-in waits on Kyle; no SSH key to whetstone yet, so no
+  pc_report check-ins). Factory split: PC2 21 ascendancies -> engine/data/breaker/factory_1_0_pc2.json on branch
+  pc2-factory (job sent); server ~/s10/f10.sh now --only Infernalist, Blood Mage, Lich, Deadeye, Pathfinder:
+  RESTART it after dev_591a6aab's baselines end (memory).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
