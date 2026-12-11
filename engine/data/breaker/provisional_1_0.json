@@ -11,7 +11,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "6eac4dfa45e446b9adc425c44cdf3168",
-   "status": "running",
+   "status": "failed",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-11 18:45 UTC"
@@ -27,7 +27,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "91014a27c4cb4378bcfb6ff96739d458",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-11 18:45 UTC"
@@ -458,7 +458,27 @@
    "boss_dps": 5782823,
    "clear_dps": 6193532,
    "ehp": 54266
+  },
+  "Arohongui's Bloodmoon | Deadeye | Wand": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Deadeye",
+    "class": "Ranger",
+    "ascendancy": "Deadeye",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "8291134f217349be8860b0c2997ef77d",
+   "status": "imported",
+   "link": "/?b=8291134f217349be8860b0c2997ef77d",
+   "engine": "2026-12-11.6",
+   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
+   "boss_dps": 4572821,
+   "clear_dps": 5604928,
+   "ehp": 58580
   }
  },
- "updated": "2026-12-11 19:20 UTC"
+ "updated": "2026-12-11 19:30 UTC"
 }
