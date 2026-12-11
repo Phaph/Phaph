@@ -1,6 +1,8 @@
 """Provisional 1.0 gems (data/reveal_1_0/gems.json): off unless REVEAL_GEMS=1, and a clean clone when on."""
 import json
 
+import pytest
+
 from pob import REVEAL_FILE, PoB, apply_reveal_gems
 
 
@@ -8,6 +10,8 @@ def test_off_by_default(pob, monkeypatch):
     monkeypatch.delenv("REVEAL_GEMS", raising=False)
     assert pob.revealed == [] and apply_reveal_gems(pob) == []
     names = {s["name"] for s in pob.send("skill_catalog")["skills"]}
+    if "Cyclone" in names:
+        pytest.skip("PoB has the real 1.0 gems: nothing to reveal")
     assert "Ethereal Knives" not in names
 
 
@@ -15,6 +19,8 @@ def test_reveal_gems_clone_numbers(monkeypatch):
     monkeypatch.setenv("REVEAL_GEMS", "1")
     spec = {g["name"]: g for g in json.loads(REVEAL_FILE.read_text())["gems"]}
     with PoB() as p:
+        if not p.revealed and "Cyclone" in {s["name"] for s in p.send("skill_catalog")["skills"]}:
+            pytest.skip("PoB has the real 1.0 gems: every provisional gem steps aside (test_real_gem_wins)")
         assert "Cyclone" in p.revealed and "Slicing Winds" not in p.revealed   # skip / no number: left out
         cat = {s["name"]: s for s in p.send("skill_catalog")["skills"]}
         assert sorted(cat["Ethereal Knives"]["weapons"]) == ["Dagger"]

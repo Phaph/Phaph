@@ -3104,6 +3104,11 @@ function handlers.skill_catalog(cmd)
 			end
 			for k in pairs(ge.weaponTypes or {}) do table.insert(weapons, k) end
 			for k in pairs(gem.tags or {}) do table.insert(tags, k) end
+			-- PoB 1.0 data renamed SkillType.Damage ("skill hits", id 7) to SkillType.Hit. The engine reads "Damage"
+			-- (main-skill and minion filters, defence buffs), so a skill typed Hit lists both names.
+			local hasHit, hasDamage = false, false
+			for _, t in ipairs(types) do hasHit = hasHit or t == "Hit"; hasDamage = hasDamage or t == "Damage" end
+			if hasHit and not hasDamage then table.insert(types, "Damage") end
 			table.sort(types); table.sort(weapons); table.sort(tags)
 			local lvl = ge.levels and (ge.levels[20] or ge.levels[#ge.levels])
 			table.insert(out, {

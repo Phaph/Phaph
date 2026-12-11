@@ -1,5 +1,6 @@
 """Fixes runner.lua makes to Path of Building's own calculations (lines PoB doesn't support)."""
 import pytest
+from pob import PoBError
 
 
 def test_maligaros_stops_inevitable_crits(pob):
@@ -48,9 +49,14 @@ def test_stage_rules_channel_flameblast_full(pob):
     g = pob.add_skill(["Flameblast"])["group"]
     r = pob.send("set_stages", group=g)
     assert r["max"] >= 5 and r["count"] == 99
-    full = pob.calc(["TotalDPS"])["TotalDPS"]
+    F = ["TotalDPS", "AverageHit", "HitSpeed"]
+    full = pob.calc(F)
     pob.send("set_stages", group=g, count=1)
-    assert pob.calc(["TotalDPS"])["TotalDPS"] < full / 2
+    one = pob.calc(F)
+    if not full.get("HitSpeed"):          # 0.5 data: the 10 s cooldown sets the rate, so full stages win outright
+        assert one["TotalDPS"] < full["TotalDPS"] / 2
+    else:                                 # 1.0 data: no cooldown, a blast takes its channel; each blast hits far harder
+        assert one["AverageHit"] < full["AverageHit"] / 4
     pob.try_skill(g, ["Flameblast"], ["TotalDPS"])          # rebuilt gems get the rule again
     assert pob.send("set_stages", group=g)["count"] == 99
     pob.new()
@@ -69,6 +75,15 @@ def test_flameblast_without_cooldown_blasts_once_per_channel(pob):
     pob.add_skill(["Flameblast"])
     F = ["TotalDPS", "HitSpeed", "ChannelTime", "Speed"]
     before = pob.calc(F)
+    if before.get("HitSpeed"):            # 1.0 data: no cooldown already; put the old 10 s one back to compare
+        assert abs(before["HitSpeed"] - 1 / before["ChannelTime"]) < 1e-6
+        pob.send("patch_gem", skill="Flameblast", level={"cooldown": 10})
+        cd = pob.calc(F)
+        assert not cd.get("HitSpeed")                     # cooldown sets the rate, as PoB has it
+        assert before["TotalDPS"] < before["Speed"] * before["ChannelTime"] * cd["TotalDPS"]
+        pob.send("patch_reset")
+        assert abs(pob.calc(["TotalDPS"])["TotalDPS"] - before["TotalDPS"]) < 1e-6
+        return
     assert not before.get("HitSpeed")                     # cooldown sets the rate, as PoB has it
     pob.send("patch_gem", skill="Flameblast", level={"cooldown": 0})
     after = pob.calc(F)
@@ -401,11 +416,15 @@ def test_patch_misc_changes_bleed_base_then_resets(pob):
     g = pob.add_skill(["Rake"])["group"]
     before = pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"]
     assert before > 0
-    r = pob.send("patch_misc", values={"BleedPercentBase": 0.30})
+    try:
+        r, x = pob.send("patch_misc", values={"BleedPercentBase": 0.30}), 2      # 0.5 data: 15% -> 30%
+    except PoBError as e:                                                        # 1.0 data: already 30%
+        assert "nothing changed" in str(e)
+        r, x = pob.send("patch_misc", values={"BleedPercentBase": 0.60}), 2
     assert r["changed"]
     after = pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"]
     pob.send("patch_reset")
-    assert after == pytest.approx(before * 2, rel=0.01)
+    assert after == pytest.approx(before * x, rel=0.01)
     assert pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"] == pytest.approx(before)
 
 

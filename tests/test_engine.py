@@ -133,8 +133,9 @@ def test_duplicate_gem_names_pick_the_castable_gem(pob):
     pob.set_level(75)
     g = pob.add_skill(["Lightning Bolt"])["group"]
     assert pob.calc(["TotalDPS"]).get("TotalDPS", 0) > 0
-    res = pob.try_skill(g, ["Lightning Bolt", "Lightning Penetration"], FIELDS)
-    assert res["supported"].get("Lightning Penetration")
+    # Controlled Destruction: in the 0.5 and 1.0 data alike (1.0 removed Lightning Penetration, the old pick).
+    res = pob.try_skill(g, ["Lightning Bolt", "Controlled Destruction"], FIELDS)
+    assert res["supported"].get("Controlled Destruction")
 
 
 def test_tree_swap_phase_only_keeps_improvements(pob, monk):
