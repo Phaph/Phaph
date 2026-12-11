@@ -1191,6 +1191,18 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats
    (test_every_unique_shows_its_stats added; newest guides checked: every item has stats).
 
+82. [ ] (added 08:05 UTC 12-11, Kyle) **Lodestone -> Whetstone handoff** (nothing exists today: Lodestone saves only a
+   summary + PoB code). (a) Lodestone tools (weapon_finalists, lead_builds, factory) save the FULL Uber StageGuide
+   (asdict) of every built row. (b) A guide request can carry that stage ("end_stage"): build_guide uses it as the Uber
+   stage exactly (persistent version of guide._PREBUILT), builds the other 6 stages normally (endgame-first leveling).
+   (c) tools/handoff.py submits it through the app queue -> real /?b= link; /top-builds marks it a Lodestone find.
+   Numbers must match Lodestone's to the digit (test). Old Lodestone rows (summary + code only): not backfilled.
+   Needed before the factory's step 4.
+83. [ ] (added 08:05 UTC 12-11, Kyle) **Rotation builds**: endgame builds that use several damage skills together
+   (set-up skill + payoff skill, 3-4 damage skills in a rotation). The engine has boss skill on set 2, triggers,
+   kept-up conditions, but no multi-damage-skill rotation. Look at how strong 1.0 builds do it (Mobalytics / poe.ninja
+   via the PC), then decide how to model it (share of time per skill, debuffs one skill applies for another). After 82.
+
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.
