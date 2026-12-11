@@ -17,3 +17,18 @@ Check 1: 2026-12-11 05:30 UTC
 
 Next: check again every hour until 16:00 UTC (PC_TODO job 9a). Meanwhile the extractor is set up and tried on the 0.5
 files, so a 1.0 drop only needs a re-run.
+
+Extractor (job 9b), set up 2026-12-11 ~06:00 UTC, PAUSED (Kyle playing on the PC, server's request):
+- PoB-PoE2's own src/Export needs bun_extract_file.exe (Windows) + PoB's GUI runtime, so not used. Used instead:
+  npm pathofexile-dat 16.0.1 + poe-tool-dev dat-schema (schema version 7), run in the node:20-alpine image with the game
+  folder mounted read-only. The tool picks the PoE 2 schema when the Steam path contains "Path of Exile 2":
+    docker run --rm -v "D:/SteamLibrary/steamapps/common/Path of Exile 2:/game/Path of Exile 2:ro" \
+      -v "<workdir>:/work" -w /work node:20-alpine node node_modules/pathofexile-dat/dist/cli/run.js
+  (workdir has export_config.json as config.json and `npm i pathofexile-dat`; MSYS_NO_PATHCONV=1 under Git Bash).
+- Trial on the 0.5.5h files: all 34 tables in export_config.json exported (116 MB JSON, not committed: 0.5 data).
+  ComponentAttributeRequirements doesn't exist in PoE 2 (dropped). Checks: 12 classes; 37 Ascendancy rows, Shadow and
+  Duelist only "[DNT-UNUSED] ..." placeholders in 0.5 (so 1.0 is easy to spot); 1191 SkillGems, 5496 BaseItemTypes,
+  9731 PassiveSkills, 16911 Mods, 3246 Words.
+- Not done yet: stat description files (Metadata/StatDescriptions/*.csd) for stat text, the passive tree layout file,
+  the summary script. Note: unique -> mod lists are not in the dat files (PoB keeps them by hand); the dats give unique
+  names (Words / UniqueStashLayout) and unique mods (Mods, GenerationType unique) only.
