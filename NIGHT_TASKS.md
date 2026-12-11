@@ -1,4 +1,9 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 08:30 UTC (Kyle asleep until 7 am MST = 14:00 UTC; full power OK to ~12-14).** Order: 82 handoff -> 81 factory
+  (fires when PoB dev gets 1.0 GEMS: watcher now every 5 min, 'dev_new_gems' in ~/launch10/watch.json counts 6 1.0-only
+  gems in PoB dev's Gems.lua, 0 at 9749e7f0; when > 0 a dev pipeline starts at once) -> 83 rotations. Shadow/Duelist
+  search on pob10 running (~/s10/blind.log). PC1 heavy until 14:00 UTC (job 9d: PoB exporter on the 1.0 files, branch
+  pc-preload); PC2 offline. Re-run tools/top_builds.py after every update (task 80 rule).
 - **12-10 07:50 UTC: deepall (task 75) FINISHED 06:21 UTC**, all weapons in finalists_1_0_deep.json/.txt (22 builds).
   Top: Flameblast Gemling Staff 23.7M clear / 38.1M boss, Wand 20.6M / 37.1M, Bonestorm Infernalist Staff / Wand, Rapid
   Shot + Shockburst Deadeye Crossbow, Hammer of the Gods Invoker 1H Mace 7.0M, Oil Barrage MA Talisman 6.8M. Claw: no
@@ -1190,6 +1195,18 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Prep now: the factory script (~/routines/factory_1_0.sh), watcher trigger on gems, dry run on pob10.
    Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats
    (test_every_unique_shows_its_stats added; newest guides checked: every item has stats).
+
+82. [ ] (added 08:05 UTC 12-11, Kyle) **Lodestone -> Whetstone handoff** (nothing exists today: Lodestone saves only a
+   summary + PoB code). (a) Lodestone tools (weapon_finalists, lead_builds, factory) save the FULL Uber StageGuide
+   (asdict) of every built row. (b) A guide request can carry that stage ("end_stage"): build_guide uses it as the Uber
+   stage exactly (persistent version of guide._PREBUILT), builds the other 6 stages normally (endgame-first leveling).
+   (c) tools/handoff.py submits it through the app queue -> real /?b= link; /top-builds marks it a Lodestone find.
+   Numbers must match Lodestone's to the digit (test). Old Lodestone rows (summary + code only): not backfilled.
+   Needed before the factory's step 4.
+83. [ ] (added 08:05 UTC 12-11, Kyle) **Rotation builds**: endgame builds that use several damage skills together
+   (set-up skill + payoff skill, 3-4 damage skills in a rotation). The engine has boss skill on set 2, triggers,
+   kept-up conditions, but no multi-damage-skill rotation. Look at how strong 1.0 builds do it (Mobalytics / poe.ninja
+   via the PC), then decide how to model it (share of time per skill, debuffs one skill applies for another). After 82.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
