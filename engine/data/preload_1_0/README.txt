@@ -44,3 +44,17 @@ Check 2: 2026-12-11 06:56 UTC (resumed 06:55 UTC): still buildid 26744644 (0.5),
 - PoB's exporter (src/Export) has a "datPath" mode that reads already-extracted files from a folder, so
   bun_extract_file.exe isn't needed. It wants ~250 tables (GGPKData:GetNeededFiles) + the .csd files, with Windows
   paths (backslashes, "dir /b" to list folders). Next: try running it headless in a Linux container on the 0.5 files (job 9d prep).
+
+9b ready for 1.0, 07:50 UTC (server: gems first; PoB dev has the 1.0 tree since be5bcfb, gems still 0.5):
+- One command when the 1.0 files land (about 30 s on 0.5):
+    bash engine/tools/preload/run.sh /c/AI/preload_1_0_work engine/data/preload_1_0/v1_0
+  = table export (34 tables) + stat description / tree files + engine/tools/preload/summarize.py, which writes
+  gems.json (names, tags, support or not, per-level stats, base multiplier, cost, reservation), passives.json,
+  uniques.txt, bases.json and summary.txt (classes + ascendancies, Shadow / Duelist node counts, gems added /
+  removed / changed vs the 0.5 baseline, reveal_1_0 skills not found, junk rows = schema mismatch).
+- 0.5 baseline kept, as Steam overwrites the 0.5 files on update: baseline_0_5/ here (summaries, 11 MB) and the full
+  0.5 export (tables, .csd files, path list; 433 MB) in C:\AI\preload_0_5 on the PC (not in git).
+- Self-check on 0.5: baseline vs itself = 0 added / 0 removed / 0 changed, no junk rows.
+- PoB's own exporter (9d): C:\AI\pob-export (Windows Dat View, 12-01 dry run). PoB dev head 9749e7f hasn't touched
+  src/Export/spec.lua or Scripts/skills.lua since 601768b, so its table layouts are still 0.5. If 1.0 changes the
+  gem tables, PoB's export reads junk until PoB updates spec.lua; the community schema here may update sooner.
