@@ -99,3 +99,30 @@ Shadow: Assassin, Infiltrator (47 ascendancy nodes). Duelist: Master at Arms, Kn
 vs 0.5 baseline: 323 gems added, 64 removed, 856 changed. 8 of 91 reveal_1_0 skills not found by name:
 Ambushing, Darkness, Fan The Flames, Galvanising Blades, Living Lightning, Rending Blade, Shade, Stealth
 (some may be renamed or numbered, e.g. "Fan The Flames I" exists; not checked one by one).
+
+== 12-11 13:40 UTC: Steam patched 1.0 again: build 27308842 -> 27312575 ==
+appmanifest: buildid/TargetBuildID 27312575, StateFlags 4, LastUpdated 13:40:08 UTC, SizeOnDisk 154,323,124,429,
+BytesToDownload 351,918,064, BytesToStage 1,542,400,504. Bundles2/_.index.bin 142,726,016 bytes, 13:40:00 UTC.
+Game not run since 1.0 (LatestClient.txt last: 0.5.5h, 12-02). v1_0/ (9b, 09:30 UTC) is from 27308842: NOT re-run.
+Table layouts 27308842 -> 27312575: 2 of 1105 tables changed row size (passiveskillqueststaticrewards, questrewards),
+31 row counts changed. PoB export of the two builds differs in 14 files, 33,127 lines (gems, mods, stat order...).
+
+== 9d on 27312575 (14:00-14:30 UTC): own10 loads in PoB ==
+Work dir C:/AI/pob_own10_b27312575. Spec: respec.py output (C:/AI/pob_own10/spec/spec_new.lua, built 09:3x on
+27308842 vs 0.5; respec_report.txt: 852 tables unchanged, 67 byte-aligned, 51 respecced, 24 broken = guessed layout).
+Old image kept as poe2-optimizer:own10_b27308842 (it never loaded: see below). New poe2-optimizer:own10.
+To make PoB 0.24.0 (dev9749 code) load the 1.0 data, four fixes in pob_export.sh / export_headless.lua (PROVISIONAL):
+ 1. 46 skill types the 1.0 files use that PoB lacks (CanGainGlory, Strike, Hit, ThrowsTrap, ...) appended to
+    Data/Global.lua as NEW numbers (own10/skilltypes_added.txt). Not mapped onto old names: some are probably renames
+    (Triggers -> TriggersOtherSkill? Trappable/Trapped -> ThrowsTrap/TriggeredByTrap? MeleeSingleTarget -> Strike?):
+    PoB code that checks the old name never matches the new one. Guesses, not checked.
+ 2. 508 auto-added gems spread over 7 skill files (all one file: over LuaJIT's 65536 constants per function).
+ 3. Modules/Data.lua guard: "Vaal Standard" (SkillGemCulturalBannerVaal) is not an old Vaal gem.
+ 4. 6 character constants gone from 1.0 carried over with 0.5 values (own10/constants_carried.txt): trap limit 15,
+    mine limit 15, banners 1, trap/mine invulnerability 2000 ms, traps explode on timeout. Trap numbers = 0.5 values.
+ Plus: a cut-off file from the failed uModsToText (Uniques/staff.lua) is replaced by PoB's copy (restored_files.txt).
+Smoke (smoke_new_classes.py, level 90, one rare weapon, no tree): Infiltrator Spinning Inferno 652.8 DPS, Master at
+Arms Sword Slash 406.3, Knight Boneshatter 934.4, Assassin Dagger Stab no output (same as on 0.5, not looked into).
+preflight: FAIL, 1 error: generate.KIND_TYPES uses skill type MeleeSingleTarget, which 1.0 no longer has (the
+"strike" kind finds nothing). 5 warnings (names PoB doesn't have in prices/pictures/trade lists). 608 skills,
+696 supports, 1568 bases, 436 uniques, 10 classes.
