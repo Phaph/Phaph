@@ -31,6 +31,9 @@
   pc_report check-ins). Factory split: PC2 21 ascendancies -> engine/data/breaker/factory_1_0_pc2.json on branch
   pc2-factory (job sent); server ~/s10/f10.sh now --only Infernalist, Blood Mage, Lich, Deadeye, Pathfinder:
   RESTART it after dev_591a6aab's baselines end (memory).
+  22:40 UTC: baselines slow (1 of 15 done in ~75 min, Skeletal Storm Mage Lich 61,958 ok); prov10 UNPAUSED by hand
+  (already at its 11g cap, 6 GB free). Waiter starts ~/s10/f10.sh when pid 1513010 ends. PC2 idle in ListAgents, no
+  pc2 branch on GitHub yet: the job message may be waiting for Kyle's approval on PC2.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
