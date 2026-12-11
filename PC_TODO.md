@@ -117,6 +117,25 @@ Order (most urgent first):
       prompts_0.23.1.json (read engine/tools/baseline.py's docstring first for the exact commands) -> data/baseline/.
    Commit + push each file as it lands; pc_report.sh as usual. The server reviews; switching live is Kyle's call.
 
+9. **(added 12-11 ~03:15 UTC by the server; Kyle OK'd 12-11) 1.0 PRELOAD files -> raw 1.0 data. PC worker, overnight.**
+   Branch `pc-preload` off main. Read only from the game folder; never change, move or launch the game; no logins.
+   a. Find the install and whether the 1.0 preload is readable yet: Steam (`steamapps/common/Path of Exile 2`, and
+      `steamapps/downloading/<appid>` while a preload is staged) or the standalone client (`Content.ggpk`). Write what
+      you find (paths, sizes, dates, whether the files are 1.0 or still 0.5) to `engine/data/preload_1_0/README.txt`.
+      Steam often keeps a preload staged/unreadable until unlock: if so, say so, check again every hour, stop at 16:00 UTC.
+   b. Extract with PoB-PoE2's own exporter if it runs (src/Export: same table specs PoB uses, so the output is close to
+      PoB's data files); else LibGGPK3 / bundle tools + the community dat schema. Targets, in order: skill + support gems
+      (names, tags, per-level stats), passive tree + ascendancy nodes (names + stat lines; Shadow and Duelist first),
+      uniques (name, base, mod lines), item bases. Raw dumps + a summary (counts, classes, ascendancy names, new gem
+      names) in `engine/data/preload_1_0/`. A table that reads as garbage (schema changed): note it, skip it.
+   c. Commit + push each piece as it lands; pc_report.sh check-ins as usual (`9 preload: ...`).
+   The server merges and compares with data/reveal_1_0. Nothing here goes live on its own.
+10. **(added 12-11 by the server) PC2 (Kyle's bedroom PC, i5-10600K, 32 GB) as a launch-day batch worker.** Once Kyle sets it
+   up (Docker Desktop + WSL2, repo clone, `claude` + /remote-control, "You are the PC2 worker"): build the image the
+   server's launch pipeline uses (`docker build --build-arg POB_REF=<sha from ~/launch10 status> -t poe2-optimizer:pob10 .`),
+   run the suite once to time it, then wait for the server's job list: Shadow + Duelist best builds per ascendancy as soon
+   as PoB has those classes, so the server's CPUs stay free for friends' builds. Branches `pc2-*`.
+
 Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-provisional: PATCH_1_0_PRECHECK.md
 ("Provisional 1.0 gems").
 

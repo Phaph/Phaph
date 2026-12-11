@@ -1123,6 +1123,21 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    latest spec on both PoBs and diff the base candidates); Spellslinger kept with 0 DPS; decide PoB's trigger DPS vs ours
    on real builds (on the 1.0 PoB).
 
+78. [ ] (added 03:15 UTC 12-11, Kyle) **1.0 launch: engine on 1.0 data as soon as PoB has it; Shadow + Duelist builds ASAP.**
+   Game goes live ~18:00 UTC 12-11 (11 am Mountain). Kyle: switch live overnight ONLY if every gate passes (memory
+   launch-1-0-autoswitch). Set up 03:00 UTC: cron ~/routines/launch_watch.py (every 15 min; PoB releases, dev tree
+   version + class list, poe2db; log ~/launch10/watch.log, state watch.json) starts ~/routines/launch_pipeline.sh
+   (git archive HEAD -> image poe2-optimizer:pob10 at the PoB ref -> preflight -> catalog_diff -> full suite -> 15
+   baseline prompts in 3 shards -> switch live for a RELEASE with a new tree; dev-only = staged). One line of state:
+   ~/launch10/status; history ~/launch10/history.log. Dry run 02:10 UTC on dev 2c245cc8 (0.24.0, tree 0_5): build + preflight ok.
+   EVERY WAKE: read ~/launch10/status + watch.log. On FAILED: fix the cause (likely preflight names: Bleed I-V, tags,
+   bases; see LAUNCH_1.0.md), commit, push, rerun by hand: `~/routines/launch_pipeline.sh <sha> release rel_<tag>b`.
+   When dev_classes gains Shadow / Duelist: write the PC2 job list (PC_TODO job 10): best build per ascendancy.
+   PC: job 9 (preload extraction, PC worker, overnight), job 10 (PC2, after Kyle sets it up).
+   NOT in the image yet: ~/wip/grants_skill_tree_fix.patch (tree optimiser prices skill-granting nodes with a real
+   allocation; Demonic Possession scored 0, +34% when allocated) - untested; test before it goes in.
+   combo_scan.py DpsMultiplier change: uncommitted until the latest suite (started ~01:50 UTC) passes.
+
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.
