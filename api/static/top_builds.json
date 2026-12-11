@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 16:50 UTC",
+ "updated": "2026-12-11 17:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -644,6 +644,22 @@
    "pending": true,
    "provisional": true,
    "search_boss_dps": 5804791
+  },
+  {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Infiltrator",
+   "skill": "Plasma Blast",
+   "weapon": "Crossbow",
+   "boss_dps": 5661703,
+   "clear_dps": 10086084,
+   "ehp": 10526,
+   "link": "/?b=b03094670de34760852831c299bd0c88",
+   "pending": false,
+   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
+   "engine": "2026-12-11.6",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",

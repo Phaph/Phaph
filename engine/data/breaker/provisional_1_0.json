@@ -290,7 +290,27 @@
    "boss_dps": 8271113,
    "clear_dps": 9049753,
    "ehp": 57628
+  },
+  "Plasma Blast | Infiltrator | Crossbow": {
+   "spec": {
+    "name": "Plasma Blast Infiltrator",
+    "class": "Shadow",
+    "ascendancy": "Infiltrator",
+    "skill": "Plasma Blast",
+    "weapon_type": "Crossbow",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "b03094670de34760852831c299bd0c88",
+   "status": "imported",
+   "link": "/?b=b03094670de34760852831c299bd0c88",
+   "engine": "2026-12-11.6",
+   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
+   "boss_dps": 5661703,
+   "clear_dps": 10086084,
+   "ehp": 10526
   }
  },
- "updated": "2026-12-11 16:50 UTC"
+ "updated": "2026-12-11 17:00 UTC"
 }
