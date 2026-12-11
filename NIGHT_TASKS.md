@@ -1,10 +1,10 @@
 # START HERE (handoff, updated 2026-11-22 evening)
-- **12-11 15:25 UTC HANDOVER (Kyle at work, "take this over"; back for launch ~18:00+ UTC).** (1) PoB v0.25.0 RELEASED
+- **12-11 15:20 UTC HANDOVER (Kyle at work, "take this over"; back for launch ~18:00+ UTC).** (1) PoB v0.25.0 RELEASED
   12:29 UTC (1.0 tree, still 0.5 gems): its pipeline waited on the dev_45fa3421 lock (baselines 12/15 after 6 h); dev run
   stopped 15:15 UTC, release run rel_v0.25.0 STARTED 15:20 UTC (switches live only if every gate passes). prov cut to 2
   cpus meanwhile (docker update --cpus 4 prov after). (2) 10 theory guides building on prov. (3) PC1: own10 WORKS
   (pc-preload 6769f5a: Assassin + Infiltrator generate both pick Viper Strike Dagger, search scores only); PC_TODO 11
-  sent 15:30 UTC: factory new 4 -> local guides -> branch pc-own10; prov_sync imports them every 10 min. PC2 offline.
+  sent ~15:20 UTC: factory new 4 -> local guides -> branch pc-own10; prov_sync imports them every 10 min. PC2 offline.
 - **12-11 14:35 UTC, KYLE: show every build made today, theory or not, each with a Whetstone guide page.** Built (8b05d87):
   tools/provisional.py + container `prov` (:8002, live image + PATCH_FILE 1_0.json, 704 changes, JOB_WORKERS 2, 4 cpus,
   own DB volume prov_jobs) builds the guides; finished jobs are copied into the live DB as game_patch '1_0_provisional'

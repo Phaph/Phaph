@@ -144,7 +144,7 @@ Order (most urgent first):
    server's launch pipeline uses (`docker build --build-arg POB_REF=<sha from ~/launch10 status> -t poe2-optimizer:pob10 .`),
    run the suite once to time it, then wait for the server's job list: Shadow + Duelist best builds per ascendancy as soon
    as PoB has those classes, so the server's CPUs stay free for friends' builds. Branches `pc2-*`.
-11. **(added 12-11 15:30 UTC by the server; Kyle: "take this over" before work) PROVISIONAL 1.0 BUILDS ON own10, each with a
+11. **(added 12-11 ~15:20 UTC by the server; Kyle: "take this over" before work) PROVISIONAL 1.0 BUILDS ON own10, each with a
    Whetstone guide.** PC1, branch `pc-own10` off main (git pull first: engine 2026-12-11.6 has the Runic Ward limit and
    tools/provisional.py). Use poe2-optimizer:own10 with the CURRENT repo code copied over the image's (as 9d did), never
    'latest'. No app, no tunnel, nothing published: the server imports the files and links them on the site.
