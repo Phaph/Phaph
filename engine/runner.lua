@@ -1649,6 +1649,26 @@ function handlers.node_debug(cmd)
 	return { nodes = out }
 end
 
+-- How much of each ascendancy's passive text PoB can calculate (task 81, 2026-12-11: PoB dev had the 1.0 tree before
+-- its stat parser knew the new lines). Per ascendancy: lines, lines PoB parses fully, and the unparsed lines.
+function handlers.asc_parse(cmd)
+	local out = {}
+	for _, node in pairs(build.spec.tree.nodes) do
+		local a = node.ascendancyName
+		if a and (not cmd.names or cmd.names[a]) and node.type ~= "AscendClassStart" then
+			local r = out[a] or { lines = 0, parsed = 0, unparsed = {} }
+			out[a] = r
+			for i, line in ipairs(node.sd or {}) do
+				r.lines = r.lines + 1
+				local m = node.mods and node.mods[i]
+				if m and m.list and #m.list > 0 and not m.extra then r.parsed = r.parsed + 1
+				else table.insert(r.unparsed, (node.dn or "?") .. ": " .. line) end
+			end
+		end
+	end
+	return { ascendancies = out }
+end
+
 -- Provisional 1.0 gems (data/reveal_1_0/gems.json, Kyle 2026-12-05): a new gem cloned from an existing one (its level
 -- curve, effectiveness and gem record), with the revealed tooltip's numbers. Only in this process's memory: PoB's
 -- files are untouched and a new process starts without them. pob.py sends these only when REVEAL_GEMS=1.

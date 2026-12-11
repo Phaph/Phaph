@@ -130,6 +130,7 @@ def check(game: dict) -> tuple[list[str], list[str]]:
             warns.append(f"{what}: {len(missing)} names PoB doesn't have ({sample}). {fix}")
 
     warns += tree_and_class_warnings(game, json.loads((DATA / "class_weapons.json").read_text(encoding="utf-8")))
+    warns += asc_parse_warnings(game.get("asc_parse") or {})
 
     prices = json.loads((DATA / "unique_prices.json").read_text(encoding="utf-8"))
     stale("unique prices", prices, game["uniques"], "Run tools/fetch_prices.py.")
@@ -143,6 +144,19 @@ def check(game: dict) -> tuple[list[str], list[str]]:
     print(f"data files: trade check {avail.get('league')} {avail.get('checked')}, "
           f"prices {meta.get('league')} {meta.get('fetched')} (refresh both for a new league)")
     return errors, warns
+
+
+ASC_PARSED_MIN = 0.6
+
+
+def asc_parse_warnings(asc: dict) -> list[str]:
+    """Ascendancies whose passive text PoB mostly can't calculate yet (PoB dev's 1.0 tree 2026-12-11: Assassin 9 of 24
+    lines, Knight 6 of 16): builds on them are underrated until PoB catches up, so their numbers can't rank them."""
+    low = sorted((a, x) for a, x in asc.items() if x.get("lines") and x["parsed"] / x["lines"] < ASC_PARSED_MIN)
+    if not low:
+        return []
+    return [f"ascendancy passives PoB can't calculate yet (under {ASC_PARSED_MIN:.0%} of lines): "
+            + ", ".join(f"{a} {x['parsed']}/{x['lines']}" for a, x in low) + ". Builds on them are underrated."]
 
 
 def tree_and_class_warnings(game: dict, class_weapons: dict) -> list[str]:
@@ -176,6 +190,10 @@ def tree_and_class_warnings(game: dict, class_weapons: dict) -> list[str]:
 def main() -> int:
     with PoB() as p:
         game = load_game(p)
+        try:
+            game["asc_parse"] = p.send("asc_parse")["ascendancies"]
+        except Exception:  # noqa: BLE001 - an older runner without the handler
+            game["asc_parse"] = {}
     print(f"PoB {p.version}: {len(game['skills'])} skills, {len(game['supports'])} supports, "
           f"{len(game['bases'])} bases, {len(game['uniques'])} uniques, {len(game['classes'])} classes")
     errors, warns = check(game)

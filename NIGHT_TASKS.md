@@ -1196,6 +1196,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    ~08:50 UTC: tools/factory.py (per ascendancy: unlocked search -> top N skills -> full Uber builds with stage + spec;
    resumable; --only splits over processes / PCs; report ranks every row). Watcher gem trigger done (every 5 min).
    Dry run RUNNING: Assassin, top 1, 1 order, pob10 -> ~/s10/out/factory_dry.json, log ~/s10/fdry.log.
+   09:20 UTC FINDING: PoB dev's 1.0 tree has the new ascendancies but calculates only part of their lines (runner
+   asc_parse): Assassin 9/24, Infiltrator 9/28, Knight 6/16, Master at Arms 20/64, Martial Artist 12/27, Spirit Walker
+   18/35 (rest >= 60%). So Shadow / Duelist searches on it rank generic skills (Bonestorm Staff tops Knight and Master
+   at Arms, and the Assassin dry run). blind search on the 4 new ascendancies stopped after 2 of 4 (results in
+   ~/s10/out/blind_new4.json; not worth more CPU). Preflight now WARNs per ascendancy under 60% parsed. When PoB's
+   parser catches up (release), the factory's Shadow / Duelist rows mean something; until then label them underrated.
    Time guess (not measured for factory): search ~45 min per ascendancy (2711 s Master at Arms in blind), build ~25 min
    per order -> 26 ascendancies x top 2 x 1 order ~ 13 h on the server at 3 at once; split with PCs.
    Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats

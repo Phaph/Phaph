@@ -33,3 +33,9 @@ def test_tree_and_class_warnings_quiet_when_all_names_exist():
     keystones = set(preflight.prompt.KEYSTONE_ALIASES.values()) | set(preflight.prompt.KEYSTONE_GOALS)
     game = {"classes": {"Monk": {"Invoker"}}, "bases": {"d": {"type": "Dagger"}}, "keystones": keystones}
     assert preflight.tree_and_class_warnings(game, rules) == []
+
+
+def test_asc_parse_warns_on_mostly_unparsed_ascendancies():
+    w = preflight.asc_parse_warnings({"Assassin": {"lines": 24, "parsed": 9}, "Invoker": {"lines": 27, "parsed": 27}})
+    assert len(w) == 1 and "Assassin 9/24" in w[0] and "Invoker" not in w[0]
+    assert preflight.asc_parse_warnings({"Invoker": {"lines": 27, "parsed": 27}}) == []
