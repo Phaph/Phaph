@@ -37,6 +37,13 @@
   ~23:00 UTC PC2 FACTORY RUNNING (Kyle's screenshot): container pc2factory, branch pc2-factory off fc75697, 10 cpus 20g,
   -> engine/data/breaker/factory_1_0_pc2.json, watcher commits per ascendancy, Shadow/Duelist note in
   factory_1_0_pc2.NOTE.txt (8f3aa71). Kyle signed in to GitHub; push not on origin yet at check.
+  PC2 branches pc2-1211 + pc2-factory on GitHub ~23:25 UTC.
+  23:55 UTC KYLE: "lightning cold crossbow build never got built". Job b2c02cc9 (Mercenary, cold+lightning, Crossbow,
+  23:21 UTC) still running: no skill has both tags -> relax dropped the Crossbow, then every element -> 247 options,
+  starved (load 14-17: my baselines). FIX 066e71a: 2+ elements relax to "either element, same weapon" first. Stopped
+  dev_591a6aab at baselines + the f10 waiter (server factory NOT restarted: start ~/s10/f10.sh by hand later). Suites
+  running ~/xb/suite_{latest,pob10}.log (3 cpus each). When green: bump ENGINE_VERSION, deploy, resubmit Kyle's
+  request (same fields), tell Kyle. Deploy cancels b2c02cc9 (its result would be a non-crossbow build anyway).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
