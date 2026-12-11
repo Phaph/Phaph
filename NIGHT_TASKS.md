@@ -1,4 +1,12 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 14:45 UTC, KYLE: show every build made today, theory or not, each with a Whetstone guide page.** Built (8b05d87):
+  tools/provisional.py + container `prov` (:8002, live image + PATCH_FILE 1_0.json, 704 changes, JOB_WORKERS 2, 4 cpus,
+  own DB volume prov_jobs) builds the guides; finished jobs are copied into the live DB as game_patch '1_0_provisional'
+  (guide page shows a provisional note); /top-builds 'theory' section is now '1.0 provisional builds' with links.
+  Cron ~/routines/prov_sync.sh every 10 min (import + top_builds + push). 10 theory guides queued 14:40 UTC.
+  NEXT: own10 (PC1, PoB dev + exporter on 1.0 build 27312575) for real 1.0 builds incl. Shadow / Duelist: asked the PC
+  worker for preflight + export size (to rebuild own10 on the server or build guides on the PC and import them).
+  Kyle 13:40: PC worker should NOT run its next PC_TODO job unasked (it ran 9d on the new patch anyway).
 - **12-11 12:15 UTC: RUNIC WARD + GLORY FOUND (task 83 side finding).** Live /top-builds #1 Skyfall Infernalist (15.5M boss,
   guide bd67dabf, pre-11-18) costs 899 Runic Ward a cast with 0 Ward and 0 Ward regen: PoB never checks a cost can be paid,
   so the build can't cast its skill. Also Ward-cost: Voltaic Barrier (108), Fragments of the Past, 21 more (list in
