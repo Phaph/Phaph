@@ -2410,6 +2410,36 @@ function handlers.optimise_tree(cmd)
 			and (not node.isMultipleChoiceOption or (ascend and not choiceMade(node)))
 	end
 
+	-- A node that grants a skill (Demonic Possession: "Grants Skill: Demon Form") adds a skill group only on a real
+	-- rebuild; the what-if calculator (addNodes) leaves the group out, so such a node always scored 0 and was never
+	-- taken (2026-12-11: Skyfall Infernalist, Demon Form +34% when allocated). Those are priced with a real allocation
+	-- and rebuild, then the tree is put back exactly as it was.
+	local function grantsSkill(node)
+		for _, line in ipairs(node.sd or {}) do
+			if line:find("^Grants Skill") then return true end
+		end
+		return false
+	end
+	local function realOutput(node, useFullDPS)
+		local spec, before = build.spec, {}
+		for id in pairs(spec.allocNodes) do before[id] = true end
+		spec:AllocNode(node)
+		build.buildFlag = true
+		frame()
+		local calc = build.calcsTab:GetMiscCalculator()
+		local out = calc({}, useFullDPS)
+		local added = {}
+		for id, n in pairs(spec.allocNodes) do
+			if not before[id] then table.insert(added, n) end
+		end
+		for _, n in ipairs(added) do spec:DeallocSingleNode(n) end
+		spec:BuildAllDependsAndPaths()   -- DeallocSingleNode leaves every node's path as if the node were still taken
+		build.buildFlag = true
+		frame()
+		return out
+	end
+
+	local skillRatio = {}   -- node id -> real / what-if score ratio for a skill-granting node (see realOutput)
 	local lastScan = { n = 0, top = {} }
 	local function bestStep(ascend)
 		local calcFunc, base = build.calcsTab:GetMiscCalculator()
@@ -2436,7 +2466,21 @@ function handlers.optimise_tree(cmd)
 			if node.type == "Socket" then override.repSlotName = "Jewel " .. node.id; override.repItem = proxy end
 			local out = calcFunc(override, useFullDPS)
 			evals = evals + 1
-			local gain = (dps(out) - d0) / d0 + defWeight * (ehp(out) - e0) / e0 + goalTerms(out, base)
+			local dOut, eOut = dps(out), ehp(out)
+			if node.type ~= "Socket" and grantsSkill(node) then
+				-- One real rebuild per node and pass (two full rebuilds each: pricing every scan took the probe from
+				-- 471 s to over 2 h); later scans scale the what-if result by the ratio it measured.
+				local key = node.id .. (useFullDPS and ":f" or ":t")
+				local r = skillRatio[key]
+				if not r then
+					local real = realOutput(node, useFullDPS)
+					r = { d = dps(real) / math.max(dOut, 1), e = ehp(real) / math.max(eOut, 1) }
+					skillRatio[key] = r
+					calcFunc = build.calcsTab:GetMiscCalculator()   -- fresh calculator after the rebuilds
+				end
+				dOut, eOut = dOut * r.d, eOut * r.e
+			end
+			local gain = (dOut - d0) / d0 + defWeight * (eOut - e0) / e0 + goalTerms(out, base)
 			table.insert(scored, { node = node, eff = gain / math.max(pathCost(node.path), 1) })
 		end
 		table.sort(scored, function(a, b)
@@ -2979,11 +3023,14 @@ function handlers.list_keystones(cmd)
 end
 
 function handlers.list_classes(cmd)
+	-- An ascendancy with no start node in the tree can't be taken (PoB dev's 1.0 tree, 2026-12-11: Abyssal Lich has
+	-- 13 passives but no startNodeId, so it spent 0 points): left out, so searches never build on it.
 	local classes = {}
 	for _, class in pairs(build.spec.tree.classes) do
 		local asc = {}
 		for id, a in pairs(class.classes) do
-			if id ~= 0 and a.name then table.insert(asc, a.name) end
+			-- PoB allocates the ascendancy through its startNodeId (0.5's Abyssal Lich starts on a node named Lich).
+			if id ~= 0 and a.name and a.startNodeId and build.spec.nodes[a.startNodeId] then table.insert(asc, a.name) end
 		end
 		table.insert(classes, { name = class.name, ascendancies = asc })
 	end

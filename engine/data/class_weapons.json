@@ -9,7 +9,8 @@
     "Witch":     {"intended": ["Wand", "Sceptre", "Staff"], "close": []},
     "Sorceress": {"intended": ["Staff", "Wand"], "close": ["Sceptre"]},
     "Druid":     {"intended": ["Talisman"], "close": ["Staff"]},
-    "Shadow":    {"intended": ["Dagger", "Claw"], "close": ["One Hand Sword"]}
+    "Shadow":    {"intended": ["Dagger", "Claw"], "close": ["One Hand Sword"]},
+    "Duelist":   {"intended": ["One Hand Sword", "Two Hand Sword"], "close": []}
   },
   "ascendancies": {
     "Gemling Legionnaire": {"extra": ["One Hand Mace", "Two Hand Mace"], "why": "Attribute stacker: a mace in the main hand or on weapon set 2 works as well as a crossbow (Kyle)."}

@@ -1147,6 +1147,14 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    that shows the difference yet. Full suites (pobdev + latest) running on it (~/trig/suite_*.log).
    combo_scan.py DpsMultiplier change: suites latest 297, pobdev 297 passed; LIVE as engine 2026-12-11.3 (02:25 UTC).
 
+   06:13 UTC 12-11 PIPELINE RAN on PoB dev be5bcfba: dev tree 1_0 with SHADOW (Assassin, Infiltrator) + DUELIST (Knight,
+   Master at Arms) since 05:30 UTC; gems still 0.5 data (0 new skill gems). Preflight ok; suite 3 failed / 294 passed:
+   Gemling 'Neurological Implants' gone in 1.0 (stale test; 8 points spent fine), Abyssal Lich spends 0 points (1.0 tree:
+   13 own nodes 'Abyssal Lich', Lich 19 separate; cause not found yet), Megalomaniac lists 0 notables (not looked at).
+   These would also block the auto-switch on the 1.0 release: fix before it lands. Image poe2-optimizer:pob10 = that dev.
+   06:58 UTC RUNNING ~/s10/blind.sh (container s10blind, pob10, 4 cpus): skill search for the 4 new ascendancies ->
+   ~/s10/out/blind_new4.json, log ~/s10/blind.log. PROVISIONAL (0.5 gems on the 1.0 tree).
+   (engine 2026-12-11.4 LIVE 06:35 UTC: tree optimiser prices skill-granting passives; suites latest + pobdev 297 passed.)
 79. [ ] (added 06:20 UTC 12-11, Kyle: "start on Shadow and Duelist builds with just our game files before PoB")
    No real DPS without PoB having the classes: the engine prices everything through PoB. Two parts:
    (a) SERVER, now: from data/reveal_1_0/skills.json (poe2db 1.0 text, shown_on Shadow / Duelist): list each class's
@@ -1157,6 +1165,31 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (b) PC1, after the 07:00 UTC patch download: try PoB-PoE2's own exporter (src/Export) on the 1.0 files to make our
        own provisional 1.0 PoB data (tree with Shadow / Duelist, gems, bases). If it works: provisional builds on it,
        labelled PROVISIONAL (new ascendancy lines PoB can't parse count as 0), never live. If not: say why, stop.
+
+80. [ ] (added 06:45 UTC 12-11, Kyle) **/top-builds page**: Whetstone build links (/?b=<job id>), linked from the home page.
+   Sections: "10 most broken builds", then 3 builds per class. Fill only with builds proven on the 1.0 PoB.
+   Plan: api/static/top-builds.html + top_builds.json (hand-kept list: job id, class, ascendancy, skill, boss / clear DPS,
+   one line why), same look as index.html; empty-state text until filled; home-page link added only once it has builds.
+   Defaults until Kyle says otherwise: ranked by Uber Endgame boss DPS (engine numbers, PoB 1.0), each with its toughness
+   (EHP) shown; 3 per class = 3 different main skills; every number labelled as the engine's PoB number, not tested in game.
+   Page can be built tonight (not linked, not filled); going live with builds = after the 1.0 builds exist.
+   07:20 UTC 12-11 LIVE (Kyle: "start using the page now", placeholders OK if labelled untested): page 2026-12-11.1,
+   a0b0060. Kyle's rail: jump-to-class + ascendancy filter. RULE (Kyle): after EVERY engine / PoB update and whenever a
+   stronger guide is saved, re-run tools/top_builds.py (export + build) and push, so the page always holds the best
+   builds. Pre-11-18 Hexblast guides are left out (usage-limit bug); other pre-11-18 guides show "Older engine".
+   API routes /top-builds + /top_builds.json in app.py go live with the next engine deploy (Pages serves it already).
+
+81. [ ] (added 07:45 UTC 12-11, Kyle: "full reign over the next 3 days, I want this machine pumping out builds")
+   **1.0 build factory.** The moment PoB has 1.0 GEMS (dev or release; the watcher must also trigger on a dev gem-count
+   change, not only tree/classes): (1) blind search, deep, all 26 ascendancies (Lodestone: no class rules) ->
+   (2) weapon_finalists deep, every weapon -> (3) Lodestone scans (combo / stack) for off-meta breakers -> (4) full
+   guides for the top candidates through the app queue (real /?b= links; raise JOB_WORKERS for the window, keep 1 slot
+   for friends) -> (5) /top-builds: "10 most broken" = the strongest proven builds nobody would think of (flag which
+   are off-meta vs known), then 3 per class (Whetstone class-weapon rule) -> push. Use every core: server 8 + PC1
+   (14:00 UTC stop today) + PC2 when online. Usage: no throttle until ~12-14 (memory usage-budget).
+   Prep now: the factory script (~/routines/factory_1_0.sh), watcher trigger on gems, dry run on pob10.
+   Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats
+   (test_every_unique_shows_its_stats added; newest guides checked: every item has stats).
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber

@@ -40,7 +40,7 @@ from .jobs import JobStore  # noqa: E402
 
 StageKey = Literal["act1", "act2", "act34", "interludes", "early", "mid", "end"]
 # Bump when the engine's results change shape or quality, so cached builds from before are rebuilt.
-ENGINE_VERSION = "2026-12-11.3"
+ENGINE_VERSION = "2026-12-11.4"
 MAX_ACTIVE_JOBS_PER_CLIENT = int(os.environ.get("MAX_ACTIVE_JOBS_PER_CLIENT", "2"))
 # PoB processes a search runs side by side (one CPU thread each).
 GENERATE_WORKERS = int(os.environ.get("GENERATE_WORKERS", "8"))
@@ -398,6 +398,17 @@ def lavabug_js():
 @app.get("/treeview.js")
 def treeview_js():
     return FileResponse(STATIC / "treeview.js", media_type="text/javascript", headers={"Cache-Control": "public, max-age=3600"})
+
+
+@app.get("/top-builds")
+@app.get("/top-builds.html")
+def top_builds_page():
+    return FileResponse(STATIC / "top-builds.html")   # Kyle 2026-12-11; data from engine/tools/top_builds.py
+
+
+@app.get("/top_builds.json")
+def top_builds_data():
+    return FileResponse(STATIC / "top_builds.json", headers={"Cache-Control": "no-store"})
 
 
 @app.get("/lodestone.html")

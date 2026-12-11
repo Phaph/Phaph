@@ -1,0 +1,156 @@
+"""Top builds page data (Kyle 2026-12-11): /top-builds lists the strongest saved Whetstone guides, the "10 most
+broken builds" first, then up to 3 per class, plus untested 1.0 theory builds as placeholders until real 1.0 guides
+replace them. Re-run after every engine / PoB update and whenever a stronger guide is saved (NIGHT_TASKS rule).
+
+  docker exec -i phaph-app-1 python - export < engine/tools/top_builds.py > /tmp/guides.json
+  python engine/tools/top_builds.py build /tmp/guides.json          (writes api/static/top_builds.json)
+
+Ranking: Uber Endgame boss DPS from the guide (PoB's numbers through our engine, not tested in game). A build needs
+at least MIN_EHP effective HP to make the top 10, so a glass cannon can't top the list. One entry per
+ascendancy + skill + weapon (the strongest save). Per class: 3 different main skills.
+"""
+from __future__ import annotations
+
+import json
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2] if __file__ != "<stdin>" and len(Path(__file__).resolve().parents) > 2 else Path(".")
+OUT = ROOT / "api" / "static" / "top_builds.json"
+THEORY = ROOT / "engine" / "data" / "breaker" / "finalists_1_0_deep.json"
+MIN_EHP = 15000
+TOP_N = 10
+PER_CLASS = 3
+THEORY_N = 10
+
+CLASSES = {
+    "Witch": ["Infernalist", "Blood Mage", "Lich", "Abyssal Lich"], "Ranger": ["Deadeye", "Pathfinder"],
+    "Duelist": ["Master at Arms", "Knight"], "Shadow": ["Assassin", "Infiltrator"],
+    "Warrior": ["Titan", "Warbringer", "Smith of Kitava"], "Sorceress": ["Stormweaver", "Chronomancer", "Disciple of Varashta"],
+    "Huntress": ["Amazon", "Spirit Walker", "Ritualist"], "Mercenary": ["Tactician", "Witchhunter", "Gemling Legionnaire"],
+    "Monk": ["Martial Artist", "Invoker", "Acolyte of Chayula"], "Druid": ["Oracle", "Shaman"],
+}
+CLASS_OF = {a: c for c, ascs in CLASSES.items() for a in ascs}
+# Engine versions are stored on jobs since 2026-11-18; older guides came before many fixes (Hexblast's usage limit,
+# ailment uptime, triggered sub-skills...), so their numbers may be off and the page says so.
+OLD_ENGINE = "before 2026-11-18"
+# Skills whose pre-2026-11-18 numbers are known wrong (Hexblast had no usage limit: 394a69a): left off the page.
+KNOWN_WRONG_BEFORE_1118 = {"Hexblast"}
+
+
+def export() -> None:
+    """Runs inside the app container: every finished guide's Uber Endgame numbers."""
+    import sqlite3
+    c = sqlite3.connect("/data/jobs.sqlite3")
+    out = []
+    for jid, req, res, ev, fin, gp, pv in c.execute(
+            "select id, request, result, engine_version, finished, game_patch, pob_version from jobs "
+            "where kind='guide' and status='done'"):
+        q, r = json.loads(req), json.loads(res or "{}")
+        sp = r.get("spec") or q.get("spec") or {}
+        end = [s for s in r.get("stages") or [] if s.get("stage") == "end"]
+        if not end:
+            continue
+        e = end[0]
+        st = e.get("stats") or {}
+        out.append({"id": jid, "cls": sp.get("class"), "asc": sp.get("ascendancy"), "skill": sp.get("skill"),
+                    "weapon": sp.get("weapon_type"), "boss": e.get("boss_dps") or e.get("dps"), "clear": e.get("clear_dps"),
+                    "ehp": st.get("TotalEHP"), "life": st.get("Life"), "es": st.get("EnergyShield"),
+                    "boss_skill": e.get("boss_skill"), "engine": ev, "pob": pv, "patch": gp, "finished": fin})
+    json.dump(out, sys.stdout)
+
+
+# Guides saved before the engine told caster staffs from quarterstaffs say "Staff" for both: these attacks need a
+# quarterstaff, so they are read as one.
+QUARTERSTAFF_ATTACKS = {"Flicker Strike", "Killing Palm", "Tempest Flurry", "Whirling Assault", "Falling Thunder",
+                        "Ice Strike", "Glacial Cascade", "Tempest Bell", "Wind Blast", "Charged Staff", "Staggering Palm"}
+
+
+def weapon_ok(g: dict) -> bool:
+    if g.get("weapon") == "Staff" and g.get("skill") in QUARTERSTAFF_ATTACKS:
+        g["weapon"] = "Quarterstaff"
+    rules = json.loads((ROOT / "engine" / "data" / "class_weapons.json").read_text())
+    cls = g.get("cls") or CLASS_OF.get(g.get("asc"))
+    r = rules["classes"].get(cls)
+    if not r:
+        return True
+    ok = set(r["intended"]) | set(r.get("close") or []) | set((rules.get("ascendancies", {}).get(g.get("asc")) or {}).get("extra") or [])
+    return g.get("weapon") in ok
+
+
+def _entry(g: dict) -> dict:
+    return {"kind": "guide", "link": f"/?b={g['id']}", "class": g["cls"] or CLASS_OF.get(g["asc"]), "ascendancy": g["asc"],
+            "skill": g["skill"], "weapon": g["weapon"], "boss_dps": round(g["boss"] or 0), "clear_dps": round(g["clear"] or 0) or None,
+            "ehp": round(g["ehp"] or 0), "boss_skill": g.get("boss_skill"), "engine": g.get("engine") or OLD_ENGINE,
+            "data": "0.5 (pre-1.0)" if (g.get("patch") or "0_5") < "1_0" else g["patch"].replace("_", "."),
+            "tested": "PoB through our engine; not tested in game",
+            "old": not g.get("engine")}
+
+
+def theory_rows() -> list[dict]:
+    if not THEORY.exists():
+        return []
+    d = json.loads(THEORY.read_text())
+    rows = []
+    for weapon, w in (d.get("weapons") or {}).items():
+        for key, r in (w.get("finalists") or {}).items():
+            skill, _, asc = key.partition(" | ")
+            if not r.get("boss_dps"):
+                continue
+            rows.append({"kind": "theory", "link": None, "class": CLASS_OF.get(asc), "ascendancy": asc, "skill": skill,
+                         "weapon": weapon, "boss_dps": round(r["boss_dps"]), "clear_dps": round(r.get("clear") or 0) or None,
+                         "ehp": None, "engine": "Lodestone finalists, " + ("deep search" if d.get("deep") else "search"),
+                         "data": "0.5 data patched with the 1.0 notes (provisional)",
+                         "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"})
+    rows.sort(key=lambda x: -x["boss_dps"])
+    seen, out = set(), []
+    for r in rows:
+        k = (r["ascendancy"], r["skill"])
+        if k not in seen:
+            seen.add(k)
+            out.append(r)
+    return out[:THEORY_N]
+
+
+def build(guides_file: str) -> None:
+    guides = json.loads(Path(guides_file).read_text())
+    best: dict[tuple, dict] = {}
+    for g in guides:
+        if not g.get("asc") or not g.get("skill"):
+            continue
+        if not weapon_ok(g):
+            continue   # Whetstone's class-weapon rule (data/class_weapons.json): guides saved before it (2026-11-18) may break it
+        if not g.get("engine") and g["skill"] in KNOWN_WRONG_BEFORE_1118:
+            continue   # saved before the fix that changed its numbers: known to be wrong, not just old
+        k = (g["asc"], g["skill"], g["weapon"])
+        if k not in best or (g["boss"] or 0) > (best[k]["boss"] or 0):
+            best[k] = g
+    entries = sorted((_entry(g) for g in best.values()), key=lambda e: -e["boss_dps"])
+    top = [e for e in entries if e["ehp"] >= MIN_EHP][:TOP_N]
+    by_class = {}
+    for cls in CLASSES:
+        picked, skills = [], set()
+        for e in entries:
+            if e["class"] == cls and e["skill"] not in skills:
+                picked.append(e)
+                skills.add(e["skill"])
+            if len(picked) == PER_CLASS:
+                break
+        by_class[cls] = picked
+    out = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "min_ehp": MIN_EHP,
+           "classes": CLASSES, "top": top, "by_class": by_class, "theory": theory_rows(),
+           "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides "
+                   "are replaced as 1.0 builds are proven."}
+    OUT.write_text(json.dumps(out, indent=1) + "\n")
+    print(f"wrote {OUT}: top {len(top)}, classes {sum(len(v) for v in by_class.values())} entries, theory {len(out['theory'])}")
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "export":
+        export()
+    elif cmd == "build":
+        build(sys.argv[2])
+    else:
+        print(__doc__)

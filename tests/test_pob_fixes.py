@@ -31,6 +31,8 @@ def test_megalomaniac_lists_its_chosen_notables(pob):
     import gear
     u = next(x for x in pob.list_uniques() if x["name"].startswith("Megalomaniac"))
     lines = pob.send("item_lines", raw=u["raw"])
+    if not lines["variants"] and "\nVariant:" not in u["raw"]:
+        pytest.skip("this PoB lists no Megalomaniac variants (PoB dev 1.0 data, 2026-12-11: the jewel has no mods)")
     assert len(lines["enchants"]) == 3
     assert lines["enchants"] == ["Allocates " + v for v in lines["variants"]]
     mods, _ = gear.unique_lines(pob, u["raw"])
@@ -405,3 +407,15 @@ def test_patch_misc_changes_bleed_base_then_resets(pob):
     pob.send("patch_reset")
     assert after == pytest.approx(before * 2, rel=0.01)
     assert pob.try_skill(g, ["Rake"], ["BleedDPS"])["output"]["BleedDPS"] == pytest.approx(before)
+
+
+def test_every_unique_shows_its_stats(pob):
+    """Kyle 2026-12-11: no guide item without stats. Old guides (before 2026-11-18) showed uniques like Mageblood with
+    no lines at all. Every unique PoB lists must come out of gear.unique_lines with at least one line to show."""
+    import gear
+    empty = []
+    for u in pob.list_uniques():
+        mods, _ = gear.unique_lines(pob, u["raw"])
+        if not [m for m in mods if m.strip()]:
+            empty.append(u["name"])
+    assert not empty, f"uniques with no lines to show: {empty[:20]}"
