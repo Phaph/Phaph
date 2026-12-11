@@ -1,5 +1,5 @@
 # START HERE (handoff, updated 2026-11-22 evening)
-- **12-11 12:25 UTC: RUNIC WARD + GLORY FOUND (task 83 side finding).** Live /top-builds #1 Skyfall Infernalist (15.5M boss,
+- **12-11 12:15 UTC: RUNIC WARD + GLORY FOUND (task 83 side finding).** Live /top-builds #1 Skyfall Infernalist (15.5M boss,
   guide bd67dabf, pre-11-18) costs 899 Runic Ward a cast with 0 Ward and 0 Ward regen: PoB never checks a cost can be paid,
   so the build can't cast its skill. Also Ward-cost: Voltaic Barrier (108), Fragments of the Past, 21 more (list in
   tools/top_builds.py WARD_COST). Glory: PoB has NO Glory model (0 hits in Modules); Hammer of the Gods (20 Glory, 1 per

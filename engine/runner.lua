@@ -354,15 +354,52 @@ local USAGE_LIMITS = {
 	end,
 }
 
+-- A stat of the main skill's gem at its level (statSets[1]: constantStats, or the per-level stats list), or nil.
+local function mainSkillStat(id)
+	local env = build.calcsTab and build.calcsTab.mainEnv
+	local skill = env and env.player and env.player.mainSkill
+	local eff = skill and skill.activeEffect
+	local set = eff and eff.grantedEffect and eff.grantedEffect.statSets and eff.grantedEffect.statSets[1]
+	if not set then return nil end
+	for _, c in ipairs(set.constantStats or {}) do if c[1] == id then return c[2] end end
+	for i, s in ipairs(set.stats or {}) do
+		if s == id then
+			local lv = set.levels and (set.levels[eff.level or 1] or set.levels[#set.levels])
+			return lv and lv[i]
+		end
+	end
+end
+
+-- Runic Ward cost (2026-12-11): PoB prices a skill that costs Runic Ward at its full cast rate without checking the
+-- build has any Ward (the live /top-builds #1, Skyfall Infernalist, cost 899 Ward a cast with 0 Ward). Game facts:
+-- the cost must be paid from Runic Ward; Glory skills that build Glory from Ward spent (Skyfall: 'Build Glory by
+-- spending Runic Ward', 270 Glory at gem 20) need that much Ward spent per use. So uses per second <= Ward recovered
+-- per second / max(Ward cost, Glory needed), and 0 with no Ward. Ward with no recovery PoB knows of: left uncapped
+-- (how it refills is not known), the note says so. Returns uses/s, basis, and why.
+local function wardLimit(out)
+	local cost = out.WardCost or 0
+	if cost <= 0 then return nil end
+	if (out.Ward or 0) <= 0 then return 0, "Speed", string.format("costs %d Runic Ward a use; the build has no Runic Ward", cost) end
+	local regen = out.WardRegenRecovery or out.WardRegen or 0
+	if regen <= 0 then return nil end
+	local glory = (mainSkillStat("active_skill_generates_%_of_ward_spent_as_glory") and mainSkillStat("active_skill_requires_X_glory")) or 0
+	local per = math.max(cost, glory)
+	return regen / per, "Speed", string.format("%.0f Runic Ward recovered a second / %d Ward per use%s", regen, per,
+		glory > cost and " (Glory built from Ward spent)" or "")
+end
+
 afterFrame = function()
 	local out = build.calcsTab and build.calcsTab.mainOutput
 	if type(out) ~= "table" or out._usageLimited then return end
 	local rule = USAGE_LIMITS[mainSkillName() or ""]
-	if not rule then return end
 	-- A rule returns uses per second and which rate it limits: Speed (casts/attacks, default) or HitSpeed (skills
 	-- whose DPS PoB counts per hit, not per use).
-	local cap, basis = rule(out)
+	local cap, basis
+	if rule then cap, basis = rule(out) end
 	basis = basis or "Speed"
+	local wcap, _, why = wardLimit(out)
+	local ward = wcap and (not cap or (basis == "Speed" and wcap < cap)) and true or false
+	if ward and basis == "Speed" then cap = wcap elseif ward and not cap then cap, basis = wcap, "Speed" end
 	local speed = out[basis] or 0
 	out._usageLimited = true
 	if not cap or speed <= cap then return end
@@ -370,12 +407,25 @@ afterFrame = function()
 	local before = out.TotalDPS or 0
 	out.UsageLimit, out.UncappedSpeed, out.UsageLimitBasis = cap, speed, basis
 	out[basis] = cap
+	-- The Ward limit also scales the skill's damage over time and ailments (fewer uses, fewer applications; linear,
+	-- which errs low for ignite / bleed that refresh). The older rules keep scaling the hit part only.
+	local dot = 0
+	if ward then
+		out.UsageLimitWhy = why
+		local cull = (out.CullingDPS or 0) > 0 and (out.CombinedDPS or 0) > 0 and out.CullingDPS / out.CombinedDPS or 0
+		dot = (out.TotalDotDPS or 0) * (1 + cull)
+		before = before * (1 + cull)
+		for _, k in ipairs({ "TotalDotDPS", "IgniteDPS", "BleedDPS", "PoisonDPS", "CullingDPS", "TotalDot" }) do
+			if type(out[k]) == "number" then out[k] = out[k] * f end
+		end
+	end
 	for _, k in ipairs({ "TotalDPS", "CombinedDPS", "WithBleedDPS", "WithPoisonDPS", "WithIgniteDPS" }) do
 		if type(out[k]) == "number" then out[k] = out[k] * f end
 	end
 	if type(out.FullDPS) == "number" and out.FullDPS > 0 then
-		out.FullDPS = math.max(out.FullDPS - before * (1 - f), 0)
+		out.FullDPS = math.max(out.FullDPS - (before + dot) * (1 - f), 0)
 	end
+	if ward and type(out.FullDotDPS) == "number" then out.FullDotDPS = math.max(out.FullDotDPS - dot * (1 - f), 0) end
 end
 
 -- Explosions that only happen when an enemy dies: no damage to a boss, and on maps not a steady DPS. PoB adds them to
@@ -1114,6 +1164,69 @@ function handlers.dps_sources(cmd)
 	end
 	table.sort(list, function(a, b) return a.dps > b.dps end)
 	return { total = out.FullDPS or 0, sources = list }
+end
+
+-- Rotation (task 83, 2026-12-11): pressed skills share the player's time. PoB caps a skill's use rate (Speed) by its
+-- cooldown or our usage limit and keeps the uncapped rate as CastRate, so a skill used whenever it is ready takes
+-- share = Speed / CastRate of the time (Frost Bomb: 0.167 / 2.66 = 6.3%) and deals its own DPS at that rate. A filler
+-- (no cooldown, share 1) fills what is left. Greedy: cooldown skills by damage per second of time spent on them
+-- (dps / share), each kept only while that beats the filler's DPS. Not modelled: one skill's debuff or buff raising
+-- another (set-up + payoff), weapon-swap time for a set-2 skill, a skill's DoT outliving the time spent on it (it is
+-- scaled with the share like the hit). Skills that work alongside (minions, totems, persistent, triggered) are not
+-- pressed and are left out: add Full DPS's alongside part on top. cmd.groups: group indexes (default: every enabled
+-- pressed group). The main skill is put back afterwards.
+function handlers.rotation(cmd)
+	local list, main = build.skillsTab.socketGroupList, build.mainSocketGroup
+	local idx = cmd.groups
+	if not idx then
+		idx = {}
+		for i, g in ipairs(list) do
+			local first = g.displaySkillList and g.displaySkillList[1]
+			if g.enabled ~= false and first and not worksAlongside(g) then table.insert(idx, i) end
+		end
+	end
+	local skills = {}
+	for _, i in ipairs(idx) do
+		if list[i] then
+			build.mainSocketGroup = i
+			build.buildFlag = true
+			frame()
+			local o = build.calcsTab.mainOutput
+			local dps = math.max(o.CombinedDPS or 0, (o.TotalDPS or 0) + (o.TotalDotDPS or 0))
+			local rate, uncapped = o.Speed or 0, o.CastRate or o.Speed or 0
+			local share = (uncapped > 0 and rate > 0) and math.min(rate / uncapped, 1) or 1
+			if dps > 0 then
+				table.insert(skills, { group = i, name = mainSkillName(), dps = dps, share = share, cooldown = o.Cooldown,
+					speed = rate, cast_rate = uncapped, density = dps / share })
+			end
+		end
+	end
+	build.mainSocketGroup = main
+	build.buildFlag = true
+	frame()
+	local filler
+	for _, s in ipairs(skills) do
+		if s.share >= 0.999 and (not filler or s.dps > filler.dps) then filler = s end
+	end
+	local timed = {}
+	for _, s in ipairs(skills) do if s.share < 0.999 then table.insert(timed, s) end end
+	table.sort(timed, function(a, b) return a.density > b.density end)
+	local left, total, used = 1, 0, {}
+	local floor = filler and filler.dps or 0
+	for _, s in ipairs(timed) do
+		if s.density > floor and left > 0 then
+			local part = math.min(s.share, left)
+			total = total + s.density * part
+			left = left - part
+			table.insert(used, { name = s.name, group = s.group, share = part, dps = s.density * part })
+		end
+	end
+	if filler then
+		total = total + filler.dps * left
+		table.insert(used, { name = filler.name, group = filler.group, share = left, dps = filler.dps * left, filler = true })
+	end
+	return { skills = skills, rotation = used, total = total, filler = filler and filler.name or nil,
+		filler_dps = filler and filler.dps or 0, gain = (floor > 0) and total / floor or nil }
 end
 
 -- Mark a group to count toward PoB's Full DPS (the sum over several skills, e.g. minions + buffs).

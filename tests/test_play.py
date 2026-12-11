@@ -79,9 +79,12 @@ def test_on_death_explosions_are_not_dps(pob, two):
 
 def test_voltaic_barrier_beam_is_not_dps(pob, two):
     # Its hidden chain lightning (PoB name "") fires only on projectiles shot through the wall: runner.lua zeroes it.
+    # It costs Runic Ward (no Ward = no casts since 2026-12-11), so the build gets Ward: 5% base regen of 5000 = 250/s.
+    pob.send("set_custom_mods", text="+5000 to maximum Runic Ward")
     pob.add_skill(["Voltaic Barrier"], full_dps=True)
     pob.use_full_dps()
     names = {x["name"] for x in pob.dps_sources()}
+    pob.send("set_custom_mods", text="")
     assert "Voltaic Barrier" in names and "" not in names
 
 
@@ -119,3 +122,26 @@ def test_skeletons_fill_the_spirit(pob, two):
     out = pob.calc(F + ["SpiritUnreserved"])
     assert total_dps(out) > 1.5 * one, "several skeletons, not none"
     assert 0 <= out["SpiritUnreserved"] < 100
+
+
+def test_rotation_fills_the_time_a_cooldown_skill_leaves(pob):
+    """runner.lua rotation (task 83): a cooldown skill takes Speed / CastRate of the time at its own DPS, the filler
+    the rest. Naked Stormweaver, wand: Frost Bomb (6 s cooldown) deals more per second of casting than Spark."""
+    pob.new()
+    pob.set_class("Sorceress", "Stormweaver")
+    pob.set_level(90)
+    pob.add_item("Rarity: Rare\nTest Wand\nWithered Wand\nGain 30% of Damage as Extra Cold Damage")
+    spark = pob.add_skill(["Spark"])["group"]
+    bomb = pob.add_skill(["Frost Bomb"], main=False)["group"]
+    r = pob.rotation()
+    by = {s["name"]: s for s in r["skills"]}
+    assert by["Spark"]["share"] == pytest.approx(1) and 0 < by["Frost Bomb"]["share"] < 0.5
+    assert by["Frost Bomb"]["share"] == pytest.approx(by["Frost Bomb"]["speed"] / by["Frost Bomb"]["cast_rate"])
+    assert r["filler"] == "Spark" and sum(x["share"] for x in r["rotation"]) == pytest.approx(1)
+    assert r["total"] == pytest.approx(sum(x["dps"] for x in r["rotation"]))
+    assert r["total"] >= r["filler_dps"]
+    if by["Frost Bomb"]["density"] > by["Spark"]["dps"]:
+        assert r["gain"] > 1 and [x["name"] for x in r["rotation"]] == ["Frost Bomb", "Spark"]
+    assert pob.calc(["TotalDPS"]) and pob.send("calc", fields=["TotalDPS"])["main_skill"] == "Spark"   # main put back
+    alone = pob.rotation([spark])
+    assert alone["gain"] == pytest.approx(1) and alone["total"] == pytest.approx(by["Spark"]["dps"])

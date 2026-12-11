@@ -294,6 +294,15 @@ class PoB:
                  **({"count": x["count"]} if x.get("count", 1) != 1 else {})}
                 for x in (r.get("sources") or []) if total > 0]
 
+    def rotation(self, groups: list[int] | None = None) -> dict:
+        """Pressed skills sharing the player's time (runner.lua handlers.rotation): cooldown skills used when ready,
+        a filler in the time left. {"total", "filler", "filler_dps", "gain", "rotation": [...], "skills": [...]}."""
+        r = self.send("rotation", **({"groups": groups} if groups else {}))
+        for k in ("skills", "rotation"):
+            if not isinstance(r.get(k), list):
+                r[k] = []   # dkjson sends an empty table as {}
+        return r
+
     def warnings(self) -> list[str]:
         w = self.send("calc", fields=["TotalDPS"]).get("warnings")
         return w if isinstance(w, list) else []
