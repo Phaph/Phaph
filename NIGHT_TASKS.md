@@ -17,6 +17,10 @@
   20:40 UTC FACTORY STARTED (task 81, server only: PC1 + PC2 offline): ~/s10/f10.sh, container s10f10, pob10 =
   PoB dev 591a6aab, 26 ascendancies, top 2, 1 order, 2 builds, 2 cpus, 6g -> ~/s10/out/factory_1_0_dev.json, log
   ~/s10/f10.log. Resumable (re-run the script). Shadow / Duelist rows: underrated (PoB parses part of their lines).
+  21:19 UTC dev_591a6aab SUITE GREEN on 1.0 data (301 passed, 4 skipped, 41:52); baselines running (3 shards),
+  prov10 PAUSED by the pipeline until they finish (unpauses on exit). PC2 worker [45bad8] online 21:2x UTC: readiness
+  check sent (git pull, docker, cores/RAM, build pob10 at 591a6aab85ae331a808db0cce5ae8a8228100579); no reply yet.
+  Next: give PC2 a factory share (--only subset, branch pc2-factory), restart server f10 with the rest.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
