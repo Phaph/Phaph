@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 19:00 UTC",
+ "updated": "2026-12-11 19:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -138,6 +138,23 @@
   },
   {
    "kind": "guide",
+   "link": "/?b=9b768e7a192b4b53963543fe1f83ca79",
+   "class": "Witch",
+   "ascendancy": "Lich",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Wand",
+   "boss_dps": 5782823,
+   "clear_dps": 6193532,
+   "ehp": 54266,
+   "boss_skill": null,
+   "engine": "2026-12-11.6",
+   "data": "1.0.provisional",
+   "tested": "PoB through our engine; not tested in game",
+   "old": false,
+   "lodestone": true
+  },
+  {
+   "kind": "guide",
    "link": "/?b=163b0488711b44ebb975839fc6e433bf",
    "class": "Witch",
    "ascendancy": "Infernalist",
@@ -197,23 +214,6 @@
    "boss_dps": 3329430,
    "clear_dps": 25652418,
    "ehp": 20576,
-   "boss_skill": null,
-   "engine": "before 2026-11-18",
-   "data": "0.5 (pre-1.0)",
-   "tested": "PoB through our engine; not tested in game",
-   "old": true,
-   "lodestone": false
-  },
-  {
-   "kind": "guide",
-   "link": "/?b=93d832ed309e4dd2ae7ef1b682b76cfc",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Spark",
-   "weapon": "Staff",
-   "boss_dps": 3051167,
-   "clear_dps": 20735511,
-   "ehp": 70612,
    "boss_skill": null,
    "engine": "before 2026-11-18",
    "data": "0.5 (pre-1.0)",
@@ -659,6 +659,22 @@
    "pending": true,
    "provisional": true,
    "search_boss_dps": 5804791
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
+   "ascendancy": "Lich",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Wand",
+   "boss_dps": 5782823,
+   "clear_dps": 6193532,
+   "ehp": 54266,
+   "link": "/?b=9b768e7a192b4b53963543fe1f83ca79",
+   "pending": false,
+   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
+   "engine": "2026-12-11.6",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
