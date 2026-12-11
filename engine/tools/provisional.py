@@ -8,6 +8,10 @@ guide page says it is provisional (index.html). /top-builds links them (tools/to
   python engine/tools/provisional.py submit SPEC.json           one spec ({"class", "ascendancy", "skill", "weapon_type", ...})
   python engine/tools/provisional.py import                     copy finished prov jobs into the live DB
   python engine/tools/provisional.py status
+  python engine/tools/provisional.py local-guides FACTORY.json OUTDIR "DATA LABEL" [--workers 3]
+        (on a PC, inside the engine image, from /app: every built factory row -> a full guide built in-process, the row's
+        Uber stage kept exactly (Lodestone handoff); one job-row file per guide in OUTDIR. No app, no tunnel.)
+  python engine/tools/provisional.py import-files DIR           (server: those files -> live DB + LIST)
 
 Data label for each builder is in DATA (what the numbers rest on); a new builder (own10) gets its own entry.
 """
@@ -110,6 +114,76 @@ def do_import() -> None:
     _save(d)
 
 
+def local_guides(factory: str, outdir: str, label: str, workers: int) -> None:
+    import threading
+    import traceback
+    import uuid
+    from concurrent.futures import ThreadPoolExecutor
+    sys.path.insert(0, str(ROOT))
+    from api.app import ENGINE_VERSION, run_guide
+    from gear import STAGE_DEFS
+    out = Path(outdir)
+    out.mkdir(parents=True, exist_ok=True)
+    f = json.loads(Path(factory).read_text())
+    todo = []
+    for asc, rec in (f.get("ascendancies") or {}).items():
+        for key, r in (rec.get("finalists") or {}).items():
+            if r.get("error") or not r.get("stage") or not r.get("spec"):
+                continue
+            name = f"{asc}__{key}".replace(" | ", "__").replace(" ", "_").replace("/", "_")
+            if (out / f"{name}.json").exists():
+                continue
+            todo.append((name, r))
+    lock = threading.Lock()
+    print(f"{len(todo)} guides to build", flush=True)
+
+    def one(item):
+        name, r = item
+        req = {"spec": r["spec"], "stages": list(STAGE_DEFS), "end_stage": r["stage"], "source": "Lodestone (provisional)"}
+        t0 = time.time()
+        try:
+            res = run_guide(req)
+        except Exception:   # noqa: BLE001
+            with lock:
+                (out / f"{name}.error.txt").write_text(traceback.format_exc())
+            print(f"{name}: FAILED", flush=True)
+            return
+        row = {"id": uuid.uuid4().hex, "cache_key": "provisional-" + name, "kind": "guide", "client": "provisional",
+               "status": "done", "request": json.dumps(req), "result": json.dumps(res), "error": None,
+               "created": t0, "started": t0, "finished": time.time(), "game_patch": PATCH_LABEL,
+               "pob_version": "provisional: " + label, "engine_version": ENGINE_VERSION}
+        with lock:
+            (out / f"{name}.json").write_text(json.dumps(row))
+        print(f"{name}: done in {time.time() - t0:.0f} s", flush=True)
+
+    with ThreadPoolExecutor(workers) as ex:
+        list(ex.map(one, todo))
+
+
+def import_files(directory: str) -> None:
+    d = _load()
+    for f in sorted(Path(directory).glob("*.json")):
+        r = json.loads(f.read_text())
+        req, res = json.loads(r["request"]), json.loads(r["result"])
+        s = req["spec"]
+        key = f"{s['skill']} | {s['ascendancy']} | {'Quarterstaff' if s.get('weapon_subtype') == 'Warstaff' else s['weapon_type']}"
+        if d["builds"].get(key, {}).get("job") == r["id"]:
+            continue
+        _live_sql("import sqlite3,json,sys;r=json.load(sys.stdin);c=sqlite3.connect('/data/jobs.sqlite3');"
+                  "c.execute('insert or replace into jobs ('+','.join(r)+') values ('+','.join('?'*len(r))+')',list(r.values()));"
+                  "c.commit();print('ok')", json.dumps(r))
+        end = [x for x in res["stages"] if x.get("stage") == "end"]
+        e = end[0] if end else {}
+        d["builds"][key] = {"spec": s, "source": req.get("source") or "provisional", "job": r["id"], "status": "imported",
+                            "link": f"/?b={r['id']}", "engine": r["engine_version"],
+                            "data": r["pob_version"].replace("provisional: ", ""),
+                            "boss_dps": round(e.get("boss_dps") or e.get("dps") or 0),
+                            "clear_dps": round(e.get("clear_dps") or (e.get("clear") if isinstance(e.get("clear"), (int, float)) else 0) or 0),
+                            "ehp": round((e.get("stats") or {}).get("TotalEHP") or 0)}
+        print(f"{key}: imported, boss {d['builds'][key]['boss_dps']:,}")
+    _save(d)
+
+
 def status() -> None:
     for key, b in _load()["builds"].items():
         print(f"{b.get('status'):9} {key}  {b.get('link') or b['job']}  boss {b.get('boss_dps')}")
@@ -126,5 +200,9 @@ if __name__ == "__main__":
         _save(dd)
     elif a[:1] == ["import"]:
         do_import()
+    elif a[:1] == ["local-guides"]:
+        local_guides(a[1], a[2], a[3], int(a[a.index("--workers") + 1]) if "--workers" in a else 3)
+    elif a[:1] == ["import-files"]:
+        import_files(a[1])
     else:
         status()

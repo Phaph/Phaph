@@ -144,6 +144,21 @@ Order (most urgent first):
    server's launch pipeline uses (`docker build --build-arg POB_REF=<sha from ~/launch10 status> -t poe2-optimizer:pob10 .`),
    run the suite once to time it, then wait for the server's job list: Shadow + Duelist best builds per ascendancy as soon
    as PoB has those classes, so the server's CPUs stay free for friends' builds. Branches `pc2-*`.
+11. **(added 12-11 15:30 UTC by the server; Kyle: "take this over" before work) PROVISIONAL 1.0 BUILDS ON own10, each with a
+   Whetstone guide.** PC1, branch `pc-own10` off main (git pull first: engine 2026-12-11.6 has the Runic Ward limit and
+   tools/provisional.py). Use poe2-optimizer:own10 with the CURRENT repo code copied over the image's (as 9d did), never
+   'latest'. No app, no tunnel, nothing published: the server imports the files and links them on the site.
+   a. Factory, new classes first: `python tools/factory.py run --only "Assassin,Infiltrator,Master at Arms,Knight" --top 2
+      --orders 1 --workers 3 --out data/shadow_duelist_1_0/pc_own10/factory_new4.json`. Push after each ascendancy.
+   b. Guides for every built row (in-process, the row's Uber stage kept exactly):
+      `python engine/tools/provisional.py local-guides engine/data/shadow_duelist_1_0/pc_own10/factory_new4.json
+       engine/data/shadow_duelist_1_0/pc_own10/guides "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build
+       27312575), before PoB's own 1.0 data" --workers 3`  (run from the repo root inside the container, /app). Commit +
+      push each guide file as it lands (one json per guide, ~0.2-1 MB).
+   c. Then the other 22 ascendancies, top 1 each, same two steps: --out .../factory_rest.json, guides in the same folder.
+   d. pc_report.sh check-ins every hour (`11 own10: ...`); message the server session on each pushed batch. Stop + push
+      everything by the time Kyle says (he games in the evening); resumable (factory and local-guides both skip done rows).
+   Heavy: at most 6 workers in total (a + b may overlap: factory 3 + guides 3).
 
 Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-provisional: PATCH_1_0_PRECHECK.md
 ("Provisional 1.0 gems").
