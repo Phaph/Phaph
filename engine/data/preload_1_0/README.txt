@@ -43,4 +43,4 @@ Check 2: 2026-12-11 06:56 UTC (resumed 06:55 UTC): still buildid 26744644 (0.5),
   Export/Scripts/passivetree.lua reads it).
 - PoB's exporter (src/Export) has a "datPath" mode that reads already-extracted files from a folder, so
   bun_extract_file.exe isn't needed. It wants ~250 tables (GGPKData:GetNeededFiles) + the .csd files, with Windows
-  paths (backslashes, ). Next: try running it headless in a Linux container on the 0.5 files (job 9d prep).
+  paths (backslashes, "dir /b" to list folders). Next: try running it headless in a Linux container on the 0.5 files (job 9d prep).
