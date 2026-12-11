@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 07:09 UTC",
+ "updated": "2026-12-11 10:42 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -65,7 +65,25 @@
    "engine": "before 2026-11-18",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": true
+   "old": true,
+   "lodestone": false
+  },
+  {
+   "kind": "guide",
+   "link": "/?b=c587c6fc74044e35bae69f397b7ff234",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Bonestorm",
+   "weapon": "Staff",
+   "boss_dps": 8516819,
+   "clear_dps": null,
+   "ehp": 28748,
+   "boss_skill": null,
+   "engine": "2026-12-11.5",
+   "data": "0.5 (pre-1.0)",
+   "tested": "PoB through our engine; not tested in game",
+   "old": false,
+   "lodestone": true
   },
   {
    "kind": "guide",
@@ -81,7 +99,8 @@
    "engine": "2026-11-23.2",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": false
+   "old": false,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -97,7 +116,8 @@
    "engine": "before 2026-11-18",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": true
+   "old": true,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -113,7 +133,8 @@
    "engine": "2026-11-18.4",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": false
+   "old": false,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -129,7 +150,8 @@
    "engine": "2026-11-18.3",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": false
+   "old": false,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -145,7 +167,8 @@
    "engine": "before 2026-11-18",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": true
+   "old": true,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -161,7 +184,8 @@
    "engine": "before 2026-11-18",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": true
+   "old": true,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -177,7 +201,8 @@
    "engine": "before 2026-11-18",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": true
+   "old": true,
+   "lodestone": false
   },
   {
    "kind": "guide",
@@ -193,23 +218,8 @@
    "engine": "2026-11-18.4",
    "data": "0.5 (pre-1.0)",
    "tested": "PoB through our engine; not tested in game",
-   "old": false
-  },
-  {
-   "kind": "guide",
-   "link": "/?b=672cff3c150f4919ad9e19323ce02e0f",
-   "class": "Sorceress",
-   "ascendancy": "Stormweaver",
-   "skill": "Skyfall",
-   "weapon": "Wand",
-   "boss_dps": 2472320,
-   "clear_dps": null,
-   "ehp": 21611,
-   "boss_skill": null,
-   "engine": "before 2026-11-18",
-   "data": "0.5 (pre-1.0)",
-   "tested": "PoB through our engine; not tested in game",
-   "old": true
+   "old": false,
+   "lodestone": false
   }
  ],
  "by_class": {
@@ -228,7 +238,25 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=c587c6fc74044e35bae69f397b7ff234",
+    "class": "Witch",
+    "ascendancy": "Infernalist",
+    "skill": "Bonestorm",
+    "weapon": "Staff",
+    "boss_dps": 8516819,
+    "clear_dps": null,
+    "ehp": 28748,
+    "boss_skill": null,
+    "engine": "2026-12-11.5",
+    "data": "0.5 (pre-1.0)",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": true
    },
    {
     "kind": "guide",
@@ -244,23 +272,8 @@
     "engine": "2026-11-23.2",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": false
-   },
-   {
-    "kind": "guide",
-    "link": "/?b=163b0488711b44ebb975839fc6e433bf",
-    "class": "Witch",
-    "ascendancy": "Infernalist",
-    "skill": "Fireball",
-    "weapon": "Staff",
-    "boss_dps": 5449920,
-    "clear_dps": 6841784,
-    "ehp": 19998,
-    "boss_skill": "Detonate Dead",
-    "engine": "2026-11-18.4",
-    "data": "0.5 (pre-1.0)",
-    "tested": "PoB through our engine; not tested in game",
-    "old": false
+    "old": false,
+    "lodestone": false
    }
   ],
   "Ranger": [
@@ -278,7 +291,8 @@
     "engine": "2026-12-08.2",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": false
+    "old": false,
+    "lodestone": false
    }
   ],
   "Duelist": [],
@@ -299,7 +313,8 @@
     "engine": "2026-11-18.3",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": false
+    "old": false,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -315,7 +330,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -331,7 +347,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    }
   ],
   "Huntress": [],
@@ -350,7 +367,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -366,7 +384,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    }
   ],
   "Monk": [
@@ -384,7 +403,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -400,7 +420,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -416,7 +437,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    }
   ],
   "Druid": [
@@ -434,7 +456,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -450,7 +473,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    },
    {
     "kind": "guide",
@@ -466,7 +490,8 @@
     "engine": "before 2026-11-18",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
-    "old": true
+    "old": true,
+    "lodestone": false
    }
   ]
  },

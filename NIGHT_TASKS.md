@@ -1208,7 +1208,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Kyle 12-11: don't rebuild old 0.5 guides (not a priority); future guides must never show items without stats
    (test_every_unique_shows_its_stats added; newest guides checked: every item has stats).
 
-82. [ ] (added 08:05 UTC 12-11, Kyle) **Lodestone -> Whetstone handoff** (nothing exists today: Lodestone saves only a
+82. [x] (added 08:05 UTC 12-11, Kyle) **Lodestone -> Whetstone handoff** (nothing exists today: Lodestone saves only a
    summary + PoB code). (a) Lodestone tools (weapon_finalists, lead_builds, factory) save the FULL Uber StageGuide
    (asdict) of every built row. (b) A guide request can carry that stage ("end_stage"): build_guide uses it as the Uber
    stage exactly (persistent version of guide._PREBUILT), builds the other 6 stages normally (endgame-first leveling).
@@ -1220,6 +1220,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    api, run_guide_leveling). Full suites running (~/trig/suite_*.log); endpoint goes live with the next engine deploy.
    LIMIT: a handoff builds the other 6 stages on the LIVE app's PoB, so a Shadow / Duelist handoff needs the site on a
    PoB that has them (1.0 release). Not yet tested end to end on the live app.
+   10:42 UTC 12-11 DONE, end to end on the live app (engine 2026-12-11.5): factory Infernalist top 1 on live PoB
+   (search 2307 s, build 1415 s) -> Bonestorm | Staff boss 8,516,819 / clear 13,300,798 -> handoff.py send -> guide
+   c587c6fc74044e35bae69f397b7ff234 done in ~20 min. Its Uber stage equals the factory stage field for field (dps
+   8743023.03, PoB code, gear raw, supports, notables: no field differs). Every item in all 7 stages shows stats.
+   /top-builds: #2, "Lodestone find" chip (cc2f804). Page shows Clear DPS "-" for it (guide has no clear number in
+   the field the page reads; same as most older guides; not fixed yet).
 83. [ ] (added 08:05 UTC 12-11, Kyle) **Rotation builds**: endgame builds that use several damage skills together
    (set-up skill + payoff skill, 3-4 damage skills in a rotation). The engine has boss skill on set 2, triggers,
    kept-up conditions, but no multi-damage-skill rotation. Look at how strong 1.0 builds do it (Mobalytics / poe.ninja
