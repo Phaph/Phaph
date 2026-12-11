@@ -1,35 +1,32 @@
-# Morning report, Thursday 2026-12-10
+# Morning report, Fri 2026-12-11 (08:00 Mazatlan)
 
-## Last night's test run (A-to-Z sweep, part 4 of 5)
-- 4 builds tested, 4 finished. **0 of 4 passed every check.**
-- The only problem on all 4 was speed: each took 38 to 54 minutes to make (the check flags anything slow).
-  No wrong numbers, no crashes.
-  - Rain of Arrows Deadeye (Bow): 672,156 DPS, 38 min
-  - Bonestorm Stormweaver (Staff): 4,203,736 DPS, 43 min
-  - Wind Serpent's Fury Ritualist (Spear): 1,763,776 DPS, 54 min
-  - Flicker Strike Invoker (Staff): 2,753,894 DPS, 38 min
-- No builds hung. The run waited about 2 h 20 min for a Breaker scan to finish first, then ran 06:22 to 09:16 UTC.
-- The Breaker queue's only job was this test run: finished, 0 failed.
+Note: `git pull` needed an approval this headless run couldn't give, so this reads the server's local copy.
 
-## What the server session did yesterday
-- Finished the deep search across every weapon (22 builds). Top picks: Flameblast Gemling on Staff (38.1M boss DPS)
-  and on Wand (37.1M). Both rely on one reading of a skill's cooldown, so treat them with care.
-- Found and fixed 3 skills the engine was counting as constant damage when they only fire in special cases
-  (Voltaic Barrier's beam, Gale Force, Magma Spray). Gale Force had inflated 27 saved builds, by up to 38%. All 3 fixes are live.
-- Found that Path of Building may count Ice Fragments (Fragments of the Past) about 2.2 times too high. **Not changed yet**:
-  this needs the 1.0 game rules or the 1.0 Path of Building to confirm (estimate, not checked in game).
-- The "dagger bleed" test prompt fails because the current game data has no dagger-only skill. This should be fixed
-  by the 1.0 data, not by a code change.
-- Still running: the test-prompt comparison on the newer Path of Building (4 of 15 done when last noted).
+## Last night's sweep (5 builds, one at a time, 04:38 to 07:53 UTC)
+- **5 of 5 finished, 0 errors, 0 hung.** 0 of 5 passed every check: all 5 fail only "slow" (over 20 min).
+- Bonestorm Infernalist Staff 4,644,306 dps, 30 min
+- Rain of Arrows Pathfinder Bow 301,991 dps, 35 min
+- Bonestorm Chronomancer Staff 6,646,292 dps, 44 min
+- Rapid Shot Tactician Crossbow 3,093,714 dps, 55 min
+- Flicker Strike Acolyte of Chayula Staff 1,651,497 dps, 31 min
+- Same 5 builds on 12-01 took 44 to 64 min; last night 30 to 55 min (each one faster). DPS was not compared with 12-01.
+- Worth a look (a guess, not checked): Pathfinder's 302k is far below the others.
 
-## Waiting for you (nothing blocking)
-- Whether guides should try several gear-slot orders (slower, up to 39% more boss damage on some builds).
-- Whether Whetstone's class-weapon rule should change once its cost is measured.
+## What the server session did (NIGHT_TASKS)
+- Done: Skyfall Infernalist pulled from /top-builds (its skill costs Runic Ward it never has); engine 2026-12-11.6 live with a Ward-cost limit; Hammer of the Gods off the page (PoB has no Glory). Shadow/Duelist 1.0 data saved.
+- Done: your 14:35 UTC ask: every build made today gets a provisional 1.0 guide page; 10 theory guides queued, synced to /top-builds every 10 min.
+- Now on: real 1.0 builds on the PC's 1.0 PoB (own10). PC made Assassin + Infiltrator (both Viper Strike Dagger); Martial Artist, Knight and the Uber stage are on hold until the server says go.
+- Not done: Glory rule for Hammer of the Gods-type skills (missing boss stun facts).
 
-## Best next steps
-1. Look at why builds take 38-54 minutes. The slowness flag hit every build last night, and the long wait is hard on players.
-2. Settle the Ice Fragments rate as soon as 1.0 data or the 1.0 Path of Building is out, then re-score the builds that use it.
-3. Finish checking the last two special-case skills (Caltrops, Armour Explosion) the same way as Gale Force.
+## Held messages (quiet hours)
+- 06:13 UTC: the 1.0 PoB pipeline stopped at the tests (3 failed, 294 passed). Live stayed on the old PoB.
+- ~09:31 UTC: both PCs went offline for a while; 1.0 had installed itself on PC1. Later back: PoB export works (preflight 1 error: "MeleeSingleTarget gone").
+- Reminder: refresh PC chats (/clear + worker prompt).
 
-Not checked this morning: I couldn't run `git pull` (no permission in this session), so this report is based on the
-copy of the repo already on the server.
+## Waiting for Kyle
+- Nothing blocking. Older open questions: several slot orders in guides; class-weapon rule cost.
+
+## 3 next steps
+1. Fix the 3 failing tests that stopped the 1.0 PoB pipeline, so live can move to 1.0.
+2. Say go (or not) on the held PC builds: Martial Artist, Knight, Uber stage.
+3. Check the Pathfinder Rain of Arrows number and fix the "MeleeSingleTarget gone" preflight error.
