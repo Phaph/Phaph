@@ -37,6 +37,26 @@ CLASS_OF = {a: c for c, ascs in CLASSES.items() for a in ascs}
 OLD_ENGINE = "before 2026-11-18"
 # Skills whose pre-2026-11-18 numbers are known wrong (Hexblast had no usage limit: 394a69a): left off the page.
 KNOWN_WRONG_BEFORE_1118 = {"Hexblast"}
+# Skills that cost Runic Ward (PoB data, 2026-12-11): PoB priced them at full rate with no Ward at all (the #1 here,
+# Skyfall Infernalist, cost 899 Ward a cast with 0 Ward). runner.lua's Ward limit fixed it in engine WARD_FIX; guides
+# saved before it are left off until rebuilt.
+WARD_FIX = "2026-12-11.6"
+WARD_COST = {"animus splinters", "bitter dead", "conductive runes", "detonate living", "falling blade", "fist of kalguur",
+             "fragments of the past", "frostflame nova", "grim pillars", "hollow shell", "manifest rune",
+             "nature's exchange", "powered by verisium", "rain of blades", "refutation", "repulsion wave", "repulsion",
+             "runeforged blades", "runic reprieve", "skyfall", "transmutation explosion", "triskelion cascade",
+             "voltaic barrier", "wardbound minions"}
+# Skills that need Glory from something other than Ward (Heavy Stuns, freezes, elemental / chaos hits...): PoB doesn't
+# model Glory at all and prices them cast back to back, and no engine rule limits them yet. Left off the page.
+GLORY_UNMODELLED = {"hammer of the gods", "spear of solaris", "walking calamity", "starborn onslaught", "apocalypse",
+                    "archon of chayula", "ancestral cry"}
+
+
+def known_wrong(skill: str | None, engine: str | None) -> bool:
+    s = (skill or "").lower()
+    if s in GLORY_UNMODELLED:
+        return True
+    return s in WARD_COST and (not engine or engine < WARD_FIX)
 
 
 def _num(v):
@@ -102,8 +122,8 @@ def theory_rows() -> list[dict]:
     for weapon, w in (d.get("weapons") or {}).items():
         for key, r in (w.get("finalists") or {}).items():
             skill, _, asc = key.partition(" | ")
-            if not r.get("boss_dps"):
-                continue
+            if not r.get("boss_dps") or known_wrong(skill, None):
+                continue   # theory rows were all built before the Ward limit
             rows.append({"kind": "theory", "link": None, "class": CLASS_OF.get(asc), "ascendancy": asc, "skill": skill,
                          "weapon": weapon, "boss_dps": round(r["boss_dps"]), "clear_dps": round(r.get("clear") or 0) or None,
                          "ehp": None, "engine": "Lodestone finalists, " + ("deep search" if d.get("deep") else "search"),
@@ -129,6 +149,8 @@ def build(guides_file: str) -> None:
             continue   # Whetstone's class-weapon rule (data/class_weapons.json): guides saved before it (2026-11-18) may break it
         if not g.get("engine") and g["skill"] in KNOWN_WRONG_BEFORE_1118:
             continue   # saved before the fix that changed its numbers: known to be wrong, not just old
+        if known_wrong(g["skill"], g.get("engine")):
+            continue   # Ward cost not paid before WARD_FIX / Glory not modelled: known to be wrong
         k = (g["asc"], g["skill"], g["weapon"])
         if k not in best or (g["boss"] or 0) > (best[k]["boss"] or 0):
             best[k] = g
