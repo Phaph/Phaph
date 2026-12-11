@@ -1,0 +1,6 @@
+factory_1_0_pc2.json: PC2 factory run, 2026-12-11, image poe2-optimizer:pob10 = PoB dev 591a6aab85ae331a808db0cce5ae8a8228100579
+with the repo's current engine code copied over (branch pc2-factory off main fc75697).
+21 ascendancies (the server builds Infernalist, Blood Mage, Lich, Deadeye, Pathfinder), top 2, 1 order, 2 builds at once, 3 workers.
+
+SHADOW / DUELIST ROWS SCORE TOO LOW: PoB dev 591a6aab calculates only part of these classes' ascendancy passives,
+so their boss / clear numbers are underestimates. They are kept, not dropped; read them as lower bounds.
