@@ -57,7 +57,8 @@ def export() -> None:
         out.append({"id": jid, "cls": sp.get("class"), "asc": sp.get("ascendancy"), "skill": sp.get("skill"),
                     "weapon": sp.get("weapon_type"), "boss": e.get("boss_dps") or e.get("dps"), "clear": e.get("clear_dps"),
                     "ehp": st.get("TotalEHP"), "life": st.get("Life"), "es": st.get("EnergyShield"),
-                    "boss_skill": e.get("boss_skill"), "engine": ev, "pob": pv, "patch": gp, "finished": fin})
+                    "boss_skill": e.get("boss_skill"), "engine": ev, "pob": pv, "patch": gp, "finished": fin,
+                    "source": q.get("source")})   # set on Lodestone handoffs (task 82)
     json.dump(out, sys.stdout)
 
 
@@ -85,7 +86,7 @@ def _entry(g: dict) -> dict:
             "ehp": round(g["ehp"] or 0), "boss_skill": g.get("boss_skill"), "engine": g.get("engine") or OLD_ENGINE,
             "data": "0.5 (pre-1.0)" if (g.get("patch") or "0_5") < "1_0" else g["patch"].replace("_", "."),
             "tested": "PoB through our engine; not tested in game",
-            "old": not g.get("engine")}
+            "old": not g.get("engine"), "lodestone": bool(g.get("source"))}
 
 
 def theory_rows() -> list[dict]:
