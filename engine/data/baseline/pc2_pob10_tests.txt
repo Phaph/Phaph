@@ -1,0 +1,17 @@
+PC2 (i5-10600K, 12 threads, 32 GB), 2026-12-11. Image poe2-optimizer:pob10 = PoB dev 591a6aab85ae331a808db0cce5ae8a8228100579, repo 81cc229. Image build 106 s; suite wall 898 s (pytest 890.58 s).
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+........................................................................ [ 23%]
+.........s.............................................................. [ 47%]
+...................................................s.................... [ 70%]
+......................................ss................................ [ 94%]
+.................                                                        [100%]
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/site-packages/starlette/testclient.py:51
+  /usr/local/lib/python3.12/site-packages/starlette/testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+301 passed, 4 skipped, 1 warning in 890.58s (0:14:50)
