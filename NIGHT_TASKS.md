@@ -1,4 +1,12 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 18:05 UTC: OUT OF MEMORY (my mistake).** prov (JOB_WORKERS=2, no memory cap; a guide runs 7 stage PoB
+  processes at once) reached 16.8 of 23 GB, so 3 of the first 6 rel_v0.25.0 baselines died ("PoB process exited",
+  "Broken pipe") and the first 4 theory guides failed the same way. The suite had passed (302 passed, 2 skipped,
+  48:47). Fixes: stopped rel_v0.25.0 at 18:01 (before its gate) and restarted as **rel_v0.25.0b** with new
+  REUSE_SUITE=<dir> in ~/routines/launch_pipeline.sh (reuses the suite only for the same PoB ref with no code change
+  since; provisional.py excluded); it reached baselines 18:02. prov recreated: --memory 9g --cpus 2 JOB_WORKERS=1, same
+  volume; all 10 theory guides resubmitted 18:04. PC1: 8 of 8 new-4 own10 guides imported and listed on /top-builds
+  (live API check of /?b=c02afc82...: 7 stages, boss 13,110,406); step (c) asked 18:06, no reply yet.
 - **12-11 15:20 UTC HANDOVER (Kyle at work, "take this over"; back for launch ~18:00+ UTC).** (1) PoB v0.25.0 RELEASED
   12:29 UTC (1.0 tree, still 0.5 gems): its pipeline waited on the dev_45fa3421 lock (baselines 12/15 after 6 h); dev run
   stopped 15:15 UTC, release run rel_v0.25.0 STARTED 15:20 UTC (switches live only if every gate passes). prov cut to 2
