@@ -595,23 +595,6 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
-   "kind": "theory",
-   "link": null,
-   "class": "Ranger",
-   "ascendancy": "Deadeye",
-   "skill": "Shockburst Rounds",
-   "weapon": "Crossbow",
-   "boss_dps": 7616906,
-   "clear_dps": 9612468,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB 0.23.1 (0.5 game data) with our 1.0 patch-notes changes applied; before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 7616906
-  },
-  {
    "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Assassin",
@@ -792,6 +775,20 @@
    "pending": true,
    "provisional": true,
    "search_boss_dps": 2137102
+  },
+  {
+   "kind": "theory",
+   "link": null,
+   "class": "Monk",
+   "ascendancy": "Invoker",
+   "skill": "Glacial Cascade",
+   "weapon": "Quarterstaff",
+   "boss_dps": 2102645,
+   "clear_dps": 1834469,
+   "ehp": null,
+   "engine": "Lodestone finalists, deep search",
+   "data": "0.5 data patched with the 1.0 notes (provisional)",
+   "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"
   }
  ],
  "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides are replaced as 1.0 builds are proven."

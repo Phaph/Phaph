@@ -52,6 +52,10 @@ GLORY_UNMODELLED = {"hammer of the gods", "spear of solaris", "walking calamity"
                     "archon of chayula", "ancestral cry"}
 
 
+# Skills PoB's 1.0 export removed (catalog_diff 0.23.1 -> PoB dev d6633d64, 2026-12-11): no 1.0 build can use them.
+REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spiraling conspiracy"}
+
+
 def known_wrong(skill: str | None, engine: str | None) -> bool:
     s = (skill or "").lower()
     if s in GLORY_UNMODELLED:
@@ -122,7 +126,7 @@ def theory_rows() -> list[dict]:
     for weapon, w in (d.get("weapons") or {}).items():
         for key, r in (w.get("finalists") or {}).items():
             skill, _, asc = key.partition(" | ")
-            if not r.get("boss_dps") or known_wrong(skill, None):
+            if not r.get("boss_dps") or known_wrong(skill, None) or skill.lower() in REMOVED_1_0:
                 continue   # theory rows were all built before the Ward limit
             rows.append({"kind": "theory", "link": None, "class": CLASS_OF.get(asc), "ascendancy": asc, "skill": skill,
                          "weapon": weapon, "boss_dps": round(r["boss_dps"]), "clear_dps": round(r.get("clear") or 0) or None,
@@ -158,7 +162,7 @@ def provisional_rows(theory: list[dict]) -> list[dict]:
                 r.update(boss_dps=b.get("boss_dps"), clear_dps=b.get("clear_dps") or None, ehp=b.get("ehp"))
         out.append(r)
     for key, b in prov.items():
-        if key in used:
+        if key in used or b["spec"]["skill"].lower() in REMOVED_1_0:
             continue
         s = b["spec"]
         weapon = "Quarterstaff" if s.get("weapon_subtype") == "Warstaff" else s["weapon_type"]
