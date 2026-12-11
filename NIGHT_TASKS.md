@@ -1136,7 +1136,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    PC: job 9 (preload extraction, PC worker, overnight), job 10 (PC2, after Kyle sets it up).
    NOT in the image yet: ~/wip/grants_skill_tree_fix.patch (tree optimiser prices skill-granting nodes with a real
    allocation; Demonic Possession scored 0, +34% when allocated) - untested; test before it goes in.
-   combo_scan.py DpsMultiplier change: uncommitted until the latest suite (started ~01:50 UTC) passes.
+   combo_scan.py DpsMultiplier change: suites latest 297, pobdev 297 passed; LIVE as engine 2026-12-11.3 (02:25 UTC).
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber

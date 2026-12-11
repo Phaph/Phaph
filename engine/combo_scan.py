@@ -242,10 +242,18 @@ AILMENT_SUPPORTS = {"Shock": ["Shock", "Overcharge"], "Poison": ["Poison III", "
                     "Ignite": ["Ignite III"], "Bleed": ["Bleed IV"], "Chill": []}
 
 
+def _hits_per_s(rates: dict, x: dict) -> float:
+    """Hits landing per second as PoB prices ailments (runner hitRate: hit chance x hit speed x DpsMultiplier, so a
+    skill hitting several times per use counts every hit); older runners: speed x hit chance."""
+    if x.get("hits_per_sec") is not None:
+        return x["hits_per_sec"]
+    return (rates.get("speed") or 0) * min(rates.get("hit_chance") or 100, 100) / 100
+
+
 def _apply_rate(p, a: str) -> tuple[float, float]:
     r = p.send("ailment_rates")
     x = (r.get("ailments") or {}).get(a) or {}
-    per_s = (x.get("chance") or 0) / 100 * (r.get("speed") or 0) * min(r.get("hit_chance") or 100, 100) / 100
+    per_s = (x.get("chance") or 0) / 100 * _hits_per_s(r, x)
     return per_s, x.get("duration") or 0
 
 
@@ -286,7 +294,7 @@ def measure_ailments(p) -> dict:
         on = total_dps(p.calc(FIELDS))
         p.set_config(**off)
         r = (rates.get("ailments") or {}).get(a) or {}
-        per_s = (r.get("chance") or 0) / 100 * (rates.get("speed") or 0) * min(rates.get("hit_chance") or 100, 100) / 100
+        per_s = (r.get("chance") or 0) / 100 * _hits_per_s(rates, r)
         rec["ailments"][a] = {"dps_on": round(on), "gain": round(on / base - 1, 3) if base else 0.0,
                               "per_s": round(per_s, 4), "duration": round(r.get("duration") or 0, 2)}
     # As a setup: the fastest applier variant of this skill for each ailment.
