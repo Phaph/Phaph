@@ -1263,6 +1263,17 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    (set-up skill + payoff skill, 3-4 damage skills in a rotation). The engine has boss skill on set 2, triggers,
    kept-up conditions, but no multi-damage-skill rotation. Look at how strong 1.0 builds do it (Mobalytics / poe.ninja
    via the PC), then decide how to model it (share of time per skill, debuffs one skill applies for another). After 82.
+   12:00-13:00 UTC 12-11 STEP 1 BUILT (6863d89, not used in guides yet): runner `rotation` handler + pob.rotation().
+   PoB keeps the uncapped rate as CastRate and caps Speed by cooldown / usage limit, so a skill used whenever ready takes
+   share = Speed / CastRate of the time at its own DPS (Frost Bomb 0.167 / 2.66 = 6.3%); a filler (share 1) fills the
+   rest; cooldown skills kept only while dps/share beats the filler. Test: naked Stormweaver Spark + Frost Bomb, gain
+   x1.18. Bonestorm Infernalist + Frost Bomb / Hexblast / Comet / Flame Wall: gain 1.00 (none beats Bonestorm).
+   NOT modelled yet: set-up -> payoff (one skill's debuff / Glory / charges feeding another), weapon-swap time, DoT
+   outliving the time share. STEP 2 (payoff): Glory skills. PoB gives HeavyStunBuildupAvg (% of the boss's stun
+   threshold per hit); one forum post (pathofexile.com/forum/view-thread/3752806, not checked further) says one Heavy
+   Stun on a boss gives the 20 Glory Hammer of the Gods needs. Rule idea: Hammer uses/s = filler hits/s x buildup / 100
+   (ignores decay and the stun reset), Hammer as a timed skill in the rotation. Needs: boss monster power (unknown),
+   Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
