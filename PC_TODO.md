@@ -159,6 +159,7 @@ Order (most urgent first):
    d. pc_report.sh check-ins every hour (`11 own10: ...`); message the server session on each pushed batch. Stop + push
       everything by the time Kyle says (he games in the evening); resumable (factory and local-guides both skip done rows).
    Heavy: at most 6 workers in total (a + b may overlap: factory 3 + guides 3).
+   stopped 2026-12-11 ~19:10 UTC, superseded by PoB d6633d64 1.0 export
 
 Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-provisional: PATCH_1_0_PRECHECK.md
 ("Provisional 1.0 gems").
