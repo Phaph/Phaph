@@ -130,6 +130,11 @@ Order (most urgent first):
       names) in `engine/data/preload_1_0/`. A table that reads as garbage (schema changed): note it, skip it.
    c. Commit + push each piece as it lands; pc_report.sh check-ins as usual (`9 preload: ...`).
    The server merges and compares with data/reveal_1_0. Nothing here goes live on its own.
+   d. (added 06:20 UTC 12-11, Kyle wants Shadow + Duelist builds before PoB ships 1.0) If PoB's exporter runs on the 1.0
+      files: try to turn its output into a PoB data folder (tree with Shadow / Duelist + ascendancies, gems, bases) and
+      load it in our engine image (image tag poe2-optimizer:own10, never 'latest'). If PoB loads it and a Shadow / Duelist
+      character calculates: run `generate.py` for 1 build per new ascendancy (Uber Endgame), results to
+      engine/data/shadow_duelist_1_0/ marked PROVISIONAL. If it doesn't load, write why in README.txt and stop.
 10. **(added 12-11 by the server) PC2 (Kyle's bedroom PC, i5-10600K, 32 GB) as a launch-day batch worker.** Once Kyle sets it
    up (Docker Desktop + WSL2, repo clone, `claude` + /remote-control, "You are the PC2 worker"): build the image the
    server's launch pipeline uses (`docker build --build-arg POB_REF=<sha from ~/launch10 status> -t poe2-optimizer:pob10 .`),
