@@ -1,13 +1,13 @@
 SCRIPT statdesc ok (1.9s)
 SCRIPT assets FAILED (0.0s): Classes/GGPKData.lua:79: attempt to concatenate field 'path' (a nil value)
-SCRIPT bases ok (2.3s)
+SCRIPT bases ok (2.2s)
 SCRIPT bossData ok (0.0s)
 SCRIPT buildplanner ok (0.0s)
 SCRIPT costs ok (0.0s)
 SCRIPT enums ok (0.0s)
 SCRIPT essence ok (0.0s)
 SCRIPT flavourText ok (0.0s)
-SCRIPT legionPassives ok (3.0s)
+SCRIPT legionPassives ok (1.9s)
 SCRIPT minions ok (0.7s)
 SCRIPT miscdata ok (0.0s)
 SCRIPT modScalability ok (0.2s)
@@ -15,10 +15,17 @@ SCRIPT mods ok (0.3s)
 SCRIPT pantheons ok (0.0s)
 SCRIPT passivetree FAILED (0.0s): Scripts/passivetree.lua:1: module 'Tree/GimpBatch/gimp_batch' not found:
 SCRIPT passivetree_ggg ok (0.0s)
-SCRIPT skillGemList ok (0.1s)
+SCRIPT skillGemList ok (0.2s)
 PRUNE_TEMPLATES: dropped 29 skill blocks or sets gone from the game files (templates_pruned.txt)
-AUTO_TEMPLATES: added 508 granted effects to other.txt (list: Export/auto_templates_added.txt)
-SCRIPT skills ok (5.1s)
+AUTO_TEMPLATES: 93 to act_str.txt
+AUTO_TEMPLATES: 168 to act_dex.txt
+AUTO_TEMPLATES: 75 to act_int.txt
+AUTO_TEMPLATES: 61 to other.txt
+AUTO_TEMPLATES: 13 to sup_str.txt
+AUTO_TEMPLATES: 71 to sup_dex.txt
+AUTO_TEMPLATES: 27 to sup_int.txt
+AUTO_TEMPLATES: added 508 granted effects (list: Export/auto_templates_added.txt)
+SCRIPT skills ok (7.0s)
 SCRIPT soulcores ok (0.0s)
 SCRIPT spectreList ok (0.0s)
 SCRIPT spectreSkillCheck ok (0.0s)

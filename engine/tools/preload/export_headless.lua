@@ -180,21 +180,37 @@ local function addMissingTemplates()
 		end
 		table.insert(added, b.id)
 	end
-	-- other.txt ends with the closing "end" of its function: put the new blocks before it
-	local lines = { }
-	for line in io.lines("Skills/other.txt") do table.insert(lines, line) end
-	local last = #lines
-	while last > 0 and not lines[last]:match("^end") do last = last - 1 end
-	local out = io.open("Skills/other.txt", "w")
-	for i = 1, last - 1 do out:write(lines[i], "\n") end
-	out:write("-- AUTO_TEMPLATES (PROVISIONAL, phaph export_headless.lua): gems no PoB template listed\n")
-	for _, b in ipairs(blocks) do out:write(table.concat(b.lines, "\n"), "\n\n") end
-	for i = last, #lines do out:write(lines[i], "\n") end
-	out:close()
+	-- Spread the new blocks over the files PoB loads into the same data.skills table (Modules/Data.lua), each to the
+	-- one with the fewest skills so far: one file with all of them (1.0: 500+) passes LuaJIT's 65536 constants per
+	-- function. Each .txt ends with the closing "end" of its function: put the new blocks before it.
+	local files, count, assign = { "act_str", "act_dex", "act_int", "other", "sup_str", "sup_dex", "sup_int" }, { }, { }
+	for _, f in ipairs(files) do
+		count[f], assign[f] = 0, { }
+		for line in io.lines("Skills/" .. f .. ".txt") do if line:match("^#skill ") then count[f] = count[f] + 1 end end
+	end
+	for _, b in ipairs(blocks) do
+		local best = files[1]
+		for _, f in ipairs(files) do if count[f] < count[best] then best = f end end
+		count[best] = count[best] + 1
+		table.insert(assign[best], b)
+	end
+	for _, f in ipairs(files) do if #assign[f] > 0 then
+		local path, lines = "Skills/" .. f .. ".txt", { }
+		for line in io.lines(path) do table.insert(lines, line) end
+		local last = #lines
+		while last > 0 and not lines[last]:match("^end") do last = last - 1 end
+		local out = io.open(path, "w")
+		for i = 1, last - 1 do out:write(lines[i], "\n") end
+		out:write("-- AUTO_TEMPLATES (PROVISIONAL, phaph export_headless.lua): gems no PoB template listed\n")
+		for _, b in ipairs(assign[f]) do out:write(table.concat(b.lines, "\n"), "\n\n") end
+		for i = last, #lines do out:write(lines[i], "\n") end
+		out:close()
+		print(string.format("AUTO_TEMPLATES: %d to %s.txt", #assign[f], f))
+	end end
 	local f = io.open("auto_templates_added.txt", "w")
 	f:write(table.concat(added, "\n"), "\n")
 	f:close()
-	print(string.format("AUTO_TEMPLATES: added %d granted effects to other.txt (list: Export/auto_templates_added.txt)", #added))
+	print(string.format("AUTO_TEMPLATES: added %d granted effects (list: Export/auto_templates_added.txt)", #added))
 end
 
 -- Also with AUTO_TEMPLATES=1: drop template blocks the new game files no longer have (a #skill whose granted effect
