@@ -1,4 +1,18 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 20:35 UTC: 1.0 GATE FIXED (0d9c7fa), dev pipeline rerun.** dev_d6633d64's suite had failed 7 (19:27 UTC):
+  REAL: PoB 1.0 renamed SkillType.Damage -> Hit (same id 7), so engine filters reading "Damage" missed (Skyfall /
+  Unearth offered as minion skills; defence buff filter); skill_catalog now lists "Damage" too for Hit skills. STALE on
+  1.0 data: Lightning Penetration gone, BleedPercentBase already 0.30, Flameblast has no cooldown natively, reveal
+  gems step aside (now skip). 8 tests pass on pob10 (6 + 2 skipped) and latest (8). Rerun: dev_591a6aab (PoB dev head
+  20:12 UTC) started 20:35 UTC, staged only. launch_pipeline.sh now PAUSES prov10 during baselines (OOM guard).
+  prov10: Flameblast Gemling + Bonestorm Infernalist guides died "PoB process exited" = OOM at its 9 GB cap (dmesg);
+  raised to 11g, both resubmitted (end of queue). prov_sync: pull/push now name origin main ("Cannot rebase onto
+  multiple branches" at 20:30) and log PUSH FAILED. prov10img is the OLD code (no Hit alias); spec'd builds, minor.
+  OPEN (not changed): Flameblast 1.0 has channel_skill_end_animation_duration_override_ms 600 + minimum channel 490
+  ms. Engine forces full stages and ignores the 0.6 s release, so a full blast is priced at 2.5 s, not 3.1 s
+  (overrates Flameblast ~19% at base cast speed: estimate; whether cast speed scales the 0.6 s is not known). Without
+  the release time, PoB says 3 stages beats 10 (407 vs 320 DPS, naked level 70); with it, 10 stages win. Fix =
+  count the release in hit time; it would cut the top 1.0 theory build (Flameblast Gemling). Not done yet.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
