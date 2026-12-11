@@ -1,0 +1,29 @@
+act_str: #set GalvanicShardsAmmoPlayer (skill GalvanicShardsAmmoPlayer)
+act_str: #skill GalvanicShardsAmmoPlayer
+act_str: #set GalvanicShardsPlayer (skill GalvanicShardsPlayer)
+act_str: #set GalvanicShardsBeamPlayer (skill GalvanicShardsPlayer)
+act_str: #skill GalvanicShardsPlayer
+act_str: #set ShockburstRoundsAmmoPlayer (skill ShockburstRoundsAmmoPlayer)
+act_str: #skill ShockburstRoundsAmmoPlayer
+act_str: #set ShockburstRoundsPlayer (skill ShockburstRoundsPlayer)
+act_str: #set ShockburstRoundsExplosionPlayer (skill ShockburstRoundsPlayer)
+act_str: #skill ShockburstRoundsPlayer
+act_dex: #set ToxicDomainPustuleExplosion (skill ToxicDomainPlayer)
+other: #set AcidicConcoctionPoisonBurstPlayer (skill AcidicConcoctionPlayer)
+minion: #set LivingLightningZap (skill LivingLightningZap)
+minion: #skill LivingLightningZap
+sup_str: #set ArmourExplosion (skill ArmourExplosionPlayer)
+sup_str: #skill ArmourExplosionPlayer
+sup_dex: #set SupportPoisonSpores (skill SupportPoisonSpores)
+sup_dex: #skill SupportPoisonSpores
+sup_dex: #set TriggeredPoisonSporesPustule (skill TriggeredPoisonSporesPustule)
+sup_dex: #set TriggeredPoisonSporesExplosion (skill TriggeredPoisonSporesPustule)
+sup_dex: #skill TriggeredPoisonSporesPustule
+sup_int: #set TriggeredSparkEmpowerPlayer (skill TriggeredSparkEmpowerPlayer)
+sup_int: #skill TriggeredSparkEmpowerPlayer
+sup_int: #set TriggeredEmpoweredSparkColdInfusedPlayer (skill TriggeredEmpoweredSparkPlayer)
+sup_int: #set TriggeredEmpoweredSparkColdInfusedPlayerTwo (skill TriggeredEmpoweredSparkPlayerTwo)
+sup_int: #set TriggeredLivingLightningPlayer (skill TriggeredLivingLightningPlayer)
+sup_int: #skill TriggeredLivingLightningPlayer
+sup_int: #set TriggeredLivingLightningPlayerTwo (skill TriggeredLivingLightningPlayerTwo)
+sup_int: #skill TriggeredLivingLightningPlayerTwo

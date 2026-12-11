@@ -1,0 +1,143 @@
+{'unchanged size': 852, 'byte-aligned': 67, 'respecced': 51, 'no new file': 118, 'broken': 24}
+achievements: row size 74 -> 98, community schema gives 74; BYTE-ALIGNED: PoB columns dropped none, 24 unknown new bytes; weak matches ['MinCompletedItems=0.4']
+achievementsetsdisplay: row size 12 -> 37, 2 -> 6 columns; PoB names not placed: none
+activeskills: row size 338 -> 348, community schema gives 338; BYTE-ALIGNED: PoB columns dropped none, 10 unknown new bytes; weak matches ['CompanionAIScript=0.33']
+acts: row size 166 -> 192, community schema gives 166; BYTE-ALIGNED: PoB columns dropped none, 26 unknown new bytes; weak matches ['WorldAreaMap=0.0', 'WorldAreaTown=0.08']
+addbufftotargetvarieties: row size 109 -> 110, community schema gives 109; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['BuffDefinitions=0.02']
+afflictionspecialeventvisuals: row size 24 -> 32, 3 -> 4 columns; PoB names not placed: none
+alternateskilltargetingbehaviours: row size 56 -> 44, 7 -> 4 columns; PoB names not placed: none
+animation: row size 146 -> 114, community schema gives 106, no old file: left as is (BROKEN)
+archnemesismods: row size 59 -> 63, community schema gives 59; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['Id=0.0']
+areainfluencedoodads: row size 69 -> 70, community schema gives 69; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['StatsKey=0.0', 'StatValue=0.3']
+atlaspassiveskillsubtrees: row size 116 -> 124, community schema gives 116; BYTE-ALIGNED: PoB columns dropped none, 8 unknown new bytes; weak matches ['IllustrationX=0.3', 'CounterX=0.3']
+audiocharacterclass: row size 8 -> 9, community schema gives 8; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches none
+awarddisplay: row size 104 -> 108, community schema gives 104; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['QuestFlag=0.3', 'SoundEffect=0.33']
+azmeriwoodsdusttype: row size 120 -> 144, 12 -> 11 columns; PoB names not placed: ['BaseItemType', 'UiArt']
+baseitemtypes: row size 360 -> 365, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 5 unknown new bytes; weak matches ['ItemVisualIdentityKey=0.21', 'VendorRecipeAchievement=0.3', 'Inflection=0.3', 'EquipAchievement=0.3', 'IdentifyAchievement=0.3', 'IdentifyMagicAchievement=0.3', 'FragmentBaseItemTypesKey=0.38', 'UncutGemSoundEffect=0.3', 'Achievement=0.3']
+beyondfactions: row size 24 -> 73, community schema gives 24; BYTE-ALIGNED: PoB columns dropped none, 49 unknown new bytes; weak matches ['Boss=0.0']
+breachstashtabsubstashgroup: row size 40 -> 32, 4 -> 4 columns; PoB names not placed: ['Group']
+brequelitemresourcevalues: row size 8 -> 24, community schema gives 8; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches none
+brequelpassivesubtrees: row size 56 -> 60, 4 -> 5 columns; PoB names not placed: ['Wombgift']
+buffdefinitions: row size 351 -> 367, community schema gives 351; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['MaxStat=0.03', 'CurrentStat=0.09', 'Visual=0.47', 'MinStat=0.12', 'MultiPartAchievement=0.3', 'PreloadGroup=0.3']
+bufftemplates: row size 139 -> 155, community schema gives 139; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['BuffDefinition=0.18', 'Visual=0.06']
+buffvisualorbtypes: row size 109 -> 111, 20 -> 19 columns; PoB names not placed: none
+buffvisuals: row size 319 -> 312, community schema gives unknown type, no old file: left as is (BROKEN)
+characteraudioevents: row size 175 -> 200, community schema gives 159, no old file: left as is (BROKEN)
+charactermeleeskills: row size 49 -> 48, 4 -> 3 columns; PoB names not placed: none
+characters: row size 640 -> 672, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 32 unknown new bytes; weak matches ['BaseMaxLife=0.3', 'BaseMaxMana=0.3', 'WeaponSpeed=0.3', 'MinDamage=0.3', 'MaxAttackDistance=0.3', 'Icon=0.3', 'StartingSkill=0.06', 'Description=0.41', 'StartSkillGem=0.09', 'CharacterSize=0.3', 'LevelUpEffect=0.0', 'Mirage=0.12', 'CloneImmobile=0.0', 'ReplicateClone=0.2', 'LightningClone=0.2', 'Clone=0.0', 'DoubleTwo=0.0', 'DarkExile=0.0', 'GhostArmMtx=0.0', 'BaseClass=0.11']
+completionnotifications: row size 116 -> 120, community schema gives 116; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['SoundEffect=0.43']
+coreleagues: row size 238 -> 254, community schema gives 238, no old file: left as is (BROKEN)
+craftingbenchoptions: row size 427 -> 206, community schema gives unknown type, no old file: left as is (BROKEN)
+currencyexchange: row size 55 -> 56, 7 -> 8 columns; PoB names not placed: none
+currencyitems: row size 209 -> 225, community schema gives 209; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['FullStack_BaseItemType=0.42', 'Possession_AchievementItem=0.3', 'ModifyMapsAchievements=0.3', 'ModifyContractsAchievements=0.3', 'CombineAchievements=0.3', 'IsGold=0.3']
+damagecalculationtypes: row size 688 -> 784, community schema gives 688; BYTE-ALIGNED: PoB columns dropped none, 96 unknown new bytes; weak matches ['PhysStats=0.2', 'FireStats=0.2', 'LightningStats=0.2', 'ColdStats=0.2', 'ChaosStats=0.2', 'CritChance=0.0', 'CritDamage=0.25', 'AlwaysCritFlag=0.0', 'NeverCritFlag=0.0', 'LuckySuppressFlag=0.14', 'SuppressEffect=0.14', 'IncStunDuration=0.33', 'MoreStunDuration=0.33', 'IncBlock=0.11', 'BlockLuckyFlag=0.2', 'IncEnemyReducedBlock=0.25', 'DeflectChance=0.17', 'DeflectPercent=0.17', 'DeflectLuckyFlag=0.17', 'GlobalKnockbackFlag=0.17', 'KnockbackOnCritlFlag=0.17', 'OffhandKnocbackChance=0.17', 'VirtualStatFlag=0.17', 'StunMultiplier=0.17', 'OffHandStunMultiplier=0.17', 'FakeHitType=0.17', 'EffectiveDoubleCritChance=0.17', 'InevitableCrit=0.0']
+destructivedamageeffects: row size 93 -> 157, community schema gives 93; BYTE-ALIGNED: PoB columns dropped none, 64 unknown new bytes; weak matches ['StatKey3=0.33']
+divinationcardart: row size 56 -> 88, community schema gives 56; BYTE-ALIGNED: PoB columns dropped none, 32 unknown new bytes; weak matches ['BaseItemTypesKey=0.0', 'VirtualFile=0.0', 'Influences=0.3']
+emote: row size 61 -> 59, 7 -> 7 columns; PoB names not placed: none
+endgamemapbiomes: row size 176 -> 164, community schema gives 160, no old file: left as is (BROKEN)
+endgamemapcontent: row size 109 -> 97, community schema gives 93, no old file: left as is (BROKEN)
+endgamemapcontentaddition: row size 118 -> 156, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 38 unknown new bytes; weak matches ['Id=0.38']
+endgamemapcontentvisualidentity: row size 40 -> 43, community schema gives 40, no old file: left as is (BROKEN)
+endgamemappins: row size 152 -> 200, community schema gives 168, no old file: left as is (BROKEN)
+endgamemaps: row size 239 -> 249, community schema gives 241, no old file: left as is (BROKEN)
+endgamequicktravelhubs: row size 116 -> 117, community schema gives 116; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['Description1=0.06', 'Description2=0.06']
+essencemods: row size 104 -> 105, community schema gives 104; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['Mod1=0.17', 'Mod2=0.06']
+expedition2olrothslegacyruneclient: row size 40 -> 56, community schema gives 40; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['Id=0.3', 'BaseItemType=0.0', 'UniqueName=0.0']
+expedition2recipes: row size 186 -> 201, 20 -> 20 columns; PoB names not placed: none
+expedition2runes: row size 108 -> 124, community schema gives 104, no old file: left as is (BROKEN)
+expeditionbalanceperlevel: row size 69 -> 73, 18 -> 19 columns; PoB names not placed: none
+extraterrainfeatures: row size 109 -> 101, 9 -> 9 columns; PoB names not placed: none
+fixedhideoutdoodadtypes: row size 81 -> 82, community schema gives 81; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['HideoutDoodadsKeys=0.39', 'WorldArea=0.3']
+fragmentstashtabsubstashgroup: row size 41 -> 33, 5 -> 5 columns; PoB names not placed: ['ParentTab']
+gameobjecttasksfromstats: row size 41 -> 42, community schema gives 41; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['Stat=0.0', 'GameObjectTask=0.42']
+gemeffects: row size 142 -> 146, community schema gives 142; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['Name=0.3', 'GrantedEffect=0.32', 'Description=0.15', 'HungryLoopMod=0.3', 'ItemColor=0.3']
+genericskillindicator: row size 132 -> 148, community schema gives 132; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['Stat=0.0', 'MiscAnimated=0.0']
+geometryattack: row size 338 -> 342, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['BuffDefinition=0.03', 'BuffVisual=0.33', 'MonsterVariety=0.3']
+geometryprojectiles: row size 100 -> 128, community schema gives 100; BYTE-ALIGNED: PoB columns dropped none, 28 unknown new bytes; weak matches ['Projectile=0.28']
+grantedeffects: row size 297 -> 298, 37 -> 38 columns; PoB names not placed: none
+grantedeffectsperlevel: row size 116 -> 120, community schema gives 116; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['CostMultiplier=0.3', 'CooldownBypassType=0.0', 'VaalSouls=0.3', 'VaalStoredUses=0.3', 'CooldownGroup=0.0', 'PvPDamageMultiplier=0.3', 'SoulGainPreventionDuration=0.3', 'AttackTime=0.3', 'SpiritReservation=0.3', 'ReservationMultiplier=0.3']
+grantedeffectstatsets: row size 101 -> 125, community schema gives 101; BYTE-ALIGNED: PoB columns dropped none, 24 unknown new bytes; weak matches ['LabelType=0.34']
+grantedeffectstatsetsperlevel: row size 185 -> 180, 17 -> 15 columns; PoB names not placed: none
+graphicalitemexchangeslot: row size 102 -> 103, 16 -> 17 columns; PoB names not placed: none
+graphicalitemreceptacle: row size 147 -> 148, community schema gives 147; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['HoverMessage=0.0', 'SoundEffect=0.33', 'ErrorMessage=0.0', 'Script=0.3', 'AreaName=0.2', 'Description=0.0']
+groundeffects: row size 235 -> 237, community schema gives 235; BYTE-ALIGNED: PoB columns dropped none, 2 unknown new bytes; weak matches ['BuffVisual1=0.02', 'BuffVisual2=0.02', 'MiscObject1=0.04', 'MiscObject2=0.09', 'BuffVisual3=0.09', 'Animation=0.14']
+heistnpcs: row size 244 -> 236, 20 -> 20 columns; PoB names not placed: ['HeistNPCsKey']
+hideoutdoodads: row size 180 -> 173, community schema gives 172, no old file: left as is (BROKEN)
+hideoutsalvagebenchinterfacevisuals: row size 48 -> 50, community schema gives 48, no old file: left as is (BROKEN)
+hudvisualsfromstat: row size 48 -> 65, community schema gives 48; BYTE-ALIGNED: PoB columns dropped none, 17 unknown new bytes; weak matches ['Stat=0.0']
+incubators: row size 81 -> 92, 8 -> 10 columns; PoB names not placed: none
+indicatorconditions: row size 92 -> 116, 13 -> 13 columns; PoB names not placed: none
+itemclasses: row size 149 -> 150, community schema gives unknown type, no old file: left as is (BROKEN)
+itemframetype: row size 131 -> 123, 15 -> 15 columns; PoB names not placed: none
+itemstances: row size 25 -> 17, 3 -> 3 columns; PoB names not placed: none
+itemtoggleable: row size 24 -> 25, community schema gives 24; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['BaseItemType=0.0']
+itemvisualeffect: row size 180 -> 196, community schema gives 180; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches none
+itemvisualidentity: row size 967 -> 1033, community schema gives 968, no old file: left as is (BROKEN)
+itemvisualsreplacedwithstat: row size 48 -> 64, community schema gives 48; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['BaseItemType=0.0', 'Stat=0.0', 'VisualIdentity=0.0']
+killstreakthresholds: row size 36 -> 84, community schema gives 36; BYTE-ALIGNED: PoB columns dropped none, 48 unknown new bytes; weak matches ['Kills=0.05', 'MonsterVarietiesKey=0.3', 'AchievementItemsKey=0.3']
+mapconnections: row size 112 -> 136, 9 -> 10 columns; PoB names not placed: ['RestrictedAreaText']
+mapcurrencyinventorylayout: row size 32 -> 24, 2 -> 2 columns; PoB names not placed: none
+mapdevices: row size 110 -> 126, community schema gives 110, no old file: left as is (BROKEN)
+mappins: row size 210 -> 226, community schema gives 202, no old file: left as is (BROKEN)
+microtransactioncategory: row size 64 -> 120, community schema gives 64; BYTE-ALIGNED: PoB columns dropped none, 56 unknown new bytes; weak matches none
+microtransactioncharacterportraitvariations: row size 16 -> 20, 1 -> 2 columns; PoB names not placed: none
+microtransactioncursorvariations: row size 36 -> 34, 3 -> 3 columns; PoB names not placed: none
+microtransactionportalvariations: row size 116 -> 102, 14 -> 14 columns; PoB names not placed: ['Id', 'MiscObjectDummy']
+microtransactionsocialframevariations: row size 28 -> 26, 3 -> 3 columns; PoB names not placed: ['Id']
+minimapicons: row size 38 -> 42, 9 -> 10 columns; PoB names not placed: none
+miniontype: row size 77 -> 109, community schema gives 77; BYTE-ALIGNED: PoB columns dropped none, 32 unknown new bytes; weak matches ['LimitStat=0.02', 'ActiveCountStat=0.01']
+miscbeams: row size 48 -> 52, community schema gives 48; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['MiscAnimated=0.05']
+misceffectpacks: row size 54 -> 58, community schema gives 54; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches none
+modeffectstats: row size 43 -> 42, 7 -> 6 columns; PoB names not placed: none
+monsterprojectileattack: row size 28 -> 27, 7 -> 6 columns; PoB names not placed: none
+monsterprojectilespell: row size 43 -> 42, 7 -> 6 columns; PoB names not placed: none
+monstervarieties: row size 1030 -> 1046, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped ['#128'], 24 unknown new bytes; weak matches ['BackItem=0.11', 'HelmetItem=0.3', 'KillRare=0.3', 'AchievementFlashback=0.3', 'AchievementTalisman=0.3', 'ModsPart1=0.3', 'ModsPart2=0.3', 'ModsEndgame=0.3', 'MultiPartAchievements=0.3', 'SinkEffect=0.3', 'SinkEffect=0.3', 'TauntGrantedEffect=0.09']
+mysteryboxes: row size 57 -> 73, 7 -> 9 columns; PoB names not placed: none
+npcaudio: row size 108 -> 236, community schema gives 108; BYTE-ALIGNED: PoB columns dropped none, 128 unknown new bytes; weak matches ['VolumePercentage=0.3']
+npcdialoguestyles: row size 201 -> 193, 24 -> 23 columns; PoB names not placed: none
+npcs: row size 199 -> 215, community schema gives 191, no old file: left as is (BROKEN)
+npctalk: row size 431 -> 483, community schema gives 423, no old file: left as is (BROKEN)
+npctalkdialoguetextaudio: row size 256 -> 304, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 48 unknown new bytes; weak matches ['QuestFlag4=0.3', 'QuestFlag5=0.3', 'Video=0.3', 'Script=0.3']
+npcvendordialogue: row size 64 -> 72, 6 -> 7 columns; PoB names not placed: none
+ongoingbuffvariations: row size 97 -> 113, community schema gives 97; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['ActiveSkill=0.0', 'BuffDefinition=0.05', 'BuffDefinition2=0.33']
+passivejewelradii: row size 20 -> 36, community schema gives 20; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches none
+passiveskills: row size 487 -> 500, 70 -> 76 columns; PoB names not placed: ['ReminderTexts']
+pet: row size 132 -> 131, 18 -> 17 columns; PoB names not placed: none
+preloadfromstats: row size 100 -> 132, community schema gives 100; BYTE-ALIGNED: PoB columns dropped none, 32 unknown new bytes; weak matches ['Stat=0.0', 'Object=0.3']
+questitems: row size 194 -> 198, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['BaseItemType=0.32', 'HelpText=0.15', 'Description=0.09', 'BuffVisual=0.1']
+questrewardoffers: row size 118 -> 122, community schema gives 118; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['RewardWindowTake=0.3', 'RewardWindowTitle=0.3']
+questrewards: row size 191 -> 208, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 17 unknown new bytes; weak matches ['QuestPart=0.46', 'BaseItemType=0.3', 'RewardItemLevel=0.4', 'QuestType=0.3', 'Reward=0.18']
+queststates: row size 208 -> 225, community schema gives 208; BYTE-ALIGNED: PoB columns dropped none, 17 unknown new bytes; weak matches ['MapPinsKey=0.08', 'SoundEffect=0.29']
+rarity: row size 48 -> 40, 9 -> 8 columns; PoB names not placed: none
+realms: row size 110 -> 102, 11 -> 11 columns; PoB names not placed: none
+ritualbalanceperlevel: row size 68 -> 88, 17 -> 22 columns; PoB names not placed: none
+rogueexiles: row size 344 -> 256, 23 -> 16 columns; PoB names not placed: ['SpawnChanceStats', 'VariationStat1', 'VariationStat2']
+sanctumpersistenteffects: row size 188 -> 172, 23 -> 23 columns; PoB names not placed: ['NextEffect', 'FirstEffect']
+shieldtypes: row size 24 -> 20, 3 -> 2 columns; PoB names not placed: none
+shoptag: row size 67 -> 51, 9 -> 9 columns; PoB names not placed: ['Category', 'Parent']
+shrines: row size 290 -> 298, community schema gives 290; BYTE-ALIGNED: PoB columns dropped none, 8 unknown new bytes; weak matches ['MonsterVarieties=0.14', 'MonsterVarietiesPlayer=0.14', 'Achievement=0.3', 'Description=0.04', 'Name=0.11', 'Mods=0.3', 'MonsterPacks=0.3', 'MapSpawnChanceStat=0.11', 'MapShrineEffectStat=0.14', 'ElementalShrineChanceStat=0.33']
+skillartvariations: row size 284 -> 316, community schema gives 284; BYTE-ALIGNED: PoB columns dropped none, 32 unknown new bytes; weak matches ['Stat=0.0', 'ArtVariationStat=0.33']
+skillgeminfo: row size 76 -> 64, 8 -> 6 columns; PoB names not placed: none
+skillmorphdisplay: row size 107 -> 90, 11 -> 9 columns; PoB names not placed: ['ActiveSkill']
+skillsurgeeffects: row size 111 -> 144, community schema gives 143, no old file: left as is (BROKEN)
+skillweaponeffects: row size 33 -> 34, community schema gives 33; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches none
+skillweaponeffectsartvariations: row size 40 -> 32, 3 -> 4 columns; PoB names not placed: none
+statdescriptionfunctions: row size 16 -> 17, community schema gives 16; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches none
+statistictrackingmicrotransactionsstatistics: row size 91 -> 92, 12 -> 13 columns; PoB names not placed: none
+strongboxes: row size 94 -> 95, 10 -> 11 columns; PoB names not placed: none
+tablemonsterspawners: row size 166 -> 191, community schema gives unknown type, no old file: left as is (BROKEN)
+tencentautolootpetcurrencies: row size 33 -> 44, community schema gives unknown type; BYTE-ALIGNED: PoB columns dropped none, 11 unknown new bytes; weak matches ['BaseItemTypesKey=0.06']
+tencentautolootpetcurrenciesexcludable: row size 16 -> 45, community schema gives 16; BYTE-ALIGNED: PoB columns dropped none, 29 unknown new bytes; weak matches none
+topologies: row size 68 -> 69, community schema gives 68; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches none
+tormentspirits: row size 368 -> 388, community schema gives 384, no old file: left as is (BROKEN)
+tutorial: row size 96 -> 97, community schema gives 96; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['ClientString=0.49']
+ultimatumencountertypes: row size 50 -> 59, 6 -> 9 columns; PoB names not placed: none
+ultimatummodifiers: row size 235 -> 292, community schema gives unknown type, no old file: left as is (BROKEN)
+ultimatumwagertypes: row size 38 -> 42, 5 -> 6 columns; PoB names not placed: none
+uniquechests: row size 178 -> 194, community schema gives 178; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches ['WordsKey=0.0', 'AppearanceChestsKey=0.3', 'ChestsKey=0.32', 'Achievement=0.3', 'RequiredMapStat=0.33']
+virtualstatcontextflags: row size 12 -> 28, community schema gives 12; BYTE-ALIGNED: PoB columns dropped none, 16 unknown new bytes; weak matches none
+visualpinproperties: row size 83 -> 87, community schema gives 83; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches none
+wieldableclasses: row size 406 -> 410, community schema gives 406; BYTE-ALIGNED: PoB columns dropped none, 4 unknown new bytes; weak matches ['Damage=0.04', 'CritChance=0.13', 'MinPhys=0.04', 'MaxPhys=0.04', 'MinFire=0.09', 'MaxFire=0.09', 'MinCold=0.09', 'MaxCold=0.09', 'MinLightning=0.09', 'MaxLightning=0.09', 'MinChaos=0.14', 'MaxChaos=0.14', 'CritMulti=0.2', 'FireDamage=0.06', 'ColdDamage=0.06', 'MeleeRange=0.05', 'ElementalDamage=0.17']
+worldarealeaguechances: row size 112 -> 120, community schema gives 116, no old file: left as is (BROKEN)
+worlddescriptionbutton: row size 65 -> 66, community schema gives 65; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['Sound1=0.17', 'Sound2=0.2']
+worldscreenmappindialogue: row size 36 -> 37, community schema gives 36; BYTE-ALIGNED: PoB columns dropped none, 1 unknown new bytes; weak matches ['Id=0.05']

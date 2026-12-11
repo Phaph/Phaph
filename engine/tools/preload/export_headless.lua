@@ -197,9 +197,63 @@ local function addMissingTemplates()
 	print(string.format("AUTO_TEMPLATES: added %d granted effects to other.txt (list: Export/auto_templates_added.txt)", #added))
 end
 
+-- Also with AUTO_TEMPLATES=1: drop template blocks the new game files no longer have (a #skill whose granted effect
+-- is gone, or a #set whose stat set is gone), because skills.lua crashes on them. Listed in templates_pruned.txt.
+local function pruneTemplates()
+	local GE, SS, SSPL = dat("GrantedEffects"), dat("GrantedEffectStatSets"), dat("GrantedEffectStatSetsPerLevel")
+	local function setOk(id)
+		local row = SS:GetRow("Id", id)
+		return row ~= nil and SSPL:GetRowList("GrantedEffectStatSets", row) ~= nil
+	end
+	local pruned = { }
+	for _, f in ipairs({ "act_str", "act_dex", "act_int", "other", "minion", "spectre", "sup_str", "sup_dex", "sup_int" }) do
+		local path = "Skills/" .. f .. ".txt"
+		local out, block, changed = { }, nil, false
+		for line in io.lines(path) do
+			local id = line:match("^#skill (%S+)")
+			if id then block = { id = id, lines = { }, sets = 0, seen = 0, dropSet = false } end
+			if block then
+				local setId = line:match("^#set (%S+)")
+				if setId then
+					block.seen = block.seen + 1
+					block.dropSet = not setOk(setId)
+					if block.dropSet then table.insert(pruned, f .. ": #set " .. setId .. " (skill " .. block.id .. ")")
+					else block.sets = block.sets + 1 end
+				end
+				if line:match("^#skillEnd") then block.dropSet = false end
+				if not block.dropSet then table.insert(block.lines, line) end
+				if line:match("^#skillEnd") then
+					if GE:GetRow("Id", block.id) and (block.sets > 0 or block.seen == 0) then
+						for _, l in ipairs(block.lines) do table.insert(out, l) end
+					else
+						table.insert(pruned, f .. ": #skill " .. block.id)
+						changed = true
+					end
+					block = nil
+				elseif block.dropSet then changed = true end
+			else
+				table.insert(out, line)
+			end
+		end
+		if block then for _, l in ipairs(block.lines) do table.insert(out, l) end end
+		if changed then
+			local h = io.open(path, "w")
+			h:write(table.concat(out, "\n"), "\n")
+			h:close()
+		end
+	end
+	local h = io.open("templates_pruned.txt", "w")
+	h:write(table.concat(pruned, "\n"), "\n")
+	h:close()
+	print(string.format("PRUNE_TEMPLATES: dropped %d skill blocks or sets gone from the game files (templates_pruned.txt)",
+		#pruned))
+end
+
 local failed = 0
 for _, s in ipairs(scripts) do
 	if s == "skills" and os.getenv("AUTO_TEMPLATES") == "1" then
+		local perr = PCall(pruneTemplates)
+		if perr then print("PRUNE_TEMPLATES FAILED: " .. tostring(perr)) end
 		local err = PCall(addMissingTemplates)
 		if err then print("AUTO_TEMPLATES FAILED: " .. tostring(err)) end
 	end

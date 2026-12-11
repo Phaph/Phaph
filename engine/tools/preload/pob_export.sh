@@ -17,16 +17,21 @@ mkdir -p "$WORK/ggpk" "$WORK/out"
 cp "$HERE/ggfiles.mjs" "$HERE/export_headless.lua" "$WORK/"
 dock() { MSYS_NO_PATHCONV=1 docker run --rm -v "$GAME:/game/Path of Exile 2:ro" -v "$WORK:/work" -w /work node:20-alpine "$@"; }
 [ -d "$WORK/node_modules/pathofexile-dat" ] || dock sh -c 'npm i --silent pathofexile-dat@latest'
+# SPEC=<file>: use this spec.lua instead of PoB's (e.g. from respec.py, for a game version PoB has no layout for yet).
+# SKIP_EXTRACT=1: reuse $WORK/ggpk from an earlier run.
+if [ -n "${SPEC:-}" ]; then cp "$SPEC" "$WORK/spec_override.lua"; else rm -f "$WORK/spec_override.lua"; fi
+if [ "${SKIP_EXTRACT:-0}" = 1 ]; then echo "== reuse $WORK/ggpk"; else
 echo "== extract exporter inputs (tables, stat descriptions, .ot, .it)"
 dock node ggfiles.mjs extract "/game/Path of Exile 2" ggpk \
   '^(data/balance/[^/]+\.datc64|data/statdescriptions/(specific_skill_stat_descriptions/)?([^/]+/)?[^/]+\.csd|metadata/(monsters|characters)/.*\.ot|metadata/items/.*\.it)$'
+fi
 echo "== run PoB's exporter headless in $BASE"
 MSYS_NO_PATHCONV=1 docker run --rm -e AUTO_TEMPLATES="${AUTO_TEMPLATES:-1}" -v "$WORK:/work" "$BASE" sh -c '
   P=/app/engine/vendor/PathOfBuilding-PoE2
-  cp -r $P /tmp/pob && cd /tmp/pob/src/Export && cp -r /work/ggpk/. ./ggpk/ && cp /work/export_headless.lua .
+  cp -r $P /tmp/pob && cd /tmp/pob/src/Export && cp -r /work/ggpk/. ./ggpk/ && cp /work/export_headless.lua . && { [ ! -f /work/spec_override.lua ] || cp /work/spec_override.lua spec.lua; }
   LUA_PATH="../../runtime/lua/?.lua;../../runtime/lua/?/init.lua;;" LUA_CPATH="/app/engine/vendor/?.so;;" \
     timeout 1500 /app/engine/vendor/LuaJIT/src/luajit export_headless.lua ./ggpk > /work/out/export_log.txt 2>&1 || true
-  grep -E "^SCRIPT|^AUTO_TEMPLATES" /work/out/export_log.txt; cp auto_templates_added.txt /work/out/ 2>/dev/null || true
+  grep -E "^SCRIPT|^AUTO_TEMPLATES|^PRUNE_TEMPLATES" /work/out/export_log.txt; cp auto_templates_added.txt templates_pruned.txt /work/out/ 2>/dev/null || true
   cd /tmp/pob/src
   X="-x specific_skill_stat_descriptions"
   diff -r $X $P/src/Data Data > /work/out/data_diff.txt || true
