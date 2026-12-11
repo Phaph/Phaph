@@ -6795,12 +6795,166 @@
   },
   "Assassin": {
    "class": "Shadow",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2884652,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1765070,
+     "spec": {
+      "name": "Plasma Blast Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
+     "score": 1521314,
+     "spec": {
+      "name": "Supercharged Slam Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Supercharged Slam",
+      "weapon_type": "Two Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1066092,
+     "spec": {
+      "name": "Rain of Arrows Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2884652.0404017684,
+     "dps": 3430448.7307529,
+     "boss": 3430448.7307529,
+     "clear": 2425693.5600281605
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2532549.907163404,
+     "dps": 3011726.3686982,
+     "boss": 3011726.3686982,
+     "clear": 2129612.138384834
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1765070.443621,
+     "dps": 1765070.443621,
+     "boss": 1765070.443621,
+     "clear": 1765070.443621
+    },
+    {
+     "skill": "Supercharged Slam",
+     "weapon_type": "Two Hand Mace",
+     "score": 1521313.58186541,
+     "dps": 1809156.93570462,
+     "boss": 1809156.93570462,
+     "clear": 1279267.1374674118
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1066092.283364574,
+     "dps": 488521.8997219,
+     "boss": 488521.8997219,
+     "clear": 2326513.4220113666
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 961732.7335753235,
+     "dps": 1106842.1366392,
+     "boss": 1106842.1366392,
+     "clear": 835647.4877607283
+    },
+    {
+     "skill": "Sunder",
+     "weapon_type": "One Hand Mace",
+     "score": 947185.8819306587,
+     "dps": 1071772.8648919,
+     "boss": 1071772.8648919,
+     "clear": 837081.3670667508
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 693672.3646308028,
+     "dps": 798335.93616099,
+     "boss": 798335.93616099,
+     "clear": 602730.4141742353
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Wand",
+     "score": 394700.4743210153,
+     "dps": 410329.478102325,
+     "boss": 410329.478102325,
+     "clear": 379666.7623045718
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Wand",
+     "score": 380073.45657992596,
+     "dps": 397144.7890632,
+     "boss": 397144.7890632,
+     "clear": 363735.93806269165
+    },
+    {
+     "skill": "Ember Fusillade",
+     "weapon_type": "Wand",
+     "score": 272146.7292199501,
+     "dps": 277609.079256205,
+     "boss": 277609.079256205,
+     "clear": 266791.8586220425
+    }
+   ],
+   "search_seconds": 1123
   }
  },
  "pob_version": "0.24.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-11 16:03:39"
+ "updated": "2026-12-11 16:12:31"
 }
