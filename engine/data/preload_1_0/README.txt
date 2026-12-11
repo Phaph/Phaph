@@ -72,3 +72,12 @@ Check 2: 2026-12-11 06:56 UTC (resumed 06:55 UTC): still buildid 26744644 (0.5),
   dev9749; 395 skills, 567 supports (568 on dev9749: Empowered Sparks II), 1528 bases, 441 uniques, 10 classes.
 - 1.0 ascendancies in PoB dev's 1_0 tree: Assassin, Infiltrator, Knight, Master at Arms (+ the old ones).
 - Steam: the manifest was touched at ~07:13 UTC (download counters reset) but buildid is still 26744644 (0.5).
+
+AUTO_TEMPLATES, 07:50 UTC: PoB's skills.lua only exports skills listed in its hand-kept templates, so new 1.0 gems
+would be dropped. export_headless.lua (AUTO_TEMPLATES=1, pob_export.sh default) adds every gem from skillGemList's
+SkillGemsExport.txt that no template lists, with #flags from its skill types, to other.txt. PROVISIONAL: no statMap,
+so only stats PoB's generic stat map knows count (base damage, multiplier, speed, cost do).
+- On 0.5: 107 granted effects added; image own05auto: preflight ok (0 errors, 5 warnings), 431 skills / 606 supports
+  (dev9749: 395 / 568). Smoke (engine/tools/preload/smoke_new_classes.py, level 90, one rare weapon, no tree):
+  Infiltrator Spinning Inferno (not in PoB, auto-added) 200.6 DPS; Master at Arms Sword Slash 459.9; Knight
+  Boneshatter 575.8; Assassin Dagger Stab (dagger) no output, not looked into.

@@ -7,6 +7,7 @@
 # Scripts that can't run headless: assets (icons, needs bun_extract_file.exe) and passivetree (GIMP); the tree comes
 # from the base image's PoB. Checked on 0.5.5h (2026-12-11): 22 of 24 scripts ok, Data diff vs PoB's shipped data
 # 6 files / 103 lines (real 0.5.5h changes + one gem PoB added by hand).
+# AUTO_TEMPLATES=1 (default): gems no PoB template lists get a generated entry (export_headless.lua), PROVISIONAL.
 set -euo pipefail
 GAME="${GAME:-D:/SteamLibrary/steamapps/common/Path of Exile 2}"
 WORK=$1; BASE=${2:-poe2-optimizer:dev9749}; TAG=${3:-poe2-optimizer:own10}
@@ -20,12 +21,12 @@ echo "== extract exporter inputs (tables, stat descriptions, .ot, .it)"
 dock node ggfiles.mjs extract "/game/Path of Exile 2" ggpk \
   '^(data/balance/[^/]+\.datc64|data/statdescriptions/(specific_skill_stat_descriptions/)?([^/]+/)?[^/]+\.csd|metadata/(monsters|characters)/.*\.ot|metadata/items/.*\.it)$'
 echo "== run PoB's exporter headless in $BASE"
-MSYS_NO_PATHCONV=1 docker run --rm -v "$WORK:/work" "$BASE" sh -c '
+MSYS_NO_PATHCONV=1 docker run --rm -e AUTO_TEMPLATES="${AUTO_TEMPLATES:-1}" -v "$WORK:/work" "$BASE" sh -c '
   P=/app/engine/vendor/PathOfBuilding-PoE2
   cp -r $P /tmp/pob && cd /tmp/pob/src/Export && cp -r /work/ggpk/. ./ggpk/ && cp /work/export_headless.lua .
   LUA_PATH="../../runtime/lua/?.lua;../../runtime/lua/?/init.lua;;" LUA_CPATH="/app/engine/vendor/?.so;;" \
     timeout 1500 /app/engine/vendor/LuaJIT/src/luajit export_headless.lua ./ggpk > /work/out/export_log.txt 2>&1 || true
-  grep "^SCRIPT" /work/out/export_log.txt
+  grep -E "^SCRIPT|^AUTO_TEMPLATES" /work/out/export_log.txt; cp auto_templates_added.txt /work/out/ 2>/dev/null || true
   cd /tmp/pob/src
   X="-x specific_skill_stat_descriptions"
   diff -r $X $P/src/Data Data > /work/out/data_diff.txt || true

@@ -136,8 +136,73 @@ if #scripts == 0 then
 		if s ~= "statdesc" then scripts[#scripts + 1] = s end
 	end
 end
+-- AUTO_TEMPLATES=1: PoB's skills.lua only exports granted effects listed in its hand-kept templates
+-- (Export/Skills/act_*.txt, sup_*.txt, other.txt, minion.txt, spectre.txt), so gems PoB doesn't know yet (new 1.0
+-- gems) would be dropped. Before "skills" runs, take every gem block from skillGemList's SkillGemsExport.txt whose
+-- #skill id no template lists, fill #flags from the skill's types, and add the blocks to other.txt. PROVISIONAL:
+-- no statMap, so only stats PoB's generic SkillStatMap knows do anything.
+local TYPE_FLAGS = { Attack = "attack", Spell = "spell", Melee = "melee", Projectile = "projectile", Area = "area",
+	Duration = "duration", Minion = "minion", SummonsTotem = "totem", Warcry = "warcry", Chains = "chaining",
+	Aura = "aura", Buff = "buff", AppliesCurse = "curse" }
+local function addMissingTemplates()
+	local known = { }
+	for _, f in ipairs({ "act_str", "act_dex", "act_int", "other", "minion", "spectre", "sup_str", "sup_dex", "sup_int" }) do
+		for line in io.lines("Skills/" .. f .. ".txt") do
+			local id = line:match("^#skill (%S+)")
+			if id then known[id] = true end
+		end
+	end
+	local blocks, cur = { }, nil
+	for line in io.lines("Skills/SkillGemsExport.txt") do
+		local id = line:match("^#skill (%S+)")
+		if id then cur = { id = id, lines = { } } end
+		if cur then
+			table.insert(cur.lines, line)
+			if line:match("^#skillEnd") then
+				if not known[cur.id] then table.insert(blocks, cur); known[cur.id] = true end
+				cur = nil
+			end
+		end
+	end
+	if #blocks == 0 then print("AUTO_TEMPLATES: every gem is in PoB's templates") return end
+	local added = { }
+	for _, b in ipairs(blocks) do
+		local flags = { }
+		local granted = dat("GrantedEffects"):GetRow("Id", b.id)
+		if granted and granted.ActiveSkill then
+			for _, t in ipairs(granted.ActiveSkill.SkillTypes or { }) do
+				local f = TYPE_FLAGS[t.Id]
+				if f and not flags[f] then flags[f] = true; table.insert(flags, f) end
+			end
+		end
+		for i, line in ipairs(b.lines) do
+			if line == "#flags" then b.lines[i] = "#flags " .. table.concat(flags, " ") end
+		end
+		table.insert(added, b.id)
+	end
+	-- other.txt ends with the closing "end" of its function: put the new blocks before it
+	local lines = { }
+	for line in io.lines("Skills/other.txt") do table.insert(lines, line) end
+	local last = #lines
+	while last > 0 and not lines[last]:match("^end") do last = last - 1 end
+	local out = io.open("Skills/other.txt", "w")
+	for i = 1, last - 1 do out:write(lines[i], "\n") end
+	out:write("-- AUTO_TEMPLATES (PROVISIONAL, phaph export_headless.lua): gems no PoB template listed\n")
+	for _, b in ipairs(blocks) do out:write(table.concat(b.lines, "\n"), "\n\n") end
+	for i = last, #lines do out:write(lines[i], "\n") end
+	out:close()
+	local f = io.open("auto_templates_added.txt", "w")
+	f:write(table.concat(added, "\n"), "\n")
+	f:close()
+	print(string.format("AUTO_TEMPLATES: added %d granted effects to other.txt (list: Export/auto_templates_added.txt)", #added))
+end
+
 local failed = 0
 for _, s in ipairs(scripts) do
+	if s == "skills" and os.getenv("AUTO_TEMPLATES") == "1" then
+		local err = PCall(addMissingTemplates)
+		if err then print("AUTO_TEMPLATES FAILED: " .. tostring(err)) end
+	end
 	local t0 = os.clock()
 	local err = PLoadModule("Scripts/" .. s .. ".lua")
 	if err then
