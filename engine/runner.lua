@@ -1834,6 +1834,12 @@ for _, vars in pairs(AILMENT_VARS) do for _, v in ipairs(vars) do table.insert(M
 -- applying it with chance c. Sure every hit (c >= 100%): up min(1, n). Otherwise up 1 - (1 - c)^n, the chance that at
 -- least one of the last n hits applied it. Before 2026-12-10 this was c x n (the expected applications per duration),
 -- which called a 23% shock at 0.58 casts/s and 8 s "up 100%" (really ~70%): Skyfall Infernalist got Shocked for free.
+-- Hits landing per second, as PoB prices ailments (CalcOffence: HitChance x (HitSpeed or Speed) x DpsMultiplier): a
+-- skill that hits several times per use (DpsMultiplier > 1) gets a chance on every hit.
+local function hitRate(src)
+	return math.min(src.HitChance or 100, 100) / 100 * (src.HitSpeed or src.Speed or 0) * (src.DpsMultiplier or 1)
+end
+
 local function ailmentUptime(chancePct, speed, duration)
 	local c, n = math.min((chancePct or 0) / 100, 1), (speed or 0) * (duration or 0)
 	if c <= 0 or n <= 0 then return 0 end
@@ -1873,7 +1879,8 @@ function handlers.ailment_rates(cmd)
 		local chance = hand[a .. "ChancePerHit"] or hand[a .. "ChanceOnHit"] or hand[a .. "Chance"]
 			or out[a .. "ChancePerHit"] or out[a .. "ChanceOnHit"] or out[a .. "Chance"] or 0
 		local duration = hand[a .. "Duration"] or out[a .. "Duration"] or AILMENT_DEFAULT_DURATION[a]
-		res.ailments[a] = { chance = chance, duration = duration, uptime = ailmentUptime(chance, hand.Speed or out.Speed or 0, duration) }
+		res.ailments[a] = { chance = chance, duration = duration, uptime = ailmentUptime(chance, hitRate(hand.Speed and hand or out), duration),
+			hits_per_sec = hitRate(hand.Speed and hand or out) }
 	end
 	if cmd.debug then
 		res.keys = {}
@@ -1928,9 +1935,9 @@ function handlers.auto_config(cmd)
 			local uptime, rate = 0, 0
 			for _, src in ipairs({ out, minion }) do
 				local chance = src[ailment .. "ChancePerHit"] or src[ailment .. "ChanceOnHit"] or 0
-				local perSec = chance / 100 * (src.Speed or 0)
+				local perSec = chance / 100 * hitRate(src)
 				local duration = src[ailment .. "Duration"] or AILMENT_DEFAULT_DURATION[ailment]
-				local up = ailmentUptime(chance, src.Speed or 0, duration)
+				local up = ailmentUptime(chance, hitRate(src), duration)
 				if up > uptime then uptime, rate = up, perSec end
 			end
 			if uptime >= 0.9 then

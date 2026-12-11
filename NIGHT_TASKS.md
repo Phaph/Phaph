@@ -1114,7 +1114,12 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        skill hitting several times per use gets more chances than counted (old and new rule alike), so for multi-hit
        skills the new rule may be too strict. Not checked: a hits-per-use field in PoB output. Suites latest 297, pobdev 297
        passed; LIVE as engine 2026-12-11.1.
-   Left: multi-hit skills' ailment rate (see caveat); why the 0.23.1 crafter/setup search misses this build (worth ~2.4x on Skyfall; next step: craft gear for the
+       01:10 UTC 12-11 CAVEAT FIXED: ailment hits/s now = HitChance x (HitSpeed or Speed) x DpsMultiplier, as PoB prices
+       ailments itself (CalcOffence 'hitRate'); ailment_rates returns hits_per_sec. vs the original c x n rule on 171 saved
+       builds (uptime_fix_saved_builds_hitrate.txt): 151 same, 20 lose a condition (10 lose DPS x0.68-x0.97, 7 of them
+       Shock), 2 GAIN Poison (DPS effect not measured). Suites latest 297, pobdev 297 passed; LIVE as engine 2026-12-11.2.
+       Not changed: combo_scan.py (Lodestone tool) still uses speed x hit chance without DpsMultiplier.
+   Left: why the 0.23.1 crafter/setup search misses this build (worth ~2.4x on Skyfall; next step: craft gear for the
    latest spec on both PoBs and diff the base candidates); Spellslinger kept with 0 DPS; decide PoB's trigger DPS vs ours
    on real builds (on the 1.0 PoB).
 

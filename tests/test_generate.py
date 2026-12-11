@@ -96,12 +96,13 @@ def test_ailment_uptime_is_a_share_of_time_not_expected_applications(pob):
     r = pob.send("ailment_rates")
     checked = 0
     for name, a in r["ailments"].items():
-        c, n = min(a["chance"] / 100, 1), r["speed"] * a["duration"]
+        c, n = min(a["chance"] / 100, 1), a["hits_per_sec"] * a["duration"]
         want = 0 if c <= 0 or n <= 0 else min(n, 1) if c >= 1 else 1 - (1 - c) ** n
         assert a["uptime"] == pytest.approx(want, abs=1e-6), name
         assert a["uptime"] <= 1
         checked += c > 0
     assert checked, "Rake should have some ailment chance to check"
+    assert r["ailments"]["Bleed"]["hits_per_sec"] > 0
 
 
 def test_spirit_adds_a_buff_within_budget(pob, monk, catalog):

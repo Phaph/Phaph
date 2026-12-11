@@ -23,6 +23,8 @@ for f, label, code in builds:
             p.load_code(code); p.auto_config("bossing")
             new = dps(p.calc(F)); r = p.send("ailment_rates")
             lost = [a for a, x in r["ailments"].items() if x["chance"] / 100 * r["speed"] * x["duration"] >= 0.9 and x["uptime"] < 0.9]
+            gained = [a for a, x in r["ailments"].items() if x["chance"] / 100 * r["speed"] * x["duration"] < 0.9 and x["uptime"] >= 0.9]
+            if gained: print(f"GAIN  {f:<28} {label} {gained}", flush=True)
             if not lost:
                 print(f"same  {f:<28} {label}", flush=True); continue
             p.set_config(**{v: True for a in lost for v in VARS[a]})
