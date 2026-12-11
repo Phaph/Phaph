@@ -1,4 +1,14 @@
 # START HERE (handoff, updated 2026-11-22 evening)
+- **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
+  18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
+  every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
+  gems, not worth switching); watcher's dev_d6633d64 pipeline running (preflight ok, 0 errors, 180 new skills; stages
+  only); prov stopped (0.5 data), **prov10** (port 8003, image poe2-optimizer:prov10img = PoB d6633d64, 9g, 1 job)
+  building 9 theory + 9 own10 rebuilds (old guide stays listed until its rebuild is done). Tree viewer bug (Kyle saw
+  gaps, no ascendancy): PoB ships 1_0 as tree.lua only; tree.py converts it (3a1d.. commit, suite pending before
+  deploy; live hot-fixed ~18:40 UTC by copying tree.json into the container — my commit message says "19:40 UTC",
+  that was the Berlin clock); index/tree pages load the build's own tree version + cache-buster (PAGE 2026-12-11.4).
+  Kyle confirmed fixed. Shockburst Rounds removed in 1.0 -> off /top-builds (REMOVED_1_0 in top_builds.py).
 - **12-11 18:05 UTC: OUT OF MEMORY (my mistake).** prov (JOB_WORKERS=2, no memory cap; a guide runs 7 stage PoB
   processes at once) reached 16.8 of 23 GB, so 3 of the first 6 rel_v0.25.0 baselines died ("PoB process exited",
   "Broken pipe") and the first 4 theory guides failed the same way. The suite had passed (302 passed, 2 skipped,
