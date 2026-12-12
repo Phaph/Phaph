@@ -248,19 +248,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "d86621326b5d43bfbe4a6356c1482a17",
+   "job": "0238ca7d4b144817a36627bad789692e",
    "status": "imported",
-   "link": "/?b=d86621326b5d43bfbe4a6356c1482a17",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 7702084,
-   "clear_dps": 6696797,
-   "ehp": 26535,
-   "replaced_by": {
-    "job": "265fee93f2f74735b477457b4a25d3ff",
-    "builder": "prov10",
-    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=0238ca7d4b144817a36627bad789692e",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1091220,
+   "clear_dps": 949316,
+   "ehp": 44927
   },
   "Plasma Blast | Knight | Crossbow": {
    "spec": {
@@ -1127,7 +1122,67 @@
    "boss_dps": 444915,
    "clear_dps": 766093,
    "ehp": 42822
+  },
+  "Arohongui's Bloodmoon | Infiltrator | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Infiltrator",
+    "class": "Shadow",
+    "ascendancy": "Infiltrator",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "37277a636c0a4688ab44ad84c2aafa2a",
+   "status": "imported",
+   "link": "/?b=37277a636c0a4688ab44ad84c2aafa2a",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 2372691,
+   "clear_dps": 998770,
+   "ehp": 17103
+  },
+  "Bonestorm | Infiltrator | Wand": {
+   "spec": {
+    "name": "Bonestorm Infiltrator",
+    "class": "Shadow",
+    "ascendancy": "Infiltrator",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "eea3cd01dc8b4c058e20e708337433b3",
+   "status": "imported",
+   "link": "/?b=eea3cd01dc8b4c058e20e708337433b3",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 945112,
+   "clear_dps": 1586002,
+   "ehp": 12083
+  },
+  "Bonestorm | Titan | Wand": {
+   "spec": {
+    "name": "Bonestorm Titan",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "4c20eeb8a78640ca9dc8985b7e8f52a6",
+   "status": "imported",
+   "link": "/?b=4c20eeb8a78640ca9dc8985b7e8f52a6",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 1191462,
+   "clear_dps": 1334053,
+   "ehp": 13506
   }
  },
- "updated": "2026-12-12 13:50 UTC"
+ "updated": "2026-12-12 14:00 UTC"
 }
