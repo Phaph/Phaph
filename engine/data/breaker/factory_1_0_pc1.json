@@ -5200,12 +5200,163 @@
   },
   "Ritualist": {
    "class": "Huntress",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2760175,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1457088,
+     "spec": {
+      "name": "Plasma Blast Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1425832,
+     "spec": {
+      "name": "Bonestorm Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 981140,
+     "spec": {
+      "name": "Earthquake Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Earthquake",
+      "weapon_type": "One Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2760175.2200970575,
+     "dps": 2761430.1048777243,
+     "boss": 2761430.1048777243,
+     "clear": 2758920.905577362
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1910236.3554862193,
+     "dps": 1910851.0604795697,
+     "boss": 1910851.0604795697,
+     "clear": 1909621.8482383848
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1457088.4880454,
+     "dps": 1457088.4880454,
+     "boss": 1457088.4880454,
+     "clear": 1457088.4880454
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1425832.280607091,
+     "dps": 1271757.10059671,
+     "boss": 1271757.10059671,
+     "clear": 1598573.8876294328
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 981140.0367448165,
+     "dps": 1129177.6776441,
+     "boss": 1129177.6776441,
+     "clear": 852510.451421648
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 938106.3547228846,
+     "dps": 429874.13538354,
+     "boss": 429874.13538354,
+     "clear": 2047212.1031107649
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 733705.7535872641,
+     "dps": 735930.2111471,
+     "boss": 735930.2111471,
+     "clear": 731488.0197783499
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 644151.5266233823,
+     "dps": 741343.23097924,
+     "boss": 741343.23097924,
+     "clear": 559701.8653601944
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 471438.8237677298,
+     "dps": 648575.04586383,
+     "boss": 648575.04586383,
+     "clear": 342681.3380701106
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 317375.1060219184,
+     "dps": 327365.330774592,
+     "boss": 327365.330774592,
+     "clear": 307689.7534753908
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 203939.9071679109,
+     "dps": 222138.59786226,
+     "boss": 222138.59786226,
+     "clear": 187232.14306703
+    }
+   ],
+   "search_seconds": 1019
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 08:28:06"
+ "updated": "2026-12-12 08:32:38"
 }

@@ -6807,12 +6807,166 @@
   },
   "Assassin": {
    "class": "Shadow",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 3495919,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2347984,
+     "spec": {
+      "name": "Bonestorm Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1765070,
+     "spec": {
+      "name": "Plasma Blast Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1066092,
+     "spec": {
+      "name": "Rain of Arrows Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 3495919.038722097,
+     "dps": 3497661.4225907265,
+     "boss": 3497661.4225907265,
+     "clear": 3494177.5228338633
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2347983.583703734,
+     "dps": 1914996.3315901798,
+     "boss": 1914996.3315901798,
+     "clear": 2878870.741629205
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2347197.852207578,
+     "dps": 2347837.5194410626,
+     "boss": 2347837.5194410626,
+     "clear": 2346558.3592511313
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1765070.443621,
+     "dps": 1765070.443621,
+     "boss": 1765070.443621,
+     "clear": 1765070.443621
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1066092.283364574,
+     "dps": 488521.8997219,
+     "boss": 488521.8997219,
+     "clear": 2326513.4220113666
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 961732.7335753235,
+     "dps": 1106842.1366392,
+     "boss": 1106842.1366392,
+     "clear": 835647.4877607283
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 939980.7638274898,
+     "dps": 942500.760942805,
+     "boss": 942500.760942805,
+     "clear": 937467.5045162425
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 693672.3646308028,
+     "dps": 798335.93616099,
+     "boss": 798335.93616099,
+     "clear": 602730.4141742353
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 585095.4238264504,
+     "dps": 736679.34799074,
+     "boss": 736679.34799074,
+     "clear": 464702.39177514816
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 424246.56201850355,
+     "dps": 443272.97615853,
+     "boss": 443272.97615853,
+     "clear": 406036.8104193903
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 376163.90560739214,
+     "dps": 387473.97079604096,
+     "boss": 387473.97079604096,
+     "clear": 365183.97246428096
+    }
+   ],
+   "search_seconds": 1008
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 08:28:11"
+ "updated": "2026-12-12 08:32:41"
 }
