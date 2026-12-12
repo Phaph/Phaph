@@ -105,10 +105,15 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "6010c4a6c76e4dff940c93eb4d9d6b32",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 10:13 UTC"
+   "submitted": "2026-12-12 10:13 UTC",
+   "link": "/?b=6010c4a6c76e4dff940c93eb4d9d6b32",
+   "engine": "2026-12-12.4",
+   "boss_dps": 338198,
+   "clear_dps": 167361,
+   "ehp": 14850
   },
   "Stampede | Invoker | One Hand Mace": {
    "spec": {
@@ -121,7 +126,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "8bb423e7e5a7419f87e9a2ad94e83187",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-12 10:13 UTC"
@@ -635,7 +640,27 @@
    "boss_dps": 1360265,
    "clear_dps": 1226156,
    "ehp": 18957
+  },
+  "Arohongui's Bloodmoon | Deadeye | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Deadeye",
+    "class": "Ranger",
+    "ascendancy": "Deadeye",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "c055756b84d04a0ab0e155f52c5327bf",
+   "status": "imported",
+   "link": "/?b=c055756b84d04a0ab0e155f52c5327bf",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 485157,
+   "clear_dps": 452337,
+   "ehp": 15386
   }
  },
- "updated": "2026-12-12 12:10 UTC"
+ "updated": "2026-12-12 12:20 UTC"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:10 UTC",
+ "updated": "2026-12-12 12:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -582,23 +582,6 @@
    "caveat": "Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up (the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the rankings until the engine counts it."
   },
   {
-   "kind": "theory",
-   "link": null,
-   "class": "Monk",
-   "ascendancy": "Invoker",
-   "skill": "Flame Breath",
-   "weapon": "Talisman",
-   "boss_dps": 5804791,
-   "clear_dps": 5641694,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 5804791
-  },
-  {
    "kind": "provisional",
    "class": "Witch",
    "ascendancy": "Lich",
@@ -960,6 +943,39 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Ranger",
+   "ascendancy": "Deadeye",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 485157,
+   "clear_dps": 452337,
+   "ehp": 15386,
+   "link": "/?b=c055756b84d04a0ab0e155f52c5327bf",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=6010c4a6c76e4dff940c93eb4d9d6b32",
+   "class": "Monk",
+   "ascendancy": "Invoker",
+   "skill": "Flame Breath",
+   "weapon": "Talisman",
+   "boss_dps": 338198,
+   "clear_dps": 167361,
+   "ehp": 14850,
+   "engine": "2026-12-12.4",
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 5804791
   },
   {
    "kind": "provisional",
