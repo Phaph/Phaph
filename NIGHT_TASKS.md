@@ -1526,6 +1526,9 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
+- **Dismember (12-12):** what does the game's "Dismember" keyword say (hover it on the Dismember I support): when
+  does a hit Dismember a target? PoB fires its Flesh Chunks on every hit (47% of /Phaph/'s Full DPS after the Armour
+  Implosion fix); if Dismember is rare (e.g. on kill or on heavy stun only), that is overrated too.
 - **Plasma Blast charge time (12-12):** what does the gem tooltip say (charge / channel time, and does attack speed
   speed it up)? PoB ignores the charge, so every Plasma Blast build is far too high until we count it.
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
