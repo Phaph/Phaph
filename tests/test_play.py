@@ -123,6 +123,16 @@ def test_armour_implosion_is_not_dps(pob, two):
     assert "Implosion" not in {x["name"] for x in pob.dps_sources()}
 
 
+
+def test_deadly_resolve_is_not_dps(pob, two):
+    # 1.0's Deadly Resolve spends a stage when a target hits you: being hit isn't kept up, so runner.lua zeroes it.
+    main = two[0]
+    res = pob.try_skill(main, ["Flameblast", "Deadly Resolve"], ["TotalDPS"])
+    if not res["supported"].get("Deadly Resolve"):
+        pytest.skip("this PoB has no Deadly Resolve for Flameblast")
+    pob.use_full_dps()
+    assert "Deadly Resolve" not in {x["name"] for x in pob.dps_sources()}
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")

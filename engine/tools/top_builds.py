@@ -60,12 +60,16 @@ REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spirali
 # one impact per cast, 66e88f1). Shown with a caveat until rebuilt.
 FLAMEBLAST_FIX = "2026-12-12.3"
 BLOODMOON_FIX = "2026-12-12.4"   # 12.3 still let the moon skip its cooldown / cast time (4c495ed)
-ARMOUR_TRIGGER_FIX = "2026-12-12.7"   # Armour Explosion (renamed id on 1.0 data) / Armour Implosion priced every hit
-# Saved 1.0 guides with one of those supports: Full DPS of the saved Uber stage, old runner vs fixed (12-12, PoB dev
-# 76a451c4). Builds not listed here measured 0% (the support sat in a group that doesn't count).
-ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): 72, ("Flame Breath", "Invoker"): 49,
-                            ("Flicker Strike", "Gemling Legionnaire"): 46, ("Supercharged Slam", "Ritualist"): 14,
-                            ("Plasma Blast", "Infiltrator"): 10}
+# Saved 1.0 guides that leaned on a support PoB fires on every hit (Armour Explosion / Implosion: only on a Fully
+# Broken enemy; Deadly Resolve: only when you are hit): Full DPS of the saved Uber stage, old runner vs fixed (12-12,
+# PoB dev 76a451c4). Other guides with these supports measured 0%.
+# (skill, ascendancy): (% too high, first engine without the problem)
+ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): (72, "2026-12-12.7"),
+                            ("Flicker Strike", "Gemling Legionnaire"): (46, "2026-12-12.7"),
+                            ("Plasma Blast", "Infiltrator"): (10, "2026-12-12.7"),
+                            ("Flame Breath", "Invoker"): (83, "2026-12-12.8"),
+                            ("Supercharged Slam", "Ritualist"): (35, "2026-12-12.8"),
+                            ("Candlemaker's Incinerate", "Infernalist"): (10, "2026-12-12.8")}
 
 
 def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: str | None = None) -> str | None:
@@ -83,10 +87,11 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
         return ("Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per "
                 "1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its "
                 "cooldown). Will be rebuilt.")
-    pct = ARMOUR_TRIGGER_OVERRATED.get((skill, asc))
-    if pct and version < ARMOUR_TRIGGER_FIX:
-        return (f"About {pct}% too high (measured on the saved build): Path of Building counted its Armour "
-                "Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt.")
+    pct, fixed_in = ARMOUR_TRIGGER_OVERRATED.get((skill, asc), (0, ""))
+    if pct and version < fixed_in:
+        return (f"About {pct}% too high (measured on the saved build): Path of Building fired a triggered support "
+                "on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only "
+                "when you are hit). Will be rebuilt.")
     return None
 
 

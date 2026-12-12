@@ -469,8 +469,12 @@ end
 -- Armour Implosion (support, 1.0): an Implosion when a hit lands on a FULLY broken enemy, consuming the break, and the
 -- supported skill can't break armour itself. PoB counts it on every hit (12-12, /Phaph/ Stormblast Bolts: two
 -- Implosion rows = 70% of Full DPS, x14 the main skill). Same limit as Armour Explosion: no damage here.
+-- Deadly Resolve (support, 1.0): stages build while channelling, and a stage is spent "when a target Hits you" to
+-- trigger the slash. Being hit isn't kept up (same as Gale Force); PoB counted it as a steady hit (12-12 audit of the
+-- saved 1.0 guides: up to 24% of Full DPS, Supercharged Slam Ritualist). No damage here.
 for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer",
-	"ArmourExplosionPlayer", "TriggeredArmourExplosionPlayer", "TriggeredArmourImplosionPlayer" }) do
+	"ArmourExplosionPlayer", "TriggeredArmourExplosionPlayer", "TriggeredArmourImplosionPlayer",
+	"TriggeredDeadlyResolvePlayer" }) do
 	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
 		set.baseMods = set.baseMods or {}
 		local m = modLib.createMod("Damage", "MORE", -100)
