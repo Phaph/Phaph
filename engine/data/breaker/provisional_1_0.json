@@ -478,7 +478,29 @@
    "boss_dps": 4572821,
    "clear_dps": 5604928,
    "ehp": 58580
+  },
+  "Stormblast Bolts | Gemling Legionnaire | Crossbow": {
+   "spec": {
+    "name": "Stormblast Bolts Gemling Legionnaire",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Stormblast Bolts",
+    "weapon_type": "Crossbow",
+    "clear_skill": "Galvanic Rounds",
+    "with_skills": [
+     "Shockburst Shards",
+     "Herald of Thunder"
+    ],
+    "support_slots": 5
+   },
+   "source": "Kyle's own league build (/Phaph/)",
+   "job": "f04e3dd5ec33468fbef8d85edfaa04dd",
+   "status": "running",
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "builder": "prov10b",
+   "submitted": "2026-12-12 07:51 UTC",
+   "phaph": true
   }
  },
- "updated": "2026-12-12 07:50 UTC"
+ "updated": "2026-12-12 07:51 UTC"
 }
