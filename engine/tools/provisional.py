@@ -9,7 +9,8 @@ guide page says it is provisional (index.html). /top-builds links them (tools/to
   python engine/tools/provisional.py import                     copy finished prov jobs into the live DB
   python engine/tools/provisional.py status
   python engine/tools/provisional.py local-guides FACTORY.json OUTDIR "DATA LABEL" [--workers 3]
-        (on a PC, inside the engine image, from /app: every built factory row -> a full guide built in-process, the row's
+        [--skip Plasma,Other]  (on a PC, inside the engine image, from /app: every built factory row (rows whose
+        "skill | weapon" contains a --skip word, any case, are left out) -> a full guide built in-process, the row's
         Uber stage kept exactly (Lodestone handoff); one job-row file per guide in OUTDIR. No app, no tunnel.)
   python engine/tools/provisional.py import-files DIR           (server: those files -> live DB + LIST)
 
@@ -147,7 +148,7 @@ def do_import() -> None:
     _save(d)
 
 
-def local_guides(factory: str, outdir: str, label: str, workers: int) -> None:
+def local_guides(factory: str, outdir: str, label: str, workers: int, skip: list[str] | None = None) -> None:
     import threading
     import traceback
     import uuid
@@ -162,6 +163,8 @@ def local_guides(factory: str, outdir: str, label: str, workers: int) -> None:
     for asc, rec in (f.get("ascendancies") or {}).items():
         for key, r in (rec.get("finalists") or {}).items():
             if r.get("error") or not r.get("stage") or not r.get("spec"):
+                continue
+            if skip and any(x.lower() in key.lower() for x in skip):   # e.g. --skip Plasma (known overrated)
                 continue
             name = f"{asc}__{key}".replace(" | ", "__").replace(" ", "_").replace("/", "_")
             if (out / f"{name}.json").exists():
@@ -234,7 +237,8 @@ if __name__ == "__main__":
     elif a[:1] == ["import"]:
         do_import()
     elif a[:1] == ["local-guides"]:
-        local_guides(a[1], a[2], a[3], int(a[a.index("--workers") + 1]) if "--workers" in a else 3)
+        local_guides(a[1], a[2], a[3], int(a[a.index("--workers") + 1]) if "--workers" in a else 3,
+                     a[a.index("--skip") + 1].split(",") if "--skip" in a else None)
     elif a[:1] == ["import-files"]:
         import_files(a[1])
     else:
