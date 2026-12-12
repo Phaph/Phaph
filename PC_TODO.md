@@ -179,7 +179,9 @@ Not on the PC: deploys, page changes, the live engine. Undo for everything 1.0-p
        --only \"Amazon,Spirit Walker,Ritualist,Tactician,Witchhunter,Gemling Legionnaire,Martial Artist,Invoker,Acolyte of
        Chayula,Oracle,Shaman\" --top 2 --orders 1 --builds 2 --workers 3 --out /outdir/factory_1_0_pc1.json"`
    (4) Commit + push factory_1_0_pc1.json to `pc1-factory` after each ascendancy (a small watcher loop, like PC2's).
-   Shadow / Duelist aren't in this half. The first 10 of PC2's list go to PC2 if it restarts fresh, else the server.
+   UPDATE ~08:00 UTC: PC1 (20 threads, 64 GB) runs TWO containers, 9 cpus / 20g / --workers 4 each: A = the 11 above
+   -> factory_1_0_pc1.json; B = PC2's other 10 (Master at Arms, Knight, Assassin, Infiltrator, Titan, Warbringer, Smith
+   of Kitava, Stormweaver, Chronomancer, Disciple of Varashta) -> factory_1_0_pc1b.json. PC2 silent: its share moved.
    Stop by 14:00 UTC unless Kyle says otherwise, or when he needs the PC.
 
 # To do when back on the PC
