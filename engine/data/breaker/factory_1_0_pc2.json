@@ -1,0 +1,3827 @@
+{
+ "ascendancies": {
+  "Master at Arms": {
+   "class": "Duelist",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Master at Arms",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 461
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Master at Arms",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 465
+    }
+   },
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1699728,
+     "spec": {
+      "name": "Plasma Blast Master at Arms",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1505866,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Master at Arms",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1447660,
+     "spec": {
+      "name": "Bonestorm Master at Arms",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 964551,
+     "spec": {
+      "name": "Rain of Arrows Master at Arms",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1699727.5593842,
+     "dps": 1699727.5593842,
+     "boss": 1699727.5593842,
+     "clear": 1699727.5593842
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1505865.5134520645,
+     "dps": 1487609.2243125,
+     "boss": 1487609.2243125,
+     "clear": 1524345.8480517538
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1447659.782797065,
+     "dps": 1291225.9268225902,
+     "boss": 1291225.9268225902,
+     "clear": 1623045.8227284264
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 964551.3371251647,
+     "dps": 441992.17923665,
+     "boss": 441992.17923665,
+     "clear": 2104922.497852192
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 959108.6107379035,
+     "dps": 1140578.78394989,
+     "boss": 1140578.78394989,
+     "clear": 806510.9926084734
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 638529.3681520543,
+     "dps": 640774.85036232,
+     "boss": 640774.85036232,
+     "clear": 636291.75483732
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 510889.1437644194,
+     "dps": 700026.06050024,
+     "boss": 700026.06050024,
+     "clear": 372854.2863530324
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 377540.03200744,
+     "dps": 377540.03200744,
+     "boss": 377540.03200744,
+     "clear": 377540.03200744
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 324652.49566314,
+     "dps": 324652.49566314,
+     "boss": 324652.49566314,
+     "clear": 324652.49566314
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 277706.55872042,
+     "dps": 277706.55872042,
+     "boss": 277706.55872042,
+     "clear": 277706.55872042
+    }
+   ],
+   "search_seconds": 1262
+  },
+  "Knight": {
+   "class": "Duelist",
+   "finalists": {
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 551
+    },
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 557
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1721048,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1632073,
+     "spec": {
+      "name": "Plasma Blast Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1366207,
+     "spec": {
+      "name": "Bonestorm Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943819,
+     "spec": {
+      "name": "Rain of Arrows Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1721048.026380435,
+     "dps": 1700182.98225,
+     "boss": 1700182.98225,
+     "clear": 1742169.1312238113
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1632073.1540276,
+     "dps": 1632073.1540276,
+     "boss": 1632073.1540276,
+     "clear": 1632073.1540276
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1366206.9188980006,
+     "dps": 1218574.84475881,
+     "boss": 1218574.84475881,
+     "clear": 1531724.8286166657
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1269978.9970906,
+     "dps": 1269978.9970906,
+     "boss": 1269978.9970906,
+     "clear": 1269978.9970906
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943819.4594067383,
+     "dps": 432492.08581524,
+     "boss": 432492.08581524,
+     "clear": 2059679.7055273151
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 930189.6611832405,
+     "dps": 1106188.16338108,
+     "boss": 1106188.16338108,
+     "clear": 782193.1515950542
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 708467.3901153173,
+     "dps": 710901.263355,
+     "boss": 710901.263355,
+     "clear": 706041.8495925
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 443105.9208864568,
+     "dps": 611900.26819168,
+     "boss": 611900.26819168,
+     "clear": 320873.9517387003
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 421201.55214624986,
+     "dps": 500895.88266251,
+     "boss": 500895.88266251,
+     "clear": 354186.875299082
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 308361.23883924214,
+     "dps": 319334.081943047,
+     "boss": 319334.081943047,
+     "clear": 297765.44063164154
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 184010.6297150145,
+     "dps": 200781.24999897,
+     "boss": 200781.24999897,
+     "clear": 168640.80609265
+    }
+   ],
+   "search_seconds": 1414
+  },
+  "Assassin": {
+   "class": "Shadow",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 504
+    },
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 520
+    }
+   },
+   "search": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2347984,
+     "spec": {
+      "name": "Bonestorm Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2244272,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1765070,
+     "spec": {
+      "name": "Plasma Blast Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1066092,
+     "spec": {
+      "name": "Rain of Arrows Assassin",
+      "class": "Shadow",
+      "ascendancy": "Assassin",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2347983.583703734,
+     "dps": 1914996.3315901798,
+     "boss": 1914996.3315901798,
+     "clear": 2878870.741629205
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2244271.8944122344,
+     "dps": 2217063.5705306,
+     "boss": 2217063.5705306,
+     "clear": 2271814.1252229656
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1765070.443621,
+     "dps": 1765070.443621,
+     "boss": 1765070.443621,
+     "clear": 1765070.443621
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1669775.1819810753,
+     "dps": 1649531.7417482,
+     "boss": 1649531.7417482,
+     "clear": 1690267.054458139
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1066092.283364574,
+     "dps": 488521.8997219,
+     "boss": 488521.8997219,
+     "clear": 2326513.4220113666
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 961732.7335753235,
+     "dps": 1106842.1366392,
+     "boss": 1106842.1366392,
+     "clear": 835647.4877607283
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 939980.7638274898,
+     "dps": 942500.760942805,
+     "boss": 942500.760942805,
+     "clear": 937467.5045162425
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 752497.6870017692,
+     "dps": 942609.44963794,
+     "boss": 942609.44963794,
+     "clear": 600728.9330278966
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 598676.4169554695,
+     "dps": 711950.25462778,
+     "boss": 711950.25462778,
+     "clear": 503424.8529147925
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 424246.56201850355,
+     "dps": 443272.97615853,
+     "boss": 443272.97615853,
+     "clear": 406036.8104193903
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 376163.90560739214,
+     "dps": 387473.97079604096,
+     "boss": 387473.97079604096,
+     "clear": 365183.97246428096
+    }
+   ],
+   "search_seconds": 1414
+  },
+  "Infiltrator": {
+   "class": "Shadow",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 527
+    },
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 539
+    }
+   },
+   "search": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2021253,
+     "spec": {
+      "name": "Bonestorm Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1832565,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1482226,
+     "spec": {
+      "name": "Plasma Blast Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 889303,
+     "spec": {
+      "name": "Rain of Arrows Infiltrator",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2021252.9063814671,
+     "dps": 1648517.44611895,
+     "boss": 1648517.44611895,
+     "clear": 2478265.135242456
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1832564.7363690166,
+     "dps": 1810347.7246935,
+     "boss": 1810347.7246935,
+     "clear": 1855054.4004201277
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1482225.5861492,
+     "dps": 1482225.5861492,
+     "boss": 1482225.5861492,
+     "clear": 1482225.5861492
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1373757.487239748,
+     "dps": 1357102.803491,
+     "boss": 1357102.803491,
+     "clear": 1390616.5611718022
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 889303.388932824,
+     "dps": 407510.85789636,
+     "boss": 407510.85789636,
+     "clear": 1940710.2957942311
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 813386.2664461005,
+     "dps": 936112.66585393,
+     "boss": 936112.66585393,
+     "clear": 706749.5639957101
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 779733.9841315923,
+     "dps": 781925.4273871001,
+     "boss": 781925.4273871001,
+     "clear": 777548.68266835
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 622745.1669548568,
+     "dps": 779919.6960203,
+     "boss": 779919.6960203,
+     "clear": 497245.4791749976
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 492675.446828923,
+     "dps": 585893.1467561,
+     "boss": 585893.1467561,
+     "clear": 414289.01712196344
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 361634.67062821717,
+     "dps": 377675.30554356996,
+     "boss": 377675.30554356996,
+     "clear": 346275.31395560596
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 310196.70821097353,
+     "dps": 319325.9927473759,
+     "boss": 319325.9927473759,
+     "clear": 301328.4228980592
+    }
+   ],
+   "search_seconds": 1436
+  },
+  "Titan": {
+   "class": "Warrior",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 386
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 421
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2760656,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1861635,
+     "spec": {
+      "name": "Bonestorm Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1846851,
+     "spec": {
+      "name": "Plasma Blast Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1109756,
+     "spec": {
+      "name": "Rain of Arrows Titan",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2760655.8290926185,
+     "dps": 2727187.1490674,
+     "boss": 2727187.1490674,
+     "clear": 2794535.244605137
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2086706.440755566,
+     "dps": 2061408.3541791,
+     "boss": 2061408.3541791,
+     "clear": 2112314.9913811046
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1861634.5296276081,
+     "dps": 1757121.48625188,
+     "boss": 1757121.48625188,
+     "clear": 1972363.976548066
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1846851.0891098,
+     "dps": 1846851.0891098,
+     "boss": 1846851.0891098,
+     "clear": 1846851.0891098
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1109755.722429287,
+     "dps": 517471.364116078,
+     "boss": 517471.364116078,
+     "clear": 2379953.4599721124
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 1043179.6454069817,
+     "dps": 1205902.2285024,
+     "boss": 1205902.2285024,
+     "clear": 902414.5962006325
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1019133.8891056911,
+     "dps": 1022665.926771,
+     "boss": 1022665.926771,
+     "clear": 1015614.0502335
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 823052.0994247427,
+     "dps": 1144433.5746005,
+     "boss": 1144433.5746005,
+     "clear": 591921.4303057732
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 741290.6564136164,
+     "dps": 881548.12289211,
+     "boss": 881548.12289211,
+     "clear": 623348.655639283
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 469907.47376734274,
+     "dps": 496543.05872562295,
+     "boss": 496543.05872562295,
+     "clear": 444700.67604836175
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 305967.220587072,
+     "dps": 322521.96733230003,
+     "boss": 322521.96733230003,
+     "clear": 290262.2132939052
+    }
+   ],
+   "search_seconds": 1365
+  },
+  "Warbringer": {
+   "class": "Warrior",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 531
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 620
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2022628,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282,
+     "spec": {
+      "name": "Bonestorm Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1392904,
+     "spec": {
+      "name": "Plasma Blast Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 919448,
+     "spec": {
+      "name": "Rain of Arrows Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2022628.4730198968,
+     "dps": 1998107.2326465,
+     "boss": 1998107.2326465,
+     "clear": 2047450.6438036468
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1613772.5923043448,
+     "dps": 1594208.0968116,
+     "boss": 1594208.0968116,
+     "clear": 1633577.187872262
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282.1856970072,
+     "dps": 1376413.53376655,
+     "boss": 1376413.53376655,
+     "clear": 1545020.3597619708
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1392904.0107823,
+     "dps": 1392904.0107823,
+     "boss": 1392904.0107823,
+     "clear": 1392904.0107823
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 919447.6413741919,
+     "dps": 410371.19398453,
+     "boss": 410371.19398453,
+     "clear": 2060047.0442875028
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 888881.2972498751,
+     "dps": 1057063.9630824002,
+     "boss": 1057063.9630824002,
+     "clear": 747457.0964434915
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 788754.0095875217,
+     "dps": 791581.446005,
+     "boss": 791581.446005,
+     "clear": 785936.6724425
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 612410.5050347437,
+     "dps": 802691.5388938,
+     "boss": 802691.5388938,
+     "clear": 467236.302495186
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 531141.362689673,
+     "dps": 631637.0875828,
+     "boss": 631637.0875828,
+     "clear": 446634.8678787191
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 345758.71562252624,
+     "dps": 361276.014320204,
+     "boss": 361276.014320204,
+     "clear": 330907.90611684765
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 267615.9381464325,
+     "dps": 281063.42833150004,
+     "boss": 281063.42833150004,
+     "clear": 254811.84362956334
+    }
+   ],
+   "search_seconds": 1337
+  },
+  "Smith of Kitava": {
+   "class": "Warrior",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 396
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 448
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2051629,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282,
+     "spec": {
+      "name": "Bonestorm Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1415170,
+     "spec": {
+      "name": "Plasma Blast Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 926219,
+     "spec": {
+      "name": "Rain of Arrows Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2051629.2303636489,
+     "dps": 2026756.4006839,
+     "boss": 2026756.4006839,
+     "clear": 2076807.305240141
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1627979.797156217,
+     "dps": 1608243.0612892,
+     "boss": 1608243.0612892,
+     "clear": 1647958.746872658
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282.1856970072,
+     "dps": 1376413.53376655,
+     "boss": 1376413.53376655,
+     "clear": 1545020.3597619708
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1415170.052438,
+     "dps": 1415170.052438,
+     "boss": 1415170.052438,
+     "clear": 1415170.052438
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 926218.8143810525,
+     "dps": 437403.406649713,
+     "boss": 437403.406649713,
+     "clear": 1961304.5510650582
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 922488.3856998199,
+     "dps": 1097029.7517816,
+     "boss": 1097029.7517816,
+     "clear": 775717.1766481645
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 800185.9915980321,
+     "dps": 803054.4053499999,
+     "boss": 803054.4053499999,
+     "clear": 797327.823475
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 630343.5155013663,
+     "dps": 826196.45010593,
+     "boss": 826196.45010593,
+     "clear": 480918.2458768465
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 573187.2169537182,
+     "dps": 681638.31662997,
+     "boss": 681638.31662997,
+     "clear": 481991.0760056348
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 333990.62643143977,
+     "dps": 355239.770001461,
+     "boss": 355239.770001461,
+     "clear": 314012.52890014765
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 267615.9381464325,
+     "dps": 281063.42833150004,
+     "boss": 281063.42833150004,
+     "clear": 254811.84362956334
+    }
+   ],
+   "search_seconds": 1362
+  },
+  "Stormweaver": {
+   "class": "Sorceress",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 506
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 544
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2429028,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2372150,
+     "spec": {
+      "name": "Bonestorm Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1301629,
+     "spec": {
+      "name": "Plasma Blast Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1045984,
+     "spec": {
+      "name": "Candlemaker's Incinerate Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2429027.7700877953,
+     "dps": 2399579.5671091,
+     "boss": 2399579.5671091,
+     "clear": 2458837.3683169596
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2372149.587033429,
+     "dps": 2020475.8869736,
+     "boss": 2020475.8869736,
+     "clear": 2785033.8128466834
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1806497.185220268,
+     "dps": 1784596.2022649,
+     "boss": 1784596.2022649,
+     "clear": 1828666.942172691
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1301628.6855785,
+     "dps": 1301628.6855785,
+     "boss": 1301628.6855785,
+     "clear": 1301628.6855785
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1045984.1967809703,
+     "dps": 1048810.3913886999,
+     "boss": 1048810.3913886999,
+     "clear": 1043165.6178262
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 855864.1499797936,
+     "dps": 1148795.25817129,
+     "boss": 1148795.25817129,
+     "clear": 637627.4954221786
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 842130.6667524606,
+     "dps": 1028197.0519513,
+     "boss": 1028197.0519513,
+     "clear": 689735.5507283969
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 798465.920391757,
+     "dps": 918941.0888350301,
+     "boss": 918941.0888350301,
+     "clear": 693785.3076471906
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 770673.1690740822,
+     "dps": 360010.70569065,
+     "boss": 360010.70569065,
+     "clear": 1649776.3098218727
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 512744.8612947292,
+     "dps": 522452.843340178,
+     "boss": 522452.843340178,
+     "clear": 503217.2685735919
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 386282.6117891772,
+     "dps": 402152.1478393,
+     "boss": 402152.1478393,
+     "clear": 371039.3117937398
+    }
+   ],
+   "search_seconds": 1341
+  },
+  "Chronomancer": {
+   "class": "Sorceress",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 456
+    },
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 488
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2338072,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2209823,
+     "spec": {
+      "name": "Bonestorm Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1345700,
+     "spec": {
+      "name": "Plasma Blast Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1024041,
+     "spec": {
+      "name": "Candlemaker's Incinerate Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2338071.820858718,
+     "dps": 2277860.3916998,
+     "boss": 2277860.3916998,
+     "clear": 2399874.8384286603
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2209823.3559251726,
+     "dps": 1882214.6923295902,
+     "boss": 1882214.6923295902,
+     "clear": 2594453.908097157
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1804631.6989043595,
+     "dps": 1758157.7400092,
+     "boss": 1758157.7400092,
+     "clear": 1852334.1191635018
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1345699.7924179,
+     "dps": 1345699.7924179,
+     "boss": 1345699.7924179,
+     "clear": 1345699.7924179
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1024041.4001367663,
+     "dps": 989616.29428476,
+     "boss": 989616.29428476,
+     "clear": 1059664.0286243293
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 826843.9290507842,
+     "dps": 939476.08523358,
+     "boss": 939476.08523358,
+     "clear": 727715.046453959
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 804845.0715714687,
+     "dps": 368809.01351712,
+     "boss": 368809.01351712,
+     "clear": 1756398.4758816455
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 801007.4173208588,
+     "dps": 962334.88257258,
+     "boss": 962334.88257258,
+     "clear": 666725.1642046152
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 791866.0065755737,
+     "dps": 1018786.32610779,
+     "boss": 1018786.32610779,
+     "clear": 615488.9953868531
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 478044.6917273519,
+     "dps": 486597.90668991406,
+     "boss": 486597.90668991406,
+     "clear": 469641.8216084276
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 372663.1674846721,
+     "dps": 386832.4452893,
+     "boss": 386832.4452893,
+     "clear": 359012.8958698031
+    }
+   ],
+   "search_seconds": 1378
+  },
+  "Disciple of Varashta": {
+   "class": "Sorceress",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Disciple of Varashta",
+      "class": "Sorceress",
+      "ascendancy": "Disciple of Varashta",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 510
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Disciple of Varashta",
+      "class": "Sorceress",
+      "ascendancy": "Disciple of Varashta",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 543
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2260955,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Disciple of Varashta",
+      "class": "Sorceress",
+      "ascendancy": "Disciple of Varashta",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2012798,
+     "spec": {
+      "name": "Bonestorm Disciple of Varashta",
+      "class": "Sorceress",
+      "ascendancy": "Disciple of Varashta",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1301629,
+     "spec": {
+      "name": "Plasma Blast Disciple of Varashta",
+      "class": "Sorceress",
+      "ascendancy": "Disciple of Varashta",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 981318,
+     "spec": {
+      "name": "Candlemaker's Incinerate Disciple of Varashta",
+      "class": "Sorceress",
+      "ascendancy": "Disciple of Varashta",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2260954.6177536175,
+     "dps": 2233544.0416667,
+     "boss": 2233544.0416667,
+     "clear": 2288701.582856109
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2012797.5302836702,
+     "dps": 1714398.1549595501,
+     "boss": 1714398.1549595501,
+     "clear": 2363134.7748455964
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1746280.6123795891,
+     "dps": 1725109.6621894,
+     "boss": 1725109.6621894,
+     "clear": 1767711.3774335978
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1301628.6855785,
+     "dps": 1301628.6855785,
+     "boss": 1301628.6855785,
+     "clear": 1301628.6855785
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 981317.7359233425,
+     "dps": 961087.49074114,
+     "boss": 961087.49074114,
+     "clear": 1001973.8141582847
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 798465.920391757,
+     "dps": 918941.0888350301,
+     "boss": 918941.0888350301,
+     "clear": 693785.3076471906
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 772264.1889785934,
+     "dps": 942893.77383374,
+     "boss": 942893.77383374,
+     "clear": 632512.3721560666
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 770673.1690740822,
+     "dps": 360010.70569065,
+     "boss": 360010.70569065,
+     "clear": 1649776.3098218727
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 756264.6024678455,
+     "dps": 1011705.58376729,
+     "boss": 1011705.58376729,
+     "clear": 565318.7628125256
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 468109.07743683056,
+     "dps": 476677.655745812,
+     "boss": 476677.655745812,
+     "clear": 459694.52466974757
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 361686.27417555125,
+     "dps": 375811.70469249994,
+     "boss": 375811.70469249994,
+     "clear": 348091.76854677865
+    }
+   ],
+   "search_seconds": 1378
+  },
+  "Amazon": {
+   "class": "Huntress",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Amazon",
+      "class": "Huntress",
+      "ascendancy": "Amazon",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 489
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Amazon",
+      "class": "Huntress",
+      "ascendancy": "Amazon",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 528
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1780633,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Amazon",
+      "class": "Huntress",
+      "ascendancy": "Amazon",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1469115,
+     "spec": {
+      "name": "Plasma Blast Amazon",
+      "class": "Huntress",
+      "ascendancy": "Amazon",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1367480,
+     "spec": {
+      "name": "Bonestorm Amazon",
+      "class": "Huntress",
+      "ascendancy": "Amazon",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 937361,
+     "spec": {
+      "name": "Earthquake Amazon",
+      "class": "Huntress",
+      "ascendancy": "Amazon",
+      "skill": "Earthquake",
+      "weapon_type": "One Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1780633.4780939587,
+     "dps": 1759046.0525654,
+     "boss": 1759046.0525654,
+     "clear": 1802485.8295693235
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1469114.9538117,
+     "dps": 1469114.9538117,
+     "boss": 1469114.9538117,
+     "clear": 1469114.9538117
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1367479.8867488638,
+     "dps": 1219710.25593247,
+     "boss": 1219710.25593247,
+     "clear": 1533152.0183316546
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1330412.916512165,
+     "dps": 1314283.7186111,
+     "boss": 1314283.7186111,
+     "clear": 1346740.0557110242
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 937360.8006968488,
+     "dps": 1078792.88623992,
+     "boss": 1078792.88623992,
+     "clear": 814470.7681059268
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 911861.7177596017,
+     "dps": 417847.89702981,
+     "boss": 417847.89702981,
+     "clear": 1989938.9185059636
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 719401.3801813449,
+     "dps": 721650.5232725,
+     "boss": 721650.5232725,
+     "clear": 717159.2469162501
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 606901.5037883616,
+     "dps": 786933.68068774,
+     "boss": 786933.68068774,
+     "clear": 468056.51396020234
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 449373.93380726385,
+     "dps": 534398.67938036,
+     "boss": 534398.67938036,
+     "clear": 377876.9300469882
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 300113.446418631,
+     "dps": 309960.544852642,
+     "boss": 309960.544852642,
+     "clear": 290579.1792438862
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 188943.88579046808,
+     "dps": 205890.379157164,
+     "boss": 205890.379157164,
+     "clear": 173392.229999977
+    }
+   ],
+   "search_seconds": 1372
+  },
+  "Spirit Walker": {
+   "class": "Huntress",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 508
+    },
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 650
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1821182,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1512261,
+     "spec": {
+      "name": "Bonestorm Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1478621,
+     "spec": {
+      "name": "Plasma Blast Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1059720,
+     "spec": {
+      "name": "Rain of Arrows Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1821182.3825219376,
+     "dps": 1799103.3642735,
+     "boss": 1799103.3642735,
+     "clear": 1843532.3596582832
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1512260.8634418442,
+     "dps": 1348846.22630216,
+     "boss": 1348846.22630216,
+     "clear": 1695473.4160968533
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1478620.595242,
+     "dps": 1478620.595242,
+     "boss": 1478620.595242,
+     "clear": 1478620.595242
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1330646.1972022483,
+     "dps": 1314514.1711338,
+     "boss": 1314514.1711338,
+     "clear": 1346976.199276424
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1059720.2929541504,
+     "dps": 485602.02410805,
+     "boss": 485602.02410805,
+     "clear": 2312607.945491086
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 934635.9753712041,
+     "dps": 1075656.93029279,
+     "boss": 1075656.93029279,
+     "clear": 812103.1732862134
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 724051.2032414209,
+     "dps": 726595.80706018,
+     "boss": 726595.80706018,
+     "clear": 721515.51085393
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 686834.0623737279,
+     "dps": 890083.7814251601,
+     "boss": 890083.7814251601,
+     "clear": 529996.208313636
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 456350.8767886562,
+     "dps": 542695.7096148,
+     "boss": 542695.7096148,
+     "clear": 383743.8163894706
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 328685.0608473678,
+     "dps": 344284.89567263494,
+     "boss": 344284.89567263494,
+     "clear": 313792.06750609947
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 208350.36945978072,
+     "dps": 227320.511297836,
+     "boss": 227320.511297836,
+     "clear": 190963.306417833
+    }
+   ],
+   "search_seconds": 1411
+  },
+  "Ritualist": {
+   "class": "Huntress",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 375
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 478
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1808832,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1457088,
+     "spec": {
+      "name": "Plasma Blast Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1425832,
+     "spec": {
+      "name": "Bonestorm Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 981140,
+     "spec": {
+      "name": "Earthquake Ritualist",
+      "class": "Huntress",
+      "ascendancy": "Ritualist",
+      "skill": "Earthquake",
+      "weapon_type": "One Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1808831.9310390817,
+     "dps": 1786902.6429035,
+     "boss": 1786902.6429035,
+     "clear": 1831030.3405395253
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1457088.4880454,
+     "dps": 1457088.4880454,
+     "boss": 1457088.4880454,
+     "clear": 1457088.4880454
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1425832.280607091,
+     "dps": 1271757.10059671,
+     "boss": 1271757.10059671,
+     "clear": 1598573.8876294328
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1350320.957374661,
+     "dps": 1333950.4052843,
+     "boss": 1333950.4052843,
+     "clear": 1366892.4127180076
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 981140.0367448165,
+     "dps": 1129177.6776441,
+     "boss": 1129177.6776441,
+     "clear": 852510.451421648
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 938106.3547228846,
+     "dps": 429874.13538354,
+     "boss": 429874.13538354,
+     "clear": 2047212.1031107649
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 733705.7535872641,
+     "dps": 735930.2111471,
+     "boss": 735930.2111471,
+     "clear": 731488.0197783499
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 640590.3982207031,
+     "dps": 829813.8777117601,
+     "boss": 829813.8777117601,
+     "clear": 494515.7815679459
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 483800.48957742203,
+     "dps": 575338.98444727,
+     "boss": 575338.98444727,
+     "clear": 406826.0973836463
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 317375.1060219184,
+     "dps": 327365.330774592,
+     "boss": 327365.330774592,
+     "clear": 307689.7534753908
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 203939.9071679109,
+     "dps": 222138.59786226,
+     "boss": 222138.59786226,
+     "clear": 187232.14306703
+    }
+   ],
+   "search_seconds": 1399
+  },
+  "Tactician": {
+   "class": "Mercenary",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Tactician",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 605
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Tactician",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 639
+    }
+   },
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1733766,
+     "spec": {
+      "name": "Plasma Blast Tactician",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1505866,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Tactician",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1403151,
+     "spec": {
+      "name": "Bonestorm Tactician",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 879834,
+     "spec": {
+      "name": "Rain of Arrows Tactician",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1733766.3051816,
+     "dps": 1733766.3051816,
+     "boss": 1733766.3051816,
+     "clear": 1733766.3051816
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1505865.5134520645,
+     "dps": 1487609.2243125,
+     "boss": 1487609.2243125,
+     "clear": 1524345.8480517538
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1403150.8264847572,
+     "dps": 1251526.6003308198,
+     "boss": 1251526.6003308198,
+     "clear": 1573144.5431079369
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 879834.421612235,
+     "dps": 411004.0724476,
+     "boss": 411004.0724476,
+     "clear": 1883457.2729262414
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 867368.7221799038,
+     "dps": 1031481.05574716,
+     "boss": 1031481.05574716,
+     "clear": 729367.2491842761
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 623176.2776903347,
+     "dps": 625417.7517170999,
+     "boss": 625417.7517170999,
+     "clear": 620942.83702335
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 502505.679152628,
+     "dps": 658712.83249112,
+     "boss": 658712.83249112,
+     "clear": 383341.48831698677
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 358193.26510825,
+     "dps": 358193.26510825,
+     "boss": 358193.26510825,
+     "clear": 358193.26510825
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 299477.11956415,
+     "dps": 299477.11956415,
+     "boss": 299477.11956415,
+     "clear": 299477.11956415
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 284776.50003096,
+     "dps": 284776.50003096,
+     "boss": 284776.50003096,
+     "clear": 284776.50003096
+    }
+   ],
+   "search_seconds": 1351
+  },
+  "Witchhunter": {
+   "class": "Mercenary",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 441
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 505
+    }
+   },
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1733766,
+     "spec": {
+      "name": "Plasma Blast Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1403151,
+     "spec": {
+      "name": "Bonestorm Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1134721,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 918847,
+     "spec": {
+      "name": "Rain of Arrows Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1733766.3051816,
+     "dps": 1733766.3051816,
+     "boss": 1733766.3051816,
+     "clear": 1733766.3051816
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1403150.8264847572,
+     "dps": 1251526.6003308198,
+     "boss": 1251526.6003308198,
+     "clear": 1573144.5431079369
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1134721.352842683,
+     "dps": 1100574.93177,
+     "boss": 1100574.93177,
+     "clear": 1169927.2002555586
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 918846.5700503044,
+     "dps": 421048.60804102,
+     "boss": 421048.60804102,
+     "clear": 2005181.8321436092
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 884218.7013481009,
+     "dps": 1031481.05574716,
+     "boss": 1031481.05574716,
+     "clear": 757980.6797783496
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 635282.4408810092,
+     "dps": 625417.7517170999,
+     "boss": 625417.7517170999,
+     "clear": 645302.7253922418
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 512267.6293003604,
+     "dps": 658712.83249112,
+     "boss": 658712.83249112,
+     "clear": 398380.1606484554
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 358193.26510825,
+     "dps": 358193.26510825,
+     "boss": 358193.26510825,
+     "clear": 358193.26510825
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 301400.56748118,
+     "dps": 301400.56748118,
+     "boss": 301400.56748118,
+     "clear": 301400.56748118
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 284776.50003096,
+     "dps": 284776.50003096,
+     "boss": 284776.50003096,
+     "clear": 284776.50003096
+    }
+   ],
+   "search_seconds": 1351
+  },
+  "Gemling Legionnaire": {
+   "class": "Mercenary",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 433
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 482
+    }
+   },
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1771360,
+     "spec": {
+      "name": "Plasma Blast Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1434860,
+     "spec": {
+      "name": "Bonestorm Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1124543,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943402,
+     "spec": {
+      "name": "Rain of Arrows Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1771360.3374153,
+     "dps": 1771360.3374153,
+     "boss": 1771360.3374153,
+     "clear": 1771360.3374153
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1434860.4496821575,
+     "dps": 1279809.68734395,
+     "boss": 1279809.68734395,
+     "clear": 1608695.832217726
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1124543.451689177,
+     "dps": 1100574.93177,
+     "boss": 1100574.93177,
+     "clear": 1149033.9623702115
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943402.072750284,
+     "dps": 440698.93644916,
+     "boss": 440698.93644916,
+     "clear": 2019536.234964809
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 867368.7221799038,
+     "dps": 1031481.05574716,
+     "boss": 1031481.05574716,
+     "clear": 729367.2491842761
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 632713.2115403959,
+     "dps": 866581.32643537,
+     "boss": 866581.32643537,
+     "clear": 461960.11366235936
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 623176.2776903347,
+     "dps": 625417.7517170999,
+     "boss": 625417.7517170999,
+     "clear": 620942.83702335
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 380669.56005023,
+     "dps": 380669.56005023,
+     "boss": 380669.56005023,
+     "clear": 380669.56005023
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 341428.72339426,
+     "dps": 341428.72339426,
+     "boss": 341428.72339426,
+     "clear": 341428.72339426
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 290866.19267234,
+     "dps": 290866.19267234,
+     "boss": 290866.19267234,
+     "clear": 290866.19267234
+    }
+   ],
+   "search_seconds": 1358
+  },
+  "Martial Artist": {
+   "class": "Monk",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 471
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 475
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1824193,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1812560,
+     "spec": {
+      "name": "Bonestorm Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1584335,
+     "spec": {
+      "name": "Plasma Blast Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 859397,
+     "spec": {
+      "name": "Rain of Arrows Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1824193.1006456923,
+     "dps": 1769298.8611247,
+     "boss": 1769298.8611247,
+     "clear": 1880790.488006091
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1812559.5697775884,
+     "dps": 1520388.04560486,
+     "boss": 1520388.04560486,
+     "clear": 2160877.41776823
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1584335.2664142,
+     "dps": 1584335.2664142,
+     "boss": 1584335.2664142,
+     "clear": 1584335.2664142
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1443230.6376865325,
+     "dps": 1399800.4502348,
+     "boss": 1399800.4502348,
+     "clear": 1488008.2894727536
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 859397.3655578531,
+     "dps": 386834.0521229,
+     "boss": 386834.0521229,
+     "clear": 1909252.372883479
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 856996.3291810602,
+     "dps": 986302.75851833,
+     "boss": 986302.75851833,
+     "clear": 744642.2529864218
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 783834.7636801299,
+     "dps": 771089.2222831,
+     "boss": 771089.2222831,
+     "clear": 796790.9795630804
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 636365.9532165332,
+     "dps": 784244.74737812,
+     "boss": 784244.74737812,
+     "clear": 516371.487047954
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 498598.69404304144,
+     "dps": 581637.89856691,
+     "boss": 581637.89856691,
+     "clear": 427414.8199660826
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 308487.2163611787,
+     "dps": 317515.645381288,
+     "boss": 317515.645381288,
+     "clear": 299715.50707049656
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 292433.38124676,
+     "dps": 306202.29662505,
+     "boss": 306202.29662505,
+     "clear": 279283.6089408248
+    }
+   ],
+   "search_seconds": 1403
+  },
+  "Invoker": {
+   "class": "Monk",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 387
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 456
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2263091,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1741255,
+     "spec": {
+      "name": "Bonestorm Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1736143,
+     "spec": {
+      "name": "Plasma Blast Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 1161296,
+     "spec": {
+      "name": "Earthquake Invoker",
+      "class": "Monk",
+      "ascendancy": "Invoker",
+      "skill": "Earthquake",
+      "weapon_type": "One Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2263091.083327586,
+     "dps": 2235654.6059016,
+     "boss": 2235654.6059016,
+     "clear": 2290864.2676364505
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1758112.593467297,
+     "dps": 1736798.1988155,
+     "boss": 1736798.1988155,
+     "clear": 1779688.563366974
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1741254.7521724356,
+     "dps": 1453434.65002184,
+     "boss": 1453434.65002184,
+     "clear": 2086071.1638583338
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1736142.990997,
+     "dps": 1736142.990997,
+     "boss": 1736142.990997,
+     "clear": 1736142.990997
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 1161296.2753168815,
+     "dps": 1354704.5615217402,
+     "boss": 1354704.5615217402,
+     "clear": 995500.4783847256
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1140902.0333928764,
+     "dps": 522802.42287343,
+     "boss": 522802.42287343,
+     "clear": 2489769.35234122
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 926752.0707584112,
+     "dps": 1131515.3154536,
+     "boss": 1131515.3154536,
+     "clear": 759043.5488809103
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 917412.2726834535,
+     "dps": 920113.00207371,
+     "boss": 920113.00207371,
+     "clear": 914719.470514335
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 786077.1737801242,
+     "dps": 1021200.47366127,
+     "boss": 1021200.47366127,
+     "clear": 605089.1466224577
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 340911.94263127516,
+     "dps": 350892.101728887,
+     "boss": 350892.101728887,
+     "clear": 331215.6416630509
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 314501.8226904434,
+     "dps": 328557.4711524,
+     "boss": 328557.4711524,
+     "clear": 301047.4731519085
+    }
+   ],
+   "search_seconds": 1389
+  },
+  "Acolyte of Chayula": {
+   "class": "Monk",
+   "finalists": {
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 444
+    },
+    "Plasma Blast | Crossbow": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Plasma Blast Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 533
+    }
+   },
+   "search": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1895245,
+     "spec": {
+      "name": "Bonestorm Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1585808,
+     "spec": {
+      "name": "Plasma Blast Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1405218,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 903365,
+     "spec": {
+      "name": "Flameblast Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Flameblast",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1895245.3104139762,
+     "dps": 1545746.6747621899,
+     "boss": 1545746.6747621899,
+     "clear": 2323766.788758439
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1585807.5425133,
+     "dps": 1585807.5425133,
+     "boss": 1585807.5425133,
+     "clear": 1585807.5425133
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1405217.5552156987,
+     "dps": 1410124.6220689951,
+     "boss": 1410124.6220689951,
+     "clear": 1400327.5643744976
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 903364.867724477,
+     "dps": 1271926.95053709,
+     "boss": 1271926.95053709,
+     "clear": 641599.8056289827
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 753204.4528311412,
+     "dps": 866850.42194468,
+     "boss": 866850.42194468,
+     "clear": 654457.7165826925
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 626648.4228841653,
+     "dps": 283297.61248353,
+     "boss": 283297.61248353,
+     "clear": 1386133.2697466386
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 584319.1856618818,
+     "dps": 596069.4898253521,
+     "boss": 596069.4898253521,
+     "clear": 572800.514974526
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 345322.10556118,
+     "dps": 345322.10556118,
+     "boss": 345322.10556118,
+     "clear": 345322.10556118
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 244322.31015078,
+     "dps": 244322.31015078,
+     "boss": 244322.31015078,
+     "clear": 244322.31015078
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 232068.21120209,
+     "dps": 232068.21120209,
+     "boss": 232068.21120209,
+     "clear": 232068.21120209
+    }
+   ],
+   "search_seconds": 1336
+  },
+  "Oracle": {
+   "class": "Druid",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Oracle",
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 468
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Oracle",
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 476
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2639764,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Oracle",
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2168591,
+     "spec": {
+      "name": "Bonestorm Oracle",
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1287309,
+     "spec": {
+      "name": "Plasma Blast Oracle",
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1133577,
+     "spec": {
+      "name": "Candlemaker's Incinerate Oracle",
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2639764.228500997,
+     "dps": 2607761.1720625,
+     "boss": 2607761.1720625,
+     "clear": 2672160.0339505537
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2168590.729274091,
+     "dps": 2046845.01960563,
+     "boss": 2046845.01960563,
+     "clear": 2297577.8361566574
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1894999.7615811015,
+     "dps": 1850380.2671315,
+     "boss": 1850380.2671315,
+     "clear": 1940695.196646966
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1287308.9439983,
+     "dps": 1287308.9439983,
+     "boss": 1287308.9439983,
+     "clear": 1287308.9439983
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1133577.2361471946,
+     "dps": 1122557.7963209,
+     "boss": 1122557.7963209,
+     "clear": 1144704.8468440522
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1121745.8676757843,
+     "dps": 509372.09467456,
+     "boss": 509372.09467456,
+     "clear": 2470323.374215543
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 1010736.5940609162,
+     "dps": 1190247.1598907,
+     "boss": 1190247.1598907,
+     "clear": 858299.4330922608
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 907390.2661693722,
+     "dps": 1068546.14106855,
+     "boss": 1068546.14106855,
+     "clear": 770539.580364367
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 813993.6927801821,
+     "dps": 1006082.7536762,
+     "boss": 1006082.7536762,
+     "clear": 658579.7534694304
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 537758.857823904,
+     "dps": 532511.80254134,
+     "boss": 532511.80254134,
+     "clear": 543057.6144753521
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 438233.08133569476,
+     "dps": 438425.231808,
+     "boss": 438425.231808,
+     "clear": 438041.01507798606
+    }
+   ],
+   "search_seconds": 1382
+  },
+  "Shaman": {
+   "class": "Druid",
+   "finalists": {
+    "Arohongui's Bloodmoon | Staff": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Arohongui's Bloodmoon Shaman",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     },
+     "built_seconds": 305
+    },
+    "Bonestorm | Wand": {
+     "error": "RuntimeError: TypeError: '>' not supported between instances of 'NoneType' and 'int'",
+     "spec": {
+      "name": "Bonestorm Shaman",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     },
+     "built_seconds": 322
+    }
+   },
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2388135,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Shaman",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1857854,
+     "spec": {
+      "name": "Bonestorm Shaman",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1425956,
+     "spec": {
+      "name": "Plasma Blast Shaman",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1116580,
+     "spec": {
+      "name": "Candlemaker's Incinerate Shaman",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2388135.4153290186,
+     "dps": 2359182.968874,
+     "boss": 2359182.968874,
+     "clear": 2417443.1729942276
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1857854.4977936351,
+     "dps": 1753553.6671936898,
+     "boss": 1753553.6671936898,
+     "clear": 1968359.109587941
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1851731.9886925623,
+     "dps": 1808131.2733433,
+     "boss": 1808131.2733433,
+     "clear": 1896384.0781356161
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1425956.3269193,
+     "dps": 1425956.3269193,
+     "boss": 1425956.3269193,
+     "clear": 1425956.3269193
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1116579.704202327,
+     "dps": 1107590.6308367,
+     "boss": 1107590.6308367,
+     "clear": 1125641.7318145167
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1078505.0046572245,
+     "dps": 498894.83322834,
+     "boss": 498894.83322834,
+     "clear": 2331499.4816518878
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 918317.8948660027,
+     "dps": 1081414.5571296,
+     "boss": 1081414.5571296,
+     "clear": 779819.127152791
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Staff",
+     "score": 893521.3514504303,
+     "dps": 1052214.0556845,
+     "boss": 1052214.0556845,
+     "clear": 758762.3461068772
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 839240.8424576152,
+     "dps": 1169226.00028114,
+     "boss": 1169226.00028114,
+     "clear": 602385.8445498245
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 443191.8129418195,
+     "dps": 469630.43964216195,
+     "boss": 469630.43964216195,
+     "clear": 418241.5927049351
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 259912.77062647115,
+     "dps": 271648.82250978,
+     "boss": 271648.82250978,
+     "clear": 248683.7517298514
+    }
+   ],
+   "search_seconds": 1367
+  }
+ },
+ "pob_version": "0.25.0",
+ "top": 2,
+ "orders": 1,
+ "deep": false,
+ "updated": "2026-12-12 06:04:25"
+}
