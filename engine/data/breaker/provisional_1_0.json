@@ -129,10 +129,15 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "f4dfa05fd8b143528d4d3cbbe5b959d4",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 14:03 UTC"
+   "submitted": "2026-12-12 14:03 UTC",
+   "link": "/?b=f4dfa05fd8b143528d4d3cbbe5b959d4",
+   "engine": "2026-12-12.5",
+   "boss_dps": 1103497,
+   "clear_dps": 1465954,
+   "ehp": 27417
   },
   "Oil Barrage | Martial Artist | Talisman": {
    "spec": {
@@ -426,7 +431,7 @@
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
    "job": "1644a72f602643ffab2c40df09426528",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-12 15:00 UTC"
@@ -1354,5 +1359,5 @@
    "submitted": "2026-12-12 16:01 UTC"
   }
  },
- "updated": "2026-12-12 16:01 UTC"
+ "updated": "2026-12-12 16:10 UTC"
 }
