@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~16:40 UTC 12-12: KYLE: PC2 has issues, PC1 is for playing -> EVERYTHING ON THE SERVER from now on. PoB has still
+  NO 1.0 release (latest v0.25.0, 12-11 12:29 UTC; dev head 76a451c4 09:00 UTC, no commits since). Builders moved
+  from PoB dev d6633d64 to 76a451c4 (~20 PoB fixes: Guard, triggers, 5 crashes, charged staff, Decay...) =
+  prov10img5 (pob10 image + engine 12-12.5; that pair passed the full pob10 suite). Builder labels in provisional.py
+  updated. Job cache keys only hold the engine version, so a new PoB returned old results: old done rows in prov10 /
+  prov10b DBs renamed (-pre76a451c4). TODO: JobStore key should include the PoB commit (live too). Queue: prov10b
+  /Phaph/ (cdd1ff78); prov10 Shockburst Shards, 10 PC1 handoffs, Stampede, Galvanic Rounds. Every other 1.0 guide is
+  on d6633d64 / 591a6aab: rebuild on 76a451c4 by priority (~2 guides/h on the server, estimate).
   ~16:15 UTC 12-12: BOTH PCs OFFLINE (ListAgents 16:05). PC1 stopped at 24 of 34 guides (last push 13:56 UTC): the 10
   missing (Gemling/Titan/Stormweaver/Warbringer/Smith Bloodmoon, Warbringer/Smith/Stormweaver/Chronomancer/Disciple
   Bonestorm) TAKEN OVER on prov10 via /guides/handoff with the factory's Uber stage (~/p10b/takeover_pc1.py), queued
