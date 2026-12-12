@@ -48,6 +48,13 @@
   checked). Resubmitted: generate 491539c2 (first relax step = either element, crossbow kept: 3 options), then guide;
   script /tmp/claude-1001/s/834366667616/scratchpad/xbow.py, log ~/xb/xbow.log ends with "LINK ...": SEND IT TO KYLE.
   Server factory still stopped (start ~/s10/f10.sh when the server is quiet).
+  01:35 UTC LEAK FOUND + FIXED (4e5d517, NOT DEPLOYED): leveling.plan_leveling's worker threads each opened a PoB
+  (generate._pob) and never closed it, so every guide left PoB processes (~700 MB each). prov10 had 8 (1-6 h old,
+  5.3 GB): the cause of its OOM failures (Flameblast Gemling, Bonestorm, Rapid Shot). Killed by hand (10.5 -> 5.2
+  GB). Live app has the same leak (restart at each deploy hides it). Stopgap: prov_sync.sh kills prov10 PoB
+  processes older than 2 h. TODO: full suites -> deploy as 2026-12-12.2 AFTER Kyle's crossbow guide a1a89da3 is done
+  (a restart cancels it); then rebuild prov10img with current code (between prov10 jobs) and resubmit Rapid Shot
+  Deadeye. PC2 silent since 8f3aa71 (progress question sent 01:32 UTC).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
