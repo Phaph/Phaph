@@ -55,6 +55,10 @@
   processes older than 2 h. TODO: full suites -> deploy as 2026-12-12.2 AFTER Kyle's crossbow guide a1a89da3 is done
   (a restart cancels it); then rebuild prov10img with current code (between prov10 jobs) and resubmit Rapid Shot
   Deadeye. PC2 silent since 8f3aa71 (progress question sent 01:32 UTC).
+  02:20 UTC: suite latest 307 passed; LIVE as engine 2026-12-12.2 (/health checked). Kyle's crossbow guide done before
+  the restart: /?b=a1a89da34e08412ab19af71505271f75 (Voltaic Grenade Gemling, Uber boss 457,120), link sent.
+  prov10 NOT rebuilt (a restart fails all 11 queued jobs; 'rebuild' entries would not resubmit): keeps old code +
+  the 2 h cleanup stopgap. Rapid Shot Deadeye resubmitted (081bccd6). Server factory restarted 02:25 UTC, CPUS=4.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
