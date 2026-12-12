@@ -73,7 +73,7 @@
   guide (f4b7114b, old image) are ~19% high (estimate from the naked test). Factory (s10f10) also runs the old
   runner until its next restart. Server factory 04:30 UTC: Infernalist done on the fix (Bloodmoon Staff boss
   6,332,008; Bonestorm Wand 1,336,260); Blood Mage next. NEXT: when dev_65d40e46 baselines end (memory, 3 GB free
-  at 04:30): full suites latest + pob10 on HEAD, then deploy 2026-12-12.3 (null-DPS, leveling KeyError, Flameblast).
+  at 04:30): full suites latest + pob10 on HEAD (waiter ~/xb/suite_after_base.sh starts them -> ~/xb/suite1212_{latest,pob10}.log), then deploy 2026-12-12.3 (null-DPS, leveling KeyError, Flameblast).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
