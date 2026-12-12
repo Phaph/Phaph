@@ -35,8 +35,10 @@ BUILDERS = {
              "PoB 0.23.1 (0.5 game data) with our 1.0 patch-notes changes applied; before PoB's 1.0 release"),
     "prov10": ("http://127.0.0.1:8003", "prov10",
                "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"),
+    "prov10b": ("http://127.0.0.1:8004", "prov10b",
+                "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"),
 }
-BUILDER = "prov10"
+BUILDER = __import__("os").environ.get("PROV_BUILDER", "prov10")   # prov10b: a second one-job builder (12-12, Kyle's own build)
 PROV, PROV_CONTAINER, DATA = BUILDERS[BUILDER]
 
 

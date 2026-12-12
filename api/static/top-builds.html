@@ -110,7 +110,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
 </div>
 <script>
 (() => {
-  const PAGE_VERSION = "2026-12-12.1";
+  const PAGE_VERSION = "2026-12-12.2";
   console.info("Top builds page", PAGE_VERSION);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const big = n => n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 1 : 2) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
@@ -123,7 +123,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
     if (e.provisional) chips.push(`<span class="chip c-untested" title="${esc(e.data || "")}">Provisional 1.0</span>`);
     if (e.lodestone) chips.push(`<span class="chip c-lode" title="Found and fully built by Lodestone, the engine's build-breaking search; the guide's Uber stage is that exact build">Lodestone find</span>`);
     if (e.old) chips.push(`<span class="chip c-old" title="Saved by an engine from before 2026-11-18; later fixes may change its numbers">Older engine</span>`);
-    if (e.caveat) chips.push(`<span class="chip c-old" title="${esc(e.caveat)}">Overrated ~19%</span>`);
+    if (e.caveat) chips.push(`<span class="chip c-old" title="${esc(e.caveat)}">${e.caveat.startsWith("Far") ? "Overrated" : "Overrated ~19%"}</span>`);
     if ((e.data || "").startsWith("0.5")) chips.push(`<span class="chip c-pre" title="Built on the game's 0.5 data, before 1.0">Pre-1.0</span>`);
     return `<article class="card" data-asc="${esc(e.ascendancy)}">
       ${rank ? `<span class="rank num">${rank}</span>` : ""}

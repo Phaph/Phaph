@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 06:00 UTC",
+ "updated": "2026-12-12 08:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -53,40 +53,6 @@
  "top": [
   {
    "kind": "guide",
-   "link": "/?b=65cef5a5022a4d3fb92c29296e8d767d",
-   "class": "Witch",
-   "ascendancy": "Blood Mage",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Staff",
-   "boss_dps": 12612454,
-   "clear_dps": 10777835,
-   "ehp": 19910,
-   "boss_skill": null,
-   "engine": "2026-12-11.6",
-   "data": "1.0.provisional",
-   "tested": "PoB through our engine; not tested in game",
-   "old": false,
-   "lodestone": true
-  },
-  {
-   "kind": "guide",
-   "link": "/?b=0e19aea56f0b4c8e8a1f10e080d32b10",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Wand",
-   "boss_dps": 11876785,
-   "clear_dps": 10977686,
-   "ehp": 23907,
-   "boss_skill": null,
-   "engine": "2026-12-11.6",
-   "data": "1.0.provisional",
-   "tested": "PoB through our engine; not tested in game",
-   "old": false,
-   "lodestone": true
-  },
-  {
-   "kind": "guide",
    "link": "/?b=c587c6fc74044e35bae69f397b7ff234",
    "class": "Witch",
    "ascendancy": "Infernalist",
@@ -135,23 +101,6 @@
    "tested": "PoB through our engine; not tested in game",
    "old": true,
    "lodestone": false
-  },
-  {
-   "kind": "guide",
-   "link": "/?b=9b768e7a192b4b53963543fe1f83ca79",
-   "class": "Witch",
-   "ascendancy": "Lich",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Wand",
-   "boss_dps": 5782823,
-   "clear_dps": 6193532,
-   "ehp": 54266,
-   "boss_skill": null,
-   "engine": "2026-12-11.6",
-   "data": "1.0.provisional",
-   "tested": "PoB through our engine; not tested in game",
-   "old": false,
-   "lodestone": true
   },
   {
    "kind": "guide",
@@ -220,27 +169,61 @@
    "tested": "PoB through our engine; not tested in game",
    "old": true,
    "lodestone": false
+  },
+  {
+   "kind": "guide",
+   "link": "/?b=93d832ed309e4dd2ae7ef1b682b76cfc",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Spark",
+   "weapon": "Staff",
+   "boss_dps": 3051167,
+   "clear_dps": 20735511,
+   "ehp": 70612,
+   "boss_skill": null,
+   "engine": "before 2026-11-18",
+   "data": "0.5 (pre-1.0)",
+   "tested": "PoB through our engine; not tested in game",
+   "old": true,
+   "lodestone": false
+  },
+  {
+   "kind": "guide",
+   "link": "/?b=891d1fd8b66d45608f697bf3c9106388",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Coiling Bolts",
+   "weapon": "Staff",
+   "boss_dps": 3047657,
+   "clear_dps": 7609110,
+   "ehp": 17461,
+   "boss_skill": "Hexblast",
+   "engine": "2026-11-18.4",
+   "data": "0.5 (pre-1.0)",
+   "tested": "PoB through our engine; not tested in game",
+   "old": false,
+   "lodestone": false
+  },
+  {
+   "kind": "guide",
+   "link": "/?b=19ece511f72b4408ba81f0f5d80104ea",
+   "class": "Druid",
+   "ascendancy": "Shaman",
+   "skill": "Furious Slam",
+   "weapon": "Talisman",
+   "boss_dps": 1898241,
+   "clear_dps": 4071975,
+   "ehp": 55665,
+   "boss_skill": "Rampage",
+   "engine": "before 2026-11-18",
+   "data": "0.5 (pre-1.0)",
+   "tested": "PoB through our engine; not tested in game",
+   "old": true,
+   "lodestone": false
   }
  ],
  "by_class": {
   "Witch": [
-   {
-    "kind": "guide",
-    "link": "/?b=65cef5a5022a4d3fb92c29296e8d767d",
-    "class": "Witch",
-    "ascendancy": "Blood Mage",
-    "skill": "Arohongui's Bloodmoon",
-    "weapon": "Staff",
-    "boss_dps": 12612454,
-    "clear_dps": 10777835,
-    "ehp": 19910,
-    "boss_skill": null,
-    "engine": "2026-12-11.6",
-    "data": "1.0.provisional",
-    "tested": "PoB through our engine; not tested in game",
-    "old": false,
-    "lodestone": true
-   },
    {
     "kind": "guide",
     "link": "/?b=c587c6fc74044e35bae69f397b7ff234",
@@ -270,6 +253,23 @@
     "ehp": 36694,
     "boss_skill": null,
     "engine": "2026-11-23.2",
+    "data": "0.5 (pre-1.0)",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=163b0488711b44ebb975839fc6e433bf",
+    "class": "Witch",
+    "ascendancy": "Infernalist",
+    "skill": "Fireball",
+    "weapon": "Staff",
+    "boss_dps": 5449920,
+    "clear_dps": 6841784,
+    "ehp": 19998,
+    "boss_skill": "Detonate Dead",
+    "engine": "2026-11-18.4",
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
     "old": false,
@@ -528,7 +528,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -544,7 +545,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -560,7 +562,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -610,7 +613,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -626,7 +630,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -692,7 +697,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -724,7 +730,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -757,7 +764,8 @@
    "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
    "engine": "2026-12-11.6",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -877,6 +885,22 @@
    "class": "Ranger",
    "ascendancy": "Deadeye",
    "skill": "Shockburst Shards",
+   "weapon": "Crossbow",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Stormblast Bolts",
    "weapon": "Crossbow",
    "boss_dps": null,
    "clear_dps": null,

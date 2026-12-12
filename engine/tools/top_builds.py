@@ -56,7 +56,8 @@ GLORY_UNMODELLED = {"hammer of the gods", "spear of solaris", "walking calamity"
 REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spiraling conspiracy"}
 
 # Flameblast on 1.0 data (no cooldown): engines before FLAMEBLAST_FIX priced a blast without its 0.6 s release
-# (runner.lua, 2026-12-12): ~19% too much DPS on a naked level 70 test. Shown with a caveat until rebuilt.
+# (runner.lua, 2026-12-12): ~19% too much DPS on a naked level 70 test. Same cut-off for Arohongui's Bloodmoon (priced
+# one impact per cast, 66e88f1). Shown with a caveat until rebuilt.
 FLAMEBLAST_FIX = "2026-12-12.3"
 
 
@@ -65,6 +66,9 @@ def caveat(skill: str | None, engine: str | None) -> str | None:
     if (skill or "").lower() == "flameblast" and version < FLAMEBLAST_FIX:
         return ("Probably ~19% too high (estimate): built before the engine counted Flameblast's 0.6 s release "
                 "after each blast (1.0 has no cooldown). Will be rebuilt.")
+    if (skill or "").lower() == "arohongui's bloodmoon" and version < FLAMEBLAST_FIX:
+        return ("Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per "
+                "1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt.")
     return None
 
 
@@ -212,6 +216,12 @@ def build(guides_file: str) -> None:
         if k not in best or (g["boss"] or 0) > (best[k]["boss"] or 0):
             best[k] = g
     entries = sorted((_entry(g) for g in best.values()), key=lambda e: -e["boss_dps"])
+    for e in entries:   # 1.0-data guides only (0.5 data: Flameblast had its cooldown, no Bloodmoon)
+        c = None if e["data"].startswith("0.5") else caveat(e["skill"], e["engine"])
+        if c:
+            e["caveat"] = c
+    # far off (Bloodmoon, -70%+): left off the ranked lists like the Ward-cost guides; still listed with its caveat below
+    entries = [e for e in entries if not (e.get("caveat") or "").startswith("Far")]
     top = [e for e in entries if e["ehp"] >= MIN_EHP][:TOP_N]
     by_class = {}
     for cls in CLASSES:
@@ -228,7 +238,31 @@ def build(guides_file: str) -> None:
            "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides "
                    "are replaced as 1.0 builds are proven."}
     OUT.write_text(json.dumps(out, indent=1) + "\n")
+    write_phaph()
     print(f"wrote {OUT}: top {len(top)}, classes {sum(len(v) for v in by_class.values())} entries, theory {len(out['theory'])}")
+
+
+PHAPH_OUT = ROOT / "api" / "static" / "Phaph" / "build.json"
+
+
+def write_phaph() -> None:
+    """Kyle's own league build (/Phaph/, Kyle 2026-12-12: "keep it up to date for me"): the provisional entry flagged
+    "phaph" (tools/provisional.py). The page reads this file; a rebuild swaps in the newer guide when it is done."""
+    prov = json.loads(PROVISIONAL.read_text())["builds"] if PROVISIONAL.exists() else {}
+    for key, b in prov.items():
+        if not b.get("phaph"):
+            continue
+        s, done = b["spec"], b.get("status") == "imported"
+        rb = b.get("replaced_by") or {}
+        PHAPH_OUT.parent.mkdir(parents=True, exist_ok=True)
+        PHAPH_OUT.write_text(json.dumps({
+            "skill": s["skill"], "ascendancy": s["ascendancy"], "class": s["class"], "weapon": s["weapon_type"],
+            "clear_skill": s.get("clear_skill"), "with_skills": s.get("with_skills") or [],
+            "link": b.get("link") if done else None, "building": (not done and b.get("status") != "failed") or bool(rb),
+            "failed": b.get("status") == "failed", "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps"),
+            "ehp": b.get("ehp"), "engine": b.get("engine") or "", "data": b.get("data"),
+            "updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, indent=1) + "\n")
+        return
 
 
 if __name__ == "__main__":

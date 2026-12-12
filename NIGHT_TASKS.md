@@ -77,6 +77,32 @@
   05:50 UTC 12-12: /top-builds shows an "Overrated ~19%" chip on Flameblast 1.0 rows with engine < 2026-12-12.3
   (top_builds.caveat, page 2026-12-12.1 live, checked by curl, not in a browser). prov10 unpaused by hand 05:35
   (dev_65d40e46 baselines: 1 of 15 in 1.5 h; paused prov10 keeps its memory anyway). Blood Mage search 6335 s.
+  07:45 UTC 12-12: BLOODMOON OVERRATED (66e88f1): Arohongui's Bloodmoon = one moon at a time (max projectiles 1),
+  launches after its 1.3 s duration; PoB priced every 0.4 s cast as an impact. Fix: hit rate = 1 / duration
+  (assumption: no gap between moons; not checked in game). Naked lvl 70: 967 -> 293 DPS (-70%). It was top 2 on
+  nearly every ascendancy in BOTH factories and /top-builds #1/#2/#6: those rows are off the ranked lists now
+  (page 2026-12-12.2 live, curl-checked), kept in the provisional list with an "Overrated" chip.
+  Server factory restarted 07:05 UTC with fresh searches -> ~/s10/out/factory_1_0_dev2.json (dev.json = old code).
+  PC2: 5 of 21 done on old code (3d21212; its first run had all 42 builds fail on null DPS); asked 07:35 UTC to
+  restart fresh -> factory_1_0_pc2b.json (~07:10 UTC). 07:40: no reply; PC2 still on the old run (9 of 21 at 07:32 UTC, builds now succeed).
+  ENGINE_VERSION 2026-12-12.3 committed (44fa081), NOT deployed live yet (suite waiter still waits on baselines).
+  prov10 SWAPPED 07:18 UTC (Flame Breath b051cfe8 failed BrokenPipe first, cause not checked): recreated prov10 on
+  poe2-optimizer:prov10img2 (PoB d6633d64 + 44fa081) ; all 20 builds resubmitted on engine 2026-12-12.3 (~/p10b/swap.log).
+  ~08:00 UTC 12-12 (Kyle off to bed, back in the morning): KYLE'S OWN BUILD PAGE /Phaph/ (Kyle: "my build for this
+  league, keep it up to date"). Kyle plays Gemling Legionnaire crossbow: Galvanic Rounds, Shockburst Shards, Herald of
+  Thunder + "the tier 11 lightning crossbow skill" = Stormblast Bolts (gem tier 11, unlock 41: my reading of his words,
+  confirm with him). Spec: main Stormblast Bolts, clear Galvanic Rounds, with_skills Shockburst Shards + Herald of
+  Thunder. Building on prov10b (new one-job builder, port 8004, prov10img2, 9g; PROV_BUILDER=prov10b in
+  provisional.py), job f04e3dd5. Page api/static/Phaph/index.html reads /Phaph/build.json (top_builds.write_phaph,
+  from the provisional entry flagged "phaph"); prov_sync commits it. KEEP UP TO DATE: rebuild it after every engine /
+  PoB change (PROV_BUILDER=prov10b provisional submit of the same spec -> replaced_by swaps it in when done).
+  PC1 = session "desktop-ph4ig71-nifty-magpie" (20 threads, 64 GB, bypass mode): PC_TODO job 12, two factories, all
+  21 non-server ascendancies -> branch pc1-factory. PC2 off tonight (Kyle).
+  MEMORY: dev_65d40e46 baselines (uncapped, ~8 GB, 1 of 15 in 4 h) stopped by hand 07:53; launch_pipeline.sh now ends
+  dev runs after the suite (DEV_BASELINES=1 to keep them) and caps baselines at 4g (backup .bak-1212). prov10's PoB
+  hit its 11g cap once (07:37, one luajit killed). Guard ~/p10b/guard.sh pauses prov10 below 1.2 GB available,
+  resumes above 4 GB (log ~/p10b/guard.log). Server factory PAUSED until the /Phaph/ guide is done
+  (~/p10b/after_phaph.sh unpauses it). Deploy suites running (~/xb/suite1212_latest.log, then pob10).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5

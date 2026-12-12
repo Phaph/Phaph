@@ -874,6 +874,24 @@ do
 		end
 	end
 end
+-- Arohongui's Bloodmoon (1.0): one moon at a time (blazing_cluster_maximum_number_of_projectiles_allowed 1); recasts
+-- only grow it (area, freeze / bleed chance), and it launches after its duration (base 1.3 s). PoB has no rule for it
+-- and priced every 0.4 s cast as a full impact: the factory's #1 skill on nearly every ascendancy (2026-12-12).
+-- Here: one impact per moon duration (PoB's output.Duration, so skill duration mods count). ASSUMPTION from the game
+-- data + description, not checked in game: the next moon starts right as the last one launches (no gap counted).
+do
+	local ge = data.skills and data.skills["ArohonguiBloodMoonPlayer"]
+	if ge then
+		local pre = ge.preDamageFunc
+		ge.preDamageFunc = function(activeSkill, output, breakdown)
+			if pre then pre(activeSkill, output, breakdown) end
+			local sd = activeSkill.skillData
+			if (output.Duration or 0) > 0 then
+				sd.hitTimeOverride = math.max(sd.hitTimeOverride or 0, output.Duration)
+			end
+		end
+	end
+end
 local function applyStageRules(group)
 	for _, gem in ipairs(group.gemList or {}) do
 		local ge = gem.gemData and gem.gemData.grantedEffect
