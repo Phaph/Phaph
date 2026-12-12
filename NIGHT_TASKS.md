@@ -44,6 +44,10 @@
   dev_591a6aab at baselines + the f10 waiter (server factory NOT restarted: start ~/s10/f10.sh by hand later). Suites
   running ~/xb/suite_{latest,pob10}.log (3 cpus each). When green: bump ENGINE_VERSION, deploy, resubmit Kyle's
   request (same fields), tell Kyle. Deploy cancels b2c02cc9 (its result would be a non-crossbow build anyway).
+  00:40 UTC 12-12: suites latest 306 passed, pob10 302 passed / 4 skipped; LIVE as engine 2026-12-12.1 (/health
+  checked). Resubmitted: generate 491539c2 (first relax step = either element, crossbow kept: 3 options), then guide;
+  script /tmp/claude-1001/s/834366667616/scratchpad/xbow.py, log ~/xb/xbow.log ends with "LINK ...": SEND IT TO KYLE.
+  Server factory still stopped (start ~/s10/f10.sh when the server is quiet).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
