@@ -11,10 +11,15 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "a6e431e7390d45f2abf42d0c9566a9b0",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 07:18 UTC",
+   "link": "/?b=a6e431e7390d45f2abf42d0c9566a9b0",
+   "engine": "2026-12-12.3",
+   "boss_dps": 4370175,
+   "clear_dps": 2561583,
+   "ehp": 32431
   },
   "Bonestorm | Infernalist | Staff": {
    "spec": {
@@ -27,10 +32,15 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "41036cc2f4bb47cbbf19c2abe013f130",
-   "status": "queued",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 07:18 UTC",
+   "link": "/?b=41036cc2f4bb47cbbf19c2abe013f130",
+   "engine": "2026-12-12.3",
+   "boss_dps": 1360752,
+   "clear_dps": 1535327,
+   "ehp": 67370
   },
   "Rapid Shot | Deadeye | Crossbow": {
    "spec": {
@@ -43,7 +53,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "0ab999a942544853a8fb8447d45504df",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-12 07:18 UTC"
@@ -495,12 +505,17 @@
    },
    "source": "Kyle's own league build (/Phaph/)",
    "job": "f04e3dd5ec33468fbef8d85edfaa04dd",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-12 07:51 UTC",
-   "phaph": true
+   "phaph": true,
+   "link": "/?b=f04e3dd5ec33468fbef8d85edfaa04dd",
+   "engine": "2026-12-12.3",
+   "boss_dps": 252166,
+   "clear_dps": 548719,
+   "ehp": 29540
   }
  },
- "updated": "2026-12-12 08:00 UTC"
+ "updated": "2026-12-12 10:00 UTC"
 }
