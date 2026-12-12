@@ -334,8 +334,9 @@ async def lifespan(app: FastAPI):
     app.state.jobs = JobStore(
         db_path=os.environ.get("JOBS_DB", str(ROOT / "jobs.sqlite3")),
         workers=int(os.environ.get("JOB_WORKERS", "1")),
-        # Cached results are reused only for the same PoB and engine version, so engine changes show up at once.
-        version=f'{app.state.catalog["pob_version"]}+{ENGINE_VERSION}',
+        # Cached results are reused only for the same PoB (version AND commit: PoB dev builds share one version
+        # number) and engine version, so engine and PoB changes show up at once.
+        version=f'{app.state.catalog["pob_version"]}@{pob_commit() or "?"}+{ENGINE_VERSION}',
         runners={"guide": run_guide, "compare": run_compare, "generate": run_generate},
         labels={"game_patch": app.state.catalog["game_patch"], "pob_version": app.state.catalog["pob_version"],
                 "engine_version": ENGINE_VERSION},
@@ -467,12 +468,17 @@ def icons():
     return FileResponse(path, media_type="application/json", headers={"Cache-Control": "public, max-age=3600"})
 
 
+def pob_commit() -> str | None:
+    """'<sha> <date>' of the PoB checkout, written by engine/setup.sh (None when the file is missing)."""
+    commit = ROOT / "engine" / "vendor" / "POB_COMMIT"
+    return commit.read_text().strip() if commit.exists() else None
+
+
 @app.get("/health")
 def health(request: Request):
-    commit = ROOT / "engine" / "vendor" / "POB_COMMIT"   # written by engine/setup.sh
     return {"ok": True, "pob_version": request.app.state.catalog["pob_version"], "engine": ENGINE_VERSION,
             "game_patch": request.app.state.catalog["game_patch"],
-            "pob_commit": commit.read_text().strip() if commit.exists() else None, "notice": site_notice()}
+            "pob_commit": pob_commit(), "notice": site_notice()}
 
 
 # A notice shown at the top of the site, switched on and off without a redeploy (LAUNCH_1.0.md):

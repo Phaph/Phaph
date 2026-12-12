@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~17:50 UTC 12-12: JobStore cache key now includes the PoB commit (api/app.py pob_commit(); version
+  "<pob_version>@<POB_COMMIT>+<engine>"), so a new PoB dev build never returns old results. Not deployed (next
+  deploy). Watcher pipeline dev_3a815eba (PoB dev 17:11 UTC, one commit: "Fix Abyssal Lich nodes missing") running
+  its suite (staged only). restart_prov10.sh still waits on /Phaph/ cdd1ff78 (4 act stages done at 65 min).
   ~17:35 UTC 12-12: HOST MEMORY: <1 GB free (live smoke /generate 6.1 GB + prov10b 8.5 GB + prov10 7.2 GB PAUSED by
   guard.sh: pausing keeps the memory, so the guard can't free any). prov10 STOPPED (docker stop) -> 7 GB free.
   ~/p10b/restart_prov10.sh starts it once /Phaph/ (cdd1ff78) is done and the live app is idle, then resubmits its queue
