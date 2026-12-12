@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 11:20 UTC",
+ "updated": "2026-12-12 11:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -206,20 +206,20 @@
   },
   {
    "kind": "guide",
-   "link": "/?b=19ece511f72b4408ba81f0f5d80104ea",
-   "class": "Druid",
-   "ascendancy": "Shaman",
-   "skill": "Furious Slam",
-   "weapon": "Talisman",
-   "boss_dps": 1898241,
-   "clear_dps": 4071975,
-   "ehp": 55665,
-   "boss_skill": "Rampage",
-   "engine": "before 2026-11-18",
-   "data": "0.5 (pre-1.0)",
+   "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Candlemaker's Incinerate",
+   "weapon": "Staff",
+   "boss_dps": 1940001,
+   "clear_dps": 1778351,
+   "ehp": 28366,
+   "boss_skill": null,
+   "engine": "2026-12-12.4",
+   "data": "1.0.provisional",
    "tested": "PoB through our engine; not tested in game",
-   "old": true,
-   "lodestone": false
+   "old": false,
+   "lodestone": true
   }
  ],
  "by_class": {
@@ -849,6 +849,22 @@
    "engine": "Lodestone finalists, deep search",
    "data": "0.5 data patched with the 1.0 notes (provisional)",
    "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Candlemaker's Incinerate",
+   "weapon": "Staff",
+   "boss_dps": 1940001,
+   "clear_dps": 1778351,
+   "ehp": 28366,
+   "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "theory",
