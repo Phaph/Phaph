@@ -80,7 +80,8 @@ def choose(scores: dict[str, dict[str, float]], endgame: str, stages: list[str] 
         else:
             pick = best
             if pick != cur:
-                why.append(f"{st}: level with {pick}" + (f" ({sc[pick] / sc[cur] - 1:.0%} faster than {cur})" if cur else ""))
+                why.append(f"{st}: level with {pick}" + (f" ({sc[pick] / sc[cur] - 1:.0%} faster than {cur})" if cur in sc
+                                                  else f" ({cur} scores nothing here)" if cur else ""))
         if pick not in used:
             used.append(pick)
         cur = pick

@@ -14,6 +14,14 @@ def test_one_leveling_skill_then_the_endgame_skill():
     assert plan == {"act1": "Spark", "act2": "Spark"}   # Arc +10% / +20%: not worth a swap; Comet within 20% at act34
 
 
+
+def test_current_skill_missing_at_a_later_stage():
+    # prov10 2026-12-12: the leveling skill scored 0 at a later stage (dropped from scores) -> KeyError 'Flash Grenade'
+    sc = {"act1": {"Flash Grenade": 100}, "act2": {"Plasma Blast": 50}}
+    plan, why = choose(sc, "Galvanic Rounds")
+    assert plan == {"act1": "Flash Grenade", "act2": "Plasma Blast"}
+    assert "scores nothing" in why[-1]
+
 def test_swap_when_much_better_and_never_more_than_three():
     sc = {"act1": {"A": 100}, "act2": {"A": 100, "B": 140}, "act34": {"A": 100, "B": 140, "C": 300},
           "interludes": {"A": 100, "B": 140, "C": 300, "E": 200}}
