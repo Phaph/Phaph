@@ -20000,12 +20000,166 @@
   },
   "Martial Artist": {
    "class": "Monk",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2720213,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1812560,
+     "spec": {
+      "name": "Bonestorm Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1584335,
+     "spec": {
+      "name": "Plasma Blast Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 859397,
+     "spec": {
+      "name": "Rain of Arrows Martial Artist",
+      "class": "Monk",
+      "ascendancy": "Martial Artist",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2720213.4330319334,
+     "dps": 2669750.972729968,
+     "boss": 2669750.972729968,
+     "clear": 2771629.7125948477
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2138174.7252863823,
+     "dps": 2098193.9960816666,
+     "boss": 2098193.9960816666,
+     "clear": 2178917.2804760765
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1812559.5697775884,
+     "dps": 1520388.04560486,
+     "boss": 1520388.04560486,
+     "clear": 2160877.41776823
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1584335.2664142,
+     "dps": 1584335.2664142,
+     "boss": 1584335.2664142,
+     "clear": 1584335.2664142
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 859397.3655578531,
+     "dps": 386834.0521229,
+     "boss": 386834.0521229,
+     "clear": 1909252.372883479
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 856996.3291810602,
+     "dps": 986302.75851833,
+     "boss": 986302.75851833,
+     "clear": 744642.2529864218
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 783834.7636801299,
+     "dps": 771089.2222831,
+     "boss": 771089.2222831,
+     "clear": 796790.9795630804
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 613473.857659802,
+     "dps": 706036.81426144,
+     "boss": 706036.81426144,
+     "clear": 533046.1052879877
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 497752.34356773307,
+     "dps": 614228.51524868,
+     "boss": 614228.51524868,
+     "clear": 403363.5517993855
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 308487.2163611787,
+     "dps": 317515.645381288,
+     "boss": 317515.645381288,
+     "clear": 299715.50707049656
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 292433.38124676,
+     "dps": 306202.29662505,
+     "boss": 306202.29662505,
+     "clear": 279283.6089408248
+    }
+   ],
+   "search_seconds": 1011
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 09:32:49"
+ "updated": "2026-12-12 09:39:08"
 }

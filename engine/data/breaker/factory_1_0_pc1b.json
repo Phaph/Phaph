@@ -20226,12 +20226,166 @@
   },
   "Smith of Kitava": {
    "class": "Warrior",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2794312,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282,
+     "spec": {
+      "name": "Bonestorm Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1415170,
+     "spec": {
+      "name": "Plasma Blast Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 926219,
+     "spec": {
+      "name": "Rain of Arrows Smith of Kitava",
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2794312.39989295,
+     "dps": 2794853.426355305,
+     "boss": 2794853.426355305,
+     "clear": 2793771.478162253
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1700072.4196865673,
+     "dps": 1711040.2870751282,
+     "boss": 1711040.2870751282,
+     "clear": 1689174.8569635141
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282.1856970072,
+     "dps": 1376413.53376655,
+     "boss": 1376413.53376655,
+     "clear": 1545020.3597619708
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1415170.052438,
+     "dps": 1415170.052438,
+     "boss": 1415170.052438,
+     "clear": 1415170.052438
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 926218.8143810525,
+     "dps": 437403.406649713,
+     "boss": 437403.406649713,
+     "clear": 1961304.5510650582
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 922488.3856998199,
+     "dps": 1097029.7517816,
+     "boss": 1097029.7517816,
+     "clear": 775717.1766481645
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 800185.9915980321,
+     "dps": 803054.4053499999,
+     "boss": 803054.4053499999,
+     "clear": 797327.823475
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 662705.8838084629,
+     "dps": 740927.7026424,
+     "boss": 740927.7026424,
+     "clear": 592742.1621139201
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 477776.988539207,
+     "dps": 672194.00474757,
+     "boss": 672194.00474757,
+     "clear": 339590.7270302365
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 333990.62643143977,
+     "dps": 355239.770001461,
+     "boss": 355239.770001461,
+     "clear": 314012.52890014765
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 267615.9381464325,
+     "dps": 281063.42833150004,
+     "boss": 281063.42833150004,
+     "clear": 254811.84362956334
+    }
+   ],
+   "search_seconds": 991
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 09:36:19"
+ "updated": "2026-12-12 09:39:06"
 }
