@@ -67,6 +67,13 @@
   leveling.choose (4509c28). Neither fix is in the live app or prov10 image yet (next deploy / rebuild).
   7 Shadow / Duelist prov10 rebuilds that died in the OOM window resubmitted (queued behind 12). PC2 asked for
   factory status 03:10 UTC (no pc2-factory commit since ~22:00 UTC); no reply yet. dev_65d40e46 pipeline: suite.
+  04:45 UTC 12-12: FLAMEBLAST RELEASE COUNTED (7b0d5b2): +0.6 s release per blast (assumed to scale with cast speed;
+  not checked in game). Naked lvl 70 on pob10: 10 stages 320 -> 258 DPS (-19%), 10 stages best again. So the
+  /top-builds Flameblast Gemling theory numbers (boss 38.1M, PoB 0.23.1 patched) and prov10's queued Flameblast
+  guide (f4b7114b, old image) are ~19% high (estimate from the naked test). Factory (s10f10) also runs the old
+  runner until its next restart. Server factory 04:30 UTC: Infernalist done on the fix (Bloodmoon Staff boss
+  6,332,008; Bonestorm Wand 1,336,260); Blood Mage next. NEXT: when dev_65d40e46 baselines end (memory, 3 GB free
+  at 04:30): full suites latest + pob10 on HEAD, then deploy 2026-12-12.3 (null-DPS, leveling KeyError, Flameblast).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
