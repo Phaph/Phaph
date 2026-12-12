@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:30 UTC",
+ "updated": "2026-12-12 13:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -875,6 +875,38 @@
    "pending": false,
    "provisional": true,
    "search_boss_dps": 8464451
+  },
+  {
+   "kind": "provisional",
+   "class": "Druid",
+   "ascendancy": "Oracle",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1422859,
+   "clear_dps": 2013905,
+   "ehp": 15239,
+   "link": "/?b=1135d2b44e6b4d1c9c771eb1da8fb3e0",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Druid",
+   "ascendancy": "Shaman",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1408286,
+   "clear_dps": 2106576,
+   "ehp": 16283,
+   "link": "/?b=c90cdd8a71044fdb87c7c061965ed058",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "theory",
