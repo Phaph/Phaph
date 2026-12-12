@@ -58,6 +58,15 @@ REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spirali
 # Flameblast on 1.0 data (no cooldown): engines before FLAMEBLAST_FIX priced a blast without its 0.6 s release
 # (runner.lua, 2026-12-12): ~19% too much DPS on a naked level 70 test. Same cut-off for Arohongui's Bloodmoon (priced
 # one impact per cast, 66e88f1). Shown with a caveat until rebuilt.
+def _ev(v) -> tuple:
+    """Engine version "2026-12-12.10" -> ("2026-12-12", 10), so .10 sorts after .9 (plain text sorts it before);
+    missing or a label (theory rows) -> lowest. Same as provisional._ev."""
+    if not v:
+        return ("", -1)
+    day, _, n = str(v).partition(".")
+    return (day, int(n) if n.isdigit() else -1)
+
+
 FLAMEBLAST_FIX = "2026-12-12.3"
 BLOODMOON_FIX = "2026-12-12.4"   # 12.3 still let the moon skip its cooldown / cast time (4c495ed)
 # Saved 1.0 guides PoB overrated through damage that isn't steady: Armour Explosion / Implosion (only on a Fully Broken
@@ -83,15 +92,15 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
                 "rankings until the engine counts it.")
     if old_data:
         return None
-    if (skill or "").lower() == "flameblast" and version < FLAMEBLAST_FIX:
+    if (skill or "").lower() == "flameblast" and _ev(version) < _ev(FLAMEBLAST_FIX):
         return ("Probably ~19% too high (estimate): built before the engine counted Flameblast's 0.6 s release "
                 "after each blast (1.0 has no cooldown). Will be rebuilt.")
-    if (skill or "").lower() == "arohongui's bloodmoon" and version < BLOODMOON_FIX:
+    if (skill or "").lower() == "arohongui's bloodmoon" and _ev(version) < _ev(BLOODMOON_FIX):
         return ("Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per "
                 "1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its "
                 "cooldown). Will be rebuilt.")
     pct, fixed_in = ARMOUR_TRIGGER_OVERRATED.get((skill, asc), (0, ""))
-    if pct and version < fixed_in:
+    if pct and _ev(version) < _ev(fixed_in):
         return (f"About {pct}% too high (measured on the saved build): Path of Building counted a triggered support "
                 "on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a "
                 "Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be "
@@ -103,7 +112,7 @@ def known_wrong(skill: str | None, engine: str | None) -> bool:
     s = (skill or "").lower()
     if s in GLORY_UNMODELLED:
         return True
-    return s in WARD_COST and (not engine or engine < WARD_FIX)
+    return s in WARD_COST and (not engine or _ev(engine) < _ev(WARD_FIX))
 
 
 def _num(v):
