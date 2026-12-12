@@ -12059,12 +12059,158 @@
   },
   "Witchhunter": {
    "class": "Mercenary",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1733766,
+     "spec": {
+      "name": "Plasma Blast Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1715555,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1403151,
+     "spec": {
+      "name": "Bonestorm Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 918847,
+     "spec": {
+      "name": "Rain of Arrows Witchhunter",
+      "class": "Mercenary",
+      "ascendancy": "Witchhunter",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1733766.3051816,
+     "dps": 1733766.3051816,
+     "boss": 1733766.3051816,
+     "clear": 1733766.3051816
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1715555.2992323171,
+     "dps": 1684039.5373135658,
+     "boss": 1684039.5373135658,
+     "clear": 1747660.8592094348
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1403150.8264847572,
+     "dps": 1251526.6003308198,
+     "boss": 1251526.6003308198,
+     "clear": 1573144.5431079369
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 918846.5700503044,
+     "dps": 421048.60804102,
+     "boss": 421048.60804102,
+     "clear": 2005181.8321436092
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 884218.7013481009,
+     "dps": 1031481.05574716,
+     "boss": 1031481.05574716,
+     "clear": 757980.6797783496
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 635282.4408810092,
+     "dps": 625417.7517170999,
+     "boss": 625417.7517170999,
+     "clear": 645302.7253922418
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 612035.7386730046,
+     "dps": 701325.74915761,
+     "boss": 701325.74915761,
+     "clear": 534113.7778884383
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 358193.26510825,
+     "dps": 358193.26510825,
+     "boss": 358193.26510825,
+     "clear": 358193.26510825
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 301400.56748118,
+     "dps": 301400.56748118,
+     "boss": 301400.56748118,
+     "clear": 301400.56748118
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 284776.50003096,
+     "dps": 284776.50003096,
+     "boss": 284776.50003096,
+     "clear": 284776.50003096
+    }
+   ],
+   "search_seconds": 1025
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 09:01:11"
+ "updated": "2026-12-12 09:06:14"
 }
