@@ -14,6 +14,25 @@ POB_SRC = VENDOR / "PathOfBuilding-PoE2" / "src"
 LUAJIT = VENDOR / "LuaJIT" / "src" / "luajit"
 
 
+
+def _null_outputs_to_zero(msg) -> None:
+    """PoB numbers that are not a number or infinite (a broken calculation) reach us as JSON null (dkjson), which
+    breaks every comparison ("'>' not supported between NoneType and int": the 1.0 factory, Bonestorm Infernalist
+    FullDPS, 2026-12-12). The engine's rule for broken numbers is: they score zero (optimize.IMPOSSIBLE_DPS), so every
+    null inside an "output" table becomes 0."""
+    if isinstance(msg, dict):
+        out = msg.get("output")
+        if isinstance(out, dict):
+            for k, v in out.items():
+                if v is None:
+                    out[k] = 0
+        for v in msg.values():
+            if isinstance(v, (dict, list)):
+                _null_outputs_to_zero(v)
+    elif isinstance(msg, list):
+        for v in msg:
+            _null_outputs_to_zero(v)
+
 class PoBError(RuntimeError):
     pass
 
@@ -148,6 +167,7 @@ class PoB:
         self.proc.stdin.write(json.dumps({"cmd": cmd, **kwargs}) + "\n")
         self.proc.stdin.flush()
         res = self._read()
+        _null_outputs_to_zero(res)
         if not res.pop("ok", False):
             raise PoBError(f"{cmd}: {res.get('error')}")
         return res
