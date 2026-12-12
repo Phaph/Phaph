@@ -42,11 +42,11 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "8f184957cafa4b318ffb84320d0684e5",
-   "status": "failed",
+   "job": "081bccd6480f4647b606ffc07a786ba5",
+   "status": "queued",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-11 18:45 UTC"
+   "submitted": "2026-12-12 02:21 UTC"
   },
   "Shockburst Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -74,7 +74,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "383926c7b26f4a508cced16a21b3c851",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-11 18:45 UTC"
@@ -180,7 +180,7 @@
    "clear_dps": 6281598,
    "ehp": 85303,
    "replaced_by": {
-    "job": "4e75a38d40b947aa89ae20248a2dcbd8",
+    "job": "7e09a19e175546a1aecf361c7c6f1b81",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -205,7 +205,7 @@
    "clear_dps": 6299298,
    "ehp": 80578,
    "replaced_by": {
-    "job": "5ac39a52e04e413f8f7f40c708eb7d58",
+    "job": "abe8ff096acd4d5ea7215c825baf47fd",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -230,7 +230,7 @@
    "clear_dps": 6696797,
    "ehp": 26535,
    "replaced_by": {
-    "job": "9aaf6287364645b0bf46abcbffee4be7",
+    "job": "2dc01bf34a964fc7a7f55b063e728fdd",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -255,7 +255,7 @@
    "clear_dps": 5477382,
    "ehp": 69916,
    "replaced_by": {
-    "job": "9762a5e2a3374657b2fdd42d0d0f0980",
+    "job": "516e0f8084cf42c685d9301b7ed7a7d8",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -280,7 +280,7 @@
    "clear_dps": 8969462,
    "ehp": 21576,
    "replaced_by": {
-    "job": "054b40f0b9624ecbba177fac753ddab8",
+    "job": "47250f93ec394a7ea4929d064e4969dd",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -305,7 +305,7 @@
    "clear_dps": 7977903,
    "ehp": 10631,
    "replaced_by": {
-    "job": "428a1fb940a145f4a24407672757a73e",
+    "job": "45bfe4954646463cbad9ff405072e23e",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -330,7 +330,7 @@
    "clear_dps": 9049753,
    "ehp": 57628,
    "replaced_by": {
-    "job": "98851d29a0e34710a881aa9ca5b4c45e",
+    "job": "8d4e371c01d74f74bd58a74f00ca22f9",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -480,5 +480,5 @@
    "ehp": 58580
   }
  },
- "updated": "2026-12-11 21:50 UTC"
+ "updated": "2026-12-12 06:00 UTC"
 }

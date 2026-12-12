@@ -55,6 +55,18 @@ GLORY_UNMODELLED = {"hammer of the gods", "spear of solaris", "walking calamity"
 # Skills PoB's 1.0 export removed (catalog_diff 0.23.1 -> PoB dev d6633d64, 2026-12-11): no 1.0 build can use them.
 REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spiraling conspiracy"}
 
+# Flameblast on 1.0 data (no cooldown): engines before FLAMEBLAST_FIX priced a blast without its 0.6 s release
+# (runner.lua, 2026-12-12): ~19% too much DPS on a naked level 70 test. Shown with a caveat until rebuilt.
+FLAMEBLAST_FIX = "2026-12-12.3"
+
+
+def caveat(skill: str | None, engine: str | None) -> str | None:
+    version = engine if (engine or "").startswith("20") else ""   # theory rows carry a label, not a version
+    if (skill or "").lower() == "flameblast" and version < FLAMEBLAST_FIX:
+        return ("Probably ~19% too high (estimate): built before the engine counted Flameblast's 0.6 s release "
+                "after each blast (1.0 has no cooldown). Will be rebuilt.")
+    return None
+
 
 def known_wrong(skill: str | None, engine: str | None) -> bool:
     s = (skill or "").lower()
@@ -169,6 +181,10 @@ def provisional_rows(theory: list[dict]) -> list[dict]:
         out.append({"kind": "provisional", "class": s["class"], "ascendancy": s["ascendancy"], "skill": s["skill"],
                     "weapon": weapon, "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps") or None,
                     "ehp": b.get("ehp"), **_prov_fields(b)})
+    for r in out:   # 1.0-data rows only (0.5 guides: Flameblast still had its cooldown)
+        c = caveat(r["skill"], r.get("engine"))
+        if c:
+            r["caveat"] = c
     out.sort(key=lambda x: -(x.get("boss_dps") or 0))
     return out
 

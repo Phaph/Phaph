@@ -76,7 +76,8 @@ def test_flameblast_without_cooldown_blasts_once_per_channel(pob):
     F = ["TotalDPS", "HitSpeed", "ChannelTime", "Speed"]
     before = pob.calc(F)
     if before.get("HitSpeed"):            # 1.0 data: no cooldown already; put the old 10 s one back to compare
-        assert abs(before["HitSpeed"] - 1 / before["ChannelTime"]) < 1e-6
+        # a blast = its channel + the 0.6 s release, scaled by cast speed like the 0.25 s cast (2026-12-12)
+        assert abs(1 / before["HitSpeed"] - (before["ChannelTime"] + 2.4 / before["Speed"])) < 1e-6
         pob.send("patch_gem", skill="Flameblast", level={"cooldown": 10})
         cd = pob.calc(F)
         assert not cd.get("HitSpeed")                     # cooldown sets the rate, as PoB has it
@@ -87,7 +88,8 @@ def test_flameblast_without_cooldown_blasts_once_per_channel(pob):
     assert not before.get("HitSpeed")                     # cooldown sets the rate, as PoB has it
     pob.send("patch_gem", skill="Flameblast", level={"cooldown": 0})
     after = pob.calc(F)
-    assert after["HitSpeed"] and abs(after["HitSpeed"] - 1 / after["ChannelTime"]) < 1e-6
+    extra = 1 / after["HitSpeed"] - after["ChannelTime"]   # the release, if this data has one (0.5: none)
+    assert after["HitSpeed"] and (abs(extra) < 1e-6 or abs(extra - 2.4 / after["Speed"]) < 1e-6)
     assert after["TotalDPS"] < after["Speed"] * after["ChannelTime"] * before["TotalDPS"]
     pob.send("patch_reset")
     assert abs(pob.calc(["TotalDPS"])["TotalDPS"] - before["TotalDPS"]) < 1e-6

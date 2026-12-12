@@ -31,6 +31,52 @@
   pc_report check-ins). Factory split: PC2 21 ascendancies -> engine/data/breaker/factory_1_0_pc2.json on branch
   pc2-factory (job sent); server ~/s10/f10.sh now --only Infernalist, Blood Mage, Lich, Deadeye, Pathfinder:
   RESTART it after dev_591a6aab's baselines end (memory).
+  22:40 UTC: baselines slow (1 of 15 done in ~75 min, Skeletal Storm Mage Lich 61,958 ok); prov10 UNPAUSED by hand
+  (already at its 11g cap, 6 GB free). Waiter starts ~/s10/f10.sh when pid 1513010 ends. PC2 idle in ListAgents, no
+  pc2 branch on GitHub yet: the job message may be waiting for Kyle's approval on PC2.
+  ~23:00 UTC PC2 FACTORY RUNNING (Kyle's screenshot): container pc2factory, branch pc2-factory off fc75697, 10 cpus 20g,
+  -> engine/data/breaker/factory_1_0_pc2.json, watcher commits per ascendancy, Shadow/Duelist note in
+  factory_1_0_pc2.NOTE.txt (8f3aa71). Kyle signed in to GitHub; push not on origin yet at check.
+  PC2 branches pc2-1211 + pc2-factory on GitHub ~23:25 UTC.
+  23:55 UTC KYLE: "lightning cold crossbow build never got built". Job b2c02cc9 (Mercenary, cold+lightning, Crossbow,
+  23:21 UTC) still running: no skill has both tags -> relax dropped the Crossbow, then every element -> 247 options,
+  starved (load 14-17: my baselines). FIX 066e71a: 2+ elements relax to "either element, same weapon" first. Stopped
+  dev_591a6aab at baselines + the f10 waiter (server factory NOT restarted: start ~/s10/f10.sh by hand later). Suites
+  running ~/xb/suite_{latest,pob10}.log (3 cpus each). When green: bump ENGINE_VERSION, deploy, resubmit Kyle's
+  request (same fields), tell Kyle. Deploy cancels b2c02cc9 (its result would be a non-crossbow build anyway).
+  00:40 UTC 12-12: suites latest 306 passed, pob10 302 passed / 4 skipped; LIVE as engine 2026-12-12.1 (/health
+  checked). Resubmitted: generate 491539c2 (first relax step = either element, crossbow kept: 3 options), then guide;
+  script /tmp/claude-1001/s/834366667616/scratchpad/xbow.py, log ~/xb/xbow.log ends with "LINK ...": SEND IT TO KYLE.
+  Server factory still stopped (start ~/s10/f10.sh when the server is quiet).
+  01:35 UTC LEAK FOUND + FIXED (4e5d517, NOT DEPLOYED): leveling.plan_leveling's worker threads each opened a PoB
+  (generate._pob) and never closed it, so every guide left PoB processes (~700 MB each). prov10 had 8 (1-6 h old,
+  5.3 GB): the cause of its OOM failures (Flameblast Gemling, Bonestorm, Rapid Shot). Killed by hand (10.5 -> 5.2
+  GB). Live app has the same leak (restart at each deploy hides it). Stopgap: prov_sync.sh kills prov10 PoB
+  processes older than 2 h. TODO: full suites -> deploy as 2026-12-12.2 AFTER Kyle's crossbow guide a1a89da3 is done
+  (a restart cancels it); then rebuild prov10img with current code (between prov10 jobs) and resubmit Rapid Shot
+  Deadeye. PC2 silent since 8f3aa71 (progress question sent 01:32 UTC).
+  02:20 UTC: suite latest 307 passed; LIVE as engine 2026-12-12.2 (/health checked). Kyle's crossbow guide done before
+  the restart: /?b=a1a89da34e08412ab19af71505271f75 (Voltaic Grenade Gemling, Uber boss 457,120), link sent.
+  prov10 NOT rebuilt (a restart fails all 11 queued jobs; 'rebuild' entries would not resubmit): keeps old code +
+  the 2 h cleanup stopgap. Rapid Shot Deadeye resubmitted (081bccd6). Server factory restarted 02:25 UTC, CPUS=4.
+  03:45 UTC 12-12: FACTORY BUG FIXED (a86e83d): both Infernalist builds died after ~25 min, TypeError '>' None vs
+  int: PoB dev returns FullDPS NaN for some support combos, dkjson writes null, optimize.total_dps compared it.
+  pob.py now zeroes null output fields (broken numbers score 0); factory resume retries failed rows. Factory
+  restarted 03:25 UTC (CPUS=3) on the fix; repro on the fix OK 03:47 UTC: Bonestorm Wand Infernalist boss 1,237,106 / clear 2,145,651 (1 order).
+  Leveling KeyError 'Flash Grenade' (prov10 00:56, Plasma Blast Infiltrator lost its leveling plan) fixed in
+  leveling.choose (4509c28). Neither fix is in the live app or prov10 image yet (next deploy / rebuild).
+  7 Shadow / Duelist prov10 rebuilds that died in the OOM window resubmitted (queued behind 12). PC2 asked for
+  factory status 03:10 UTC (no pc2-factory commit since ~22:00 UTC); no reply yet. dev_65d40e46 pipeline: suite.
+  04:45 UTC 12-12: FLAMEBLAST RELEASE COUNTED (7b0d5b2): +0.6 s release per blast (assumed to scale with cast speed;
+  not checked in game). Naked lvl 70 on pob10: 10 stages 320 -> 258 DPS (-19%), 10 stages best again. So the
+  /top-builds Flameblast Gemling theory numbers (boss 38.1M, PoB 0.23.1 patched) and prov10's queued Flameblast
+  guide (f4b7114b, old image) are ~19% high (estimate from the naked test). Factory (s10f10) also runs the old
+  runner until its next restart. Server factory 04:30 UTC: Infernalist done on the fix (Bloodmoon Staff boss
+  6,332,008; Bonestorm Wand 1,336,260); Blood Mage next. NEXT: when dev_65d40e46 baselines end (memory, 3 GB free
+  at 04:30): full suites latest + pob10 on HEAD (waiter ~/xb/suite_after_base.sh starts them -> ~/xb/suite1212_{latest,pob10}.log), then deploy 2026-12-12.3 (null-DPS, leveling KeyError, Flameblast).
+  05:50 UTC 12-12: /top-builds shows an "Overrated ~19%" chip on Flameblast 1.0 rows with engine < 2026-12-12.3
+  (top_builds.caveat, page 2026-12-12.1 live, checked by curl, not in a browser). prov10 unpaused by hand 05:35
+  (dev_65d40e46 baselines: 1 of 15 in 1.5 h; paused prov10 keeps its memory anyway). Blood Mage search 6335 s.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5

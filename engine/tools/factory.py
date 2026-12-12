@@ -113,7 +113,7 @@ def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int,
                   f"{' ' + rec['error'] if rec.get('error') else ''}", flush=True)
         for f in rec["search"]:
             key = f"{f['skill']} | {f['weapon_type']}"
-            if key not in rec["finalists"]:
+            if key not in rec["finalists"] or rec["finalists"][key].get("error"):   # a resume retries failed builds
                 pool.submit(build, asc, rec, key, f["spec"])
     pool.shutdown(wait=True)
     print(report([done]), flush=True)
