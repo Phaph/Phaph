@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:20 UTC",
+ "updated": "2026-12-12 12:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -954,6 +954,22 @@
    "clear_dps": 452337,
    "ehp": 15386,
    "link": "/?b=c055756b84d04a0ab0e155f52c5327bf",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Ranger",
+   "ascendancy": "Pathfinder",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 485157,
+   "clear_dps": 452337,
+   "ehp": 22200,
+   "link": "/?b=e64fb7f7267142ebb8d22acc60e524be",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
