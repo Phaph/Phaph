@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:00 UTC",
+ "updated": "2026-12-12 12:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -884,6 +884,22 @@
   {
    "kind": "provisional",
    "class": "Witch",
+   "ascendancy": "Lich",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 1360265,
+   "clear_dps": 1226156,
+   "ehp": 18957,
+   "link": "/?b=75c36cf087d042498e48ee2327d64540",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
    "ascendancy": "Blood Mage",
    "skill": "Bonestorm",
    "weapon": "Wand",
@@ -907,6 +923,22 @@
    "clear_dps": 2474837,
    "ehp": 16569,
    "link": "/?b=89958ee18a6c42698e844dafa9b6abe5",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Ranger",
+   "ascendancy": "Deadeye",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1218757,
+   "clear_dps": 1668156,
+   "ehp": 15607,
+   "link": "/?b=e1b6359940a74f2fac3db12848757905",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
