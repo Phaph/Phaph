@@ -516,7 +516,12 @@
    "engine": "2026-12-12.3",
    "boss_dps": 252166,
    "clear_dps": 548719,
-   "ehp": 29540
+   "ehp": 29540,
+   "replaced_by": {
+    "job": "064a64941fa249069c40214fe139b82a",
+    "builder": "prov10b",
+    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
+   }
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -1179,5 +1184,5 @@
    "ehp": 13506
   }
  },
- "updated": "2026-12-12 15:20 UTC"
+ "updated": "2026-12-12 15:27 UTC"
 }
