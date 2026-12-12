@@ -511,22 +511,18 @@
     "support_slots": 5
    },
    "source": "Kyle's own league build (/Phaph/)",
-   "job": "f04e3dd5ec33468fbef8d85edfaa04dd",
+   "job": "cdd1ff78386447bc973acdb884a2694d",
    "status": "imported",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-12 07:51 UTC",
    "phaph": true,
-   "link": "/?b=f04e3dd5ec33468fbef8d85edfaa04dd",
-   "engine": "2026-12-12.3",
-   "boss_dps": 252166,
-   "clear_dps": 548719,
-   "ehp": 29540,
-   "replaced_by": {
-    "job": "cdd1ff78386447bc973acdb884a2694d",
-    "builder": "prov10b",
-    "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=cdd1ff78386447bc973acdb884a2694d",
+   "engine": "2026-12-12.5",
+   "boss_dps": 615440,
+   "clear_dps": 756097,
+   "ehp": 88079,
+   "replaced_by": null
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -1359,5 +1355,5 @@
    "submitted": "2026-12-12 17:56 UTC"
   }
  },
- "updated": "2026-12-12 17:56 UTC"
+ "updated": "2026-12-12 18:00 UTC"
 }
