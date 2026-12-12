@@ -124,6 +124,27 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~23:00 UTC 12-12: SKILL-SLOT BUG (6316656 + ae76f79, engine 2026-12-12.10; suite ~/xb/suite1212i_latest.log ->
+  ~/xb/deploy_1212_10.sh). Kyle's new /Phaph/ guide bb6ec3ef (done 22:05, imported) had NO supports at Early / Mid /
+  Uber, EHP 14,179 (life 2,266), boss 115,996. Cause: PoB 1.0 "gemGroupCountWarning: 9 13" (SkillSlots 9; 13 groups:
+  our 8 asked-for skills + engine's Virtuous Barrier, Freezing / Sniper's Mark, Herald of Ash, Dreamer's Path). The
+  warning was there before any support, and optimise_supports vetoes any warning -> every combo rejected. Fix: runner
+  warnings() skips gemGroupCountWarning; skill_slots + set_group_enabled handlers (count = PoB's own: 13 on bb6ec3ef);
+  guide.fit_skill_slots after fit_spirit (dups first, then least damage x EHP^0.25; keeps main/clear/boss/asked-for,
+  note in the guide). On bb6ec3ef Uber: 3 switched off, supports Elemental Armament II, Elemental Focus, Gouge,
+  Immolate, Runeforged Blades -> Full DPS 99,010 -> 649,098 (one step only, not a rebuilt guide; Runeforged Blades
+  screened +305%: NOT CHECKED, may be another PoB over-count). Also 2026-12-12.10 sorts BEFORE .9 as text:
+  top_builds now compares (day, n) like provisional._ev (routines scripts not checked for version compares).
+  Scan of done guides since 12-12: only bb6ec3ef had 0 supports in all endgame stages; Bonestorm Shaman c90cdd8a,
+  Oracle 1135d2b4, Titan 4c20eeb8 (12.4, live DB) have 0 at Uber only: NOT CHECKED.
+  /Phaph/ rebuild 34f3da48 on prov10b = prov10img10 (3 cpus). prov10 stopped again (Rapid Shot was ~25 min in);
+  ~/p10b/swap10.sh restarts it on img10 + resubmit.py (now skips Plasma Blast) when /Phaph/ is done.
+  KYLE TREE QUESTION (greatsword nodes, cdd1ff78 Uber): "Two Handed Damage ... with Two Handed Weapons" (5) + Overwhelm
+  DO apply to crossbows; Greatsword notable, 2x 2H-melee damage, 2x 2H AoE, Melee Stun, Press the Advantage are
+  0-value path nodes to 2 Jewel Sockets. Test (scratch dealloc handler): drop both branches 61,107 -> 56,251 Full DPS;
+  re-spend the 9 points with optimise_tree: 62,618 (+2.5%) and EHP 88,079 -> 204,574 (refine also moved other nodes,
+  so not all of that is the jewel branches). OPEN: the tree optimiser may overvalue jewel sockets behind dead paths
+  (proxy jewel); check on the new guide's tree.
   ~20:40 UTC 12-12: /Phaph/ CHANGED (Kyle): "a more optimized version of" BigDaddy's [1.0] Mercenary Xbow (Mobalytics
   bigdaddys-auto-shock-witchhunter, Act 4-6 variant; Kyle saved the HTML: Mobalytics 403s scripts), but GEMLING
   LEGIONNAIRE, not Witchhunter. Spec (provisional key "Stormblast Bolts | Gemling Legionnaire | Crossbow"): Stormblast
