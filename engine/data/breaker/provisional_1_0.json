@@ -144,11 +144,14 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "1ee1b5239e8d4302b1bf329d90bc07f9",
-   "status": "queued",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
-   "submitted": "2026-12-12 10:13 UTC"
+   "job": "eebcc787f54d43eaa16a4a4b36447099",
+   "status": "imported",
+   "link": "/?b=eebcc787f54d43eaa16a4a4b36447099",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1174167,
+   "clear_dps": 3099666,
+   "ehp": 17162
   },
   "Wind Serpent's Fury | Gemling Legionnaire | Spear": {
    "spec": {
@@ -803,7 +806,67 @@
    "boss_dps": 716872,
    "clear_dps": 1193411,
    "ehp": 17709
+  },
+  "Bonestorm | Ritualist | Wand": {
+   "spec": {
+    "name": "Bonestorm Ritualist",
+    "class": "Huntress",
+    "ascendancy": "Ritualist",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "6fb075f79d6b4a03a461277396fc22ce",
+   "status": "imported",
+   "link": "/?b=6fb075f79d6b4a03a461277396fc22ce",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 802386,
+   "clear_dps": 1075517,
+   "ehp": 18702
+  },
+  "Bonestorm | Tactician | Wand": {
+   "spec": {
+    "name": "Bonestorm Tactician",
+    "class": "Mercenary",
+    "ascendancy": "Tactician",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "ea73ed485696459083cfc414ccd7d6b8",
+   "status": "imported",
+   "link": "/?b=ea73ed485696459083cfc414ccd7d6b8",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 505465,
+   "clear_dps": 1005517,
+   "ehp": 41787
+  },
+  "Arohongui's Bloodmoon | Witchhunter | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Witchhunter",
+    "class": "Mercenary",
+    "ascendancy": "Witchhunter",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "2df5f6641a2240deae3932faee935479",
+   "status": "imported",
+   "link": "/?b=2df5f6641a2240deae3932faee935479",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 1567809,
+   "clear_dps": 1326950,
+   "ehp": 43519
   }
  },
- "updated": "2026-12-12 13:00 UTC"
+ "updated": "2026-12-12 13:10 UTC"
 }

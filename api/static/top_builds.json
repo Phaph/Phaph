@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:00 UTC",
+ "updated": "2026-12-12 13:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -667,23 +667,6 @@
    "search_boss_dps": 38119077
   },
   {
-   "kind": "theory",
-   "link": null,
-   "class": "Monk",
-   "ascendancy": "Martial Artist",
-   "skill": "Oil Barrage",
-   "weapon": "Talisman",
-   "boss_dps": 4007341,
-   "clear_dps": 6780965,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 4007341
-  },
-  {
    "kind": "provisional",
    "class": "Duelist",
    "ascendancy": "Master at Arms",
@@ -863,6 +846,22 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Witchhunter",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 1567809,
+   "clear_dps": 1326950,
+   "ehp": 43519,
+   "link": "/?b=2df5f6641a2240deae3932faee935479",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": "/?b=28d734e35fce4f14915332e00caf8c06",
    "class": "Ranger",
@@ -961,6 +960,23 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "theory",
+   "link": "/?b=eebcc787f54d43eaa16a4a4b36447099",
+   "class": "Monk",
+   "ascendancy": "Martial Artist",
+   "skill": "Oil Barrage",
+   "weapon": "Talisman",
+   "boss_dps": 1174167,
+   "clear_dps": 3099666,
+   "ehp": 17162,
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 4007341
+  },
+  {
    "kind": "provisional",
    "class": "Huntress",
    "ascendancy": "Ritualist",
@@ -994,6 +1010,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 802386,
+   "clear_dps": 1075517,
+   "ehp": 18702,
+   "link": "/?b=6fb075f79d6b4a03a461277396fc22ce",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Ranger",
    "ascendancy": "Pathfinder",
    "skill": "Bonestorm",
@@ -1018,6 +1050,22 @@
    "clear_dps": 1193411,
    "ehp": 17709,
    "link": "/?b=98d6febc00ef4d7d9eb72b39ad8a160c",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Tactician",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 505465,
+   "clear_dps": 1005517,
+   "ehp": 41787,
+   "link": "/?b=ea73ed485696459083cfc414ccd7d6b8",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
