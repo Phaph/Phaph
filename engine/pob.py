@@ -318,8 +318,12 @@ class PoB:
 
     def close(self):
         if self.proc.poll() is None:
-            self.proc.stdin.close()
-            self.proc.wait(timeout=10)
+            try:
+                self.proc.stdin.close()
+                self.proc.wait(timeout=10)
+            except (OSError, subprocess.TimeoutExpired):   # busy, or blocked writing to a pipe nobody reads
+                self.proc.kill()
+                self.proc.wait(timeout=10)
 
     def __enter__(self):
         return self

@@ -31,3 +31,33 @@ def test_candidates_share_a_damage_type_not_just_spell():
     import generate
     names = {s["name"] for s in candidates(cat, {"skill": "Firestorm", "weapon_type": "Staff", "weapon_subtype": "none"})}
     assert "Fireball" in names and "Bonestorm" not in names
+
+
+def test_plan_leveling_closes_its_pob_processes(monkeypatch):
+    """Each scoring thread opens its own PoB (generate._pob). plan_leveling now closes them all: before, every guide
+    left PoB processes running (~700 MB each; prov10 on 2026-12-12 had 8 left over and ran out of memory)."""
+    import generate
+    import leveling
+    opened = []
+
+    class FakePoB:
+        def __init__(self):
+            self.closed = False
+            opened.append(self)
+
+        def close(self):
+            self.closed = True
+
+    monkeypatch.setattr(generate, "PoB", FakePoB)
+
+    def fake_evaluate(c, stage, req, tree=False):
+        generate._pob()
+        c.score = 1.0
+        return c
+
+    monkeypatch.setattr(generate, "evaluate", fake_evaluate)
+    cat = [{"name": n, "types": ["Spell", "Fire", "Damage"], "weapons": [], "tags": {}} for n in ("A", "B", "C")]
+    monkeypatch.setattr(leveling, "candidates", lambda catalog, spec: cat)
+    monkeypatch.setattr(leveling, "choose", lambda scores, skill: ({}, []))
+    leveling.plan_leveling({"skill": "A", "class": "Witch", "weapon_type": "Staff"}, catalog=cat, workers=3)
+    assert opened and all(p.closed for p in opened)

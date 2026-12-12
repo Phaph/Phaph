@@ -93,7 +93,7 @@ def choose(scores: dict[str, dict[str, float]], endgame: str, stages: list[str] 
 
 def plan_leveling(spec: dict, catalog: list[dict] | None = None, workers: int = 4, log=lambda *a: None) -> dict:
     from gear import make_stage
-    from generate import Candidate, evaluate
+    from generate import Candidate, _bind, _close_all, evaluate
     from pob import PoB
     if catalog is None:
         with PoB() as p:
@@ -115,18 +115,24 @@ def plan_leveling(spec: dict, catalog: list[dict] | None = None, workers: int = 
         c = evaluate(c, stage, req, tree=False)
         return st, s["name"], (0.0 if c.error else c.score)
 
-    with ThreadPoolExecutor(max_workers=workers) as ex:
-        first = list(ex.map(one, screen))
-    keep = {n for _, n, sc in sorted(first, key=lambda x: -x[2])[:SHORTLIST] if sc > 0} | {spec["skill"]}
-    short = [s for s in cands if s["name"] in keep]
-    jobs = []
-    for st in CAMPAIGN:
-        stage = make_stage(st)
-        for s in short:
-            if (s.get("unlock") or 0) <= stage.level and st != "act34":
-                jobs.append((st, stage, s))
-    with ThreadPoolExecutor(max_workers=workers) as ex:
-        res = list(ex.map(one, jobs))
+    # Each worker thread opens its own PoB (generate._pob); bind them to this list and close them at the end, or
+    # every guide left PoB processes running (~700 MB each; prov10 2026-12-12: 8 left over, out of memory).
+    mine: list = []
+    try:
+        with ThreadPoolExecutor(max_workers=workers, initializer=_bind, initargs=(mine,)) as ex:
+            first = list(ex.map(one, screen))
+        keep = {n for _, n, sc in sorted(first, key=lambda x: -x[2])[:SHORTLIST] if sc > 0} | {spec["skill"]}
+        short = [s for s in cands if s["name"] in keep]
+        jobs = []
+        for st in CAMPAIGN:
+            stage = make_stage(st)
+            for s in short:
+                if (s.get("unlock") or 0) <= stage.level and st != "act34":
+                    jobs.append((st, stage, s))
+        with ThreadPoolExecutor(max_workers=workers, initializer=_bind, initargs=(mine,)) as ex:
+            res = list(ex.map(one, jobs))
+    finally:
+        _close_all(mine)
     res += [("act34", n, sc) for _, n, sc in first if n in keep
             and next((s.get("unlock") or 0) for s in short if s["name"] == n) <= mid.level]
     scores: dict[str, dict[str, float]] = {}
