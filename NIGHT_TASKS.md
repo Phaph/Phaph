@@ -124,6 +124,19 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~20:10 UTC 12-12: FULL DPS SOURCE AUDIT of the 55 saved 1.0 guides (fixed runner, live image): side sources by max
+  share: Elemental Discharge 49% (7 guides: 6 Bloodmoon + Candlemaker's Incinerate 44%), Flesh Chunks 47% (/Phaph/),
+  Deadly Resolve 24% (3), Ice Fragments 22% (19 = Bloodmoon's own fragments: fine), Full Culling 17%, rest <= 6%.
+  DEADLY RESOLVE ZEROED (5508941, engine 2026-12-12.8): spends a stage "when a target Hits you" (not kept up, like
+  Gale Force); test fails on old runner, passes on new. With 12.7+12.8: Supercharged Slam Ritualist 1,542,794 ->
+  1,006,738 (-35%), Flame Breath Invoker 208,965 -> 35,371 (-83%), Candlemaker's Incinerate Infernalist 1,490,644 ->
+  1,337,142 (-10%). Caveats now carry a per-guide fix version (/Phaph/'s 12.7 rebuild shows no caveat).
+  OPEN, not changed: Elemental Discharge consumes an elemental ailment on hit; PoB's rate vs how often the ailment is
+  re-applied not checked (Candlemaker's 44% is the one non-Bloodmoon guide it matters for). Flesh Chunks: Kyle question.
+  RUNNING: suite ~/xb/suite1212g_latest.log -> ~/xb/deploy_1212_8.sh deploys 12.8 when green + live idle (its last
+  line curls the public /health = HTML; check localhost:8000/health). ~/p10b/swap7.sh (replaced swap6b) waits on
+  /Phaph/ e27bd431, then prov10 AND prov10b onto prov10img7 (12.8), queue + Flicker / Flame Breath / Slam /
+  Candlemaker rebuilds (log ~/p10b/swap7.log).
   ~19:30 UTC 12-12: LIVE as engine 2026-12-12.7 (19:17 UTC; suite latest on 99a46a0 309 passed / 4 skipped; /health
   checked locally: PoB 76a451c4). Factory check: 0 of 70 built factory rows (pc1 29, pc1b 26, pc2b 15) have Armour
   Explosion / Implosion in their Uber stage, so the Lodestone factory lists are not affected (pc2's round-2 file never
