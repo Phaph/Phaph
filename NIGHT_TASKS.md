@@ -62,7 +62,7 @@
   03:45 UTC 12-12: FACTORY BUG FIXED (a86e83d): both Infernalist builds died after ~25 min, TypeError '>' None vs
   int: PoB dev returns FullDPS NaN for some support combos, dkjson writes null, optimize.total_dps compared it.
   pob.py now zeroes null output fields (broken numbers score 0); factory resume retries failed rows. Factory
-  restarted 03:25 UTC (CPUS=3) on the fix; repro of Bonestorm Infernalist on the fix running (~/fx/repro.log).
+  restarted 03:25 UTC (CPUS=3) on the fix; repro on the fix OK 03:47 UTC: Bonestorm Wand Infernalist boss 1,237,106 / clear 2,145,651 (1 order).
   Leveling KeyError 'Flash Grenade' (prov10 00:56, Plasma Blast Infiltrator lost its leveling plan) fixed in
   leveling.choose (4509c28). Neither fix is in the live app or prov10 image yet (next deploy / rebuild).
   7 Shadow / Duelist prov10 rebuilds that died in the OOM window resubmitted (queued behind 12). PC2 asked for
