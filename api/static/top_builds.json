@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 07:50 UTC",
+ "updated": "2026-12-12 08:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -885,6 +885,22 @@
    "class": "Ranger",
    "ascendancy": "Deadeye",
    "skill": "Shockburst Shards",
+   "weapon": "Crossbow",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Stormblast Bolts",
    "weapon": "Crossbow",
    "boss_dps": null,
    "clear_dps": null,
