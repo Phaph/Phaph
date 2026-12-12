@@ -183,11 +183,14 @@
     "weapon_subtype": "Warstaff"
    },
    "source": "theory (Lodestone finalists)",
-   "job": "858f359fe0314a2c9cebabecc9d6ca11",
-   "status": "failed",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
-   "submitted": "2026-12-12 10:13 UTC"
+   "job": "b450beb9c64a49e09fc08c3e7cc7a300",
+   "status": "imported",
+   "link": "/?b=b450beb9c64a49e09fc08c3e7cc7a300",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 395858,
+   "clear_dps": 776648,
+   "ehp": 37930
   },
   "Arohongui's Bloodmoon | Master at Arms | Wand": {
    "spec": {
@@ -421,7 +424,7 @@
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
    "job": "727094e77dfe4922b23390fd727464f7",
-   "status": "running",
+   "status": "failed",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-12 12:35 UTC"
@@ -438,7 +441,7 @@
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
    "job": "302a51aa8d564de9a7487e4af41b5276",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-12 12:35 UTC"
@@ -929,7 +932,87 @@
    "boss_dps": 1166550,
    "clear_dps": 2628298,
    "ehp": 20179
+  },
+  "Bonestorm | Acolyte of Chayula | Wand": {
+   "spec": {
+    "name": "Bonestorm Acolyte of Chayula",
+    "class": "Monk",
+    "ascendancy": "Acolyte of Chayula",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "272a8f4329d549e3ac487587e978059e",
+   "status": "imported",
+   "link": "/?b=272a8f4329d549e3ac487587e978059e",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 1137857,
+   "clear_dps": 2067393,
+   "ehp": 15359
+  },
+  "Arohongui's Bloodmoon | Invoker | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Invoker",
+    "class": "Monk",
+    "ascendancy": "Invoker",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "74dfb3593fe14a608b72bf359baca592",
+   "status": "imported",
+   "link": "/?b=74dfb3593fe14a608b72bf359baca592",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 810124,
+   "clear_dps": 991503,
+   "ehp": 17099
+  },
+  "Bonestorm | Invoker | Wand": {
+   "spec": {
+    "name": "Bonestorm Invoker",
+    "class": "Monk",
+    "ascendancy": "Invoker",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "be82c114f5954e05985f7186816ec24a",
+   "status": "imported",
+   "link": "/?b=be82c114f5954e05985f7186816ec24a",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 1793479,
+   "clear_dps": 2600717,
+   "ehp": 13741
+  },
+  "Arohongui's Bloodmoon | Martial Artist | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Martial Artist",
+    "class": "Monk",
+    "ascendancy": "Martial Artist",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "bf056d1c5ff34eb489c0402b79287e26",
+   "status": "imported",
+   "link": "/?b=bf056d1c5ff34eb489c0402b79287e26",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 1275213,
+   "clear_dps": 894786,
+   "ehp": 21249
   }
  },
- "updated": "2026-12-12 13:20 UTC"
+ "updated": "2026-12-12 13:30 UTC"
 }
