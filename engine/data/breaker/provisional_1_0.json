@@ -52,11 +52,11 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "0ab999a942544853a8fb8447d45504df",
-   "status": "running",
+   "job": "4dcb96f776894c3ea4c151d2fea2f462",
+   "status": "queued",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 11:00 UTC"
   },
   "Shockburst Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -83,11 +83,16 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "5b8cd5c6125b451b97f675b08e83f826",
-   "status": "queued",
+   "job": "5a7986bdc02e4c04818367955333ad0f",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 10:13 UTC",
+   "link": "/?b=5a7986bdc02e4c04818367955333ad0f",
+   "engine": "2026-12-12.4",
+   "boss_dps": 2252184,
+   "clear_dps": 3048726,
+   "ehp": 17911
   },
   "Flame Breath | Invoker | Talisman": {
    "spec": {
@@ -99,11 +104,16 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "e71530dbef8b492b8253d87ddf07a430",
-   "status": "queued",
+   "job": "6010c4a6c76e4dff940c93eb4d9d6b32",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 10:13 UTC",
+   "link": "/?b=6010c4a6c76e4dff940c93eb4d9d6b32",
+   "engine": "2026-12-12.4",
+   "boss_dps": 338198,
+   "clear_dps": 167361,
+   "ehp": 14850
   },
   "Stampede | Invoker | One Hand Mace": {
    "spec": {
@@ -115,11 +125,11 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "32a17d2d38454a4496273cbea5281b35",
-   "status": "queued",
+   "job": "8bb423e7e5a7419f87e9a2ad94e83187",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 10:13 UTC"
   },
   "Oil Barrage | Martial Artist | Talisman": {
    "spec": {
@@ -131,11 +141,11 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "6967d57233ed44ff80f9a43d51453076",
+   "job": "1ee1b5239e8d4302b1bf329d90bc07f9",
    "status": "queued",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 10:13 UTC"
   },
   "Wind Serpent's Fury | Gemling Legionnaire | Spear": {
    "spec": {
@@ -147,11 +157,11 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "d0de19949079420f8b60eab167d62687",
+   "job": "a4ba50ba027e4578a73f37f177673661",
    "status": "queued",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 10:13 UTC"
   },
   "Flicker Strike | Gemling Legionnaire | Quarterstaff": {
    "spec": {
@@ -164,11 +174,11 @@
     "weapon_subtype": "Warstaff"
    },
    "source": "theory (Lodestone finalists)",
-   "job": "3bf090e3bc50497b917a2280f2de66d7",
+   "job": "858f359fe0314a2c9cebabecc9d6ca11",
    "status": "queued",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 10:13 UTC"
   },
   "Arohongui's Bloodmoon | Master at Arms | Wand": {
    "spec": {
@@ -190,7 +200,7 @@
    "clear_dps": 6281598,
    "ehp": 85303,
    "replaced_by": {
-    "job": "40cb3d1a3b714d43adfe173f1f36f445",
+    "job": "08a28c0d74be4a7f99e6c7cb01c7f43d",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -215,7 +225,7 @@
    "clear_dps": 6299298,
    "ehp": 80578,
    "replaced_by": {
-    "job": "4f234746f1f946b49e34b9b43902109d",
+    "job": "66c6ec8a523349d2914435d110ec46f1",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -240,7 +250,7 @@
    "clear_dps": 6696797,
    "ehp": 26535,
    "replaced_by": {
-    "job": "f4a908865dc64b68acc770bfa29694d8",
+    "job": "265fee93f2f74735b477457b4a25d3ff",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -265,7 +275,7 @@
    "clear_dps": 5477382,
    "ehp": 69916,
    "replaced_by": {
-    "job": "ad6c2d05793c403fac85f4592f37ba32",
+    "job": "b4ca5cd3ceb14398af862888f38dfa90",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -290,7 +300,7 @@
    "clear_dps": 8969462,
    "ehp": 21576,
    "replaced_by": {
-    "job": "c03cd7c1b5da41e491a2a76c56bd868a",
+    "job": "93551f5673564bba9e20bde34b939a4d",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -315,7 +325,7 @@
    "clear_dps": 7977903,
    "ehp": 10631,
    "replaced_by": {
-    "job": "75605da2e42c45b99e616dd9afb29eee",
+    "job": "ed4edb0a142b4601a290f44de8d21924",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -340,7 +350,7 @@
    "clear_dps": 9049753,
    "ehp": 57628,
    "replaced_by": {
-    "job": "6f0c1fd6b02146b48344f1b9ab855aa3",
+    "job": "475d631c9edd4045b19653979e474363",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -365,7 +375,7 @@
    "clear_dps": 10086084,
    "ehp": 10526,
    "replaced_by": {
-    "job": "73647cc7b9d44d0480ff3a4b5c9924b3",
+    "job": "a285ad724a704a37a18acaf2bec0671e",
     "builder": "prov10",
     "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
    }
@@ -381,19 +391,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "0e19aea56f0b4c8e8a1f10e080d32b10",
+   "job": "be9e689cf677461084e9c88723cdb920",
    "status": "imported",
-   "link": "/?b=0e19aea56f0b4c8e8a1f10e080d32b10",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 11876785,
-   "clear_dps": 10977686,
-   "ehp": 23907,
-   "replaced_by": {
-    "job": "d5d79703dc2c4fa488524c93f7501093",
-    "builder": "prov10",
-    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=be9e689cf677461084e9c88723cdb920",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 2978602,
+   "clear_dps": 2932943,
+   "ehp": 31536
   },
   "Galvanic Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -406,11 +411,11 @@
     "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)"
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
-   "job": "b60cb1768c0d46fb86cec86dba3bbaf3",
-   "status": "queued",
+   "job": "727094e77dfe4922b23390fd727464f7",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "builder": "prov10b",
+   "submitted": "2026-12-12 12:35 UTC"
   },
   "Shockburst Shards | Deadeye | Crossbow": {
    "spec": {
@@ -423,11 +428,11 @@
     "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)"
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
-   "job": "657f855af1aa4e5498209f7181958576",
+   "job": "302a51aa8d564de9a7487e4af41b5276",
    "status": "queued",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "builder": "prov10b",
+   "submitted": "2026-12-12 12:35 UTC"
   },
   "Arohongui's Bloodmoon | Blood Mage | Staff": {
    "spec": {
@@ -440,14 +445,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "65cef5a5022a4d3fb92c29296e8d767d",
+   "job": "e9c1278308b1439489513feb55cbe87f",
    "status": "imported",
-   "link": "/?b=65cef5a5022a4d3fb92c29296e8d767d",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 12612454,
-   "clear_dps": 10777835,
-   "ehp": 19910
+   "link": "/?b=e9c1278308b1439489513feb55cbe87f",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 3002336,
+   "clear_dps": 2801168,
+   "ehp": 34313
   },
   "Arohongui's Bloodmoon | Lich | Wand": {
    "spec": {
@@ -515,7 +520,167 @@
    "boss_dps": 252166,
    "clear_dps": 548719,
    "ehp": 29540
+  },
+  "Bonestorm | Infernalist | Wand": {
+   "spec": {
+    "name": "Bonestorm Infernalist",
+    "class": "Witch",
+    "ascendancy": "Infernalist",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "73c7685d4547436aab170a82341e5ada",
+   "status": "imported",
+   "link": "/?b=73c7685d4547436aab170a82341e5ada",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 849432,
+   "clear_dps": 1208719,
+   "ehp": 14633
+  },
+  "Candlemaker's Incinerate | Infernalist | Staff": {
+   "spec": {
+    "name": "Candlemaker's Incinerate Infernalist",
+    "class": "Witch",
+    "ascendancy": "Infernalist",
+    "skill": "Candlemaker's Incinerate",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "4062e6c741e04318b87da52d5d67f2ef",
+   "status": "imported",
+   "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1940001,
+   "clear_dps": 1778351,
+   "ehp": 28366
+  },
+  "Bonestorm | Blood Mage | Wand": {
+   "spec": {
+    "name": "Bonestorm Blood Mage",
+    "class": "Witch",
+    "ascendancy": "Blood Mage",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "6ee86b9b96914d4ab202bd520bb9f1e3",
+   "status": "imported",
+   "link": "/?b=6ee86b9b96914d4ab202bd520bb9f1e3",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1332447,
+   "clear_dps": 2321996,
+   "ehp": 12326
+  },
+  "Bonestorm | Lich | Wand": {
+   "spec": {
+    "name": "Bonestorm Lich",
+    "class": "Witch",
+    "ascendancy": "Lich",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "89958ee18a6c42698e844dafa9b6abe5",
+   "status": "imported",
+   "link": "/?b=89958ee18a6c42698e844dafa9b6abe5",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1255866,
+   "clear_dps": 2474837,
+   "ehp": 16569
+  },
+  "Bonestorm | Deadeye | Wand": {
+   "spec": {
+    "name": "Bonestorm Deadeye",
+    "class": "Ranger",
+    "ascendancy": "Deadeye",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "e1b6359940a74f2fac3db12848757905",
+   "status": "imported",
+   "link": "/?b=e1b6359940a74f2fac3db12848757905",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1218757,
+   "clear_dps": 1668156,
+   "ehp": 15607
+  },
+  "Arohongui's Bloodmoon | Lich | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Lich",
+    "class": "Witch",
+    "ascendancy": "Lich",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "75c36cf087d042498e48ee2327d64540",
+   "status": "imported",
+   "link": "/?b=75c36cf087d042498e48ee2327d64540",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1360265,
+   "clear_dps": 1226156,
+   "ehp": 18957
+  },
+  "Arohongui's Bloodmoon | Deadeye | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Deadeye",
+    "class": "Ranger",
+    "ascendancy": "Deadeye",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "c055756b84d04a0ab0e155f52c5327bf",
+   "status": "imported",
+   "link": "/?b=c055756b84d04a0ab0e155f52c5327bf",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 485157,
+   "clear_dps": 452337,
+   "ehp": 15386
+  },
+  "Arohongui's Bloodmoon | Pathfinder | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Pathfinder",
+    "class": "Ranger",
+    "ascendancy": "Pathfinder",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "e64fb7f7267142ebb8d22acc60e524be",
+   "status": "imported",
+   "link": "/?b=e64fb7f7267142ebb8d22acc60e524be",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 485157,
+   "clear_dps": 452337,
+   "ehp": 22200
   }
  },
- "updated": "2026-12-12 10:10 UTC"
+ "updated": "2026-12-12 12:35 UTC"
 }
