@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:10 UTC",
+ "updated": "2026-12-12 13:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -628,7 +628,7 @@
    "engine": "",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
+   "pending": false,
    "provisional": true,
    "search_boss_dps": 5280341
   },
@@ -682,23 +682,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up (the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the rankings until the engine counts it."
-  },
-  {
-   "kind": "theory",
-   "link": null,
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Wind Serpent's Fury",
-   "weapon": "Spear",
-   "boss_dps": 3504670,
-   "clear_dps": 1871138,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 3504670
   },
   {
    "kind": "provisional",
@@ -795,7 +778,7 @@
    "engine": "",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
+   "pending": false,
    "provisional": true,
    "search_boss_dps": 2137102
   },
@@ -825,6 +808,22 @@
    "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Monk",
+   "ascendancy": "Martial Artist",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1848197,
+   "clear_dps": 3216899,
+   "ehp": 17675,
+   "link": "/?b=18cb17c86b164d119140f8510217c154",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
@@ -978,6 +977,38 @@
   },
   {
    "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Witchhunter",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1166550,
+   "clear_dps": 2628298,
+   "ehp": 20179,
+   "link": "/?b=e9706134495346d5a59e14bd640bd64c",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 981350,
+   "clear_dps": 1744883,
+   "ehp": 39086,
+   "link": "/?b=cb850a11a5594fbb9e010eb6c5330e3c",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Huntress",
    "ascendancy": "Ritualist",
    "skill": "Arohongui's Bloodmoon",
@@ -1055,6 +1086,23 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=7652ea62573946b191bf44e5d5d9f103",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Wind Serpent's Fury",
+   "weapon": "Spear",
+   "boss_dps": 610474,
+   "clear_dps": 306996,
+   "ehp": 155819,
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 3504670
   },
   {
    "kind": "provisional",
