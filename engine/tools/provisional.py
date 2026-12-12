@@ -71,8 +71,10 @@ def spec_for(cls: str, asc: str, skill: str, weapon: str) -> dict:
     return s
 
 
-def submit(spec: dict, key: str, source: str, d: dict) -> None:
-    if key in d["builds"] and d["builds"][key].get("status") != "failed" and d["builds"][key].get("data") == DATA:
+def submit(spec: dict, key: str, source: str, d: dict, force: bool = False) -> None:
+    """force: rebuild even on the same PoB data (an engine fix changes the build, not only the numbers)."""
+    if (not force and key in d["builds"] and d["builds"][key].get("status") != "failed"
+            and d["builds"][key].get("data") == DATA):
         print(f"{key}: already {d['builds'][key].get('status')}")
         return
     try:
