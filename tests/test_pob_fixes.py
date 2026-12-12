@@ -440,3 +440,17 @@ def test_every_unique_shows_its_stats(pob):
         if not [m for m in mods if m.strip()]:
             empty.append(u["name"])
     assert not empty, f"uniques with no lines to show: {empty[:20]}"
+
+
+def test_bloodmoon_one_impact_per_moon(pob):
+    """Arohongui's Bloodmoon: one moon at a time, launched after its duration; recasts only grow it. PoB priced every
+    cast as an impact (967 vs 293 DPS naked, level 70, PoB dev 591a6aab). runner caps the hit rate at 1 / duration."""
+    pob.new()
+    pob.set_class("Witch", None)
+    pob.set_level(70)
+    if "Arohongui's Bloodmoon" not in {s["name"] for s in pob.send("skill_catalog")["skills"]}:
+        pytest.skip("this PoB has no Arohongui's Bloodmoon")
+    pob.add_skill(["Arohongui's Bloodmoon"])
+    o = pob.calc(["TotalDPS", "HitSpeed", "Speed", "Duration", "AverageHit"])
+    assert o["Duration"] > 0 and abs(o["HitSpeed"] - 1 / o["Duration"]) < 1e-6
+    assert o["HitSpeed"] < o["Speed"]
