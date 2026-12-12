@@ -5,9 +5,14 @@
  "weapon": "Crossbow",
  "clear_skill": "Galvanic Rounds",
  "with_skills": [
-  "Shockburst Shards",
-  "Herald of Thunder"
+  "Herald of Thunder",
+  "Voltaic Mark",
+  "Emergency Reload",
+  "Projected Mirage + Explosive Shot",
+  "Mortar Cannon + Oil Grenade + Potent Exposure",
+  "Mana Remnants + Harmonic Remnants II"
  ],
+ "source": "Kyle's league build: BigDaddy's [1.0] Mercenary Xbow (Mobalytics, Act 4-6 variant) on Gemling Legionnaire, optimised",
  "link": "/?b=cdd1ff78386447bc973acdb884a2694d",
  "building": true,
  "failed": false,
@@ -17,5 +22,5 @@
  "engine": "2026-12-12.5",
  "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
  "caveat": "About 91% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt.",
- "updated": "2026-12-12 20:20 UTC"
+ "updated": "2026-12-12 20:27 UTC"
 }

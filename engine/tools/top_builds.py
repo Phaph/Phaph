@@ -284,7 +284,8 @@ def write_phaph() -> None:
         PHAPH_OUT.parent.mkdir(parents=True, exist_ok=True)
         PHAPH_OUT.write_text(json.dumps({
             "skill": s["skill"], "ascendancy": s["ascendancy"], "class": s["class"], "weapon": s["weapon_type"],
-            "clear_skill": s.get("clear_skill"), "with_skills": s.get("with_skills") or [],
+            "clear_skill": s.get("clear_skill"), "with_skills": (s.get("with_skills") or []) + [" + ".join(g) for g in s.get("helper_groups") or []],
+            "source": b.get("source"),
             "link": b.get("link") if done else None, "building": (not done and b.get("status") != "failed") or bool(rb),
             "failed": b.get("status") == "failed", "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps"),
             "ehp": b.get("ehp"), "engine": b.get("engine") or "", "data": b.get("data"),

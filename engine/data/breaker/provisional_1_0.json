@@ -518,19 +518,35 @@
   },
   "Stormblast Bolts | Gemling Legionnaire | Crossbow": {
    "spec": {
-    "name": "Stormblast Bolts Gemling Legionnaire",
+    "name": "Auto Shock Stormblast Gemling Legionnaire",
     "class": "Mercenary",
     "ascendancy": "Gemling Legionnaire",
     "skill": "Stormblast Bolts",
     "weapon_type": "Crossbow",
     "clear_skill": "Galvanic Rounds",
     "with_skills": [
-     "Shockburst Shards",
-     "Herald of Thunder"
+     "Herald of Thunder",
+     "Voltaic Mark",
+     "Emergency Reload"
+    ],
+    "helper_groups": [
+     [
+      "Projected Mirage",
+      "Explosive Shot"
+     ],
+     [
+      "Mortar Cannon",
+      "Oil Grenade",
+      "Potent Exposure"
+     ],
+     [
+      "Mana Remnants",
+      "Harmonic Remnants II"
+     ]
     ],
     "support_slots": 5
    },
-   "source": "Kyle's own league build (/Phaph/)",
+   "source": "Kyle's league build: BigDaddy's [1.0] Mercenary Xbow (Mobalytics, Act 4-6 variant) on Gemling Legionnaire, optimised",
    "job": "cdd1ff78386447bc973acdb884a2694d",
    "status": "imported",
    "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
@@ -543,7 +559,7 @@
    "clear_dps": 756097,
    "ehp": 88079,
    "replaced_by": {
-    "job": "d0b5fe6c678b403fb34fd6244caa2739",
+    "job": "bb6ec3ef8bf94b30b3a15c37b42b91d1",
     "builder": "prov10b",
     "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release"
    }
@@ -1384,5 +1400,5 @@
    "submitted": "2026-12-12 20:17 UTC"
   }
  },
- "updated": "2026-12-12 20:20 UTC"
+ "updated": "2026-12-12 20:27 UTC"
 }

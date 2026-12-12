@@ -71,6 +71,8 @@ class BuildSpec(BaseModel):
     # Skills the player asked for that boost the main skill instead of dealing damage (e.g. Charged Staff).
     with_skills: list[str] = Field(default_factory=list, max_length=3)
     with_types: list[str] = Field(default_factory=list, max_length=3)   # "warcry": the best one is picked
+    # Skill groups kept exactly as given (a meta gem + its socketed skills, e.g. Mortar Cannon + Oil Grenade).
+    helper_groups: list[list[str]] = Field(default_factory=list, max_length=3)
     # What the build is made around (engine/anchors.py), kept at every stage.
     anchor_unique: str | None = Field(None, max_length=80)
     anchor_keystone: str | None = Field(None, max_length=80)
@@ -195,6 +197,12 @@ def validate_spec(spec: BuildSpec, catalog: dict) -> None:
     for w in spec.with_skills:
         if w not in catalog["skills"]:
             raise HTTPException(400, f"Unknown skill '{w}'")
+    for g in spec.helper_groups:
+        if not 1 <= len(g) <= 4:
+            raise HTTPException(400, "A helper group has 1 to 4 gems")
+        for w in g:
+            if w not in catalog["skills"] and w not in catalog["helper_skills"] and w not in catalog["supports"]:
+                raise HTTPException(400, f"Unknown gem '{w}'")
     _check_goals(spec.goals, spec.with_types)
     for t in filter(None, [spec.weapon_type, spec.offhand_type, spec.boss_weapon_type]):
         if t not in catalog["weapon_types"]:

@@ -196,6 +196,11 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
         picked_helpers = []
         metas = {s["name"] for s in catalog if "Meta" in s["types"]} & set(helpers)
         add_helpers(pob, {"with_skills": helpers}, skill, metas=metas)
+        # Meta gems with their own socketed skills, as a guide sets them up (Kyle 12-12, BigDaddy's crossbow build:
+        # Mortar Cannon + Oil Grenade, Projected Mirage + Explosive Shot): added as given, never re-supported.
+        helper_groups = [list(g) for g in spec.get("helper_groups") or [] if g]
+        for g in helper_groups:
+            pob.add_skill(g, main=False)
         # Kinds of helper the player asked for ("with warcries"): the best skill of each kind for this build.
         for kind in spec.get("with_types") or []:
             pick = best_helper(pob, catalog, kind, map_metric, spec["weapon_type"], spec.get("offhand_type"), skip=helpers)
@@ -437,8 +442,10 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
                 (combo or {}).get("setup")}   # the combo's setup keeps the supports that break armour fastest
         for t in triggers:
             skip |= {t["gem"], *t.get("spells", [t.get("spell")])}
+        skip |= {g[0] for g in helper_groups}
         setups = kit_out(pob, group, spirit, utility + [{"skill": h} for h in helpers], mobility[:1], map_metric, slots,
                          used, log=quiet, skip={n for n in skip if n})
+        setups += [{"skill": g[0], "role": "utility", "supports": g[1:]} for g in helper_groups]
         for x in setups:
             if x["skill"] in {d["skill"] for d in defence} or x["skill"] in spare:
                 x["role"] = "defence"
