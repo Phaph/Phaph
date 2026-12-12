@@ -124,6 +124,20 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~21:00 UTC 12-12: ENGINE 2026-12-12.9 (c8494bf, NOT live yet: suite ~/xb/suite1212h_latest.log -> ~/xb/deploy_1212_9.sh
+  when green + live idle; the 12.8 suite/deploy were stopped unrun, 12.8 never went live). Kyle sent the Dismember I
+  tooltip ("Trigger Flesh Chunks when they Dismember a target"; keyword text not in the shot). Game files (pc-preload
+  v1_0 gems.json): Dismember = killing blow (killing_blows_will_slice_enemies on Eviscerate / Rending Dash / Tear Through
+  Reality only; support_gain_X_frenzy_charges_on_dismembering_killing_blow); no tree / unique grants it. ZEROED Flesh
+  Chunks from Dismember + the on-kill gem (Gouge's, on Bleeding, kept). ALSO ZEROED every CrossbowAmmoSkill ("Load X" =
+  the reload; PoB priced it as a second attack in Full DPS; fire skill's own DPS unchanged, checked: Stormblast 48,185
+  both ways; Hailstorm / Requiem have separate fire skills). Tests: dismember + crossbow load fail old / pass new.
+  Saved 1.0 guides, 12.6 runner -> 12.9 (Full DPS, PoB 76a451c4): Stormblast Gemling 687,959 -> 61,107 (-91%), Flame
+  Breath -83%, Flicker -46%, Slam -35%, Plasma Infiltrator -12%, Galvanic Deadeye -10%, Candlemaker -10%, Rapid Shot -8%;
+  47 others < 2%. Caveats updated (bb774ca -> this). /Phaph/ 12.7 rebuild e27bd431 KILLED (prov10b recreated on
+  prov10img8 = engine 12.9); new /Phaph/ job d0b5fe6c. ~/p10b/swap8.sh (replaced swap7) then puts prov10 on img8 +
+  queue + 6 rebuilds (log ~/p10b/swap8.log; its log line / commit message say img7 / 12.8: stale text, image is img8).
+  Left in /Phaph/ after 12.9: Stormblast 79%, Mana Flare (Attack) 17% (not checked).
   ~20:10 UTC 12-12: FULL DPS SOURCE AUDIT of the 55 saved 1.0 guides (fixed runner, live image): side sources by max
   share: Elemental Discharge 49% (7 guides: 6 Bloodmoon + Candlemaker's Incinerate 44%), Flesh Chunks 47% (/Phaph/),
   Deadly Resolve 24% (3), Ice Fragments 22% (19 = Bloodmoon's own fragments: fine), Full Culling 17%, rest <= 6%.
@@ -1545,9 +1559,6 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
-- **Dismember (12-12):** what does the game's "Dismember" keyword say (hover it on the Dismember I support): when
-  does a hit Dismember a target? PoB fires its Flesh Chunks on every hit (47% of /Phaph/'s Full DPS after the Armour
-  Implosion fix); if Dismember is rare (e.g. on kill or on heavy stun only), that is overrated too.
 - **Plasma Blast charge time (12-12):** what does the gem tooltip say (charge / channel time, and does attack speed
   speed it up)? PoB ignores the charge, so every Plasma Blast build is far too high until we count it.
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber

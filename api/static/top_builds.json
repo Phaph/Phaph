@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 20:00 UTC",
+ "updated": "2026-12-12 20:03 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -220,7 +220,7 @@
    "tested": "PoB through our engine; not tested in game",
    "old": false,
    "lodestone": true,
-   "caveat": "About 10% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+   "caveat": "About 10% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   }
  ],
  "by_class": {
@@ -370,7 +370,7 @@
     "tested": "PoB through our engine; not tested in game",
     "old": false,
     "lodestone": false,
-    "caveat": "About 72% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+    "caveat": "About 91% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
    },
    {
     "kind": "guide",
@@ -746,7 +746,7 @@
    "pending": false,
    "provisional": true,
    "search_boss_dps": 6423936,
-   "caveat": "About 35% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+   "caveat": "About 35% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -777,7 +777,7 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 10% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+   "caveat": "About 10% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -890,7 +890,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 8464451
+   "search_boss_dps": 8464451,
+   "caveat": "About 8% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1196,7 +1197,8 @@
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "engine": "2026-12-12.5",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "About 10% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1293,7 +1295,7 @@
    "engine": "2026-12-12.5",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 72% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+   "caveat": "About 91% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -1408,7 +1410,7 @@
    "pending": false,
    "provisional": true,
    "search_boss_dps": 2137102,
-   "caveat": "About 46% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+   "caveat": "About 46% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -1426,7 +1428,7 @@
    "pending": false,
    "provisional": true,
    "search_boss_dps": 5804791,
-   "caveat": "About 83% too high (measured on the saved build): Path of Building fired a triggered support on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit). Will be rebuilt."
+   "caveat": "About 83% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "provisional",
