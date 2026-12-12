@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~23:45 UTC 12-12: 12.10 LIVE 23:15 (suite 313 passed / 4 skipped). Engine 2026-12-12.11 (45873a8): Runeforged Blades
+  + Battershout triggered explosions zeroed, Exploit Weakness's 40% (consume Fully Broken) removed: all only act by
+  consuming Fully Broken armour, the skill can't break it; PoB priced them every hit (Runeforged +305% screen on /Phaph/).
+  Tests fail old / pass new. No saved 1.0 guide uses any of the three. Suite ~/xb/suite1212j_latest.log ->
+  ~/xb/deploy_1212_11.sh. /Phaph/ rebuild 34f3da48 (12.10, acts done) STOPPED; new one dee23cfe on prov10b = img11;
+  ~/p10b/swap11.sh replaces swap10 (prov10 on img11 + queue when /Phaph/ is done).
   ~23:00 UTC 12-12: SKILL-SLOT BUG (6316656 + ae76f79, engine 2026-12-12.10; suite ~/xb/suite1212i_latest.log ->
   ~/xb/deploy_1212_10.sh). Kyle's new /Phaph/ guide bb6ec3ef (done 22:05, imported) had NO supports at Early / Mid /
   Uber, EHP 14,179 (life 2,266), boss 115,996. Cause: PoB 1.0 "gemGroupCountWarning: 9 13" (SkillSlots 9; 13 groups:
