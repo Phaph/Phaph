@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~12:45 UTC 12-12: PC2's 11 factory guides DONE 12:33 (none failed; prov_sync imports them). PC1 factories DONE
+  (pc1 11 + pc1b 10 ascendancies, redo applied; 34 non-Plasma finalists): PC1 JOB SENT: local-guides both files
+  --skip Plasma -> factory_guides_pc1 (not confirmed read; PC1 was idle). prov10 runs 35-65 min a guide (2 cpus), 15
+  queued: 8 of them (Rapid Shot, Oil Barrage, WSF, Flicker, Bloodmoon MaA/Knight/Assassin/Infiltrator rebuilds on
+  12-11.6 engine) SENT TO PC2 as engine/data/breaker/prov_queue_pc2.json -> factory_guides_pc2 (local-guides now
+  builds full guides when a row has no stage, ce449a1). Galvanic Rounds + Shockburst Shards Deadeye moved to prov10b
+  (was idle). prov10's in-memory queue still holds those 10 (no cancel endpoint): once Stampede finishes, restart
+  prov10 (fails its queue) instead of letting it redo them; Plasma rebuilds are pointless while Plasma is off the list.
   ~11:30 UTC 12-12: PC1 restarted both factories with --redo Bloodmoon (11 + 10 ascendancies, redone rows landing).
   PC2 redo DONE ~11:03 (6ee0c0e): Bloodmoon after redo Infernalist 2.98M (still its #1), Blood Mage 3.00M (checked:
   moon 0.264 s < cast 0.27 s -> priced per cast, 3.7/s), Lich 1.36M, Deadeye = Pathfinder 485,157 exactly (different
