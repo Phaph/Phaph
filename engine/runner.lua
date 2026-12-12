@@ -32,6 +32,13 @@ end
 data.skillStatMap["skill_wolf_pack_size"] = data.skillStatMap["skill_wolf_pack_size"]
 	or { modLib.createMod("WolfLimit", "BASE", nil) }
 
+-- PoB fix (1.0 data): GGG renamed channel_end_duration_as_%_of_attack_time / _of_cast_time to _of_use_time; PoB's
+-- stat map only knows the old names, so Snipe, Gathering Storm and Perfect Strike read channelPercentOfAttackTime nil
+-- and their hit time fell back to the attack time (Snipe 1.33x, Gathering Storm 0.85x, Perfect Strike 0.35x in the
+-- data; 2026-12-12). Map the new name the same way. No effect on 0.5 data (old name).
+data.skillStatMap["channel_end_duration_as_%_of_use_time"] = data.skillStatMap["channel_end_duration_as_%_of_use_time"]
+	or data.skillStatMap["channel_end_duration_as_%_of_attack_time"]
+
 -- Modelling choice (not a PoB bug): mapping scores against a normal monster, where PoB counts Culling Strike at the
 -- normal threshold (35%) as x1.54 damage. Packs of normal monsters die to the hit anyway; culling saves time on rares,
 -- so the clear score counts it at the rare threshold (10%, x1.11). Deathblow (Culling Strike, nothing else for damage)

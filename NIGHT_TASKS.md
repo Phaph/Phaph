@@ -110,6 +110,20 @@
   in --only "..." (its first start read 1 ascendancy); asked PC1 (now "Dangerously skip permissions session
   [891f5d]") to check its logs say 11 / 10 ascendancies. Watcher started dev_63297b17 at 07:55 (rebuilt the pob10 tag
   at 63297b17); with the 12-12 change it ends after its suite. Kyle in bed until morning: no phone.
+  ~10:15 UTC 12-12: LIVE as engine 2026-12-12.3 (suites 300a4c3: latest 309 passed, pob10 306 passed; /health
+  checked; no live jobs were running). BLOODMOON FIX WAS WRONG (4c495ed): hitTimeOverride = moon duration skips PoB's
+  cooldown cap and the cast time. PC2 Blood Mage: 0.132 s moon (Compressed Duration), 16.4 s cooldown, 2.1 casts/s,
+  priced at 7.6 impacts/s = boss 13,335,992; fixed TotalDPS 84,145. Now the override applies only when the duration is
+  longer than the cast time and the cooldown. factory.py --redo Bloodmoon (rebuild + next reserve, keeps searches).
+  PC2 restarted with it 10:10 UTC (5 ascendancies); PC1 asked (no reply yet). ENGINE_VERSION 2026-12-12.4
+  (NOT deployed live: the live PoB has no Bloodmoon; deploy with the next change after a full suite).
+  PLASMA BLAST OVERRATED (e31c851, not fixed): PoB fires it at weapon speed (crossbow formula, channelTimeMultiplier 1,
+  no charge time) in 0.23.1 AND 1.0 dev. Game: "lengthy charging period", base 730-3389%; web (pre-1.0) 2-4 s. It
+  tops 7 ascendancies' non-Bloodmoon rows (Tactician 4,615,698). /top-builds: "Far too high" caveat on every data
+  version, off the ranked lists. FIX NEEDS the charge time: ask Kyle to read the gem tooltip in game (he plays 1.0).
+  prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
+  resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
+  checked) and is resubmitted.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
@@ -1420,6 +1434,8 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
+- **Plasma Blast charge time (12-12):** what does the gem tooltip say (charge / channel time, and does attack speed
+  speed it up)? PoB ignores the charge, so every Plasma Blast build is far too high until we count it.
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.
 - Class-weapon rule for Whetstone's default search: after blind_unlocked lands, show what the rule costs a player

@@ -461,3 +461,18 @@ def test_bloodmoon_one_impact_per_moon(pob):
     pob.send("set_custom_mods", text="")
     assert o2["Duration"] < 1 / o2["Speed"]
     assert not o2.get("HitSpeed") or o2["HitSpeed"] <= o2["Speed"] + 1e-6
+
+
+def test_channel_end_duration_use_time_alias(pob):
+    """1.0 data names the stat channel_end_duration_as_%_of_use_time; PoB maps only ..._of_attack_time, so Perfect
+    Strike's hit time (0.35 x attack time in the data) fell back to 1 x. runner maps the new name too."""
+    pob.new()
+    pob.set_class("Warrior", None)
+    pob.set_level(70)
+    pob.add_item("Rarity: NORMAL\nWooden Club\nWooden Club")
+    if "Perfect Strike" not in {s["name"] for s in pob.send("skill_catalog")["skills"]}:
+        pytest.skip("this PoB has no Perfect Strike")
+    pob.add_skill(["Perfect Strike"])
+    o = pob.calc(["HitTime", "Time"])
+    assert o.get("Time") and o.get("HitTime")
+    assert abs(o["HitTime"] / o["Time"] - 0.35) < 0.01
