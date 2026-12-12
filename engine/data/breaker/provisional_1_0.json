@@ -11,10 +11,15 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "a6e431e7390d45f2abf42d0c9566a9b0",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 07:18 UTC"
+   "submitted": "2026-12-12 07:18 UTC",
+   "link": "/?b=a6e431e7390d45f2abf42d0c9566a9b0",
+   "engine": "2026-12-12.3",
+   "boss_dps": 4370175,
+   "clear_dps": 2561583,
+   "ehp": 32431
   },
   "Bonestorm | Infernalist | Staff": {
    "spec": {
@@ -27,7 +32,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "41036cc2f4bb47cbbf19c2abe013f130",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-12 07:18 UTC"
@@ -502,5 +507,5 @@
    "phaph": true
   }
  },
- "updated": "2026-12-12 08:20 UTC"
+ "updated": "2026-12-12 08:30 UTC"
 }
