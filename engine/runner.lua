@@ -118,6 +118,10 @@ local function warnings()
 	local w = {}
 	local env = build.calcsTab.mainEnv
 	for kind, list in pairs(env and env.itemWarnings or {}) do
+		-- PoB 1.0's skill-slot limit (too many skill groups) is about the build's skill count, not a support: it is
+		-- enforced on its own (handlers.skill_slots, guide.fit_skill_slots), never as a veto on support choices
+		-- (12-12: it blocked every support on Kyle's /Phaph/ build, which had 13 groups for 9 slots).
+		if kind == "gemGroupCountWarning" then list = {} end
 		-- some warnings are a flag, not a list (seen after a support like Unleash): report the name alone
 		if type(list) ~= "table" then
 			if list then table.insert(w, kind) end
@@ -1201,6 +1205,43 @@ function handlers.fit_spirit(cmd)
 	end
 	left()
 	return { off = off, left = before }
+end
+
+-- PoB 1.0's skill-slot limit: groups that take a skill slot (enabled, with an enabled active gem the player
+-- socketed: not one granted by an item or the tree), mirroring SkillsTab:UpdateGlobalGemCountAssignments, and the
+-- slots allowed (modDB SkillSlots; 0 = the PoB has no such rule).
+function handlers.skill_slots(cmd)
+	local env = build.calcsTab.mainEnv
+	local allowed = env and env.modDB:Sum("BASE", nil, "SkillSlots") or 0
+	local counted = {}
+	for i, g in ipairs(build.skillsTab.socketGroupList) do
+		local count = false
+		if g.enabled then   -- same test, gem by gem, as SkillsTab:UpdateGlobalGemCountAssignments
+			for _, gem in ipairs(g.gemList or {}) do
+				if gem.enabled and not count then
+					local ge = gem.grantedEffect or gem.gemData and gem.gemData.grantedEffect
+					if not (ge and ge.support) then
+						count = not (gem.fromItem or gem.fromTree or ge and (ge.fromItem or ge.fromTree))
+					end
+				end
+			end
+		end
+		if count then table.insert(counted, { group = i, gems = (function()
+			local names = {}
+			for _, gem in ipairs(g.gemList or {}) do table.insert(names, gem.nameSpec) end
+			return names
+		end)() }) end
+	end
+	return { allowed = allowed, used = #counted, groups = counted }
+end
+
+function handlers.set_group_enabled(cmd)
+	local g = build.skillsTab.socketGroupList[cmd.group]
+	if not g then error("no group " .. tostring(cmd.group)) end
+	g.enabled = cmd.enabled and true or false
+	build.buildFlag = true
+	frame()
+	return {}
 end
 
 function handlers.remove_skill(cmd)

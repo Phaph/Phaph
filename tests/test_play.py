@@ -156,6 +156,29 @@ def test_crossbow_load_skill_is_not_dps(pob):
     assert not [n for n in names if n.startswith("Load ")]
     assert names.get("Galvanic Rounds", 0) > 0
 
+
+def test_skill_slot_limit_is_kept(pob):
+    # PoB 1.0: too many skill groups is a warning that used to veto every support choice; the guide now switches off
+    # the extra skills worth least until the build fits, never the ones it must keep.
+    from guide import fit_skill_slots
+    pob.new()
+    pob.set_class("Warrior", "Titan")
+    pob.set_level(90)
+    pob.add_item(MACE)
+    main = pob.add_skill(["Boneshatter"])["group"]
+    for name in ["Armour Breaker", "Earthquake", "Sunder", "Leap Slam", "Shield Charge", "Rolling Slam",
+                 "Perfect Strike", "Infernal Cry", "Seismic Cry", "Herald of Ash", "Hammer of the Gods"]:
+        pob.add_skill([name], main=False)
+    s = pob.send("skill_slots")
+    if not s.get("allowed") or s["used"] <= s["allowed"]:
+        pytest.skip("this PoB has no skill-slot limit, or the build already fits")
+    assert not [w for w in pob.try_skill(main, ["Boneshatter", "Brutality I"], ["TotalDPS"])["warnings"]
+                if w.startswith("gemGroupCount")]
+    off = fit_skill_slots(pob, {"Boneshatter", "Earthquake"}, "total")
+    s = pob.send("skill_slots")
+    assert s["used"] <= s["allowed"] and off
+    assert {"Boneshatter", "Earthquake"} <= {g["gems"][0] for g in s["groups"]}
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")

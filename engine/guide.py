@@ -457,6 +457,19 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
         for name in pob.send("fit_spirit").get("off") or []:
             if name not in dropped_spirit:
                 dropped_spirit.append(name)
+        # PoB 1.0 skill-slot limit: the least useful extra skills go (12-12: Kyle's /Phaph/ had 13 groups for 9 slots).
+        keep_skills = {skill, boss_skill, clear_skill, *helpers, *(g[0] for g in helper_groups),
+                       *(spec.get("totems") or {}).values(), (combo or {}).get("setup")} - {None}
+        for t in triggers:
+            keep_skills |= {t["gem"]}
+        slot_off = fit_skill_slots(pob, keep_skills, map_metric, log=quiet)
+        if slot_off:
+            setups = [x for x in setups if x["skill"] not in slot_off]
+            spirit = [x for x in spirit if (x if isinstance(x, str) else x.get("skill", x.get("name"))) not in slot_off]
+            notes_slots = ("Path of Building 1.0 allows only so many skills at once: left out " + ", ".join(slot_off)
+                           + " (they added the least).")
+        else:
+            notes_slots = None
         short = fit.get("short") or {}
         lowered = fit.get("lowered") or {}
         removed = fit.get("removed") or []
@@ -503,6 +516,8 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
                 guide.notes.append(f"Swap from {leveling[order[last]]} to {skill} here: it's the build's skill from now on.")
         if stage_key == "end":
             guide.rating = rate(boss_dps or total_dps(stats), guide.clear, stats.get("TotalEHP") or 0)
+        if notes_slots:
+            guide.notes.append(notes_slots)
         if isinstance(lowered, dict) and lowered:
             guide.notes.append("Lower-level gems so the attributes work out: "
                                + ", ".join(f"{n} level {lv}" for n, lv in sorted(lowered.items())))
@@ -679,6 +694,49 @@ def search_supports(pob: PoB, group: int, skill: str, mode: str, slots: int, met
         return other
     settled(best.supports)
     return res
+
+
+def fit_skill_slots(pob: PoB, keep: set[str], metric: str, log=lambda *a: None) -> list[str]:
+    """PoB 1.0 limits how many skill groups a character can use (SkillSlots; 9 at level 90+ on 12-12 data). Switch off
+    the extra skills worth least until the build fits: exact duplicates first, then whichever costs the least
+    damage x toughness^0.25. Skills in `keep` (main, clear, boss, the player's asked-for skills) never go.
+    Returns the names switched off. PoBs without the rule (allowed 0) are left alone."""
+    off: list[str] = []
+    fields = STAT_FIELDS + CLEAR_FIELDS
+
+    def value() -> float:
+        out = pob.calc(fields)
+        return score_of(out, metric) * max(out.get("TotalEHP") or 0, 1) ** 0.25
+
+    while True:
+        s = pob.send("skill_slots")
+        allowed, used = s.get("allowed") or 0, s.get("used") or 0
+        groups = s.get("groups") if isinstance(s.get("groups"), list) else []
+        if not allowed or used <= allowed:
+            return off
+        seen, cands = set(), []
+        for g in groups:
+            names = g.get("gems") if isinstance(g.get("gems"), list) else []
+            head = names[0] if names else ""
+            if head in seen and head not in keep:
+                cands = [g]   # an exact duplicate of an earlier group: drop it first
+                break
+            seen.add(head)
+        if not cands:
+            cands = [g for g in groups if (g.get("gems") or [""])[0] not in keep]
+        if not cands:
+            log(f"Skill slots: {used} used, {allowed} allowed, and every one left is needed")
+            return off
+        best = None
+        for g in cands:
+            pob.send("set_group_enabled", group=g["group"], enabled=False)
+            v = value()
+            pob.send("set_group_enabled", group=g["group"], enabled=True)
+            if best is None or v > best[0]:
+                best = (v, g)
+        pob.send("set_group_enabled", group=best[1]["group"], enabled=False)
+        off.append((best[1].get("gems") or ["?"])[0])
+        log(f"Skill slots: {used} used, {allowed} allowed: {off[-1]} switched off")
 
 
 def kit_out(pob: PoB, main_group: int, spirit: list[str], utility: list[dict], movement: list[str], metric: str,
