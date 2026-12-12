@@ -338,19 +338,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "1d0cdfe14fa74c208d8900f00eb490a4",
+   "job": "0ed372dba1e04ce3a133d4fe1bd63816",
    "status": "imported",
-   "link": "/?b=1d0cdfe14fa74c208d8900f00eb490a4",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 8271113,
-   "clear_dps": 9049753,
-   "ehp": 57628,
-   "replaced_by": {
-    "job": "475d631c9edd4045b19653979e474363",
-    "builder": "prov10",
-    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=0ed372dba1e04ce3a133d4fe1bd63816",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1906958,
+   "clear_dps": 1874454,
+   "ehp": 36642
   },
   "Plasma Blast | Infiltrator | Crossbow": {
    "spec": {
@@ -1179,5 +1174,5 @@
    "ehp": 13506
   }
  },
- "updated": "2026-12-12 14:20 UTC"
+ "updated": "2026-12-12 14:30 UTC"
 }
