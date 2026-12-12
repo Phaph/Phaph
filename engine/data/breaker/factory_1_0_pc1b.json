@@ -20795,12 +20795,163 @@
   },
   "Chronomancer": {
    "class": "Sorceress",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2209823,
+     "spec": {
+      "name": "Bonestorm Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1345700,
+     "spec": {
+      "name": "Plasma Blast Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1024041,
+     "spec": {
+      "name": "Candlemaker's Incinerate Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 826844,
+     "spec": {
+      "name": "Earthquake Chronomancer",
+      "class": "Sorceress",
+      "ascendancy": "Chronomancer",
+      "skill": "Earthquake",
+      "weapon_type": "One Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2209823.3559251726,
+     "dps": 1882214.6923295902,
+     "boss": 1882214.6923295902,
+     "clear": 2594453.908097157
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Staff",
+     "score": 2048235.416259128,
+     "dps": 1744582.3366359998,
+     "boss": 1744582.3366359998,
+     "clear": 2404740.7980226097
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1345699.7924179,
+     "dps": 1345699.7924179,
+     "boss": 1345699.7924179,
+     "clear": 1345699.7924179
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1024041.4001367663,
+     "dps": 989616.29428476,
+     "boss": 989616.29428476,
+     "clear": 1059664.0286243293
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 826843.9290507842,
+     "dps": 939476.08523358,
+     "boss": 939476.08523358,
+     "clear": 727715.046453959
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 804845.0715714687,
+     "dps": 368809.01351712,
+     "boss": 368809.01351712,
+     "clear": 1756398.4758816455
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Wand",
+     "score": 760122.5857742868,
+     "dps": 913215.61262004,
+     "boss": 913215.61262004,
+     "clear": 632694.3357292189
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 689056.4505907173,
+     "dps": 918198.8382842599,
+     "boss": 918198.8382842599,
+     "clear": 517098.0100431007
+    },
+    {
+     "skill": "Sunder",
+     "weapon_type": "One Hand Mace",
+     "score": 631215.9394635573,
+     "dps": 739790.90832742,
+     "boss": 739790.90832742,
+     "clear": 538575.9107714267
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 564799.9539641682,
+     "dps": 641736.64587404,
+     "boss": 641736.64587404,
+     "clear": 497087.0684242327
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Wand",
+     "score": 479298.4361969654,
+     "dps": 487908.711812786,
+     "boss": 487908.711812786,
+     "clear": 470840.10877224174
+    }
+   ],
+   "search_seconds": 1036
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 10:24:44"
+ "updated": "2026-12-12 10:27:51"
 }

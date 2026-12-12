@@ -19042,12 +19042,163 @@
   },
   "Acolyte of Chayula": {
    "class": "Monk",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1895245,
+     "spec": {
+      "name": "Bonestorm Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1585808,
+     "spec": {
+      "name": "Plasma Blast Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 773744,
+     "spec": {
+      "name": "Flameblast Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Flameblast",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 753204,
+     "spec": {
+      "name": "Earthquake Acolyte of Chayula",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "skill": "Earthquake",
+      "weapon_type": "One Hand Mace",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1895245.3104139762,
+     "dps": 1545746.6747621899,
+     "boss": 1545746.6747621899,
+     "clear": 2323766.788758439
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Staff",
+     "score": 1764550.6250308063,
+     "dps": 1439153.15136442,
+     "boss": 1439153.15136442,
+     "clear": 2163521.5858330694
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1585807.5425133,
+     "dps": 1585807.5425133,
+     "boss": 1585807.5425133,
+     "clear": 1585807.5425133
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Wand",
+     "score": 773743.9717300212,
+     "dps": 1129554.29606617,
+     "boss": 1129554.29606617,
+     "clear": 530014.1266989406
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 753204.4528311412,
+     "dps": 866850.42194468,
+     "boss": 866850.42194468,
+     "clear": 654457.7165826925
+    },
+    {
+     "skill": "Sunder",
+     "weapon_type": "One Hand Mace",
+     "score": 746591.79785151,
+     "dps": 859240.02779775,
+     "boss": 859240.02779775,
+     "clear": 648711.9950030448
+    },
+    {
+     "skill": "Snap",
+     "weapon_type": "Wand",
+     "score": 631761.237230306,
+     "dps": 771347.09291883,
+     "boss": 771347.09291883,
+     "clear": 517435.36020400515
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 626648.4228841653,
+     "dps": 283297.61248353,
+     "boss": 283297.61248353,
+     "clear": 1386133.2697466386
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 584319.1856618818,
+     "dps": 596069.4898253521,
+     "boss": 596069.4898253521,
+     "clear": 572800.514974526
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 575812.8712011783,
+     "dps": 671711.72402694,
+     "boss": 671711.72402694,
+     "clear": 493605.2934333583
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Wand",
+     "score": 422031.32618302776,
+     "dps": 458167.65763153497,
+     "boss": 458167.65763153497,
+     "clear": 388745.11832750135
+    }
+   ],
+   "search_seconds": 1029
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 10:21:26"
+ "updated": "2026-12-12 10:27:45"
 }
