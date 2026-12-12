@@ -198,6 +198,14 @@ def local_guides(factory: str, outdir: str, label: str, workers: int, skip: list
         list(ex.map(one, todo))
 
 
+def _ev(v) -> tuple:
+    """Engine version "2026-12-12.4" -> sortable tuple ("2026-12-12", 4); missing -> lowest."""
+    if not v:
+        return ("", -1)
+    day, _, n = str(v).partition(".")
+    return (day, int(n) if n.isdigit() else -1)
+
+
 def import_files(directory: str) -> None:
     d = _load()
     for f in sorted(Path(directory).glob("*.json")):
@@ -207,6 +215,9 @@ def import_files(directory: str) -> None:
         key = f"{s['skill']} | {s['ascendancy']} | {'Quarterstaff' if s.get('weapon_subtype') == 'Warstaff' else s['weapon_type']}"
         if d["builds"].get(key, {}).get("job") == r["id"]:
             continue
+        old = d["builds"].get(key, {})
+        if old.get("status") == "imported" and _ev(old.get("engine")) > _ev(r["engine_version"]):
+            continue   # never swap a guide for one from an older engine (pc-own10's 12-11.6 Bloodmoon files, 12-12)
         _live_sql("import sqlite3,json,sys;r=json.load(sys.stdin);c=sqlite3.connect('/data/jobs.sqlite3');"
                   "c.execute('insert or replace into jobs ('+','.join(r)+') values ('+','.join('?'*len(r))+')',list(r.values()));"
                   "c.commit();print('ok')", json.dumps(r))

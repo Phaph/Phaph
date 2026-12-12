@@ -183,9 +183,11 @@ end
 -- Varashta's djinns: "Kelari, the Tainted Sands", "Navira, the Last Mirage", "Ruzhan, the Blazing Sword") is never
 -- read, and every skill swap with one failed ("no gems recognised", sweep 2026-11-27: the Disciple build died after
 -- 79 minutes). Paste them with a colon instead of the comma, then give the pasted gems their real names back.
+-- Same for any other character that pattern lacks: 1.0's "Future-Past" (hyphen) failed the Stampede Invoker guide
+-- after 55 minutes (prov10, 12-12).
 local COMMA_NAMES = {}
 for _, gem in pairs(data.gems) do
-	if gem.name and gem.name:find(",") then COMMA_NAMES[(gem.name:gsub(",", ":"))] = gem.name end
+	if gem.name and gem.name:find("[^ %a':]") then COMMA_NAMES[(gem.name:gsub("[^ %a':]", ":"))] = gem.name end
 end
 local function pasteGroup(text)
 	local list = build.skillsTab.socketGroupList
@@ -1029,6 +1031,14 @@ function handlers.dealloc_ids(cmd)
 	end
 	build.spec:AddUndoState(); build.buildFlag = true; frame()
 	return {}
+end
+
+-- Whether this PoB's data has a gem with exactly this name (tests skip on data without a 1.0 gem).
+function handlers.has_gem(cmd)
+	for _, gem in pairs(data.gems) do
+		if gem.name == cmd.name then return { found = true } end
+	end
+	return { found = false }
 end
 
 -- The build's skill groups: index, gem names in order, and whether it is the main group.

@@ -396,6 +396,23 @@ def test_gems_with_a_comma_paste(pob):
     assert pob.send("groups")["groups"][g2 - 1]["gems"][0] == "Ruzhan, the Blazing Sword"
 
 
+def test_gems_with_a_hyphen_paste(pob):
+    """1.0's "Future-Past" has a hyphen, which PoB's paste pattern can't read either: the Stampede Invoker guide died
+    on try_skill after 55 min (prov10, 12-12). runner.pasteGroup pastes it with a colon. Skips on data without it."""
+    pob.new()
+    pob.set_class("Monk", None)
+    pob.set_level(80)
+    g = pob.add_skill(["Falling Thunder"])["group"]
+    try:
+        pob.try_skill(g, ["Future-Past"], ["TotalDPS"])
+    except Exception as e:  # noqa: BLE001
+        if "no gems recognised" in str(e) and not pob.send("has_gem", name="Future-Past").get("found"):
+            pytest.skip("this PoB has no Future-Past")
+        raise
+    gems = {grp["group"]: grp["gems"] for grp in pob.send("groups")["groups"]}
+    assert gems[g][0] == "Future-Past"
+
+
 def test_gems_with_a_comma_are_level_capped(pob):
     """The djinn gems skipped the character-level cap: capGemLevels ran while the pasted gem (colon name) had no
     gem data yet, so a level 72 Disciple kept Kelari at level 20, which needs level 90 (Saturday sweep 2026-11-28)."""
