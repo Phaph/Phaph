@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~19:30 UTC 12-12: LIVE as engine 2026-12-12.7 (19:17 UTC; suite latest on 99a46a0 309 passed / 4 skipped; /health
+  checked locally: PoB 76a451c4). Factory check: 0 of 70 built factory rows (pc1 29, pc1b 26, pc2b 15) have Armour
+  Explosion / Implosion in their Uber stage, so the Lodestone factory lists are not affected (pc2's round-2 file never
+  reached GitHub). /Phaph/ rebuild e27bd431 on prov10b still running (52 min at 19:30); swap6b waits on it.
   ~19:00 UTC 12-12: ARMOUR EXPLOSION / IMPLOSION FIX (99a46a0, engine 2026-12-12.7; NOT live yet, suite
   ~/xb/suite1212f_latest.log running -> deploy when green + live idle). Found via /Phaph/: new guide cdd1ff78 boss 615,440
   vs 252,166, but Stormblast itself only +17%: 70% of Full DPS = two "Implosion" rows (Armour Implosion, 1.0 support:
