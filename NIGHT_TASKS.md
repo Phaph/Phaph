@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~14:15 UTC 12-12: ENGINE 2026-12-12.5 (dde089b, NOT live): (1) gem names with characters PoB's paste pattern lacks
+  (1.0 Future-Past, Ice-Tipped Arrows, Uul-Netol's Embrace) pasted like the comma djinns -> Stampede Invoker had died
+  "no gems recognised: Future-Past" after 55 min; (2) import-files never replaces a guide with an older engine's:
+  pc-own10's 12-11.6 Bloodmoon files (Blood Mage 12.6M etc.) were overwriting the fixed guides every sync, then PC2's
+  folder put them back. Full suites running (~/xb/suite_1212e.sh -> ~/xb/suite1212e_{latest,pob10}.log); deploy
+  2026-12-12.5 once both pass (includes 12-12.4 + e3e8f1e). prov10 now on prov10img4 (img3 + HEAD code, 14g): Galvanic
+  Rounds (OOM'd at prov10b's 9g) + Stampede resubmitted there; prov10b running Shockburst Shards. PC2 queue 6 of 8 done
+  at 13:54; PC1 had 24 guide files pushed by 14:00.
   ~12:45 UTC 12-12: PC2's 11 factory guides DONE 12:33 (none failed; prov_sync imports them). PC1 factories DONE
   (pc1 11 + pc1b 10 ascendancies, redo applied; 34 non-Plasma finalists): PC1 JOB SENT: local-guides both files
   --skip Plasma -> factory_guides_pc1 (not confirmed read; PC1 was idle). prov10 runs 35-65 min a guide (2 cpus), 15
