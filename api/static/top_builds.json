@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 16:20 UTC",
+ "updated": "2026-12-12 16:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -548,6 +548,23 @@
    "caveat": "Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up (the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the rankings until the engine counts it."
   },
   {
+   "kind": "theory",
+   "link": null,
+   "class": "Monk",
+   "ascendancy": "Invoker",
+   "skill": "Stampede",
+   "weapon": "One Hand Mace",
+   "boss_dps": 5280341,
+   "clear_dps": 5300124,
+   "ehp": null,
+   "engine": "",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": true,
+   "provisional": true,
+   "search_boss_dps": 5280341
+  },
+  {
    "kind": "provisional",
    "class": "Ranger",
    "ascendancy": "Deadeye",
@@ -1066,23 +1083,6 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
-   "kind": "theory",
-   "link": "/?b=f4dfa05fd8b143528d4d3cbbe5b959d4",
-   "class": "Monk",
-   "ascendancy": "Invoker",
-   "skill": "Stampede",
-   "weapon": "One Hand Mace",
-   "boss_dps": 1103497,
-   "clear_dps": 1465954,
-   "ehp": 27417,
-   "engine": "2026-12-12.5",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 5280341
-  },
-  {
    "kind": "provisional",
    "class": "Duelist",
    "ascendancy": "Knight",
@@ -1432,7 +1432,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
@@ -1448,7 +1448,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
@@ -1465,7 +1465,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
@@ -1482,7 +1482,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
@@ -1498,7 +1498,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
@@ -1515,7 +1515,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
@@ -1531,7 +1531,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
@@ -1548,7 +1548,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
@@ -1564,7 +1564,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
@@ -1581,7 +1581,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
@@ -1597,7 +1597,7 @@
    "ehp": null,
    "link": null,
    "pending": true,
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
