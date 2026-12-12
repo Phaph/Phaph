@@ -479,12 +479,17 @@ end
 -- steady damage. PoB fired it on every hit (12-12: 47% of /Phaph/'s Full DPS after the Implosion fix). No damage here,
 -- like the other on-kill / on-break triggers (its map clear value is not counted). The "on kill" Flesh Chunks too.
 -- Gouge's Flesh Chunks (on inflicting Bleeding) is a repeatable trigger and stays.
+-- Runeforged Blades and Battershout (supports, 1.0): like Armour Implosion, they trigger only by Consuming a FULLY broken
+-- enemy's armour, and the supported skill can't break armour; Runeforged's projectiles also can't hit the target they
+-- came from (no single-target damage at all). PoB fired them on every hit (12-13: Runeforged Blades screened +305% on
+-- Kyle's /Phaph/ Stormblast). No damage here.
 -- Deadly Resolve (support, 1.0): stages build while channelling, and a stage is spent "when a target Hits you" to
 -- trigger the slash. Being hit isn't kept up (same as Gale Force); PoB counted it as a steady hit (12-12 audit of the
 -- saved 1.0 guides: up to 24% of Full DPS, Supercharged Slam Ritualist). No damage here.
 for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer",
 	"ArmourExplosionPlayer", "TriggeredArmourExplosionPlayer", "TriggeredArmourImplosionPlayer",
-	"TriggeredDeadlyResolvePlayer", "TriggeredSupportDismemberPlayer", "TriggeredFleshChunksOnKillPlayer" }) do
+	"TriggeredDeadlyResolvePlayer", "TriggeredSupportDismemberPlayer", "TriggeredFleshChunksOnKillPlayer",
+	"TriggeredRuneforgedBladesPlayer", "TriggeredBattershoutExplosionPlayer" }) do
 	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
 		set.baseMods = set.baseMods or {}
 		local m = modLib.createMod("Damage", "MORE", -100)
@@ -505,6 +510,18 @@ for id, skill in pairs(data.skills) do
 			local m = modLib.createMod("Damage", "MORE", -100)
 			m.source = "Skill:" .. id
 			table.insert(set.baseMods, m)
+		end
+	end
+end
+
+-- Exploit Weakness (support, 1.0): "Consume Fully Broken Armour to gain 40% more damage" and the skill can't break
+-- armour. PoB gives the 40% to every hit while the enemy is Fully Broken; the first hit consumes it, so it is one hit
+-- per break cycle (~12+ s): negligible, counted as nothing (the combo cycle would otherwise give it the whole window).
+do
+	local s = data.skills["SupportExploitWeaknessPlayer"]
+	for _, set in ipairs(s and s.statSets or {}) do
+		if set.statMap and set.statMap["support_gem_consume_enemy_fully_broken_armour_to_gain_damage_+%_final"] then
+			set.statMap["support_gem_consume_enemy_fully_broken_armour_to_gain_damage_+%_final"] = { }
 		end
 	end
 end

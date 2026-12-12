@@ -179,6 +179,32 @@ def test_skill_slot_limit_is_kept(pob):
     assert s["used"] <= s["allowed"] and off
     assert {"Boneshatter", "Earthquake"} <= {g["gems"][0] for g in s["groups"]}
 
+
+@pytest.mark.parametrize("support,source", [("Runeforged Blades", "Runeforged Blades")])
+def test_consume_broken_armour_triggers_are_not_dps(pob, two, support, source):
+    # 1.0 supports that fire only by consuming a Fully Broken enemy's armour (and stop the skill breaking it).
+    main = two[0]
+    res = pob.try_skill(main, ["Boneshatter", support], ["TotalDPS"])
+    if not res["supported"].get(support):
+        pytest.skip(f"this PoB has no {support}")
+    pob.use_full_dps()
+    assert source not in {x["name"] for x in pob.dps_sources()}
+
+
+def test_exploit_weakness_adds_nothing_on_broken_armour(pob, two):
+    main = two[0]
+    plain = pob.try_skill(main, ["Boneshatter"], ["TotalDPS"])
+    pob.set_config(conditionEnemyArmourBroken=True)
+    try:
+        base = pob.try_skill(main, ["Boneshatter"], ["TotalDPS"])["output"]["TotalDPS"]
+        res = pob.try_skill(main, ["Boneshatter", "Exploit Weakness"], ["TotalDPS"])
+        if not res["supported"].get("Exploit Weakness"):
+            pytest.skip("this PoB has no Exploit Weakness")
+        assert res["output"]["TotalDPS"] <= base * 1.001
+    finally:
+        pob.set_config(conditionEnemyArmourBroken=False)
+    assert plain["output"]["TotalDPS"] > 0
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")
