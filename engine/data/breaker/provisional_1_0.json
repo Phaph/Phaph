@@ -293,19 +293,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "c02afc828c5c4c8580e00469ddd2ae93",
+   "job": "ba1b84092a3f411d8e8aa90f3ca7e5ea",
    "status": "imported",
-   "link": "/?b=c02afc828c5c4c8580e00469ddd2ae93",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 13110406,
-   "clear_dps": 8969462,
-   "ehp": 21576,
-   "replaced_by": {
-    "job": "93551f5673564bba9e20bde34b939a4d",
-    "builder": "prov10",
-    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=ba1b84092a3f411d8e8aa90f3ca7e5ea",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 2339704,
+   "clear_dps": 1874454,
+   "ehp": 36642
   },
   "Plasma Blast | Assassin | Crossbow": {
    "spec": {
@@ -1184,5 +1179,5 @@
    "ehp": 13506
   }
  },
- "updated": "2026-12-12 14:03 UTC"
+ "updated": "2026-12-12 14:10 UTC"
 }
