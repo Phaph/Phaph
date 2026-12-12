@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~15:10 UTC 12-12: suite latest on dde089b 311 passed / 1 skipped; pob10 suite running (~/xb/suite1212e_pob10.log)
+  -> deploy 12-12.5 when it passes. Shockburst Shards Deadeye OOM'd at prov10b's 9g too (dmesg: prov10b memcg kills
+  ~13:45): resubmitted on prov10 (14g), queue there: Galvanic Rounds (running), Stampede, Shockburst Shards. Server has
+  23 GB: prov10 14 + prov10b 9 already fill it, so prov10b is NOT raised; give prov10b small jobs only (a guide runs 7
+  stage PoBs at once, not configurable). NIGHTLY SWEEP had waited since 05:00 UTC behind prov10/prov10b (queue counts
+  any non-phaph container as a scan): queue stopped; nightly_sweep.sh now skips while prov10/prov10b run (.bak-1212).
   ~14:40 UTC 12-12: PC2's 8 queue guides DONE 14:23 (none failed; folder now 19). FACTORY ROUND 2 SENT TO PC2:
   factory.py --exclude "Bloodmoon,Plasma Blast,Bonestorm" (97ef8ee) on 13 ascendancies (the 5 server ones + Huntress,
   Ranger-side, Mercenary, Monk ones from round 1's pc1 list) -> factory_1_0_r2_pc2.json, then local-guides into
