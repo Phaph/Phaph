@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Phaph's Path of Exile 2 league build, kept up to date by Whetstone.">
+<title>Phaph's league build · Whetstone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;600;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Same smithy as the main page: forged iron, ember light, brass. */
+:root {
+  --ground: #0e0d0c; --iron: #171513; --iron2: #1f1c19; --iron3: #2a2622; --seam: #070606; --edge: #3a342d;
+  --ink: #ece4d6; --muted: #a39a8b; --faint: #6f675c;
+  --brass: #d0a45a; --brass-hi: #f0c97f; --ember: #e0703a; --good: #9cc183; --bad: #d4805f;
+  --display: "Grenze Gotisch", "Iowan Old Style", Georgia, serif;
+  --body: "Alegreya Sans", "Gill Sans", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+html, body { margin: 0; }
+body { background: var(--ground); color: var(--ink); font: 17px/1.55 var(--body); min-height: 100vh; overflow-x: hidden; }
+body::after { content: ""; position: fixed; left: -10%; right: -10%; bottom: -30vh; height: 70vh; pointer-events: none; z-index: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(224,112,58,.16), rgba(208,164,90,.06) 45%, transparent 70%); }
+.layout { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; padding: 28px max(16px, env(safe-area-inset-right)) 80px max(16px, env(safe-area-inset-left));
+  display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 32px; align-items: start; }
+main { display: grid; gap: 44px; min-width: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(48px, 10vw, 96px); line-height: .85; font-weight: 700;
+  background: linear-gradient(180deg, #fff1d6 0%, #f0c97f 46%, #a8742e 54%, #f3d79c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { font-size: clamp(28px, 4.4vw, 38px); line-height: 1; }
+p { margin: 0; }
+a { color: var(--brass); }
+.eyebrow { font: italic 500 17px/1.2 var(--body); color: var(--brass); }
+.muted { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+header { display: grid; gap: 12px; }
+header .lede { max-width: 64ch; color: var(--muted); }
+.honest { max-width: 70ch; font-size: 15px; color: var(--muted); border-left: 3px solid var(--brass); padding: 4px 0 4px 12px; }
+section { display: grid; gap: 14px; }
+section > .intro { max-width: 70ch; color: var(--muted); font-size: 16px; }
+.cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
+.card { background: var(--iron); border: 1px solid var(--edge); border-radius: 6px; box-shadow: 0 1px 0 var(--seam) inset;
+  padding: 14px 16px; display: grid; gap: 8px; align-content: start; position: relative; }
+.card .rank { position: absolute; top: 10px; right: 14px; font: 700 26px/1 var(--display); color: var(--faint); }
+.card h3 { font-size: 24px; line-height: 1.05; padding-right: 36px; }
+.card .who { font-size: 15px; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 2px 18px; font-size: 13px; color: var(--faint); }
+.stats b { display: block; font: 600 16px/1.2 var(--mono); color: var(--ink); font-variant-numeric: tabular-nums; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-block; font: 600 11px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 5px 7px; border-radius: 4px; border: 1px solid currentColor; }
+.c-untested { color: var(--brass-hi); } .c-lode { color: #8fa6b8; } .c-old { color: var(--bad); } .c-pre { color: var(--faint); }
+.open { justify-self: start; font-weight: 700; text-decoration: none; border: 1px solid var(--brass); padding: 6px 12px; border-radius: 4px; }
+.open:hover, .open:focus-visible { background: var(--brass); color: var(--ground); }
+.nolink { font-size: 14px; color: var(--faint); font-style: italic; }
+.empty { background: var(--iron); border: 1px dashed var(--edge); border-radius: 6px; padding: 14px 16px; color: var(--muted); font-size: 15px; }
+/* Jump-to-class rail */
+aside { position: sticky; top: 16px; display: grid; gap: 14px; background: var(--iron); border: 1px solid var(--edge); border-radius: 6px; padding: 14px; }
+aside h2 { font-size: 22px; }
+aside nav { display: grid; gap: 2px; }
+aside nav a { text-decoration: none; color: var(--muted); padding: 4px 8px; border-radius: 4px; font-size: 15px; }
+aside nav a:hover, aside nav a:focus-visible { color: var(--ink); background: var(--iron2); }
+aside nav a.top { color: var(--brass); }
+label { font-size: 13px; color: var(--faint); display: grid; gap: 4px; }
+select { background: var(--iron2); color: var(--ink); border: 1px solid var(--edge); border-radius: 4px; padding: 6px 8px; font: 15px var(--body); }
+.back { font-size: 15px; }
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  aside { order: -1; position: sticky; top: 0; z-index: 5; border-radius: 0 0 6px 6px; padding: 10px; gap: 8px; }
+  aside h2 { display: none; }
+  aside nav { display: flex; overflow-x: auto; gap: 4px; -webkit-overflow-scrolling: touch; }
+  aside nav a { white-space: nowrap; background: var(--iron2); }
+}
+.wrap { position: relative; z-index: 1; max-width: 820px; margin: 0 auto; padding: 28px max(16px, env(safe-area-inset-right)) 80px max(16px, env(safe-area-inset-left)); display: grid; gap: 28px; }
+.skills { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.skills li { background: var(--iron); border: 1px solid var(--edge); border-radius: 6px; padding: 10px 14px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.skills li span { color: var(--muted); font-size: 15px; }
+.big { font-size: 18px; padding: 10px 18px; }
+.back { font-size: 15px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Phaph's league build · Path of Exile 2 1.0</p>
+    <h1 id="skill">Stormblast Bolts</h1>
+    <p class="lede" id="who">Gemling Legionnaire · Crossbow</p>
+  </header>
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills" id="skills"></ul>
+  </section>
+  <section>
+    <h2>Numbers</h2>
+    <div class="stats" id="stats"></div>
+    <div id="open"></div>
+  </section>
+  <p class="honest" id="honest">Every number is Path of Building's, calculated by our engine on provisional 1.0 data (before Path of Building's 1.0 release). None of it has been tested in game. Kept up to date: rebuilt after every engine or Path of Building update.</p>
+  <p class="muted back"><span id="updated"></span> · <a href="/top-builds">Top builds</a> · <a href="/">Whetstone</a></p>
+</div>
+<script>
+(() => {
+  const PAGE_VERSION = "2026-12-12.1";
+  console.info("Phaph page", PAGE_VERSION);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const big = n => n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 1 : 2) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
+  fetch("/Phaph/build.json", { cache: "no-store" }).then(r => r.json()).then(b => {
+    document.getElementById("skill").textContent = b.skill;
+    document.getElementById("who").textContent = `${b.ascendancy} · ${b.class} · ${b.weapon}`;
+    const rows = [[b.skill, "main damage"]];
+    if (b.clear_skill) rows.push([b.clear_skill, "clearing"]);
+    for (const s of b.with_skills || []) rows.push([s, "also in the build"]);
+    document.getElementById("skills").innerHTML = rows.map(([n, r]) => `<li><b>${esc(n)}</b><span>${esc(r)}</span></li>`).join("");
+    document.getElementById("stats").innerHTML = `<span>Boss DPS<b>${big(b.boss_dps)}</b></span><span>Clear DPS<b>${big(b.clear_dps)}</b></span><span>Toughness (EHP)<b>${big(b.ehp)}</b></span>`;
+    document.getElementById("open").innerHTML = b.link
+      ? `<a class="open big" href="${esc(b.link)}">Open the full guide (7 stages) &rarr;</a>${b.building ? `<p class="nolink">A newer version is being built.</p>` : ""}`
+      : `<p class="nolink">${b.failed ? "The last build failed; it is being looked at." : "Guide being built (about 30-60 min)."}</p>`;
+    document.getElementById("updated").textContent = `Updated ${b.updated}` + (b.engine ? ` · engine ${b.engine}` : "");
+  }).catch(() => { document.getElementById("open").innerHTML = `<p class="nolink">Could not load the build.</p>`; });
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 07:40 UTC",
+ "updated": "2026-12-12 10:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -372,19 +372,19 @@
    },
    {
     "kind": "guide",
-    "link": "/?b=38de7650eb9e423e9f2eeafc812a98ba",
+    "link": "/?b=f04e3dd5ec33468fbef8d85edfaa04dd",
     "class": "Mercenary",
-    "ascendancy": "Tactician",
-    "skill": "Siege Ballista",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Stormblast Bolts",
     "weapon": "Crossbow",
-    "boss_dps": 69791,
-    "clear_dps": 184295,
-    "ehp": 7835,
+    "boss_dps": 252166,
+    "clear_dps": 548719,
+    "ehp": 29540,
     "boss_skill": null,
-    "engine": "before 2026-11-18",
-    "data": "0.5 (pre-1.0)",
+    "engine": "2026-12-12.3",
+    "data": "1.0.provisional",
     "tested": "PoB through our engine; not tested in game",
-    "old": true,
+    "old": false,
     "lodestone": false
    }
   ],
@@ -497,24 +497,6 @@
  },
  "theory": [
   {
-   "kind": "theory",
-   "link": null,
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Flameblast",
-   "weapon": "Staff",
-   "boss_dps": 38119077,
-   "clear_dps": 23661935,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 38119077,
-   "caveat": "Probably ~19% too high (estimate): built before the engine counted Flameblast's 0.6 s release after each blast (1.0 has no cooldown). Will be rebuilt."
-  },
-  {
    "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Assassin",
@@ -564,23 +546,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed). Will be rebuilt."
-  },
-  {
-   "kind": "theory",
-   "link": null,
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Bonestorm",
-   "weapon": "Staff",
-   "boss_dps": 9361687,
-   "clear_dps": 14627210,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 9361687
   },
   {
    "kind": "theory",
@@ -769,6 +734,23 @@
   },
   {
    "kind": "theory",
+   "link": "/?b=a6e431e7390d45f2abf42d0c9566a9b0",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Flameblast",
+   "weapon": "Staff",
+   "boss_dps": 4370175,
+   "clear_dps": 2561583,
+   "ehp": 32431,
+   "engine": "2026-12-12.3",
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 38119077
+  },
+  {
+   "kind": "theory",
    "link": null,
    "class": "Monk",
    "ascendancy": "Martial Artist",
@@ -863,6 +845,39 @@
    "engine": "Lodestone finalists, deep search",
    "data": "0.5 data patched with the 1.0 notes (provisional)",
    "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=41036cc2f4bb47cbbf19c2abe013f130",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Bonestorm",
+   "weapon": "Staff",
+   "boss_dps": 1360752,
+   "clear_dps": 1535327,
+   "ehp": 67370,
+   "engine": "2026-12-12.3",
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 9361687
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Stormblast Bolts",
+   "weapon": "Crossbow",
+   "boss_dps": 252166,
+   "clear_dps": 548719,
+   "ehp": 29540,
+   "link": "/?b=f04e3dd5ec33468fbef8d85edfaa04dd",
+   "pending": false,
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-12.3",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",

@@ -886,8 +886,23 @@ do
 		ge.preDamageFunc = function(activeSkill, output, breakdown)
 			if pre then pre(activeSkill, output, breakdown) end
 			local sd = activeSkill.skillData
-			if (output.Duration or 0) > 0 then
-				sd.hitTimeOverride = math.max(sd.hitTimeOverride or 0, output.Duration)
+			-- Floor: a moon can't launch faster than it is cast or than its cooldown allows. With duration cut below the cast time (Compressed
+			-- Duration etc.) the moon launches once per cast, which is PoB's own pricing, so no override then
+			-- (2026-12-12: without the floor a 0.132 s moon was priced 7.6 impacts/s on a 2.1 casts/s build). Cast time
+			-- here = PoB's own spell formula (CalcOffence: base / round((1 + inc) * more, 2), x action speed), computed
+			-- early because preDamageFunc runs before PoB sets output.Time.
+			local dur = output.Duration or 0
+			if dur > 0 then
+				local ml, cfg = activeSkill.skillModList, activeSkill.skillCfg
+				local base = (sd.castTimeOverride or activeSkill.activeEffect.grantedEffect.castTime or 1) + ml:Sum("BASE", cfg, "Speed")
+				local mult = math.floor((1 + ml:Sum("INC", cfg, "Speed") / 100) * ml:More(cfg, "Speed") * 100 + 0.5) / 100
+				local asm = (activeSkill.actor and activeSkill.actor.output and activeSkill.actor.output.ActionSpeedMod) or 1
+				local cast = (mult > 0 and asm > 0) and base / mult / asm or 0
+				-- and never under a cooldown: PoB caps Speed by output.Cooldown, but hitTimeOverride skips that cap
+				-- (factory Blood Mage: 16.4 s cooldown from its supports, moon priced every 0.132 s = 10.4M "DPS")
+				if dur > math.max(cast, output.Cooldown or 0) then
+					sd.hitTimeOverride = math.max(sd.hitTimeOverride or 0, dur)
+				end
 			end
 		end
 	end

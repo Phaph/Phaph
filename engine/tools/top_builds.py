@@ -238,7 +238,31 @@ def build(guides_file: str) -> None:
            "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides "
                    "are replaced as 1.0 builds are proven."}
     OUT.write_text(json.dumps(out, indent=1) + "\n")
+    write_phaph()
     print(f"wrote {OUT}: top {len(top)}, classes {sum(len(v) for v in by_class.values())} entries, theory {len(out['theory'])}")
+
+
+PHAPH_OUT = ROOT / "api" / "static" / "Phaph" / "build.json"
+
+
+def write_phaph() -> None:
+    """Kyle's own league build (/Phaph/, Kyle 2026-12-12: "keep it up to date for me"): the provisional entry flagged
+    "phaph" (tools/provisional.py). The page reads this file; a rebuild swaps in the newer guide when it is done."""
+    prov = json.loads(PROVISIONAL.read_text())["builds"] if PROVISIONAL.exists() else {}
+    for key, b in prov.items():
+        if not b.get("phaph"):
+            continue
+        s, done = b["spec"], b.get("status") == "imported"
+        rb = b.get("replaced_by") or {}
+        PHAPH_OUT.parent.mkdir(parents=True, exist_ok=True)
+        PHAPH_OUT.write_text(json.dumps({
+            "skill": s["skill"], "ascendancy": s["ascendancy"], "class": s["class"], "weapon": s["weapon_type"],
+            "clear_skill": s.get("clear_skill"), "with_skills": s.get("with_skills") or [],
+            "link": b.get("link") if done else None, "building": (not done and b.get("status") != "failed") or bool(rb),
+            "failed": b.get("status") == "failed", "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps"),
+            "ehp": b.get("ehp"), "engine": b.get("engine") or "", "data": b.get("data"),
+            "updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, indent=1) + "\n")
+        return
 
 
 if __name__ == "__main__":

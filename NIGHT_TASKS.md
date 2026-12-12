@@ -88,6 +88,28 @@
   ENGINE_VERSION 2026-12-12.3 committed (44fa081), NOT deployed live yet (suite waiter still waits on baselines).
   prov10 SWAPPED 07:18 UTC (Flame Breath b051cfe8 failed BrokenPipe first, cause not checked): recreated prov10 on
   poe2-optimizer:prov10img2 (PoB d6633d64 + 44fa081) ; all 20 builds resubmitted on engine 2026-12-12.3 (~/p10b/swap.log).
+  ~08:00 UTC 12-12 (Kyle off to bed, back in the morning): KYLE'S OWN BUILD PAGE /Phaph/ (Kyle: "my build for this
+  league, keep it up to date"). Kyle plays Gemling Legionnaire crossbow: Galvanic Rounds, Shockburst Shards, Herald of
+  Thunder + "the tier 11 lightning crossbow skill" = Stormblast Bolts (gem tier 11, unlock 41: my reading of his words,
+  confirm with him). Spec: main Stormblast Bolts, clear Galvanic Rounds, with_skills Shockburst Shards + Herald of
+  Thunder. Building on prov10b (new one-job builder, port 8004, prov10img2, 9g; PROV_BUILDER=prov10b in
+  provisional.py), job f04e3dd5. Page api/static/Phaph/index.html reads /Phaph/build.json (top_builds.write_phaph,
+  from the provisional entry flagged "phaph"); prov_sync commits it. KEEP UP TO DATE: rebuild it after every engine /
+  PoB change (PROV_BUILDER=prov10b provisional submit of the same spec -> replaced_by swaps it in when done).
+  PC1 = session "desktop-ph4ig71-nifty-magpie" (20 threads, 64 GB, bypass mode): PC_TODO job 12, two factories, all
+  21 non-server ascendancies -> branch pc1-factory. PC2 off tonight (Kyle).
+  MEMORY: dev_65d40e46 baselines (uncapped, ~8 GB, 1 of 15 in 4 h) stopped by hand 07:53; launch_pipeline.sh now ends
+  dev runs after the suite (DEV_BASELINES=1 to keep them) and caps baselines at 4g (backup .bak-1212). prov10's PoB
+  hit its 11g cap once (07:37, one luajit killed). Guard ~/p10b/guard.sh pauses prov10 below 1.2 GB available,
+  resumes above 4 GB (log ~/p10b/guard.log). Server factory PAUSED until the /Phaph/ guide is done
+  (~/p10b/after_phaph.sh unpauses it). Deploy suites running (~/xb/suite1212_latest.log, then pob10).
+  ~08:20 UTC 12-12: PC2 restarted by Kyle in bypass mode (crossSessionInbound maybe not set), job pasted by hand:
+  stop old run, merge main, fresh factory on the server's 5 (Infernalist, Blood Mage, Lich, Deadeye, Pathfinder) ->
+  factory_1_0_pc2b.json on pc2-factory. CONFIRMED ~08:10 (PC2 msg: pc2factoryB, 10 cpus / 20g, main merged dcd8622).
+  Server factory s10f10 STOPPED (duplicate), after_phaph waiter gone. PC2 tip: PowerShell 5.1 drops the inner quotes
+  in --only "..." (its first start read 1 ascendancy); asked PC1 (now "Dangerously skip permissions session
+  [891f5d]") to check its logs say 11 / 10 ascendancies. Watcher started dev_63297b17 at 07:55 (rebuilt the pob10 tag
+  at 63297b17); with the 12-12 change it ends after its suite. Kyle in bed until morning: no phone.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
