@@ -132,7 +132,9 @@
   1,006,738 (-35%), Flame Breath Invoker 208,965 -> 35,371 (-83%), Candlemaker's Incinerate Infernalist 1,490,644 ->
   1,337,142 (-10%). Caveats now carry a per-guide fix version (/Phaph/'s 12.7 rebuild shows no caveat).
   OPEN, not changed: Elemental Discharge consumes an elemental ailment on hit; PoB's rate vs how often the ailment is
-  re-applied not checked (Candlemaker's 44% is the one non-Bloodmoon guide it matters for). Flesh Chunks: Kyle question.
+  re-applied not checked (Candlemaker's 44% is the one non-Bloodmoon guide it matters for). Lower risk: the triggered
+  skill has cooldown 1 s / 1 stored use in PoB data (<= 1 per s); the supported skill never ignites/shocks/freezes itself.
+  Flesh Chunks: Kyle question.
   RUNNING: suite ~/xb/suite1212g_latest.log -> ~/xb/deploy_1212_8.sh deploys 12.8 when green + live idle (its last
   line curls the public /health = HTML; check localhost:8000/health). ~/p10b/swap7.sh (replaced swap6b) waits on
   /Phaph/ e27bd431, then prov10 AND prov10b onto prov10img7 (12.8), queue + Flicker / Flame Breath / Slam /
