@@ -16883,12 +16883,166 @@
   },
   "Warbringer": {
    "class": "Warrior",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2765112,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282,
+     "spec": {
+      "name": "Bonestorm Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1392904,
+     "spec": {
+      "name": "Plasma Blast Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 919448,
+     "spec": {
+      "name": "Rain of Arrows Warbringer",
+      "class": "Warrior",
+      "ascendancy": "Warbringer",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 2765112.4096393106,
+     "dps": 2765558.2421795893,
+     "boss": 2765558.2421795893,
+     "clear": 2764666.648971195
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1668899.1626493577,
+     "dps": 1680925.48688444,
+     "boss": 1680925.48688444,
+     "clear": 1656958.88177297
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1458282.1856970072,
+     "dps": 1376413.53376655,
+     "boss": 1376413.53376655,
+     "clear": 1545020.3597619708
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1392904.0107823,
+     "dps": 1392904.0107823,
+     "boss": 1392904.0107823,
+     "clear": 1392904.0107823
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 919447.6413741919,
+     "dps": 410371.19398453,
+     "boss": 410371.19398453,
+     "clear": 2060047.0442875028
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 888881.2972498751,
+     "dps": 1057063.9630824002,
+     "boss": 1057063.9630824002,
+     "clear": 747457.0964434915
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 788754.0095875217,
+     "dps": 791581.446005,
+     "boss": 791581.446005,
+     "clear": 785936.6724425
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 599918.4947510555,
+     "dps": 706466.2432716,
+     "boss": 706466.2432716,
+     "clear": 509440.0529000341
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 470365.19648693275,
+     "dps": 652505.93164271,
+     "boss": 652505.93164271,
+     "clear": 339067.2901765071
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 345758.71562252624,
+     "dps": 361276.014320204,
+     "boss": 361276.014320204,
+     "clear": 330907.90611684765
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 267615.9381464325,
+     "dps": 281063.42833150004,
+     "boss": 281063.42833150004,
+     "clear": 254811.84362956334
+    }
+   ],
+   "search_seconds": 991
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 09:15:59"
+ "updated": "2026-12-12 09:22:35"
 }

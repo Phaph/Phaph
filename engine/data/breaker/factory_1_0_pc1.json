@@ -16875,12 +16875,158 @@
   },
   "Gemling Legionnaire": {
    "class": "Mercenary",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1771360,
+     "spec": {
+      "name": "Plasma Blast Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1684253,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1434860,
+     "spec": {
+      "name": "Bonestorm Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943402,
+     "spec": {
+      "name": "Rain of Arrows Gemling Legionnaire",
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1771360.3374153,
+     "dps": 1771360.3374153,
+     "boss": 1771360.3374153,
+     "clear": 1771360.3374153
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1684252.6350129049,
+     "dps": 1668846.5356934972,
+     "boss": 1668846.5356934972,
+     "clear": 1699800.9570539128
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1434860.4496821575,
+     "dps": 1279809.68734395,
+     "boss": 1279809.68734395,
+     "clear": 1608695.832217726
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943402.072750284,
+     "dps": 440698.93644916,
+     "boss": 440698.93644916,
+     "clear": 2019536.234964809
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 867368.7221799038,
+     "dps": 1031481.05574716,
+     "boss": 1031481.05574716,
+     "clear": 729367.2491842761
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 623176.2776903347,
+     "dps": 625417.7517170999,
+     "boss": 625417.7517170999,
+     "clear": 620942.83702335
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 606689.9364052095,
+     "dps": 701325.74915761,
+     "boss": 701325.74915761,
+     "clear": 524824.133974068
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 380669.56005023,
+     "dps": 380669.56005023,
+     "boss": 380669.56005023,
+     "clear": 380669.56005023
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 341428.72339426,
+     "dps": 341428.72339426,
+     "boss": 341428.72339426,
+     "clear": 341428.72339426
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 290866.19267234,
+     "dps": 290866.19267234,
+     "boss": 290866.19267234,
+     "clear": 290866.19267234
+    }
+   ],
+   "search_seconds": 963
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 09:17:21"
+ "updated": "2026-12-12 09:22:17"
 }
