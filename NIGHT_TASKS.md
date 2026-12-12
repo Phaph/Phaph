@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~17:00 UTC 12-12: LIVE SITE ON PoB 1.0 DEV 76a451c4, engine 2026-12-12.6 (Kyle: "all the builds on the website
+  should be using whatever the most accurate numbers are for the current state of the game"). setup.sh POB_REF pinned,
+  old image tagged poe2-optimizer:pre-1.0 (rollback: tag it latest + compose up). Notice set to "PoB 1.0 code, not
+  released yet, numbers may change". Smoke /generate 8b229144 (Gemling Galvanic crossbow) running on 1_0.
+  Watcher still switches to the real PoB 1.0 release when it lands (gates). Each new PoB dev with real 1.0 fixes:
+  consider moving live + builders (suite first).
   ~16:40 UTC 12-12: KYLE: PC2 has issues, PC1 is for playing -> EVERYTHING ON THE SERVER from now on. PoB has still
   NO 1.0 release (latest v0.25.0, 12-11 12:29 UTC; dev head 76a451c4 09:00 UTC, no commits since). Builders moved
   from PoB dev d6633d64 to 76a451c4 (~20 PoB fixes: Guard, triggers, 5 crashes, charged staff, Decay...) =
