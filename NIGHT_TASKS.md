@@ -124,6 +124,18 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~20:40 UTC 12-12: /Phaph/ CHANGED (Kyle): "a more optimized version of" BigDaddy's [1.0] Mercenary Xbow (Mobalytics
+  bigdaddys-auto-shock-witchhunter, Act 4-6 variant; Kyle saved the HTML: Mobalytics 403s scripts), but GEMLING
+  LEGIONNAIRE, not Witchhunter. Spec (provisional key "Stormblast Bolts | Gemling Legionnaire | Crossbow"): Stormblast
+  main, Galvanic clear, with Herald of Thunder / Voltaic Mark / Emergency Reload, helper_groups [Projected Mirage +
+  Explosive Shot] (Mirage Archer's 1.0 name, MetaMirageArcherPlayer), [Mortar Cannon + Oil Grenade + Potent Exposure],
+  [Mana Remnants + Harmonic Remnants II]. NEW spec key helper_groups (270b9e5: guide.py adds them as given, kit_out
+  skips them; app.py validates, <= 3 groups of 1-4 gems). Job bb6ec3ef on prov10b = prov10img9 (img8 + helper_groups,
+  3 cpus), past setup OK. prov10 STOPPED for it; ~/p10b/swap9.sh restarts prov10 on img9 + resubmit.py when it is done.
+  Page shows the source line + helper groups (PAGE_VERSION 12-12.3). Guide's Early Maps variant differs (no Mortar
+  Cannon; Eternal Rage, Wind Dancer, Sorcery Ward; Leopold's Applause, Darkness Enthroned): not used, Kyle linked Act 4-6.
+  Not modelled: detonation timing (Mirage / Galvanic beams detonating Stormblast); helpers add buffs/debuffs only, no
+  own DPS.
   ~21:00 UTC 12-12: ENGINE 2026-12-12.9 (c8494bf, NOT live yet: suite ~/xb/suite1212h_latest.log -> ~/xb/deploy_1212_9.sh
   when green + live idle; the 12.8 suite/deploy were stopped unrun, 12.8 never went live). Kyle sent the Dismember I
   tooltip ("Trigger Flesh Chunks when they Dismember a target"; keyword text not in the shot). Game files (pc-preload
