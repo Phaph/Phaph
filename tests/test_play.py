@@ -109,7 +109,18 @@ def test_armour_explosion_is_not_dps(pob, two):
     main = two[0]
     pob.try_skill(main, ["Boneshatter", "Armour Explosion"], ["TotalDPS"])
     pob.use_full_dps()
-    assert "Armour Explosion" not in {x["name"] for x in pob.dps_sources()}
+    # PoB names the triggered skill "Fiery Explosion" (checking "Armour Explosion" here passed without testing).
+    assert not {"Armour Explosion", "Fiery Explosion"} & {x["name"] for x in pob.dps_sources()}
+
+
+def test_armour_implosion_is_not_dps(pob, two):
+    # 1.0's Armour Implosion: fires on hits against a Fully Broken enemy and consumes the break; PoB counted every hit.
+    main = two[0]
+    res = pob.try_skill(main, ["Boneshatter", "Armour Implosion"], ["TotalDPS"])
+    if "Armour Implosion" not in res["supported"]:
+        pytest.skip("this PoB has no Armour Implosion (pre-1.0 data)")
+    pob.use_full_dps()
+    assert "Implosion" not in {x["name"] for x in pob.dps_sources()}
 
 
 def test_skeletons_fill_the_spirit(pob, two):

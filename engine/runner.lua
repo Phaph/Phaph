@@ -463,9 +463,14 @@ end
 -- Armour Explosion (support): fires when a hit FULLY breaks an enemy's armour. PoB counts it on every hit of the
 -- supported attack, even on a build that breaks no armour (probe 12-10: Boneshatter Titan, 0 armour break, explosion
 -- 14.5% of Full DPS). A boss stays Fully Broken ~12 s (combo_scan's cycle), so at best ~1 explosion per 12+ s; on
--- maps most enemies die before a full break. Too small to count: no damage here.
+-- maps most enemies die before a full break. Too small to count: no damage here. PoB's 1.0 data renamed it
+-- TriggeredArmourExplosionPlayer (the old id silently matched nothing there: Kyle's /Phaph/ guide on 12-12 had Fiery
+-- Explosion as 50% of Full DPS); both ids are listed.
+-- Armour Implosion (support, 1.0): an Implosion when a hit lands on a FULLY broken enemy, consuming the break, and the
+-- supported skill can't break armour itself. PoB counts it on every hit (12-12, /Phaph/ Stormblast Bolts: two
+-- Implosion rows = 70% of Full DPS, x14 the main skill). Same limit as Armour Explosion: no damage here.
 for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer",
-	"ArmourExplosionPlayer" }) do
+	"ArmourExplosionPlayer", "TriggeredArmourExplosionPlayer", "TriggeredArmourImplosionPlayer" }) do
 	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
 		set.baseMods = set.baseMods or {}
 		local m = modLib.createMod("Damage", "MORE", -100)
