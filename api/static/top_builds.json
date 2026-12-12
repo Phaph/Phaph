@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:50 UTC",
+ "updated": "2026-12-12 13:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -847,6 +847,22 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Spirit Walker",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 1756459,
+   "clear_dps": 943952,
+   "ehp": 24238,
+   "link": "/?b=9d69b2b544ae4ad8a8447f030faf4c64",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": "/?b=28d734e35fce4f14915332e00caf8c06",
    "class": "Ranger",
@@ -946,6 +962,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 899411,
+   "clear_dps": 1132599,
+   "ehp": 19500,
+   "link": "/?b=52e7f20fe0ee4f27b66ce1f696d6f16a",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Witch",
    "ascendancy": "Infernalist",
    "skill": "Bonestorm",
@@ -972,6 +1004,22 @@
    "link": "/?b=a6473c6cd6214fee867a3e1f95baa5f8",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Spirit Walker",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 716872,
+   "clear_dps": 1193411,
+   "ehp": 17709,
+   "link": "/?b=98d6febc00ef4d7d9eb72b39ad8a160c",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
