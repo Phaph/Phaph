@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 09:20 UTC",
+ "updated": "2026-12-12 09:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -550,23 +550,6 @@
   {
    "kind": "theory",
    "link": null,
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Bonestorm",
-   "weapon": "Staff",
-   "boss_dps": 9361687,
-   "clear_dps": 14627210,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 9361687
-  },
-  {
-   "kind": "theory",
-   "link": null,
    "class": "Ranger",
    "ascendancy": "Deadeye",
    "skill": "Rapid Shot",
@@ -862,6 +845,23 @@
    "engine": "Lodestone finalists, deep search",
    "data": "0.5 data patched with the 1.0 notes (provisional)",
    "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=41036cc2f4bb47cbbf19c2abe013f130",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Bonestorm",
+   "weapon": "Staff",
+   "boss_dps": 1360752,
+   "clear_dps": 1535327,
+   "ehp": 67370,
+   "engine": "2026-12-12.3",
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 9361687
   },
   {
    "kind": "provisional",
