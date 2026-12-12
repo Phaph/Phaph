@@ -103,6 +103,10 @@
   hit its 11g cap once (07:37, one luajit killed). Guard ~/p10b/guard.sh pauses prov10 below 1.2 GB available,
   resumes above 4 GB (log ~/p10b/guard.log). Server factory PAUSED until the /Phaph/ guide is done
   (~/p10b/after_phaph.sh unpauses it). Deploy suites running (~/xb/suite1212_latest.log, then pob10).
+  ~08:20 UTC 12-12: PC2 restarted by Kyle in bypass mode (crossSessionInbound maybe not set), job pasted by hand:
+  stop old run, merge main, fresh factory on the server's 5 (Infernalist, Blood Mage, Lich, Deadeye, Pathfinder) ->
+  factory_1_0_pc2b.json on pc2-factory. If its commits appear, STOP the server factory s10f10 (duplicate work) and
+  kill ~/p10b/after_phaph.sh (it would unpause s10f10). Kyle in bed until morning: no phone.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
