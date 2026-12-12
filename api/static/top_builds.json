@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:40 UTC",
+ "updated": "2026-12-12 12:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -514,23 +514,6 @@
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
   },
   {
-   "kind": "theory",
-   "link": null,
-   "class": "Ranger",
-   "ascendancy": "Deadeye",
-   "skill": "Rapid Shot",
-   "weapon": "Crossbow",
-   "boss_dps": 8464451,
-   "clear_dps": 10678553,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 8464451
-  },
-  {
    "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Infiltrator",
@@ -784,6 +767,22 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Amazon",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 2380877,
+   "clear_dps": 1743502,
+   "ehp": 51604,
+   "link": "/?b=1387952f00f14bfd80b52b4e3164d2a7",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": "/?b=5a7986bdc02e4c04818367955333ad0f",
    "class": "Huntress",
@@ -846,6 +845,23 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=28d734e35fce4f14915332e00caf8c06",
+   "class": "Ranger",
+   "ascendancy": "Deadeye",
+   "skill": "Rapid Shot",
+   "weapon": "Crossbow",
+   "boss_dps": 1428988,
+   "clear_dps": 2255880,
+   "ehp": 16023,
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 8464451
   },
   {
    "kind": "theory",
@@ -956,6 +972,22 @@
    "link": "/?b=a6473c6cd6214fee867a3e1f95baa5f8",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Amazon",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 495874,
+   "clear_dps": 968233,
+   "ehp": 50020,
+   "link": "/?b=dc98a833b4ea442486e41a5635427a4a",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"

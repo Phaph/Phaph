@@ -52,11 +52,14 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "4dcb96f776894c3ea4c151d2fea2f462",
-   "status": "queued",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
-   "submitted": "2026-12-12 11:00 UTC"
+   "job": "28d734e35fce4f14915332e00caf8c06",
+   "status": "imported",
+   "link": "/?b=28d734e35fce4f14915332e00caf8c06",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1428988,
+   "clear_dps": 2255880,
+   "ehp": 16023
   },
   "Shockburst Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -700,7 +703,47 @@
    "boss_dps": 762225,
    "clear_dps": 1060635,
    "ehp": 36235
+  },
+  "Arohongui's Bloodmoon | Amazon | Staff": {
+   "spec": {
+    "name": "Arohongui's Bloodmoon Amazon",
+    "class": "Huntress",
+    "ascendancy": "Amazon",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon_type": "Staff",
+    "weapon_subtype": "none",
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "1387952f00f14bfd80b52b4e3164d2a7",
+   "status": "imported",
+   "link": "/?b=1387952f00f14bfd80b52b4e3164d2a7",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 2380877,
+   "clear_dps": 1743502,
+   "ehp": 51604
+  },
+  "Bonestorm | Amazon | Wand": {
+   "spec": {
+    "name": "Bonestorm Amazon",
+    "class": "Huntress",
+    "ascendancy": "Amazon",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "dc98a833b4ea442486e41a5635427a4a",
+   "status": "imported",
+   "link": "/?b=dc98a833b4ea442486e41a5635427a4a",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
+   "boss_dps": 495874,
+   "clear_dps": 968233,
+   "ehp": 50020
   }
  },
- "updated": "2026-12-12 12:40 UTC"
+ "updated": "2026-12-12 12:50 UTC"
 }
