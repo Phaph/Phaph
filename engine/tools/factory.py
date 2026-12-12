@@ -10,7 +10,7 @@ Split the ascendancies over several processes / machines with --only (comma list
 
   python tools/factory.py run [--only Assassin,Infiltrator] [--top 2] [--orders 1] [--builds 2] [--workers 3]
                               [--deep] [--out data/breaker/factory_1_0.json] [--redo "Skill A,Skill B"]
-      --redo: after an engine fix to those skills, a resume rebuilds their rows (old result kept as "before_redo")
+      --redo: (part of a skill name, any case: --redo Bloodmoon) after an engine fix to those skills, a resume rebuilds their rows (old result kept as "before_redo")
               and also builds the next reserve skill of that ascendancy (the search ranked them on the old numbers).
               Done once per ascendancy and skill (rec["redone"]).
   python tools/factory.py report FILE [FILE...]       every built row, strongest boss DPS first
@@ -118,7 +118,7 @@ def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int,
                   f"{' ' + rec['error'] if rec.get('error') else ''}", flush=True)
         with lock:
             for f in list(rec.get("search") or []):
-                if redo and not fresh and f["skill"] in redo and f["skill"] not in rec.setdefault("redone", []):
+                if redo and not fresh and any(x.lower() in f["skill"].lower() for x in redo) and f["skill"] not in rec.setdefault("redone", []):
                     key = f"{f['skill']} | {f['weapon_type']}"
                     old = rec["finalists"].pop(key, None)
                     if old:
