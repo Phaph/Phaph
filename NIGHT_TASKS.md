@@ -124,6 +124,24 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~19:00 UTC 12-12: ARMOUR EXPLOSION / IMPLOSION FIX (99a46a0, engine 2026-12-12.7; NOT live yet, suite
+  ~/xb/suite1212f_latest.log running -> deploy when green + live idle). Found via /Phaph/: new guide cdd1ff78 boss 615,440
+  vs 252,166, but Stormblast itself only +17%: 70% of Full DPS = two "Implosion" rows (Armour Implosion, 1.0 support:
+  fires on hits vs a FULLY broken enemy, consumes the break, supported skill can't break armour) priced every hit.
+  Also PoB 1.0 renamed ArmourExplosionPlayer -> TriggeredArmourExplosionPlayer, so our 12-10 zeroing matched nothing on
+  1.0 data (and test_armour_explosion checked "Armour Explosion" while the source is "Fiery Explosion": vacuous; fixed
+  + Implosion test; both fail on the old runner). Saved 1.0 guides with these supports, Full DPS old -> fixed runner
+  (PoB 76a451c4): /Phaph/ Stormblast -72% (687,959 -> 194,539), Flame Breath Invoker -49%, Flicker Gemling -46%,
+  Supercharged Slam Ritualist -14%, Plasma Infiltrator -10%; Rapid Shot, Galvanic, Plasma Assassin 0%. /top-builds +
+  /Phaph/ show "About N% too high" caveats until rebuilt (top_builds.ARMOUR_TRIGGER_OVERRATED, bb774ca). Audit: every
+  skill id / SkillType / stat id / parseModCache line in runner.lua exists in 1.0 data except that one.
+  OPEN, not changed: Dismember I's Flesh Chunks (92,085 = 47% of the fixed /Phaph/ Full DPS) fire on "targets they
+  Dismember" (support_%_chance_trigger_flesh_chunks_on_slice): when a hit dismembers is not known; may be overrated too.
+  Factory searches / Lodestone finalists made before 12.7 may have ranked skills on the fake damage (not re-checked).
+  BUILDERS: prov10img6 (img5 + 99a46a0). prov10b recreated on it, /Phaph/ rebuild e27bd431 (force; provisional.submit
+  got force=). prov10 STOPPED (its Shockburst run was on the bug); ~/p10b/swap6b.sh recreates it on img6 when /Phaph/ is
+  done + live idle, resubmits its queue + Flicker / Flame Breath / Supercharged Slam rebuilds (log ~/p10b/swap6b.log).
+  pob10 tag = PoB dev 3a815eba now (watcher: suite green, staged; one fix, Abyssal Lich nodes).
   ~17:50 UTC 12-12: JobStore cache key now includes the PoB commit (api/app.py pob_commit(); version
   "<pob_version>@<POB_COMMIT>+<engine>"), so a new PoB dev build never returns old results. Not deployed (next
   deploy). Watcher pipeline dev_3a815eba (PoB dev 17:11 UTC, one commit: "Fix Abyssal Lich nodes missing") running
