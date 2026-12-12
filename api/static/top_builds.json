@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 01:50 UTC",
+ "updated": "2026-12-12 02:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -351,6 +351,23 @@
     "data": "0.5 (pre-1.0)",
     "tested": "PoB through our engine; not tested in game",
     "old": true,
+    "lodestone": false
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=a1a89da34e08412ab19af71505271f75",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Voltaic Grenade",
+    "weapon": "Crossbow",
+    "boss_dps": 457120,
+    "clear_dps": 394771,
+    "ehp": 18798,
+    "boss_skill": null,
+    "engine": "2026-12-12.1",
+    "data": "0.5 (pre-1.0)",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
     "lodestone": false
    },
    {
