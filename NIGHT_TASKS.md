@@ -74,6 +74,9 @@
   runner until its next restart. Server factory 04:30 UTC: Infernalist done on the fix (Bloodmoon Staff boss
   6,332,008; Bonestorm Wand 1,336,260); Blood Mage next. NEXT: when dev_65d40e46 baselines end (memory, 3 GB free
   at 04:30): full suites latest + pob10 on HEAD (waiter ~/xb/suite_after_base.sh starts them -> ~/xb/suite1212_{latest,pob10}.log), then deploy 2026-12-12.3 (null-DPS, leveling KeyError, Flameblast).
+  05:50 UTC 12-12: /top-builds shows an "Overrated ~19%" chip on Flameblast 1.0 rows with engine < 2026-12-12.3
+  (top_builds.caveat, page 2026-12-12.1 live, checked by curl, not in a browser). prov10 unpaused by hand 05:35
+  (dev_65d40e46 baselines: 1 of 15 in 1.5 h; paused prov10 keeps its memory anyway). Blood Mage search 6335 s.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
