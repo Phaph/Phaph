@@ -124,6 +124,18 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~11:30 UTC 12-12: PC1 restarted both factories with --redo Bloodmoon (11 + 10 ascendancies, redone rows landing).
+  PC2 redo DONE ~11:03 (6ee0c0e): Bloodmoon after redo Infernalist 2.98M (still its #1), Blood Mage 3.00M (checked:
+  moon 0.264 s < cast 0.27 s -> priced per cast, 3.7/s), Lich 1.36M, Deadeye = Pathfinder 485,157 exactly (different
+  codes; not chased). Plasma Blast now leads 4 of PC2's 5 (flagged). PC2 JOB SENT: local-guides on
+  factory_1_0_pc2b.json --skip Plasma, --workers 1 -> engine/data/breaker/factory_guides_pc2 on pc2-factory;
+  prov_sync now imports factory_guides_pc2 / factory_guides_pc1 from those branches (backup .bak-1212c).
+  prov10 OOM at 11g again (dmesg 10:29-10:31 UTC, ~8 luajit x 1.3-1.5 GB; Rapid Shot failed 3rd time): cap raised to 14g
+  by docker update (no restart), Rapid Shot resubmitted (4dcb96f7).
+  PoB 1.0 FIX e3e8f1e (NOT deployed; next deploy): GGG renamed channel_end_duration_as_%_of_attack_time -> _of_use_time;
+  PoB maps only the old one, so Snipe / Gathering Storm / Perfect Strike lost their hit-time multiplier on 1.0
+  (1.33 / 0.85 / 0.35). Mapped in runner. Plasma Blast's charge is NOT this (its preDamageFunc never reads it).
+  Watcher dev_76a451c4 (PoB dev 10:5x UTC) running its suite; Plasma Blast unchanged in it.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5

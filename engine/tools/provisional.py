@@ -162,7 +162,7 @@ def local_guides(factory: str, outdir: str, label: str, workers: int, skip: list
     todo = []
     for asc, rec in (f.get("ascendancies") or {}).items():
         for key, r in (rec.get("finalists") or {}).items():
-            if r.get("error") or not r.get("stage") or not r.get("spec"):
+            if r.get("error") or not r.get("spec"):   # no "stage": a full guide from scratch (prov queue moved to a PC)
                 continue
             if skip and any(x.lower() in key.lower() for x in skip):   # e.g. --skip Plasma (known overrated)
                 continue
@@ -175,7 +175,9 @@ def local_guides(factory: str, outdir: str, label: str, workers: int, skip: list
 
     def one(item):
         name, r = item
-        req = {"spec": r["spec"], "stages": list(STAGE_DEFS), "end_stage": r["stage"], "source": "Lodestone (provisional)"}
+        req = {"spec": r["spec"], "stages": list(STAGE_DEFS), "source": r.get("source") or "Lodestone (provisional)"}
+        if r.get("stage"):
+            req["end_stage"] = r["stage"]
         t0 = time.time()
         try:
             res = run_guide(req)
