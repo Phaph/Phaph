@@ -381,19 +381,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "0e19aea56f0b4c8e8a1f10e080d32b10",
+   "job": "be9e689cf677461084e9c88723cdb920",
    "status": "imported",
-   "link": "/?b=0e19aea56f0b4c8e8a1f10e080d32b10",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 11876785,
-   "clear_dps": 10977686,
-   "ehp": 23907,
-   "replaced_by": {
-    "job": "2f063e6b9e8f43979fa7234dd034167e",
-    "builder": "prov10",
-    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=be9e689cf677461084e9c88723cdb920",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 2978602,
+   "clear_dps": 2932943,
+   "ehp": 31536
   },
   "Galvanic Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -557,5 +552,5 @@
    "ehp": 28366
   }
  },
- "updated": "2026-12-12 11:30 UTC"
+ "updated": "2026-12-12 11:40 UTC"
 }
