@@ -129,7 +129,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "f4dfa05fd8b143528d4d3cbbe5b959d4",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-12 14:03 UTC"
@@ -404,10 +404,15 @@
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
    "job": "4c46e5a3b3a5489ead84ccec9f792536",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 14:03 UTC"
+   "submitted": "2026-12-12 14:03 UTC",
+   "link": "/?b=4c46e5a3b3a5489ead84ccec9f792536",
+   "engine": "2026-12-12.5",
+   "boss_dps": 816610,
+   "clear_dps": 1078144,
+   "ehp": 20194
   },
   "Shockburst Shards | Deadeye | Crossbow": {
    "spec": {
@@ -1174,5 +1179,5 @@
    "ehp": 13506
   }
  },
- "updated": "2026-12-12 15:00 UTC"
+ "updated": "2026-12-12 15:10 UTC"
 }
