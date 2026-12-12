@@ -454,3 +454,10 @@ def test_bloodmoon_one_impact_per_moon(pob):
     o = pob.calc(["TotalDPS", "HitSpeed", "Speed", "Duration", "AverageHit"])
     assert o["Duration"] > 0 and abs(o["HitSpeed"] - 1 / o["Duration"]) < 1e-6
     assert o["HitSpeed"] < o["Speed"]
+    # Duration cut below the cast time: one impact per cast (PoB's own rate), never more (factory Blood Mage
+    # 2026-12-12: Compressed Duration gave a 0.132 s moon priced 7.6 impacts/s at 2.1 casts/s).
+    pob.send("set_custom_mods", text="95% reduced Skill Effect Duration")
+    o2 = pob.calc(["HitSpeed", "Speed", "Duration"])
+    pob.send("set_custom_mods", text="")
+    assert o2["Duration"] < 1 / o2["Speed"]
+    assert not o2.get("HitSpeed") or o2["HitSpeed"] <= o2["Speed"] + 1e-6

@@ -9,7 +9,10 @@ spec, so it can become a Whetstone page exactly as built. Resumable: re-run the 
 Split the ascendancies over several processes / machines with --only (comma list) and one --out each.
 
   python tools/factory.py run [--only Assassin,Infiltrator] [--top 2] [--orders 1] [--builds 2] [--workers 3]
-                              [--deep] [--out data/breaker/factory_1_0.json]
+                              [--deep] [--out data/breaker/factory_1_0.json] [--redo "Skill A,Skill B"]
+      --redo: after an engine fix to those skills, a resume rebuilds their rows (old result kept as "before_redo")
+              and also builds the next reserve skill of that ascendancy (the search ranked them on the old numbers).
+              Done once per ascendancy and skill (rec["redone"]).
   python tools/factory.py report FILE [FILE...]       every built row, strongest boss DPS first
 """
 from __future__ import annotations
@@ -42,7 +45,8 @@ def pick(ranked: list[dict], top: int) -> list[dict]:
     return rows
 
 
-def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int, deep: bool, out: Path) -> None:
+def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int, deep: bool, out: Path,
+        redo: set[str] | None = None) -> None:
     from generate import generate, plan_build
     from path_luck import best_of
     from pob import PoB
@@ -88,7 +92,8 @@ def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int,
     for cls, asc in pairs:
         with lock:
             rec = done["ascendancies"].setdefault(asc, {"class": cls, "finalists": {}})
-        if "search" not in rec:
+        fresh = "search" not in rec   # a search made by this run already ranks on the fixed numbers: no redo
+        if fresh:
             t0 = time.time()
             found: dict = {}
             try:
@@ -111,6 +116,19 @@ def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int,
                 save()
             print(f"{asc}: search {rec['search_seconds']}s -> {[(r['skill'], r['weapon_type']) for r in rec['search']]}"
                   f"{' ' + rec['error'] if rec.get('error') else ''}", flush=True)
+        with lock:
+            for f in list(rec.get("search") or []):
+                if redo and not fresh and f["skill"] in redo and f["skill"] not in rec.setdefault("redone", []):
+                    key = f"{f['skill']} | {f['weapon_type']}"
+                    old = rec["finalists"].pop(key, None)
+                    if old:
+                        rec.setdefault("before_redo", {})[key] = {k: old.get(k) for k in ("boss_dps", "dps", "clear", "code")}
+                    rec["redone"].append(f["skill"])
+                    if rec.get("reserve"):
+                        nxt = rec["reserve"].pop(0)
+                        rec.setdefault("from_reserve", []).append(nxt)
+                        rec["search"].append(nxt)
+                    save()
         for f in rec["search"]:
             key = f"{f['skill']} | {f['weapon_type']}"
             if key not in rec["finalists"] or rec["finalists"][key].get("error"):   # a resume retries failed builds
@@ -142,7 +160,8 @@ if __name__ == "__main__":
             int(a[a.index("--builds") + 1]) if "--builds" in a else 2,
             int(a[a.index("--workers") + 1]) if "--workers" in a else 3,
             "--deep" in a,
-            Path(a[a.index("--out") + 1]) if "--out" in a else OUT)
+            Path(a[a.index("--out") + 1]) if "--out" in a else OUT,
+            set(a[a.index("--redo") + 1].split(",")) if "--redo" in a else None)
     elif a and a[0] == "report":
         print(report([json.loads(Path(f).read_text(encoding="utf-8")) for f in a[1:]]))
     else:
