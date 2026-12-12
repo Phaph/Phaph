@@ -124,6 +124,9 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~15:35 UTC 12-12: LIVE as engine 2026-12-12.5 (pob10 suite 308 passed / 4 skipped too; no live jobs at deploy;
+  /health checked). prov10b moved to prov10img4; /Phaph/ (Stormblast Bolts Gemling, was engine 12-12.3, boss 252,166)
+  rebuild job 064a6494 on prov10b, old guide stays until done (it finished at 9g last time, 86 min).
   ~15:10 UTC 12-12: suite latest on dde089b 311 passed / 1 skipped; pob10 suite running (~/xb/suite1212e_pob10.log)
   -> deploy 12-12.5 when it passes. Shockburst Shards Deadeye OOM'd at prov10b's 9g too (dmesg: prov10b memcg kills
   ~13:45): resubmitted on prov10 (14g), queue there: Galvanic Rounds (running), Stampede, Shockburst Shards. Server has
