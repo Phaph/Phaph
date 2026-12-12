@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 05:30 UTC",
+ "updated": "2026-12-12 05:31 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -511,7 +511,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": true,
    "provisional": true,
-   "search_boss_dps": 38119077
+   "search_boss_dps": 38119077,
+   "caveat": "Probably ~19% too high (estimate): built before the engine counted Flameblast's 0.6 s release after each blast (1.0 has no cooldown). Will be rebuilt."
   },
   {
    "kind": "provisional",
