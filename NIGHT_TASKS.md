@@ -82,12 +82,12 @@
   (assumption: no gap between moons; not checked in game). Naked lvl 70: 967 -> 293 DPS (-70%). It was top 2 on
   nearly every ascendancy in BOTH factories and /top-builds #1/#2/#6: those rows are off the ranked lists now
   (page 2026-12-12.2 live, curl-checked), kept in the provisional list with an "Overrated" chip.
-  Server factory restarted 07:33 UTC with fresh searches -> ~/s10/out/factory_1_0_dev2.json (dev.json = old code).
+  Server factory restarted 07:05 UTC with fresh searches -> ~/s10/out/factory_1_0_dev2.json (dev.json = old code).
   PC2: 5 of 21 done on old code (3d21212; its first run had all 42 builds fail on null DPS); asked 07:35 UTC to
-  restart fresh -> factory_1_0_pc2b.json. No reply yet.
+  restart fresh -> factory_1_0_pc2b.json (~07:10 UTC). 07:40: no reply; PC2 still on the old run (9 of 21 at 07:32 UTC, builds now succeed).
   ENGINE_VERSION 2026-12-12.3 committed (44fa081), NOT deployed live yet (suite waiter still waits on baselines).
-  prov10 swap: ~/p10b/swap.sh waits for Flame Breath Invoker (b051cfe8), then recreates prov10 on
-  poe2-optimizer:prov10img2 (PoB d6633d64 + 44fa081) and resubmits every failed prov10 job (~/p10b/swap.log).
+  prov10 SWAPPED 07:18 UTC (Flame Breath b051cfe8 failed BrokenPipe first, cause not checked): recreated prov10 on
+  poe2-optimizer:prov10img2 (PoB d6633d64 + 44fa081) ; all 20 builds resubmitted on engine 2026-12-12.3 (~/p10b/swap.log).
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
