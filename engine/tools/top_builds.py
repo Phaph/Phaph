@@ -60,16 +60,19 @@ REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spirali
 # one impact per cast, 66e88f1). Shown with a caveat until rebuilt.
 FLAMEBLAST_FIX = "2026-12-12.3"
 BLOODMOON_FIX = "2026-12-12.4"   # 12.3 still let the moon skip its cooldown / cast time (4c495ed)
-# Saved 1.0 guides that leaned on a support PoB fires on every hit (Armour Explosion / Implosion: only on a Fully
-# Broken enemy; Deadly Resolve: only when you are hit): Full DPS of the saved Uber stage, old runner vs fixed (12-12,
-# PoB dev 76a451c4). Other guides with these supports measured 0%.
+# Saved 1.0 guides PoB overrated through damage that isn't steady: Armour Explosion / Implosion (only on a Fully Broken
+# enemy; 12.7), Deadly Resolve (only when you are hit; 12.8), Dismember's Flesh Chunks (only on a killing blow) and
+# crossbow "Load ..." skills priced as a second attack (12.9). Full DPS of the saved Uber stage, engine 12-12.6 runner
+# vs 12.9 (12-12, live PoB dev 76a451c4); the other 47 saved 1.0 guides moved under 2%.
 # (skill, ascendancy): (% too high, first engine without the problem)
-ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): (72, "2026-12-12.7"),
-                            ("Flicker Strike", "Gemling Legionnaire"): (46, "2026-12-12.7"),
-                            ("Plasma Blast", "Infiltrator"): (10, "2026-12-12.7"),
+ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): (91, "2026-12-12.9"),
                             ("Flame Breath", "Invoker"): (83, "2026-12-12.8"),
+                            ("Flicker Strike", "Gemling Legionnaire"): (46, "2026-12-12.7"),
                             ("Supercharged Slam", "Ritualist"): (35, "2026-12-12.8"),
-                            ("Candlemaker's Incinerate", "Infernalist"): (10, "2026-12-12.8")}
+                            ("Plasma Blast", "Infiltrator"): (12, "2026-12-12.9"),
+                            ("Galvanic Rounds", "Deadeye"): (10, "2026-12-12.9"),
+                            ("Candlemaker's Incinerate", "Infernalist"): (10, "2026-12-12.8"),
+                            ("Rapid Shot", "Deadeye"): (8, "2026-12-12.9")}
 
 
 def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: str | None = None) -> str | None:
@@ -89,9 +92,10 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
                 "cooldown). Will be rebuilt.")
     pct, fixed_in = ARMOUR_TRIGGER_OVERRATED.get((skill, asc), (0, ""))
     if pct and version < fixed_in:
-        return (f"About {pct}% too high (measured on the saved build): Path of Building fired a triggered support "
-                "on every hit (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only "
-                "when you are hit). Will be rebuilt.")
+        return (f"About {pct}% too high (measured on the saved build): Path of Building counted a triggered support "
+                "on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a "
+                "Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be "
+                "rebuilt.")
     return None
 
 

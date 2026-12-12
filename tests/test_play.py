@@ -133,6 +133,29 @@ def test_deadly_resolve_is_not_dps(pob, two):
     pob.use_full_dps()
     assert "Deadly Resolve" not in {x["name"] for x in pob.dps_sources()}
 
+
+def test_dismember_is_not_dps(pob, two):
+    # 1.0's Dismember: Flesh Chunks only from a killing blow (game files), so no steady damage: runner.lua zeroes it.
+    main = two[0]
+    res = pob.try_skill(main, ["Boneshatter", "Dismember I"], ["TotalDPS"])
+    if not res["supported"].get("Dismember I"):
+        pytest.skip("this PoB has no Dismember I")
+    pob.use_full_dps()
+    assert "Flesh Chunks" not in {x["name"] for x in pob.dps_sources()}
+
+
+def test_crossbow_load_skill_is_not_dps(pob):
+    # "Load Galvanic Rounds" is the reload; the bolts are Galvanic Rounds itself (which keeps its own damage).
+    pob.new()
+    pob.set_class("Mercenary")
+    pob.set_level(90)
+    pob.add_item("Rarity: Rare\nTest Crossbow\nMakeshift Crossbow\nAdds 50 to 100 Physical Damage")
+    pob.add_skill(["Galvanic Rounds"], full_dps=True)
+    pob.use_full_dps()
+    names = {x["name"]: x["dps"] for x in pob.dps_sources()}
+    assert not [n for n in names if n.startswith("Load ")]
+    assert names.get("Galvanic Rounds", 0) > 0
+
 def test_skeletons_fill_the_spirit(pob, two):
     pob.new()
     pob.set_class("Witch", "Lich")
