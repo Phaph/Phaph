@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 11:40 UTC",
+ "updated": "2026-12-12 11:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -514,23 +514,6 @@
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
   },
   {
-   "kind": "provisional",
-   "class": "Witch",
-   "ascendancy": "Blood Mage",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Staff",
-   "boss_dps": 12612454,
-   "clear_dps": 10777835,
-   "ehp": 19910,
-   "link": "/?b=65cef5a5022a4d3fb92c29296e8d767d",
-   "pending": false,
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "engine": "2026-12-11.6",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
-  },
-  {
    "kind": "theory",
    "link": null,
    "class": "Ranger",
@@ -597,23 +580,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up (the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the rankings until the engine counts it."
-  },
-  {
-   "kind": "theory",
-   "link": null,
-   "class": "Huntress",
-   "ascendancy": "Ritualist",
-   "skill": "Supercharged Slam",
-   "weapon": "Two Hand Mace",
-   "boss_dps": 6423936,
-   "clear_dps": 3315262,
-   "ehp": null,
-   "engine": "",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": true,
-   "provisional": true,
-   "search_boss_dps": 6423936
   },
   {
    "kind": "theory",
@@ -805,6 +771,22 @@
   {
    "kind": "provisional",
    "class": "Witch",
+   "ascendancy": "Blood Mage",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 3002336,
+   "clear_dps": 2801168,
+   "ehp": 34313,
+   "link": "/?b=e9c1278308b1439489513feb55cbe87f",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
    "ascendancy": "Infernalist",
    "skill": "Arohongui's Bloodmoon",
    "weapon": "Wand",
@@ -817,6 +799,23 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=5a7986bdc02e4c04818367955333ad0f",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Supercharged Slam",
+   "weapon": "Two Hand Mace",
+   "boss_dps": 2252184,
+   "clear_dps": 3048726,
+   "ehp": 17911,
+   "engine": "2026-12-12.4",
+   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 6423936
   },
   {
    "kind": "theory",
@@ -881,6 +880,22 @@
    "pending": false,
    "provisional": true,
    "search_boss_dps": 9361687
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
+   "ascendancy": "Blood Mage",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1332447,
+   "clear_dps": 2321996,
+   "ehp": 12326,
+   "link": "/?b=6ee86b9b96914d4ab202bd520bb9f1e3",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",

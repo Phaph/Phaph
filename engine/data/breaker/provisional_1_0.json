@@ -84,10 +84,15 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "5a7986bdc02e4c04818367955333ad0f",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-12 10:13 UTC"
+   "submitted": "2026-12-12 10:13 UTC",
+   "link": "/?b=5a7986bdc02e4c04818367955333ad0f",
+   "engine": "2026-12-12.4",
+   "boss_dps": 2252184,
+   "clear_dps": 3048726,
+   "ehp": 17911
   },
   "Flame Breath | Invoker | Talisman": {
    "spec": {
@@ -100,7 +105,7 @@
    },
    "source": "theory (Lodestone finalists)",
    "job": "6010c4a6c76e4dff940c93eb4d9d6b32",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-12 10:13 UTC"
@@ -435,14 +440,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "65cef5a5022a4d3fb92c29296e8d767d",
+   "job": "e9c1278308b1439489513feb55cbe87f",
    "status": "imported",
-   "link": "/?b=65cef5a5022a4d3fb92c29296e8d767d",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 12612454,
-   "clear_dps": 10777835,
-   "ehp": 19910
+   "link": "/?b=e9c1278308b1439489513feb55cbe87f",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 3002336,
+   "clear_dps": 2801168,
+   "ehp": 34313
   },
   "Arohongui's Bloodmoon | Lich | Wand": {
    "spec": {
@@ -550,7 +555,27 @@
    "boss_dps": 1940001,
    "clear_dps": 1778351,
    "ehp": 28366
+  },
+  "Bonestorm | Blood Mage | Wand": {
+   "spec": {
+    "name": "Bonestorm Blood Mage",
+    "class": "Witch",
+    "ascendancy": "Blood Mage",
+    "skill": "Bonestorm",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "6ee86b9b96914d4ab202bd520bb9f1e3",
+   "status": "imported",
+   "link": "/?b=6ee86b9b96914d4ab202bd520bb9f1e3",
+   "engine": "2026-12-12.4",
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "boss_dps": 1332447,
+   "clear_dps": 2321996,
+   "ehp": 12326
   }
  },
- "updated": "2026-12-12 11:40 UTC"
+ "updated": "2026-12-12 11:50 UTC"
 }
