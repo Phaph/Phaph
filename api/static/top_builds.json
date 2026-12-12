@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 12:30 UTC",
+ "updated": "2026-12-12 12:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -938,6 +938,22 @@
    "clear_dps": 1208719,
    "ehp": 14633,
    "link": "/?b=73c7685d4547436aab170a82341e5ada",
+   "pending": false,
+   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Ranger",
+   "ascendancy": "Pathfinder",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 762225,
+   "clear_dps": 1060635,
+   "ehp": 36235,
+   "link": "/?b=a6473c6cd6214fee867a3e1f95baa5f8",
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
