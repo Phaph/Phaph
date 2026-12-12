@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~16:15 UTC 12-12: BOTH PCs OFFLINE (ListAgents 16:05). PC1 stopped at 24 of 34 guides (last push 13:56 UTC): the 10
+  missing (Gemling/Titan/Stormweaver/Warbringer/Smith Bloodmoon, Warbringer/Smith/Stormweaver/Chronomancer/Disciple
+  Bonestorm) TAKEN OVER on prov10 via /guides/handoff with the factory's Uber stage (~/p10b/takeover_pc1.py), queued
+  after Stampede + Shockburst Shards. PC2 round-2 factory: no push since its 14:24 merge, state unknown (offline).
+  Galvanic Rounds Deadeye imported, boss 816,610. prov10b OOM-killed 2 PoBs during the /Phaph/ rebuild (~15:50); job
+  kept going; cap raised 9g -> 12g by docker update (prov10 was at 1.4 GB; guard.sh still pauses prov10 < 1.2 GB).
   ~15:35 UTC 12-12: LIVE as engine 2026-12-12.5 (pob10 suite 308 passed / 4 skipped too; no live jobs at deploy;
   /health checked). prov10b moved to prov10img4; /Phaph/ (Stormblast Bolts Gemling, was engine 12-12.3, boss 252,166)
   rebuild job 064a6494 on prov10b, old guide stays until done (it finished at 9g last time, 86 min).
