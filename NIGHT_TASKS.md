@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~17:35 UTC 12-12: HOST MEMORY: <1 GB free (live smoke /generate 6.1 GB + prov10b 8.5 GB + prov10 7.2 GB PAUSED by
+  guard.sh: pausing keeps the memory, so the guard can't free any). prov10 STOPPED (docker stop) -> 7 GB free.
+  ~/p10b/restart_prov10.sh starts it once /Phaph/ (cdd1ff78) is done and the live app is idle, then resubmits its queue
+  (Shockburst, Stampede, Galvanic, 10 PC1 handoffs). RULE for now: ONE builder busy at a time beside the live app
+  (2 guides ~15 GB + a live build 6+ GB > 23 GB). Kyle's tree question (Galvanic/Stormblast Gemling): Greatsword /
+  2H-melee nodes are path to Jewel Sockets 24912 / 42961 (0 DPS each, checked by patch_node); stage chips work
+  (checked headless). Offered: mark path nodes on the tree page, open on Act 1. Waiting for his answer.
   ~17:00 UTC 12-12: LIVE SITE ON PoB 1.0 DEV 76a451c4, engine 2026-12-12.6 (Kyle: "all the builds on the website
   should be using whatever the most accurate numbers are for the current state of the game"). setup.sh POB_REF pinned,
   old image tagged poe2-optimizer:pre-1.0 (rollback: tag it latest + compose up). Notice set to "PoB 1.0 code, not
