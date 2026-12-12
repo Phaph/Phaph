@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~14:40 UTC 12-12: PC2's 8 queue guides DONE 14:23 (none failed; folder now 19). FACTORY ROUND 2 SENT TO PC2:
+  factory.py --exclude "Bloodmoon,Plasma Blast,Bonestorm" (97ef8ee) on 13 ascendancies (the 5 server ones + Huntress,
+  Ranger-side, Mercenary, Monk ones from round 1's pc1 list) -> factory_1_0_r2_pc2.json, then local-guides into
+  factory_guides_pc2 on its own. TODO: PC1 gets the other 13 (Master at Arms, Knight, Assassin, Infiltrator, Titan,
+  Warbringer, Smith of Kitava, Stormweaver, Chronomancer, Disciple of Varashta, Acolyte of Chayula, Oracle, Shaman)
+  -> factory_1_0_r2_pc1.json once its 34-guide run ends; add factory_guides_pc1 imports already happen.
   ~14:15 UTC 12-12: ENGINE 2026-12-12.5 (dde089b, NOT live): (1) gem names with characters PoB's paste pattern lacks
   (1.0 Future-Past, Ice-Tipped Arrows, Uul-Netol's Embrace) pasted like the comma djinns -> Stampede Invoker had died
   "no gems recognised: Future-Past" after 55 min; (2) import-files never replaces a guide with an older engine's:
