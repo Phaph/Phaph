@@ -23487,12 +23487,163 @@
   },
   "Stormweaver": {
    "class": "Sorceress",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 4875482,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2372150,
+     "spec": {
+      "name": "Bonestorm Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1301629,
+     "spec": {
+      "name": "Plasma Blast Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1045984,
+     "spec": {
+      "name": "Candlemaker's Incinerate Stormweaver",
+      "class": "Sorceress",
+      "ascendancy": "Stormweaver",
+      "skill": "Candlemaker's Incinerate",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 4875482.140595282,
+     "dps": 4876686.937785265,
+     "boss": 4876686.937785265,
+     "clear": 4874277.641053332
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 3379501.1652534823,
+     "dps": 3379806.1459790026,
+     "boss": 3379806.1459790026,
+     "clear": 3379196.212048251
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 2372149.587033429,
+     "dps": 2020475.8869736,
+     "boss": 2020475.8869736,
+     "clear": 2785033.8128466834
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1301628.6855785,
+     "dps": 1301628.6855785,
+     "boss": 1301628.6855785,
+     "clear": 1301628.6855785
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 1045984.1967809703,
+     "dps": 1048810.3913886999,
+     "boss": 1048810.3913886999,
+     "clear": 1043165.6178262
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 798465.920391757,
+     "dps": 918941.0888350301,
+     "boss": 918941.0888350301,
+     "clear": 693785.3076471906
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 770673.1690740822,
+     "dps": 360010.70569065,
+     "boss": 360010.70569065,
+     "clear": 1649776.3098218727
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 683247.2226456719,
+     "dps": 926688.5826370401,
+     "boss": 926688.5826370401,
+     "clear": 503757.9786777932
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 545415.5243020748,
+     "dps": 627709.61536313,
+     "boss": 627709.61536313,
+     "clear": 473910.3669419116
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 512744.8612947292,
+     "dps": 522452.843340178,
+     "boss": 522452.843340178,
+     "clear": 503217.2685735919
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 386282.6117891772,
+     "dps": 402152.1478393,
+     "boss": 402152.1478393,
+     "clear": 371039.3117937398
+    }
+   ],
+   "search_seconds": 990
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 09:47:11"
+ "updated": "2026-12-12 09:55:36"
 }
