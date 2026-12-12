@@ -848,16 +848,28 @@ local STAGE_RULES = { Flameblast = 99, Bonestorm = 99, ["Supercharged Slam"] = 9
 -- channelTimeMultiplier (display), never hitTimeMultiplier, because the 10 s cooldown used to set its rate; with no
 -- cooldown PoB counted a full-stage blast every 0.25 s cast (+3279% in the 12-07 PC scan). Here a blast takes its
 -- whole channel (stages x cast time, at least the minimum channel time), as PoB does for Supercharged Slam and
--- Detonating Arrow. The 0.6 s release animation is not counted (as for those). With a cooldown nothing changes.
+-- Detonating Arrow. The release animation (1.0 data: channel_skill_end_animation_duration_override_ms 600) is added
+-- to every blast (2026-12-12; without it a full blast was priced at 2.5 s instead of 3.1 s at base cast speed, ~19%
+-- too high). ASSUMPTION, not checked in game: the release scales with cast speed like the channel, so it is added as
+-- 0.6 s / base cast time = 2.4 more "stages" of time. With a cooldown nothing changes.
+local function releaseMs(ge)
+	for _, set in ipairs(ge.statSets or {}) do
+		for _, st in ipairs(set.constantStats or {}) do
+			if st[1] == "channel_skill_end_animation_duration_override_ms" then return st[2] end
+		end
+	end
+	return 0
+end
 do
 	local ge = data.skills and data.skills["FlameblastPlayer"]
 	local pre = ge and ge.preDamageFunc
 	if pre then
+		local release = releaseMs(ge) / 1000 / (ge.castTime or 1)
 		ge.preDamageFunc = function(activeSkill, output, breakdown)
 			pre(activeSkill, output, breakdown)
 			local sd = activeSkill.skillData
 			if sd.channelTimeMultiplier and not sd.hitTimeMultiplier and (sd.cooldown or 0) <= 0 then
-				sd.hitTimeMultiplier = sd.channelTimeMultiplier
+				sd.hitTimeMultiplier = sd.channelTimeMultiplier + release
 			end
 		end
 	end
