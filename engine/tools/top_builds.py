@@ -60,9 +60,15 @@ REMOVED_1_0 = {"galvanic shards", "mirage archer", "shockburst rounds", "spirali
 # one impact per cast, 66e88f1). Shown with a caveat until rebuilt.
 FLAMEBLAST_FIX = "2026-12-12.3"
 BLOODMOON_FIX = "2026-12-12.4"   # 12.3 still let the moon skip its cooldown / cast time (4c495ed)
+ARMOUR_TRIGGER_FIX = "2026-12-12.7"   # Armour Explosion (renamed id on 1.0 data) / Armour Implosion priced every hit
+# Saved 1.0 guides with one of those supports: Full DPS of the saved Uber stage, old runner vs fixed (12-12, PoB dev
+# 76a451c4). Builds not listed here measured 0% (the support sat in a group that doesn't count).
+ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): 72, ("Flame Breath", "Invoker"): 49,
+                            ("Flicker Strike", "Gemling Legionnaire"): 46, ("Supercharged Slam", "Ritualist"): 14,
+                            ("Plasma Blast", "Infiltrator"): 10}
 
 
-def caveat(skill: str | None, engine: str | None, old_data: bool = False) -> str | None:
+def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: str | None = None) -> str | None:
     version = engine if (engine or "").startswith("20") else ""   # theory rows carry a label, not a version
     if (skill or "").lower() == "plasma blast":   # every PoB so far (0.23.1 and 1.0 dev), so every data version
         return ("Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up "
@@ -77,6 +83,10 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False) -> str
         return ("Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per "
                 "1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its "
                 "cooldown). Will be rebuilt.")
+    pct = ARMOUR_TRIGGER_OVERRATED.get((skill, asc))
+    if pct and version < ARMOUR_TRIGGER_FIX:
+        return (f"About {pct}% too high (measured on the saved build): Path of Building counted its Armour "
+                "Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt.")
     return None
 
 
@@ -194,7 +204,7 @@ def provisional_rows(theory: list[dict]) -> list[dict]:
                     "weapon": weapon, "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps") or None,
                     "ehp": b.get("ehp"), **_prov_fields(b)})
     for r in out:   # 1.0-data rows only (0.5 guides: Flameblast still had its cooldown)
-        c = caveat(r["skill"], r.get("engine"))
+        c = caveat(r["skill"], r.get("engine"), asc=r.get("ascendancy"))
         if c:
             r["caveat"] = c
     out.sort(key=lambda x: -(x.get("boss_dps") or 0))
@@ -225,7 +235,7 @@ def build(guides_file: str) -> None:
             best[k] = g
     entries = sorted((_entry(g) for g in best.values()), key=lambda e: -e["boss_dps"])
     for e in entries:   # 1.0-data guides only (0.5 data: Flameblast had its cooldown, no Bloodmoon)
-        c = caveat(e["skill"], e["engine"], old_data=e["data"].startswith("0.5"))
+        c = caveat(e["skill"], e["engine"], old_data=e["data"].startswith("0.5"), asc=e.get("ascendancy"))
         if c:
             e["caveat"] = c
     # far off (Bloodmoon, -70%+): left off the ranked lists like the Ward-cost guides; still listed with its caveat below
@@ -269,6 +279,7 @@ def write_phaph() -> None:
             "link": b.get("link") if done else None, "building": (not done and b.get("status") != "failed") or bool(rb),
             "failed": b.get("status") == "failed", "boss_dps": b.get("boss_dps"), "clear_dps": b.get("clear_dps"),
             "ehp": b.get("ehp"), "engine": b.get("engine") or "", "data": b.get("data"),
+            "caveat": caveat(s["skill"], b.get("engine"), asc=s["ascendancy"]) if done else None,
             "updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())}, indent=1) + "\n")
         return
 

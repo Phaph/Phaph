@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 18:30 UTC",
+ "updated": "2026-12-12 18:39 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -368,7 +368,8 @@
     "data": "1.0.provisional",
     "tested": "PoB through our engine; not tested in game",
     "old": false,
-    "lodestone": false
+    "lodestone": false,
+    "caveat": "About 72% too high (measured on the saved build): Path of Building counted its Armour Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt."
    },
    {
     "kind": "guide",
@@ -743,7 +744,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 6423936
+   "search_boss_dps": 6423936,
+   "caveat": "About 14% too high (measured on the saved build): Path of Building counted its Armour Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -1288,7 +1290,8 @@
    "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
    "engine": "2026-12-12.5",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "About 72% too high (measured on the saved build): Path of Building counted its Armour Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -1402,7 +1405,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 2137102
+   "search_boss_dps": 2137102,
+   "caveat": "About 46% too high (measured on the saved build): Path of Building counted its Armour Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -1419,7 +1423,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 5804791
+   "search_boss_dps": 5804791,
+   "caveat": "About 49% too high (measured on the saved build): Path of Building counted its Armour Explosion / Implosion support on every hit, but it only fires on a Fully Broken enemy. Will be rebuilt."
   },
   {
    "kind": "provisional",

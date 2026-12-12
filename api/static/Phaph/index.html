@@ -104,7 +104,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
 </div>
 <script>
 (() => {
-  const PAGE_VERSION = "2026-12-12.1";
+  const PAGE_VERSION = "2026-12-12.2";
   console.info("Phaph page", PAGE_VERSION);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const big = n => n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 1 : 2) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
@@ -116,6 +116,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
     for (const s of b.with_skills || []) rows.push([s, "also in the build"]);
     document.getElementById("skills").innerHTML = rows.map(([n, r]) => `<li><b>${esc(n)}</b><span>${esc(r)}</span></li>`).join("");
     document.getElementById("stats").innerHTML = `<span>Boss DPS<b>${big(b.boss_dps)}</b></span><span>Clear DPS<b>${big(b.clear_dps)}</b></span><span>Toughness (EHP)<b>${big(b.ehp)}</b></span>`;
+    if (b.caveat) document.getElementById("stats").insertAdjacentHTML("afterend", `<p class="nolink">${esc(b.caveat)}</p>`);
     document.getElementById("open").innerHTML = b.link
       ? `<a class="open big" href="${esc(b.link)}">Open the full guide (7 stages) &rarr;</a>${b.building ? `<p class="nolink">A newer version is being built.</p>` : ""}`
       : `<p class="nolink">${b.failed ? "The last build failed; it is being looked at." : "Guide being built (about 30-60 min)."}</p>`;
