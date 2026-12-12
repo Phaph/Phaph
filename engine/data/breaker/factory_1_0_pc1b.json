@@ -3491,12 +3491,158 @@
   },
   "Knight": {
    "class": "Duelist",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1632073,
+     "spec": {
+      "name": "Plasma Blast Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1366207,
+     "spec": {
+      "name": "Bonestorm Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1355499,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943819,
+     "spec": {
+      "name": "Rain of Arrows Knight",
+      "class": "Duelist",
+      "ascendancy": "Knight",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1632073.1540276,
+     "dps": 1632073.1540276,
+     "boss": 1632073.1540276,
+     "clear": 1632073.1540276
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1366206.9188980006,
+     "dps": 1218574.84475881,
+     "boss": 1218574.84475881,
+     "clear": 1531724.8286166657
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 1355498.8054774888,
+     "dps": 1364516.481416971,
+     "boss": 1364516.481416971,
+     "clear": 1346540.7246256855
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 943819.4594067383,
+     "dps": 432492.08581524,
+     "boss": 432492.08581524,
+     "clear": 2059679.7055273151
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 930189.6611832405,
+     "dps": 1106188.16338108,
+     "boss": 1106188.16338108,
+     "clear": 782193.1515950542
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 708467.3901153173,
+     "dps": 710901.263355,
+     "boss": 710901.263355,
+     "clear": 706041.8495925
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 627665.3787669544,
+     "dps": 746424.13427054,
+     "boss": 746424.13427054,
+     "clear": 527801.5669839969
+    },
+    {
+     "skill": "Rapid Shot",
+     "weapon_type": "Crossbow",
+     "score": 365975.59981701,
+     "dps": 365975.59981701,
+     "boss": 365975.59981701,
+     "clear": 365975.59981701
+    },
+    {
+     "skill": "Armour Piercing Rounds",
+     "weapon_type": "Crossbow",
+     "score": 309262.49555782,
+     "dps": 309262.49555782,
+     "boss": 309262.49555782,
+     "clear": 309262.49555782
+    },
+    {
+     "skill": "Galvanic Rounds",
+     "weapon_type": "Crossbow",
+     "score": 268326.6660454,
+     "dps": 268326.6660454,
+     "boss": 268326.6660454,
+     "clear": 268326.6660454
+    }
+   ],
+   "search_seconds": 989
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 08:09:58"
+ "updated": "2026-12-12 08:15:53"
 }

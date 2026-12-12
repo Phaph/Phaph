@@ -3460,12 +3460,166 @@
   },
   "Spirit Walker": {
    "class": "Huntress",
-   "finalists": {}
+   "finalists": {},
+   "search": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2190454,
+     "spec": {
+      "name": "Arohongui's Bloodmoon Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Arohongui's Bloodmoon",
+      "weapon_type": "Staff",
+      "weapon_subtype": "none",
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1512261,
+     "spec": {
+      "name": "Bonestorm Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Bonestorm",
+      "weapon_type": "Wand",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    }
+   ],
+   "reserve": [
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1478621,
+     "spec": {
+      "name": "Plasma Blast Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Plasma Blast",
+      "weapon_type": "Crossbow",
+      "weapon_subtype": null,
+      "offhand_type": null
+     }
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1059720,
+     "spec": {
+      "name": "Rain of Arrows Spirit Walker",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "skill": "Rain of Arrows",
+      "weapon_type": "Bow",
+      "weapon_subtype": null,
+      "offhand_type": null,
+      "boss_skill": "Earthquake",
+      "boss_weapon_type": "One Hand Mace",
+      "boss_weapon_subtype": null
+     }
+    }
+   ],
+   "ranked": [
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Staff",
+     "score": 2190454.1139328126,
+     "dps": 2191539.1084895874,
+     "boss": 2191539.1084895874,
+     "clear": 2189369.656538794
+    },
+    {
+     "skill": "Bonestorm",
+     "weapon_type": "Wand",
+     "score": 1512260.8634418442,
+     "dps": 1348846.22630216,
+     "boss": 1348846.22630216,
+     "clear": 1695473.4160968533
+    },
+    {
+     "skill": "Plasma Blast",
+     "weapon_type": "Crossbow",
+     "score": 1478620.595242,
+     "dps": 1478620.595242,
+     "boss": 1478620.595242,
+     "clear": 1478620.595242
+    },
+    {
+     "skill": "Arohongui's Bloodmoon",
+     "weapon_type": "Wand",
+     "score": 1115829.2261769208,
+     "dps": 1116348.318773761,
+     "boss": 1116348.318773761,
+     "clear": 1115310.3749537806
+    },
+    {
+     "skill": "Rain of Arrows",
+     "weapon_type": "Bow",
+     "score": 1059720.2929541504,
+     "dps": 485602.02410805,
+     "boss": 485602.02410805,
+     "clear": 2312607.945491086
+    },
+    {
+     "skill": "Earthquake",
+     "weapon_type": "One Hand Mace",
+     "score": 934635.9753712041,
+     "dps": 1075656.93029279,
+     "boss": 1075656.93029279,
+     "clear": 812103.1732862134
+    },
+    {
+     "skill": "Candlemaker's Incinerate",
+     "weapon_type": "Staff",
+     "score": 724051.2032414209,
+     "dps": 726595.80706018,
+     "boss": 726595.80706018,
+     "clear": 721515.51085393
+    },
+    {
+     "skill": "Leap Slam",
+     "weapon_type": "One Hand Mace",
+     "score": 619060.6691049562,
+     "dps": 712466.58222199,
+     "boss": 712466.58222199,
+     "clear": 537900.4736439239
+    },
+    {
+     "skill": "Flameblast",
+     "weapon_type": "Staff",
+     "score": 478249.6092895229,
+     "dps": 654905.00059832,
+     "boss": 654905.00059832,
+     "clear": 349245.59833353036
+    },
+    {
+     "skill": "Fireball",
+     "weapon_type": "Staff",
+     "score": 328685.0608473678,
+     "dps": 344284.89567263494,
+     "boss": 344284.89567263494,
+     "clear": 313792.06750609947
+    },
+    {
+     "skill": "Essence Drain",
+     "weapon_type": "Staff",
+     "score": 208350.36945978072,
+     "dps": 227320.511297836,
+     "boss": 227320.511297836,
+     "clear": 190963.306417833
+    }
+   ],
+   "search_seconds": 979
   }
  },
  "pob_version": "0.25.0",
  "top": 2,
  "orders": 1,
  "deep": false,
- "updated": "2026-12-12 08:12:37"
+ "updated": "2026-12-12 08:15:40"
 }
