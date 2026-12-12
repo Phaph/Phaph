@@ -59,6 +59,14 @@
   the restart: /?b=a1a89da34e08412ab19af71505271f75 (Voltaic Grenade Gemling, Uber boss 457,120), link sent.
   prov10 NOT rebuilt (a restart fails all 11 queued jobs; 'rebuild' entries would not resubmit): keeps old code +
   the 2 h cleanup stopgap. Rapid Shot Deadeye resubmitted (081bccd6). Server factory restarted 02:25 UTC, CPUS=4.
+  03:45 UTC 12-12: FACTORY BUG FIXED (a86e83d): both Infernalist builds died after ~25 min, TypeError '>' None vs
+  int: PoB dev returns FullDPS NaN for some support combos, dkjson writes null, optimize.total_dps compared it.
+  pob.py now zeroes null output fields (broken numbers score 0); factory resume retries failed rows. Factory
+  restarted 03:25 UTC (CPUS=3) on the fix; repro of Bonestorm Infernalist on the fix running (~/fx/repro.log).
+  Leveling KeyError 'Flash Grenade' (prov10 00:56, Plasma Blast Infiltrator lost its leveling plan) fixed in
+  leveling.choose (4509c28). Neither fix is in the live app or prov10 image yet (next deploy / rebuild).
+  7 Shadow / Duelist prov10 rebuilds that died in the OOM window resubmitted (queued behind 12). PC2 asked for
+  factory status 03:10 UTC (no pc2-factory commit since ~22:00 UTC); no reply yet. dev_65d40e46 pipeline: suite.
 - **12-11 18:40-19:00 UTC: PoB DEV HAS THE 1.0 EXPORT (d6633d64, 18:12 UTC; no release yet, latest v0.25.0).** Kyle
   18:40: "I just don't want to break anything" -> plan: live engine untouched until a release with the 1.0 data passes
   every gate (watcher); provisional guides on real 1.0 data meanwhile. Done: rel_v0.25.0b stopped (1.0 tree + 0.5
