@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~05:05 UTC 12-13: 13.3 LIVE 04:52 UTC (suite 318 passed / 3 skipped). prov10b on prov10img13: /Phaph/ rebuild
+  42850e82 running (started 04:53; check the Uber tree no longer has the Greatsword path, then import). prov10 still
+  on img12 finishing e66e0c11; swap13.sh moves it + resubmits after. (Old TODO "JobStore key should include the PoB
+  commit" is already true: app.py version = pob_version@pob_commit+ENGINE_VERSION.)
   ~03:55 UTC 12-13: 13.2 LIVE 03:21 UTC (PoB dev 868135ae; suite 317 passed / 3 skipped). FIX for the Greatsword
   path = engine 2026-12-13.3 (4363bed): ascendancy.final_passives runs the tree's swap phase once more after the
   final gear + jewels (focus config, kept only if better(); jewels in sockets that went are dropped; steps re-ordered).
