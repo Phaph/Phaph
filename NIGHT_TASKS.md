@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~21:40 UTC 12-13 (keepalive check): all healthy, nothing to start. Load 10 / 8 cores, 12 GB free. prov10b: Flame
+  Breath rebuild 1436970d running (21:19), Flicker 32dd88e5 next; prov10c: Fangs of Agnar MaA 2fe54f9c running (21:00),
+  Skewer + Eviscerate MaA queued; classes.py on Warrior generate 3974e5c2. PoB dev still 868135ae, release v0.25.0.
+  /top-builds current (21:30 sync). Stale: the 4 Plasma Blast replaced_by jobs + Bloodmoon Warbringer/Smith/Stormweaver
+  + Shockburst rows sit on STOPPED prov10 (restart rule unchanged). Quiet until 23:15 UTC. Kyle questions still open:
+  'always moving', Plasma Blast tooltip.
   ~20:35 UTC 12-13: /Phaph/ rebuilt on 13.5 (ec55ba23) and LIVE 20:30: Uber boss 213,353 (Stormblast 115,953 + Oil Grenade 73,571 + culling 14,935 + ignite 8,894; no Mana Burst/Herald/Gouge), EHP 17,026; Greatsword path (24912/10048/37084/58815) gone; jewels at 19598, 23788, 54127. Reported to Kyle. Still open: Kyle on 'always moving' for xbow/bow guides.
 - ~18:05 UTC 12-13: 13.5 LIVE 17:48 UTC (suite 9d19dfd: 326 passed, 3 skipped). Builders on prov10img15 17:49;
   /Phaph/ rebuild ec55ba23 running first on prov10b (expect ~2 h: final_passives now 300 s / 900 s Uber). Re-priced
