@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~02:45 UTC 12-13: PoB BUMP TO DEV 868135ae (23:15 UTC 12-12; still no 1.0 release, newest v0.25.0) = engine 2026-12-13.2
+  (b24ce51; also carries the fit_spirit note fix 2c3e928). 8 PoB commits: Abyssal Lich nodes added to the 1.0 tree,
+  granted skills restored on unique shields, Darkness renamed Nightguard (config/defence; we reference neither), a
+  breakdown crash fix, trap crafting, trade categories, import warnings. Image poe2-optimizer:pob868; suite
+  ~/xb/suite1213b_pob868.log running; ~/xb/deploy_1213_2.sh deploys when green + live idle (rollback image
+  poe2-optimizer:pre-868). After live: move prov10 / prov10b to the new PoB, rebuild the 3 Lich guides + /Phaph/.
   ~02:30 UTC 12-13: 13.1 LIVE 01:28 UTC (suite 316 passed / 4 skipped; /health checked). (The "~01:50" entry below was
   really ~00:50 UTC.) /Phaph/ dee23cfe DONE + imported (12.11): boss 273,413, clear 821,680, Uber EHP 13,610 (life
   2,266; Mid 34,461). Checked: Kyle's own Herald of Thunder (group 2) is ON; the "Herald ... turned off" notes are The
