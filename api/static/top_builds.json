@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 22:00 UTC",
+ "updated": "2026-12-13 22:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1688,21 +1688,20 @@
   },
   {
    "kind": "theory",
-   "link": "/?b=816f307dbad247bb99e0a8d4647bc02e",
+   "link": "/?b=1436970d651c4210855c0d972cf97e1c",
    "class": "Monk",
    "ascendancy": "Invoker",
    "skill": "Flame Breath",
    "weapon": "Talisman",
-   "boss_dps": 125969,
-   "clear_dps": 81389,
-   "ehp": 14850,
-   "engine": "2026-12-13.1",
+   "boss_dps": 138258,
+   "clear_dps": 56645,
+   "ehp": 18814,
+   "engine": "2026-12-13.5",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 5804791,
-   "caveat": "About 64% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
+   "search_boss_dps": 5804791
   },
   {
    "kind": "provisional",

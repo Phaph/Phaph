@@ -110,21 +110,17 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "816f307dbad247bb99e0a8d4647bc02e",
+   "job": "1436970d651c4210855c0d972cf97e1c",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
+   "builder": "prov10b",
    "submitted": "2026-12-12 10:13 UTC",
-   "link": "/?b=816f307dbad247bb99e0a8d4647bc02e",
-   "engine": "2026-12-13.1",
-   "boss_dps": 125969,
-   "clear_dps": 81389,
-   "ehp": 14850,
-   "replaced_by": {
-    "job": "1436970d651c4210855c0d972cf97e1c",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=1436970d651c4210855c0d972cf97e1c",
+   "engine": "2026-12-13.5",
+   "boss_dps": 138258,
+   "clear_dps": 56645,
+   "ehp": 18814,
+   "replaced_by": null
   },
   "Stampede | Invoker | One Hand Mace": {
    "spec": {
@@ -1560,5 +1556,5 @@
    "submitted": "2026-12-13 19:47 UTC"
   }
  },
- "updated": "2026-12-13 22:00 UTC"
+ "updated": "2026-12-13 22:10 UTC"
 }
