@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:30 UTC",
+ "updated": "2026-12-13 19:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1644,16 +1644,15 @@
    "ascendancy": "Gemling Legionnaire",
    "skill": "Stormblast Bolts",
    "weapon": "Crossbow",
-   "boss_dps": 287678,
-   "clear_dps": 888939,
-   "ehp": 13610,
-   "link": "/?b=42850e8248474b348a92ae20e057ba84",
+   "boss_dps": 213353,
+   "clear_dps": 668512,
+   "ehp": 17026,
+   "link": "/?b=ec55ba2332eb4103b97aa629481ae61d",
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
+   "engine": "2026-12-13.5",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 30% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "theory",
