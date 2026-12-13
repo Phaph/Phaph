@@ -29,8 +29,8 @@
 
 ## Waiting for you
 1. **Plasma Blast tooltip:** how long it charges, and whether attack speed makes the charge faster.
-2. **/Phaph/ = BigDaddy's Auto Shock Witchhunter:** your Path of Building code or screenshots of that build
-   (Mobalytics blocks our scripts).
+2. ~~/Phaph/ build code~~ WITHDRAWN 12-13 16:10 UTC: not needed. /Phaph/ already is BigDaddy's build on Gemling
+   Legionnaire (from the Mobalytics page you saved on 12-12); asking again was Claude's mistake.
 
 ## 3 most useful next steps
 1. Send the Plasma Blast tooltip numbers. That fixes a whole family of builds that are currently hidden.

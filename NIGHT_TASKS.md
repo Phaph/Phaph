@@ -1707,8 +1707,6 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
-- **/Phaph/ = BigDaddy's Auto Shock Witchhunter, optimised (Kyle 12-12 evening):** Mobalytics 403s scripts, so we need
-  his PoB code or screenshots of that build. Until then /Phaph/ stays the Stormblast Bolts Gemling spec.
 - **Plasma Blast charge time (12-12):** what does the gem tooltip say (charge / channel time, and does attack speed
   speed it up)? PoB ignores the charge, so every Plasma Blast build is far too high until we count it.
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
