@@ -1283,10 +1283,15 @@
    },
    "source": "Lodestone (provisional)",
    "job": "d4f8c8da3de64fd6a4900e4643b98679",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
-   "submitted": "2026-12-13 07:31 UTC"
+   "submitted": "2026-12-13 07:31 UTC",
+   "link": "/?b=d4f8c8da3de64fd6a4900e4643b98679",
+   "engine": "2026-12-13.3",
+   "boss_dps": 901659,
+   "clear_dps": 1015363,
+   "ehp": 13247
   },
   "Arohongui's Bloodmoon | Warbringer | Wand": {
    "spec": {
@@ -1317,7 +1322,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "55bb047e47624a73801c6bb2082a53d2",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-13 07:31 UTC"
@@ -1408,5 +1413,5 @@
    "submitted": "2026-12-13 07:31 UTC"
   }
  },
- "updated": "2026-12-13 09:20 UTC"
+ "updated": "2026-12-13 09:30 UTC"
 }
