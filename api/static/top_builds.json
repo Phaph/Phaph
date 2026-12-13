@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 21:10 UTC",
+ "updated": "2026-12-13 21:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -851,6 +851,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Smith of Kitava",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 2404821,
+   "clear_dps": 4623839,
+   "ehp": 19042,
+   "link": "/?b=8865c3645c5b482caae2a28eb34ca323",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.5",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Huntress",
    "ascendancy": "Amazon",
    "skill": "Arohongui's Bloodmoon",
@@ -1322,22 +1338,6 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Warrior",
-   "ascendancy": "Smith of Kitava",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 1037266,
-   "clear_dps": 1167002,
-   "ehp": 11564,
-   "link": "/?b=55bb047e47624a73801c6bb2082a53d2",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
