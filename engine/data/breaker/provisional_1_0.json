@@ -1515,10 +1515,15 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "2fe54f9c260a4ff79b6ab3a6b93d5b2f",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-13 19:47 UTC"
+   "submitted": "2026-12-13 19:47 UTC",
+   "link": "/?b=2fe54f9c260a4ff79b6ab3a6b93d5b2f",
+   "engine": "2026-12-13.5",
+   "boss_dps": 1969479,
+   "clear_dps": 1637803,
+   "ehp": 43560
   },
   "Skewer | Master at Arms | One Hand Sword": {
    "spec": {
@@ -1532,7 +1537,7 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "7678f4aa261e4593acfb22832c853a88",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-13 19:47 UTC"
@@ -1555,5 +1560,5 @@
    "submitted": "2026-12-13 19:47 UTC"
   }
  },
- "updated": "2026-12-13 21:50 UTC"
+ "updated": "2026-12-13 22:00 UTC"
 }
