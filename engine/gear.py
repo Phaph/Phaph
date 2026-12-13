@@ -47,6 +47,7 @@ class Stage:
     focus: str = "mapping"      # what gear and passives are built for first: mapping, or bossing (pinnacle bosses)
     def_mult: float = 1.0       # toughness weight on top of the build's own
     jewel_affixes: int = 3      # good affixes on a rare jewel (0: no jewels at this stage)
+    jewel_roll: float = 0.5     # where in each jewel affix's range the value sits (capped by `roll`)
     light: bool = False         # campaign: one tree pass, no jewels, no boss or trigger setups, so it builds fast
 
     @property
@@ -70,9 +71,13 @@ STAGE_DEFS = {
                         ascendancy_points=4, res_target=75, chaos_target=-100, jewel_affixes=0, light=True),
     "early": Stage("early", "Early Endgame", 72, 75, 0.5, 1, 4, uniques="common", sockets=4, ascendancy_points=6,
                    jewel_affixes=2),
-    "mid": Stage("mid", "Mid Endgame", 86, 81, 0.65, 1, 5, top_mods=2, uniques="most", jewel_affixes=3),
+    # Jewels (Kyle 12-13: "pathing way out of the way for one jewel socket is crazy"): every socket the tree takes gets
+    # the same crafted jewel, so a perfect one (4 chosen mods at 90% rolls, the old Uber setting) made each socket look
+    # worth ~7% boss damage and the tree walked 3 dead nodes to reach one. A player fills 5-7 sockets with what drops
+    # or is cheap: average rolls (0.5) and 2 good mods, 3 at Uber. Claude's estimate of "realistic", not measured.
+    "mid": Stage("mid", "Mid Endgame", 86, 81, 0.65, 1, 5, top_mods=2, uniques="most", jewel_affixes=2),
     "end": Stage("end", "Uber Endgame", 95, 82, 0.9, 1, 6, top_mods=4, uniques="all", chaos_target=30,
-                 focus="bossing", def_mult=1.5, jewel_affixes=4),
+                 focus="bossing", def_mult=1.5, jewel_affixes=3),
 }
 CAMPAIGN = ("act1", "act2", "act34", "interludes")
 

@@ -15,6 +15,8 @@ How it fits in a build stage:
 """
 from __future__ import annotations
 
+from dataclasses import replace
+
 from gear import (HUNT, SCORE_FIELDS, Scorer, SlotPlan, Stage, _affix_info, _fill, _tier_choices, _try, _unique_allowed,
                   _Work, _enforce_rules, count_unique, unique_limit_ok, unique_lines)
 from pob import PoB
@@ -31,8 +33,14 @@ def _affix_count(stage: Stage) -> int:
     return max(1, stage.jewel_affixes)   # good affixes on a rare jewel (it holds up to 2 prefixes and 2 suffixes)
 
 
+def _jewel_stage(stage: Stage) -> Stage:
+    """The stage as jewels see it: the jewel roll (average by default), never above the gear's."""
+    return replace(stage, roll=min(stage.roll, stage.jewel_roll))
+
+
 def _craft_in(pob: PoB, slot: str, stage: Stage, score: Scorer, bases, cache: dict) -> tuple[_Work, float]:
     """Craft the best rare jewel for one (allocated) socket. Returns the jewel and its gain over an empty socket."""
+    stage = _jewel_stage(stage)
     pob.send("unequip", slot=slot)
     empty = pob.calc(SCORE_FIELDS)
     n = _affix_count(stage)

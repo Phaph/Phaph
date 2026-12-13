@@ -253,3 +253,40 @@ def test_rotation_fills_the_time_a_cooldown_skill_leaves(pob):
     assert pob.calc(["TotalDPS"]) and pob.send("calc", fields=["TotalDPS"])["main_skill"] == "Spark"   # main put back
     alone = pob.rotation([spark])
     assert alone["gain"] == pytest.approx(1) and alone["total"] == pytest.approx(by["Spark"]["dps"])
+
+
+def _src(pob):
+    return {x["name"]: x["dps"] for x in pob.dps_sources()}
+
+
+def test_mana_burst_is_not_dps(pob, two):
+    # 1.0's Mana Burst: a Mana Flare only when cast at FULL mana, and each Flare spends 25% of current mana; every copy
+    # shares one pool, so it is not a steady 1-per-second hit per supported skill (PoB: 32% of /Phaph/ on 12-13).
+    main = two[0]
+    res = pob.try_skill(main, ["Boneshatter", "Mana Burst"], ["TotalDPS"])
+    if not res["supported"].get("Mana Burst"):
+        pytest.skip("this PoB has no Mana Burst")
+    pob.use_full_dps()
+    assert not [n for n, d in _src(pob).items() if n.startswith("Mana Flare") and d > 0]
+
+
+def test_herald_of_blood_explosion_is_not_dps(pob, two):
+    # Herald of Blood explodes enemies killed by Blood Loss: on kill only, so nothing against a boss.
+    if "Herald of Blood" not in {g["name"] for g in pob.list_gems("active")}:
+        pytest.skip("this PoB has no Herald of Blood")
+    pob.add_skill(["Herald of Blood"], main=False, full_dps=True)
+    pob.add_item("Rarity: Rare\nTest Ring\nIron Ring\n50% chance to inflict Bleeding on Hit")
+    pob.use_full_dps()
+    assert _src(pob).get("Herald of Blood", 0) == 0
+
+
+def test_gouge_flesh_chunks_need_bleeding(pob, two):
+    # Gouge carves Flesh Chunks "when inflicting Bleeding": none without a bleed chance, kept with one.
+    main = two[0]
+    res = pob.try_skill(main, ["Boneshatter", "Gouge"], ["TotalDPS"])
+    if not res["supported"].get("Gouge"):
+        pytest.skip("this PoB has no Gouge")
+    pob.use_full_dps()
+    assert _src(pob).get("Flesh Chunks", 0) == 0
+    pob.add_item("Rarity: Rare\nTest Ring\nIron Ring\n50% chance to inflict Bleeding on Hit")
+    assert _src(pob).get("Flesh Chunks", 0) > 0

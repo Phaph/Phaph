@@ -478,7 +478,7 @@ end
 -- support_gain_X_frenzy_charges_on_dismembering_killing_blow), so against a boss it is one burst at the kill, never
 -- steady damage. PoB fired it on every hit (12-12: 47% of /Phaph/'s Full DPS after the Implosion fix). No damage here,
 -- like the other on-kill / on-break triggers (its map clear value is not counted). The "on kill" Flesh Chunks too.
--- Gouge's Flesh Chunks (on inflicting Bleeding) is a repeatable trigger and stays.
+-- Gouge's Flesh Chunks (on inflicting Bleeding) is a repeatable trigger and stays, but only with a bleed chance (below).
 -- Runeforged Blades and Battershout (supports, 1.0): like Armour Implosion, they trigger only by Consuming a FULLY broken
 -- enemy's armour, and the supported skill can't break armour; Runeforged's projectiles also can't hit the target they
 -- came from (no single-target damage at all). PoB fired them on every hit (12-13: Runeforged Blades screened +305% on
@@ -502,6 +502,50 @@ for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredW
 		local m = modLib.createMod("Damage", "MORE", -100)
 		m.source = "Skill:" .. id
 		table.insert(set.baseMods, m)
+	end
+end
+
+-- Mana Burst (support, 1.0): "trigger a Mana Flare when cast at FULL mana"; the Flare consumes 25% of current mana.
+-- PoB fires it at its 1 s cooldown from every supported skill, but all copies share one mana pool: after a Flare you
+-- are not at full mana until regeneration refills the 25% (12-13, Kyle's /Phaph/ Early Endgame: 638 mana, 45/s regen
+-- -> ~3.5 s; any reload / skill cost delays it more), and a build attacking non-stop is rarely at full mana. PoB
+-- counted three copies (Stormblast, Herald of Thunder, Herald of Blood) at ~7,000 DPS each = 32% of Full DPS. Counted
+-- as nothing (an under-count for a build that sits at full mana between casts). The other gem, Mana Flare (on
+-- critical hit, TriggeredManaFlareAttackPlayer / TriggeredManaFlarePlayer), is a different trigger and stays.
+-- Herald of Blood (1.0): its explosion happens when an enemy you kill with Blood Loss dies: no damage to a boss and
+-- no steady map DPS (same as Fiery Death). PoB counted it at the attack's rate (12-13: 17.6% of /Phaph/ Early
+-- Endgame). Its own damage is zeroed (hook below); the buff (more bleeding damage) is a global effect and still counts.
+for _, id in ipairs({ "TriggeredManaFlareTwoPlayer", "TriggeredManaFlareTwoAttackPlayer" }) do
+	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
+		set.baseMods = set.baseMods or {}
+		local m = modLib.createMod("Damage", "MORE", -100)
+		m.source = "Skill:" .. id
+		table.insert(set.baseMods, m)
+	end
+end
+-- Gouge (support): "carve Flesh Chunks from targets when inflicting Bleeding". PoB triggers the chunks on every hit
+-- (0.2 s cooldown, 5 stored uses) whether or not the build can make anything bleed (12-13: /Phaph/ Stormblast had 0
+-- bleed chance and Flesh Chunks was 26% of Uber Full DPS). The chunks keep their damage only when their own mods
+-- (global + the group's supports, which the supported skill shares) give any chance to inflict Bleeding.
+-- Proxy, not exact: a bleed chance only on the supported skill's gem itself is not seen (under-count), and the rate
+-- is PoB's, not scaled down by a bleed chance under 100%.
+-- Both rules sit on PoB's mod-list build: a mod added before calcs.perform is lost (perform rebuilds the list), and
+-- a baseMod on Herald of Blood's Explosion stat set was not applied (checked 12-13: More(Damage) stayed 1).
+do
+	local calcsBase = require("Modules.CalcBase")
+	local origBuild = calcsBase.buildActiveSkillModList
+	calcsBase.buildActiveSkillModList = function(env, activeSkill, ...)
+		local r = origBuild(env, activeSkill, ...)
+		local ge = activeSkill and activeSkill.activeEffect and activeSkill.activeEffect.grantedEffect
+		local ml = activeSkill and activeSkill.skillModList
+		if ge and ml then
+			if ge.id == "HeraldOfBloodPlayer" then
+				ml:NewMod("Damage", "MORE", -100, "runner: Herald of Blood explodes only on kill")
+			elseif ge.id == "TriggeredSupportGougePlayer" and ml:Sum("BASE", activeSkill.skillCfg, "BleedChance") <= 0 then
+				ml:NewMod("Damage", "MORE", -100, "runner: Gouge needs Bleeding")
+			end
+		end
+		return r
 	end
 end
 
@@ -2961,10 +3005,21 @@ function handlers.optimise_tree(cmd)
 				if a.loss ~= b.loss then return a.loss < b.loss end
 				return a.node.id < b.node.id
 			end)
+			-- Also try the cheapest long branches (3+ points): a jewel socket behind dead passives loses its jewel per
+			-- point spread over the path (12-13, /Phaph/ Uber: socket + Greatsword + 2 Two Handed Melee = ~0.9% a point)
+			-- and never ranked in the top refineTries singles, though taking it out and re-spending the 4 points was
+			-- +3.6% damage / -3.1% EHP (better by the build's own score).
+			local tryList, seenTry = {}, {}
+			for i = 1, math.min(refineTries, #groups) do table.insert(tryList, groups[i]); seenTry[groups[i]] = true end
+			local longTries = cmd.refine_branch_tries or 3
+			for _, g in ipairs(groups) do
+				if longTries <= 0 then break end
+				if g.n >= 3 and not seenTry[g] then table.insert(tryList, g); seenTry[g] = true; longTries = longTries - 1 end
+			end
 			local kept = false
-			for i = 1, math.min(refineTries, #groups) do
+			for i = 1, #tryList do
 				if os.clock() > deadline then break end
-				local g = groups[i]
+				local g = tryList[i]
 				local snap, stepsBefore = snapshot(), #steps
 				local removed = {}
 				for _, d in ipairs(g.node.depends) do table.insert(removed, d.id) end

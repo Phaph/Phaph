@@ -365,7 +365,11 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
                 pob.auto_config(focus)
             jewels = final_passives(pob, tree, jewels, stage.points, STAT_FIELDS + CLEAR_FIELDS + SPLIT_FIELDS
                                     + ["BleedDPS", "PoisonDPS", "IgniteDPS"] + MINION_AILMENT_FIELDS, focus_metric,
-                                    dw_tree, goals, log=quiet)
+                                    dw_tree, goals, log=quiet,
+                                    # 12-13: each swap try is ~80 s on a full build and the search keeps the first
+                                    # improving swap per round, so 120 s gave 1-2 swaps; /Phaph/ Uber needed 7 rounds
+                                    # (~15 min) to drop a jewel socket behind 3 dead melee passives.
+                                    seconds=900 if stage.key == "end" else 300)
             if focus != "mapping":
                 pob.set_config(**MODE_CONFIG["mapping"])
                 pob.auto_config("mapping")
