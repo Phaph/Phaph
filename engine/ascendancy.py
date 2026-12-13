@@ -47,3 +47,54 @@ def respend(pob, tree: dict, points: int, fields: list[str], metric: str, def_we
     log(f"  ascendancy respent: {after['dps'] / max(before['dps'], 1) - 1:+.1%} damage score, "
         f"{after['ehp'] / max(before['ehp'], 1) - 1:+.1%} EHP")
     return True
+
+
+def final_passives(pob, tree: dict, jewels: list, points: int, fields: list[str], metric: str, def_weight: float,
+                   goals=None, seconds: float = 120, log=print) -> list:
+    """The passive tree's swap phase once more, on the finished build (real jewels, gear, marks and buffs in).
+
+    The tree is chosen before them: a mark added later made Marked for Death worth +5.3% for 1 point, and a jewel
+    socket picked for a stand-in jewel can end up worth less than its path (12-13, Kyle's /Phaph/ Uber: socket +
+    Greatsword + 2 Two Handed Damage out, the 4 points re-spent = +2.07% boss score, EHP 10,770 -> 11,265). Kept only
+    if the build as a whole scores higher. Returns the jewels whose socket is still taken (tree["steps"] updated)."""
+    def measure() -> dict:
+        short = pob.send("balance_attributes").get("short") or {}
+        o = pob.calc([*fields, "TotalEHP", "SpiritUnreserved"])
+        return {"dps": score_of(o, metric), "ehp": o.get("TotalEHP") or 0, "spirit": o.get("SpiritUnreserved") or 0,
+                "short": sum(short.values()) if isinstance(short, dict) else 0}
+
+    before, xml = measure(), pob.save_xml()
+    res = pob.optimise_tree(def_weight=def_weight, metric=metric, goals=goals, points=points, ascendancy_points=0,
+                            refine=True, refine_seconds=seconds)
+    after = measure()
+    if not (res.get("swaps") or res.get("steps")) or not better(before, after, def_weight):
+        pob.load_xml(xml)
+        return jewels
+    alloc = set(pob.send("allocated").get("nodes") or [])
+    # Old steps: drop the ones whose target went, and hand their surviving path passives to the next step kept.
+    steps, carry, seen = [], [], set()
+    for s in tree["steps"]:
+        live = [i for i in s.get("path") or [] if i in alloc and i not in seen]
+        if s.get("id") in alloc and s.get("id") not in seen:
+            path = live + carry
+            carry = []
+            seen.update(path)
+            seen.add(s["id"])
+            steps.append({**s, "path": path, "cost": len(path)})
+        else:
+            carry += [i for i in live if i != s.get("id")]
+            seen.update(live)
+    new = res.get("steps") or []
+    if carry and new:
+        new[0] = {**new[0], "path": list(new[0].get("path") or []) + carry}
+    elif carry and steps:
+        steps[-1] = {**steps[-1], "path": steps[-1]["path"] + carry}
+    tree["steps"] = steps + new
+    kept = [j for j in jewels if not j.slot.startswith("Jewel ") or int(j.slot.split()[1]) in alloc]
+    for j in jewels:
+        if j not in kept:
+            pob.send("unequip", slot=j.slot)
+    log(f"  passives re-checked: {after['dps'] / max(before['dps'], 1) - 1:+.1%} damage score, "
+        f"{after['ehp'] / max(before['ehp'], 1) - 1:+.1%} EHP, {len(res.get('swaps') or [])} swaps, "
+        f"{len(jewels) - len(kept)} jewels dropped")
+    return kept

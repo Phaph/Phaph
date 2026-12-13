@@ -226,3 +226,25 @@ def test_cast_on_crit_setup_is_kept_or_cleanly_removed(pob, monk):
         gems = next(g["gems"] for g in pob.send("groups")["groups"] if g["group"] == coc)
         assert gems[0] == t["spell"] and gems[-1] == "Cast on Critical"
         assert t["mapping"]["estimate"] is True
+
+
+def test_final_passives_swap_out_a_worthless_socket(pob, monk):
+    """The tree is re-checked on the finished build (12-13, /Phaph/: a socket's Greatsword path outlived its value)."""
+    import types
+    from ascendancy import final_passives
+    from jewels import jewel_sockets
+
+    pob.optimise_tree(points=40, refine=False)
+    near = min((s for s in jewel_sockets(pob) if s["plain"] and not s["alloc"] and s["has_slot"] and s["dist"]),
+               key=lambda s: s["dist"])
+    used = pob.send("alloc_ids", ids=[near["id"]])["used"]
+    pob.send("equip", slot=near["slot"], raw="Rarity: Rare\nDud Stone\nRuby\n+1% to Fire Resistance")
+    tree = {"steps": [{"id": near["id"], "node": "Jewel Socket", "type": "Socket", "path": [near["id"]], "cost": 1}]}
+    before = total_dps(pob.calc(FIELDS))
+    kept = final_passives(pob, tree, [types.SimpleNamespace(slot=near["slot"])], used, FIELDS, "total", 0.25,
+                          seconds=30, log=lambda *a: None)
+    assert total_dps(pob.calc(FIELDS)) > before
+    assert pob.send("points")["used"] <= used
+    alloc = set(pob.send("allocated")["nodes"])
+    assert near["id"] not in alloc and kept == []
+    assert all(s["id"] in alloc for s in tree["steps"])

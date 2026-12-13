@@ -37,7 +37,7 @@ from optimize import (CLEAR_FIELDS, MINION_AILMENT_FIELDS, MODE_CONFIG, clear_sc
 from goals import GOAL_FIELDS, GOAL_LABELS, mobility_skills
 from pob import PoB, PoBError
 from rating import rate
-from ascendancy import respend
+from ascendancy import final_passives, respend
 from defence import fill_spare_spirit, optimise_defence
 from goals import weights as goal_weights
 from spirit import optimise_spirit
@@ -358,6 +358,17 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
         dropped_spirit += pob.send("fit_spirit").get("off") or []
         # Each socket's jewel for real, now the tree, gems and gear are settled.
         jewels = [] if light else craft_jewels(pob, stage, jewel_score, log=quiet)
+        # The passives were chosen before this gear, jewels, marks and buffs: swap weak branches once more.
+        if not light:
+            if focus != "mapping":
+                pob.set_config(**MODE_CONFIG[focus])
+                pob.auto_config(focus)
+            jewels = final_passives(pob, tree, jewels, stage.points, STAT_FIELDS + CLEAR_FIELDS + SPLIT_FIELDS
+                                    + ["BleedDPS", "PoisonDPS", "IgniteDPS"] + MINION_AILMENT_FIELDS, focus_metric,
+                                    dw_tree, goals, log=quiet)
+            if focus != "mapping":
+                pob.set_config(**MODE_CONFIG["mapping"])
+                pob.auto_config("mapping")
         add_trade_info(pob, gear + jewels)
         report("gear", "Gear re-crafted to fit" + (f", {len(jewels)} jewels" if jewels else ""),
                slots=[g.unique.split(",")[0] if g.unique else g.base for g in gear + jewels])
