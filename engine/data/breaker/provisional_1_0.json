@@ -1263,10 +1263,15 @@
    },
    "source": "Lodestone (provisional)",
    "job": "20fbcde1440d4d4ca873686d4def33c6",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10",
-   "submitted": "2026-12-13 07:50 UTC"
+   "submitted": "2026-12-13 07:50 UTC",
+   "link": "/?b=20fbcde1440d4d4ca873686d4def33c6",
+   "engine": "2026-12-13.3",
+   "boss_dps": 4219790,
+   "clear_dps": 4519223,
+   "ehp": 73821
   },
   "Bonestorm | Warbringer | Wand": {
    "spec": {
@@ -1302,7 +1307,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "b374f2ec901c4ae784261423358c9fc5",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-13 07:50 UTC"
@@ -1397,10 +1402,15 @@
    },
    "source": "Lodestone (provisional)",
    "job": "a3cfcbcad2394aa8b9c38c222226dead",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
-   "submitted": "2026-12-13 07:31 UTC"
+   "submitted": "2026-12-13 07:31 UTC",
+   "link": "/?b=a3cfcbcad2394aa8b9c38c222226dead",
+   "engine": "2026-12-13.3",
+   "boss_dps": 1134190,
+   "clear_dps": 2031732,
+   "ehp": 30819
   },
   "Bonestorm | Disciple of Varashta | Staff": {
    "spec": {
@@ -1414,7 +1424,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "b2353a94480148a4bc0b1a510cd75510",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-13 07:31 UTC"
@@ -1475,5 +1485,5 @@
    "submitted": "2026-12-13 10:31 UTC"
   }
  },
- "updated": "2026-12-13 11:51 UTC"
+ "updated": "2026-12-13 12:00 UTC"
 }
