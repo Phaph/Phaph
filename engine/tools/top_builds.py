@@ -87,6 +87,14 @@ ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): (91, "2
 # Full DPS on the 12.11 runner vs the fixed one: Candlemaker 1,337,142 -> 680,803 (with the 12.8 fix: 1,490,644 saved ->
 # 680,803 = -54%); Bloodmoon 7 of 19 Uber stages -36% to -49% (the rest have no Discharge at Uber; Mid -32% to -50%).
 ELEMENTAL_DISCHARGE_FIX = "2026-12-13.1"
+
+# 12-13 (engine 2026-12-13.5, Kyle's /Phaph/ audit): Mana Burst's Mana Flare (full-mana trigger), Herald of Blood's
+# on-kill explosion and Gouge's Flesh Chunks without a bleed chance counted as nothing. Uber Full DPS of the saved
+# guides, 13.4 runner vs 13.5 (bossing config): the 4 below drop; Rapid Shot / Galvanic Deadeye, Stampede Invoker,
+# Duplicity / Dagger Stab Assassin, Wind Serpent's Fury Gemling are unchanged at Uber (Mana Burst only earlier).
+FAKE_TRIGGER_FIX = "2026-12-13.5"
+FAKE_TRIGGER_OVERRATED = {("Flame Breath", "Invoker"): 64, ("Flicker Strike", "Gemling Legionnaire"): 33,
+                          ("Stormblast Bolts", "Gemling Legionnaire"): 30, ("Cobra Lash", "Assassin"): 13}
 ELEMENTAL_DISCHARGE_OVERRATED = {"candlemaker's incinerate": "About 54%",
                                  "arohongui's bloodmoon": "Up to about 50%"}
 
@@ -110,6 +118,11 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
         return (f"{ELEMENTAL_DISCHARGE_OVERRATED[(skill or '').lower()]} too high (measured on the saved builds): Path "
                 "of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an "
                 "ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt.")
+    pct = FAKE_TRIGGER_OVERRATED.get((skill, asc), 0)
+    if pct and _ev(version) < _ev(FAKE_TRIGGER_FIX):
+        return (f"About {pct}% too high (measured on the saved build): Path of Building counted Mana Burst's flare "
+                "every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh "
+                "Chunks without any bleeding. Being rebuilt.")
     pct, fixed_in = ARMOUR_TRIGGER_OVERRATED.get((skill, asc), (0, ""))
     if pct and _ev(version) < _ev(fixed_in):
         return (f"About {pct}% too high (measured on the saved build): Path of Building counted a triggered support "
