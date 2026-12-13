@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~02:30 UTC 12-13: 13.1 LIVE 01:28 UTC (suite 316 passed / 4 skipped; /health checked). (The "~01:50" entry below was
+  really ~00:50 UTC.) /Phaph/ dee23cfe DONE + imported (12.11): boss 273,413, clear 821,680, Uber EHP 13,610 (life
+  2,266; Mid 34,461). Checked: Kyle's own Herald of Thunder (group 2) is ON; the "Herald ... turned off" notes are The
+  Coming Calamity's (Heroic Armour) granted copies + duplicates. Calamity vs the Mid rare body on the saved Uber: bossing
+  score 168,168 vs 125,949 (rare leaves cold res 46%), mapping Full DPS 141,664 vs 195,947: a legit bossing pick, not a
+  bug. Uber's low EHP = bossing trade (ES/evasion bases lose Mid's armour-applies-to-elemental); not changed. Fix
+  (text only, not deployed, no bump): fit_spirit names item copies "X granted by <unique>". prov10 on img12 since
+  01:10 UTC with the queue resubmitted (swap11 done).
   ~01:50 UTC 12-13: 12.11 LIVE (suite 315 passed / 4 skipped, deployed ~00:15). ELEMENTAL DISCHARGE ZEROED (66578cf,
   engine 2026-12-13.1, NOT live yet): PoB 1.0 adds its flat fire+cold+lightning with no ailment condition and fires it
   every hit (1 s cooldown only at level 1, in PoB AND the game files / poe2db "(1.00-0) s"; Discharge runs at the
