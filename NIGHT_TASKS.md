@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~12:40 UTC 12-13: HOST OUT OF MEMORY (338 MB free; 3 guides at once = prov10c 8.5 + prov10 7.4 + prov10b 6.2 GB).
+  Shadow guides Duplicity (8962a1ca) + Dagger Stab (803a969f) failed "PoB process exited" (prov10c cgroup OOM).
+  prov10 STOPPED (docker stop; lowest value: Bloodmoon Warbringer / Smith / Stormweaver off-class rows + Shockburst
+  Shards Deadeye). RESTART it only when prov10c's class list is done (or prov10b's queue is empty): docker start
+  prov10 && python3 ~/p10b/resubmit.py (resubmits its failed jobs). Max 2 guide builders at once on this 23 GB box.
+  Shadow guides resubmitted on prov10c: Duplicity d68344d2, Dagger Stab 97916516 (queued after Cobra Lash 9b014a70,
+  running, and the Duelist generate 2b3d784f).
   ~11:35 UTC 12-13: prov10c had 4 more OOM kills 10:42-10:48 UTC in the Duplicity guide (8962a1ca; guides run several
   PoBs at once: prov10 / prov10b have 14g / 12g); job survived, still running. Cap raised to 11g live (docker update).
   RULE for builders: >= 11g for guides; the host guard pauses prov10 when memory runs low.
