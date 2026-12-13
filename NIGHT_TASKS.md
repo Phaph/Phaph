@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~18:05 UTC 12-13: 13.5 LIVE 17:48 UTC (suite 9d19dfd: 326 passed, 3 skipped). Builders on prov10img15 17:49;
+  /Phaph/ rebuild ec55ba23 running first on prov10b (expect ~2 h: final_passives now 300 s / 900 s Uber). Re-priced
+  the current 1.0 guides that carry Mana Burst / Herald of Blood / Gouge (Uber Full DPS 13.4 vs 13.5 runner, scratchpad
+  reprice/): Flame Breath Invoker -64%, Flicker Strike Gemling -33%, Stormblast -30%, Cobra Lash -13%; Rapid Shot,
+  Galvanic, Stampede, Duplicity, Dagger Stab, Wind Serpent's Fury +0% at Uber (their early / mid stages still carry
+  the gems: rebuild later). Rebuilds queued: Flame Breath 1436970d + Flicker 32dd88e5 (prov10b), Cobra Lash 9566d297
+  (prov10c). /top-builds caveat FAKE_TRIGGER_OVERRATED (82c9d83). OPEN for Kyle: should guides count "always
+  moving" (conditionMoving) for crossbow / bow builds? Asked 17:35.
   ~17:10 UTC 12-13: ENGINE 13.5 COMMITTED (9d19dfd): fake damage + realistic jewels + tree swap phase also tries the 3
   cheapest 3+ point branches + final_passives 300 s (900 s Uber). Why: the swap phase keeps the first improving swap
   per round; on /Phaph/ Uber the Greatsword socket branch went only in round 7 (~15 min), 120 s gave 1-2 swaps.
