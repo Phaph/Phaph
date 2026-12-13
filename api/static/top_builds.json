@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 00:40 UTC",
+ "updated": "2026-12-13 00:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -220,7 +220,7 @@
    "tested": "PoB through our engine; not tested in game",
    "old": false,
    "lodestone": true,
-   "caveat": "About 10% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
+   "caveat": "About 54% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   }
  ],
  "by_class": {
@@ -648,7 +648,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -664,7 +665,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -680,7 +682,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -696,7 +699,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -712,7 +716,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -728,7 +733,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -777,7 +783,7 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 10% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
+   "caveat": "About 54% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -793,7 +799,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -841,7 +848,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -857,7 +865,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -873,7 +882,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "theory",
@@ -956,7 +966,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -988,7 +999,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1101,7 +1113,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1149,7 +1162,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1214,7 +1228,8 @@
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1343,7 +1358,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1359,7 +1375,8 @@
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
