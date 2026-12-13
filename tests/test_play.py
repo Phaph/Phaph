@@ -191,6 +191,21 @@ def test_consume_broken_armour_triggers_are_not_dps(pob, two, support, source):
     assert source not in {x["name"] for x in pob.dps_sources()}
 
 
+def test_elemental_discharge_is_not_dps(pob):
+    # 1.0: the supported spell never ignites / shocks / freezes itself, so it has nothing of its own to consume.
+    # PoB fired the Discharge on every hit (12-13: 44% of Candlemaker's Incinerate Infernalist's Full DPS).
+    pob.new()
+    pob.set_class("Witch", None)
+    pob.set_level(70)
+    pob.clear_skills()
+    if not pob.send("has_gem", name="Elemental Discharge").get("found"):
+        pytest.skip("this PoB has no Elemental Discharge")
+    pob.add_skill(["Fireball", "Elemental Discharge"])
+    pob.use_full_dps()
+    names = {x["name"] for x in pob.dps_sources()}
+    assert "Fireball" in names and "Elemental Discharge" not in names
+
+
 def test_exploit_weakness_adds_nothing_on_broken_armour(pob, two):
     main = two[0]
     plain = pob.try_skill(main, ["Boneshatter"], ["TotalDPS"])

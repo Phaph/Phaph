@@ -83,6 +83,13 @@ ARMOUR_TRIGGER_OVERRATED = {("Stormblast Bolts", "Gemling Legionnaire"): (91, "2
                             ("Candlemaker's Incinerate", "Infernalist"): (10, "2026-12-12.8"),
                             ("Rapid Shot", "Deadeye"): (8, "2026-12-12.9")}
 
+# 12-13 (engine 2026-12-13.1): Elemental Discharge counted as nothing. Measured on the saved 1.0 guides' Uber stage,
+# Full DPS on the 12.11 runner vs the fixed one: Candlemaker 1,337,142 -> 680,803 (with the 12.8 fix: 1,490,644 saved ->
+# 680,803 = -54%); Bloodmoon 7 of 19 Uber stages -36% to -49% (the rest have no Discharge at Uber; Mid -32% to -50%).
+ELEMENTAL_DISCHARGE_FIX = "2026-12-13.1"
+ELEMENTAL_DISCHARGE_OVERRATED = {"candlemaker's incinerate": "About 54%",
+                                 "arohongui's bloodmoon": "Up to about 50%"}
+
 
 def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: str | None = None) -> str | None:
     version = engine if (engine or "").startswith("20") else ""   # theory rows carry a label, not a version
@@ -99,6 +106,10 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
         return ("Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per "
                 "1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its "
                 "cooldown). Will be rebuilt.")
+    if (skill or "").lower() in ELEMENTAL_DISCHARGE_OVERRATED and _ev(version) < _ev(ELEMENTAL_DISCHARGE_FIX):
+        return (f"{ELEMENTAL_DISCHARGE_OVERRATED[(skill or '').lower()]} too high (measured on the saved builds): Path "
+                "of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an "
+                "ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt.")
     pct, fixed_in = ARMOUR_TRIGGER_OVERRATED.get((skill, asc), (0, ""))
     if pct and _ev(version) < _ev(fixed_in):
         return (f"About {pct}% too high (measured on the saved build): Path of Building counted a triggered support "

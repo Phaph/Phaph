@@ -486,10 +486,17 @@ end
 -- Deadly Resolve (support, 1.0): stages build while channelling, and a stage is spent "when a target Hits you" to
 -- trigger the slash. Being hit isn't kept up (same as Gale Force); PoB counted it as a steady hit (12-12 audit of the
 -- saved 1.0 guides: up to 24% of Full DPS, Supercharged Slam Ritualist). No damage here.
+-- Elemental Discharge (support, 1.0): the spell Consumes an Ignite / Shock / Freeze on hit to trigger a Discharge of
+-- the consumed types, and the supported spell "never Freezes, Shocks or Ignites" itself. PoB's 1.0 data adds the
+-- Discharge's flat fire + cold + lightning with no ailment condition and fires it on every hit (the 1 s cooldown is on
+-- level 1 only, in PoB and in the game files; the Discharge runs at the spell's level). 12-13: 44% of Full DPS on
+-- Candlemaker's Incinerate Infernalist (11 casts/s, the build applies only Chill, which isn't consumed) and up to 49%
+-- on the Bloodmoon guides. Counted as nothing: another skill's ailments feeding it is not modelled (an under-count
+-- for builds that have one).
 for _, id in ipairs({ "VoltaicBarrierTriggeredChainLightningPlayer", "TriggeredWindDancerPlayer", "MagmaSprayPlayer",
 	"ArmourExplosionPlayer", "TriggeredArmourExplosionPlayer", "TriggeredArmourImplosionPlayer",
 	"TriggeredDeadlyResolvePlayer", "TriggeredSupportDismemberPlayer", "TriggeredFleshChunksOnKillPlayer",
-	"TriggeredRuneforgedBladesPlayer", "TriggeredBattershoutExplosionPlayer" }) do
+	"TriggeredRuneforgedBladesPlayer", "TriggeredBattershoutExplosionPlayer", "TriggeredElementalDischargePlayer" }) do
 	for _, set in ipairs(data.skills[id] and data.skills[id].statSets or {}) do
 		set.baseMods = set.baseMods or {}
 		local m = modLib.createMod("Damage", "MORE", -100)
