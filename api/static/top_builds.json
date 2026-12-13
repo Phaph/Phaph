@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 15:10 UTC",
+ "updated": "2026-12-13 15:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -649,6 +649,22 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up (the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the rankings until the engine counts it."
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 3469319,
+   "clear_dps": 6030984,
+   "ehp": 11216,
+   "link": "/?b=9c8ebcb29ec9491e8257bb878e4fe57b",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
@@ -1337,22 +1353,6 @@
    "pending": false,
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 849432,
-   "clear_dps": 1208719,
-   "ehp": 14705,
-   "link": "/?b=fa5d313bcd864dc0be480f32c559a207",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
