@@ -192,19 +192,16 @@
     "weapon_subtype": "Warstaff"
    },
    "source": "theory (Lodestone finalists)",
-   "job": "b450beb9c64a49e09fc08c3e7cc7a300",
+   "job": "43c460897d634fe6b9658e87729535e7",
    "status": "imported",
-   "link": "/?b=b450beb9c64a49e09fc08c3e7cc7a300",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "boss_dps": 395858,
-   "clear_dps": 776648,
-   "ehp": 37930,
-   "replaced_by": {
-    "job": "43c460897d634fe6b9658e87729535e7",
-    "builder": "prov10",
-    "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=43c460897d634fe6b9658e87729535e7",
+   "engine": "2026-12-13.1",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 406709,
+   "clear_dps": 705919,
+   "ehp": 31009,
+   "replaced_by": null,
+   "builder": "prov10"
   },
   "Arohongui's Bloodmoon | Master at Arms | Wand": {
    "spec": {
@@ -541,22 +538,18 @@
     "support_slots": 5
    },
    "source": "Kyle's league build: BigDaddy's [1.0] Mercenary Xbow (Mobalytics, Act 4-6 variant) on Gemling Legionnaire, optimised",
-   "job": "dee23cfe3b134ff1bc1b81f818a3b6a6",
+   "job": "42850e8248474b348a92ae20e057ba84",
    "status": "imported",
-   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-12 07:51 UTC",
    "phaph": true,
-   "link": "/?b=dee23cfe3b134ff1bc1b81f818a3b6a6",
-   "engine": "2026-12-12.11",
-   "boss_dps": 273413,
-   "clear_dps": 821680,
+   "link": "/?b=42850e8248474b348a92ae20e057ba84",
+   "engine": "2026-12-13.3",
+   "boss_dps": 287678,
+   "clear_dps": 888939,
    "ehp": 13610,
-   "replaced_by": {
-    "job": "42850e8248474b348a92ae20e057ba84",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "replaced_by": null
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -1394,5 +1387,5 @@
    "submitted": "2026-12-13 01:10 UTC"
   }
  },
- "updated": "2026-12-13 06:20 UTC"
+ "updated": "2026-12-13 06:30 UTC"
 }
