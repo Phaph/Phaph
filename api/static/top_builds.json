@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 19:40 UTC",
+ "updated": "2026-12-13 19:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1738,6 +1738,54 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
+  },
+  {
+   "kind": "provisional",
+   "class": "Duelist",
+   "ascendancy": "Master at Arms",
+   "skill": "Fangs of Agnar",
+   "weapon": "Two Hand Sword",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Duelist",
+   "ascendancy": "Master at Arms",
+   "skill": "Skewer",
+   "weapon": "One Hand Sword",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Duelist",
+   "ascendancy": "Master at Arms",
+   "skill": "Eviscerate",
+   "weapon": "One Hand Sword",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   }
  ],
  "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides are replaced as 1.0 builds are proven."
