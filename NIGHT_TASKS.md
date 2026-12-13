@@ -124,7 +124,8 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
-  ~18:05 UTC 12-13: 13.5 LIVE 17:48 UTC (suite 9d19dfd: 326 passed, 3 skipped). Builders on prov10img15 17:49;
+  ~20:35 UTC 12-13: /Phaph/ rebuilt on 13.5 (ec55ba23) and LIVE 20:30: Uber boss 213,353 (Stormblast 115,953 + Oil Grenade 73,571 + culling 14,935 + ignite 8,894; no Mana Burst/Herald/Gouge), EHP 17,026; Greatsword path (24912/10048/37084/58815) gone; jewels at 19598, 23788, 54127. Reported to Kyle. Still open: Kyle on 'always moving' for xbow/bow guides.
+- ~18:05 UTC 12-13: 13.5 LIVE 17:48 UTC (suite 9d19dfd: 326 passed, 3 skipped). Builders on prov10img15 17:49;
   /Phaph/ rebuild ec55ba23 running first on prov10b (expect ~2 h: final_passives now 300 s / 900 s Uber). Re-priced
   the current 1.0 guides that carry Mana Burst / Herald of Blood / Gouge (Uber Full DPS 13.4 vs 13.5 runner, scratchpad
   reprice/): Flame Breath Invoker -64%, Flicker Strike Gemling -33%, Stormblast -30%, Cobra Lash -13%; Rapid Shot,
