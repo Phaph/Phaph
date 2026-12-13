@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 02:20 UTC",
+ "updated": "2026-12-13 02:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -886,24 +886,6 @@
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
-   "kind": "theory",
-   "link": "/?b=28d734e35fce4f14915332e00caf8c06",
-   "class": "Ranger",
-   "ascendancy": "Deadeye",
-   "skill": "Rapid Shot",
-   "weapon": "Crossbow",
-   "boss_dps": 1428988,
-   "clear_dps": 2255880,
-   "ehp": 16023,
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 8464451,
-   "caveat": "About 8% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
-  },
-  {
    "kind": "provisional",
    "class": "Druid",
    "ascendancy": "Oracle",
@@ -984,6 +966,23 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=49aa9d8419254b4e9ac2b55be57e74af",
+   "class": "Ranger",
+   "ascendancy": "Deadeye",
+   "skill": "Rapid Shot",
+   "weapon": "Crossbow",
+   "boss_dps": 1315418,
+   "clear_dps": 1882168,
+   "ehp": 16023,
+   "engine": "2026-12-13.1",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 8464451
   },
   {
    "kind": "provisional",
