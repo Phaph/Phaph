@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~09:40 UTC 12-13: prov10c's Shadow generate (34ee2a43) hit its 7g cap in the endgame check (3 Uber builds at once;
+  3 luajit OOM kills 09:2x UTC): raised to 9g live (docker update). Round 2 best: Duplicity Assassin 466,852, Dagger
+  Stab Infiltrator 384,141, Cobra Lash Assassin 344,332 (search scores). Shockburst Shards Deadeye failed on prov10
+  "PoB process exited" (prov10 not in the OOM log; cause not found): resubmitted on prov10.
   ~08:35 UTC 12-13: swap13b done 07:50 (prov10 + prov10b on img13; Galvanic Rounds Deadeye imported, boss 630,932).
   /top-builds BY CLASS: Shadow 0, Duelist 0, Warrior 0, Huntress 0, Ranger 1, Sorceress 2: every guide we had for them is
   a Lodestone off-class row (wand / staff / crossbow), and the per-class lists use the class-weapon rule. PoB dev
