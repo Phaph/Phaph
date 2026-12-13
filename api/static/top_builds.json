@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 13:30 UTC",
+ "updated": "2026-12-13 13:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -296,7 +296,25 @@
    }
   ],
   "Duelist": [],
-  "Shadow": [],
+  "Shadow": [
+   {
+    "kind": "guide",
+    "link": "/?b=9b014a703cf9439185040a7fbf18a5e9",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Cobra Lash",
+    "weapon": "Dagger",
+    "boss_dps": 1516303,
+    "clear_dps": 184388,
+    "ehp": 38411,
+    "boss_skill": "Duplicity",
+    "engine": "2026-12-13.3",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   }
+  ],
   "Warrior": [],
   "Sorceress": [
    {
@@ -899,6 +917,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Cobra Lash",
+   "weapon": "Dagger",
+   "boss_dps": 1516303,
+   "clear_dps": 184388,
+   "ehp": 38411,
+   "link": "/?b=9b014a703cf9439185040a7fbf18a5e9",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.3",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Sorceress",
    "ascendancy": "Stormweaver",
    "skill": "Bonestorm",
@@ -1314,11 +1348,11 @@
    "weapon": "Wand",
    "boss_dps": 849432,
    "clear_dps": 1208719,
-   "ehp": 14633,
-   "link": "/?b=73c7685d4547436aab170a82341e5ada",
+   "ehp": 14705,
+   "link": "/?b=fa5d313bcd864dc0be480f32c559a207",
    "pending": false,
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.3",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
@@ -1656,22 +1690,6 @@
    "class": "Shadow",
    "ascendancy": "Assassin",
    "skill": "Dagger Stab",
-   "weapon": "Dagger",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Shadow",
-   "ascendancy": "Assassin",
-   "skill": "Cobra Lash",
    "weapon": "Dagger",
    "boss_dps": null,
    "clear_dps": null,

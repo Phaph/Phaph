@@ -558,19 +558,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "73c7685d4547436aab170a82341e5ada",
+   "job": "fa5d313bcd864dc0be480f32c559a207",
    "status": "imported",
-   "link": "/?b=73c7685d4547436aab170a82341e5ada",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
+   "link": "/?b=fa5d313bcd864dc0be480f32c559a207",
+   "engine": "2026-12-13.3",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "boss_dps": 849432,
    "clear_dps": 1208719,
-   "ehp": 14633,
-   "replaced_by": {
-    "job": "fa5d313bcd864dc0be480f32c559a207",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "ehp": 14705,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Candlemaker's Incinerate | Infernalist | Staff": {
    "spec": {
@@ -1484,11 +1481,16 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "9b014a703cf9439185040a7fbf18a5e9",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-13 10:31 UTC"
+   "submitted": "2026-12-13 10:31 UTC",
+   "link": "/?b=9b014a703cf9439185040a7fbf18a5e9",
+   "engine": "2026-12-13.3",
+   "boss_dps": 1516303,
+   "clear_dps": 184388,
+   "ehp": 38411
   }
  },
- "updated": "2026-12-13 13:30 UTC"
+ "updated": "2026-12-13 13:40 UTC"
 }
