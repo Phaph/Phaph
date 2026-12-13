@@ -1,32 +1,45 @@
-# Morning report, Fri 2026-12-11 (08:00 Mazatlan)
+# Morning report: Saturday 2026-12-12
 
-Note: `git pull` needed an approval this headless run couldn't give, so this reads the server's local copy.
+## Overnight test run (the A-to-Z sweep)
+- **Tonight's run did not happen.** It was due at 04:00 UTC but has been waiting for a Lodestone (Breaker) scan
+  to finish. Still waiting at 15:00 UTC, so 11 hours with no test builds.
+- The latest results are from the night before (12-11, old PoB 0.23.1, before yesterday's fixes):
+  **5 builds finished, 0 passed every check.** All 5 failed only because they were slow (31 to 55 minutes each,
+  limit 30). None hung or timed out. Numbers: Bonestorm Infernalist 4,644,306, Rain of Arrows Pathfinder 301,991,
+  Bonestorm Chronomancer 6,646,292, Rapid Shot Tactician 3,093,714, Flicker Strike Acolyte 1,651,497.
+- Lodestone queue: only "waiting for the running scan to finish". No results per ascendancy and no timeouts
+  logged. I did not check which scan it is waiting on or whether that scan is stuck.
 
-## Last night's sweep (5 builds, one at a time, 04:38 to 07:53 UTC)
-- **5 of 5 finished, 0 errors, 0 hung.** 0 of 5 passed every check: all 5 fail only "slow" (over 20 min).
-- Bonestorm Infernalist Staff 4,644,306 dps, 30 min
-- Rain of Arrows Pathfinder Bow 301,991 dps, 35 min
-- Bonestorm Chronomancer Staff 6,646,292 dps, 44 min
-- Rapid Shot Tactician Crossbow 3,093,714 dps, 55 min
-- Flicker Strike Acolyte of Chayula Staff 1,651,497 dps, 31 min
-- Same 5 builds on 12-01 took 44 to 64 min; last night 30 to 55 min (each one faster). DPS was not compared with 12-01.
-- Worth a look (a guess, not checked): Pathfinder's 302k is far below the others.
+## What the server session did (from its notes)
+- Took the live site to engine **2026-12-12.3** (~10:15 UTC). Fixes ready but **not live yet**: 12-12.4
+  (Bloodmoon pricing fixed again) and 12-12.5 (gem names with dashes, old guides no longer overwrite newer ones).
+  Tests for 12-12.5 were running at its last note.
+- Found builds the numbers had rated too high: **Bloodmoon** (fixed), **Flameblast** (~19% too high by an
+  estimate; fixed), **Plasma Blast** (far too high; NOT fixed). Those rows are off the ranked /top-builds lists
+  or carry a warning.
+- Found and fixed a memory leak that left PoB copies running after each guide (the reason guides kept dying for
+  lack of memory).
+- Started **your own build page /Phaph/** (Gemling crossbow, Stormblast Bolts main skill).
+- PCs: PC2 finished 19 guides with none failing and is now on factory round 2. PC1 finished both factories and
+  had pushed 24 guide files by 14:00. PC1's round 2 job is not sent yet.
+- Last note at ~14:40 UTC: factory round 2 on PC2.
 
-## What the server session did (NIGHT_TASKS)
-- Done: Skyfall Infernalist pulled from /top-builds (its skill costs Runic Ward it never has); engine 2026-12-11.6 live with a Ward-cost limit; Hammer of the Gods off the page (PoB has no Glory). Shadow/Duelist 1.0 data saved.
-- Done: your 14:35 UTC ask: every build made today gets a provisional 1.0 guide page; 10 theory guides queued, synced to /top-builds every 10 min.
-- Now on: real 1.0 builds on the PC's 1.0 PoB (own10). PC made Assassin + Infiltrator (both Viper Strike Dagger); Martial Artist, Knight and the Uber stage are on hold until the server says go.
-- Not done: Glory rule for Hammer of the Gods-type skills (missing boss stun facts).
+## Waiting for you
+1. **Plasma Blast charge time:** what does the gem tooltip say in game (charge time, and does attack speed make
+   it faster)? Every Plasma Blast build is far too high until we know.
+2. Please confirm your "tier 11 lightning crossbow skill" is **Stormblast Bolts** (that's what /Phaph/ uses).
+3. Not urgent: trying several slot orders in guides, and whether to change Whetstone's class-weapon rule.
 
-## Held messages (quiet hours)
-- 06:13 UTC: the 1.0 PoB pipeline stopped at the tests (3 failed, 294 passed). Live stayed on the old PoB.
-- ~09:31 UTC: both PCs went offline for a while; 1.0 had installed itself on PC1. Later back: PoB export works (preflight 1 error: "MeleeSingleTarget gone").
-- Reminder: refresh PC chats (/clear + worker prompt).
+## Messages held back overnight
+- 07:08 UTC: 2 bugs found that overrated 1.0 builds (Bloodmoon -70%, Flameblast -19%), fixed.
+- 07:53 UTC: the 1.0 test pipeline "stopped at a gate". The server stopped it on purpose to save memory, so it's
+  not a PoB problem. The live site wasn't affected.
 
-## Waiting for Kyle
-- Nothing blocking. Older open questions: several slot orders in guides; class-weapon rule cost.
+## 3 most useful next steps
+1. Find out what the Lodestone scan is that has blocked the nightly run for 11 hours. Finish it or stop it so
+   tonight's test run can go, ideally on the new engine.
+2. Put 12-12.5 live once its tests pass, then rebuild /Phaph/ and the provisional guides on it.
+3. Send PC1 its half of factory round 2 (13 ascendancies), and get the Plasma Blast tooltip from you.
 
-## 3 next steps
-1. Fix the 3 failing tests that stopped the 1.0 PoB pipeline, so live can move to 1.0.
-2. Say go (or not) on the held PC builds: Martial Artist, Knight, Uber stage.
-3. Check the Pathfinder Rain of Arrows number and fix the "MeleeSingleTarget gone" preflight error.
+Not checked: I could not run "git pull" this morning (the permission was refused), so this report uses the
+server's copy as it stood.

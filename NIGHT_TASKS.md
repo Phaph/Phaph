@@ -130,6 +130,8 @@
   expected). Cobra Lash Assassin imported (boss 1,516,303). Memory 4 GB free: nothing else heavy. PoB dev still
   868135ae (no new commits since 12-12 23:20 UTC). Plasma Blast in PoB 1.0 data: channelTimeMultiplier forced to 1,
   channel_end_duration 35% of use time, no charge-time stat: still needs Kyle's tooltip.
+  prov10c queue NOT reordered (it is the app thread pool: only a restart reorders it, losing Duplicity's progress).
+  Keepalive quiet until 16:05 UTC (Duplicity done ~16:00, guess).
   ~14:20 UTC 12-13: LINEAGE-WARNING BUG (8923cba, engine 2026-12-13.4, NOT live yet). Bonestorm Wand rebuilds on 13.3
   STILL had 0 Uber supports when the Uber had 2 trigger setups (Infernalist fa5d313b, Smith of Kitava 55bb047e,
   Warbringer d4f8c8da; 1-trigger guides fine). Cause: Cast on Critical + Cast on Elemental Ailment share a support
