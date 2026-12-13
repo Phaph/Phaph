@@ -99,7 +99,7 @@ canvas.dragging { cursor: grabbing; }
   const cv = $("cv"), cx = cv.getContext("2d");
   let W = 0, H = 0, dpr = 1;
   let tree = null, guide = null, stage = null, alloc = new Set(), found = new Set();
-  let order = new Map(), picks = [], playing = null;
+  let order = new Map(), pathTo = new Map(), picks = [], playing = null;
   let VN = {}, VE = [], ascRing = null;   // what's drawn: main tree + this build's ascendancy in the centre
 
   function layout(ascName) {
@@ -248,7 +248,11 @@ canvas.dragging { cursor: grabbing; }
     const ji = (stage?.jewels || []).findIndex(j => j.slot === `Jewel ${id}`), jw = ji >= 0 ? stage.jewels[ji] : null;
     const lines = jw ? (jw.unique ? [`Unique: ${jw.unique}`] : jw.affixes) : n[4];
     const title = jw ? `Jewel ${ji + 1}: ${jw.unique ? jw.unique.split(",")[0] : jw.base}` : (n[3] || KIND[n[2]]);
-    t.innerHTML = `<b>${esc(title)}</b><span class="k">${n[5] ? `${esc(n[5])} ascendancy · ` : ""}${KIND[n[2]]}${alloc.has(id) ? " · in this build" : ""}</span>${lines.length ? `<ul>${lines.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}`;
+    // A passive taken only on the way to a later pick (a Greatsword node on a crossbow build's route to a jewel socket):
+    // say so, or it looks like a pick of its own (Kyle, 12-13).
+    const via = alloc.has(id) && pathTo.get(id), viaNum = via && order.get(String(via.id));
+    const why = via ? `<span class="k">On the path to ${esc(via.name)}${viaNum ? ` (${esc(viaNum)})` : ""}: taken to reach it, not for itself</span>` : "";
+    t.innerHTML = `<b>${esc(title)}</b><span class="k">${n[5] ? `${esc(n[5])} ascendancy · ` : ""}${KIND[n[2]]}${alloc.has(id) ? " · in this build" : ""}</span>${why}${lines.length ? `<ul>${lines.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}`;
     t.hidden = false;
     const r = t.getBoundingClientRect();
     t.style.left = Math.min(sx + 16, W - r.width - 8) + "px"; t.style.top = Math.min(sy + 16, H - r.height - 8) + "px";
@@ -344,8 +348,9 @@ canvas.dragging { cursor: grabbing; }
     picks = stage.tree_order || [];
     // One number per point, in the order the points are spent. PoB lists a path from the pick back toward the
     // tree you already have, so it's walked in reverse. Ascendancy points are numbered A1, A2...
-    order = new Map(); let k = 0, ak = 0;
+    order = new Map(); pathTo = new Map(); let k = 0, ak = 0;
     for (const pk of picks) {
+      for (const id of pk.path || []) if (String(id) !== String(pk.id) && !pathTo.has(String(id))) pathTo.set(String(id), pk);
       const pts = (pk.path && pk.path.length ? [...pk.path].reverse() : [pk.id]).map(String);
       if (!pts.includes(String(pk.id))) pts.push(String(pk.id));
       pk.nums = [];
