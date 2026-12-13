@@ -132,7 +132,9 @@
   KYLE'S CHARACTER (scratchpad kyle/upgrade_*.json): bossing, standing: Stormblast 2,934 -> 6,242, EHP 2,511 -> 2,167;
   supports Ambrosia II + Elemental Focus for Rapid Attacks I + Electrocute. The engine never sets PoB's
   conditionMoving, so all "while moving" nodes count 0 (his tree has Spray and Pray, Run and Gun, 5 moving nodes):
-  re-run with moving on (upgrade_*_moving). TODO after: send Kyle both lists; re-check saved guides with Mana Burst /
+  re-run with moving on (upgrade_*_moving): bossing+moving Stormblast 3,504 -> 6,670, all sources 5,097 -> 9,025, EHP
+  2,574 -> 2,243 (16 passives swapped; drops Crystal Elixir (flask condition not counted) + Run and Gun (chance-based
+  projectiles: not checked whether PoB counts it)). Lists SENT to Kyle 17:35 UTC. TODO after: re-check saved guides with Mana Burst /
   Herald of Blood / Gouge; decide whether builds should count moving (crossbow players shoot while moving).
   ~16:30 UTC 12-13 KYLE OK'D 3 STEPS (uncommitted work in progress, engine files edited in ~/phaph):
   (1) FAKE DAMAGE (runner.lua): Mana Burst's Mana Flare zeroed (full-mana trigger, shared pool); Herald of Blood's
