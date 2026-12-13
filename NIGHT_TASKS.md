@@ -124,6 +124,18 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~14:20 UTC 12-13: LINEAGE-WARNING BUG (8923cba, engine 2026-12-13.4, NOT live yet). Bonestorm Wand rebuilds on 13.3
+  STILL had 0 Uber supports when the Uber had 2 trigger setups (Infernalist fa5d313b, Smith of Kitava 55bb047e,
+  Warbringer d4f8c8da; 1-trigger guides fine). Cause: Cast on Critical + Cast on Elemental Ailment share a support
+  search cache (task 69), so both carried Atalui's Bloodletting; PoB's lineageSupportGemLimitWarning then vetoed every
+  Bonestorm combo (optimize vetoed ANY warning). Fix: optimize.new_warning (veto only warnings the combo adds; a lineage
+  gem already over stays out) + triggers.best_triggers excludes lineage gems an earlier setup holds. On the saved
+  Infernalist Uber: 0 -> 5 supports, 535,712 -> 1,445,959 total DPS (x2.70). tests/test_support_warnings.py (4 pass).
+  ALSO: provisional import crashed on a stopped builder (prov10) -> nothing imported 12:40-14:00; now skips it.
+  Bonestorm Infernalist Wand fa5d313b got imported anyway (boss 849,432, 0 supports): rebuilt by swap14.
+  Suite ~/xb/suite1213d_latest.log -> ~/xb/deploy_1213_4.sh (deploys when green + live idle) -> ~/p10b/swap14.sh
+  (prov10b + prov10c recreated on prov10img14 at once, queues resubmitted by ~/p10b/resubmit14.py, the 3 Bonestorm
+  guides rebuilt, classes.py resumed; log ~/p10b/swap14.log). prov10 stays stopped.
   ~12:40 UTC 12-13: HOST OUT OF MEMORY (338 MB free; 3 guides at once = prov10c 8.5 + prov10 7.4 + prov10b 6.2 GB).
   Shadow guides Duplicity (8962a1ca) + Dagger Stab (803a969f) failed "PoB process exited" (prov10c cgroup OOM).
   prov10 STOPPED (docker stop; lowest value: Bloodmoon Warbringer / Smith / Stormweaver off-class rows + Shockburst
