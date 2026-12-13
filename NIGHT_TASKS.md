@@ -124,6 +124,18 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~01:50 UTC 12-13: 12.11 LIVE (suite 315 passed / 4 skipped, deployed ~00:15). ELEMENTAL DISCHARGE ZEROED (66578cf,
+  engine 2026-12-13.1, NOT live yet): PoB 1.0 adds its flat fire+cold+lightning with no ailment condition and fires it
+  every hit (1 s cooldown only at level 1, in PoB AND the game files / poe2db "(1.00-0) s"; Discharge runs at the
+  spell's level, 31 on Candlemaker); in game it needs an ignite / shock / freeze to consume and the supported spell
+  never applies them (Candlemaker's build: chill only). Saved 1.0 guides re-priced (old vs new runner, Full DPS):
+  Candlemaker Uber 1,337,142 -> 680,803; Bloodmoon 7 Uber stages -36..-49%, Mid -32..-50%; all 22 Bonestorm guides
+  that carry it: 0% (PoB never fires it from Bonestorm). Factory files: Candlemaker Infernalist row (boss 1,940,001)
+  and the Bloodmoon rows over; Bonestorm rows fine. /top-builds caveat (Candlemaker ~54% vs saved, Bloodmoon up to
+  ~50%) for guides < 13.1. Test fails old / passes new. Suite ~/xb/suite1213a_latest.log -> ~/xb/deploy_1213_1.sh
+  (log ~/xb/deploy_1213_1.log). prov10img12 = img5 + 13.1; swap11.sh (restarted, pid 1821650) now puts prov10 on
+  img12 when /Phaph/ dee23cfe (running on prov10b, img11 = 12.11; Stormblast is an attack, ED can't support it) is done.
+  After deploy: run tools/top_builds.py (export + build) + push. Not modelled: another skill's ailments feeding it.
   ~23:45 UTC 12-12: 12.10 LIVE 23:15 (suite 313 passed / 4 skipped). Engine 2026-12-12.11 (45873a8): Runeforged Blades
   + Battershout triggered explosions zeroed, Exploit Weakness's 40% (consume Fully Broken) removed: all only act by
   consuming Fully Broken armour, the skill can't break it; PoB priced them every hit (Runeforged +305% screen on /Phaph/).
