@@ -124,6 +124,17 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~16:30 UTC 12-13 KYLE OK'D 3 STEPS (uncommitted work in progress, engine files edited in ~/phaph):
+  (1) FAKE DAMAGE (runner.lua): Mana Burst's Mana Flare zeroed (full-mana trigger, shared pool); Herald of Blood's
+  explosion zeroed (on kill); Gouge's Flesh Chunks zeroed when the chunks have 0 BleedChance. Herald + Gouge via a
+  hook on calcs.buildActiveSkillModList (a mod added before perform is lost; the Explosion statSet baseMod was not
+  applied). /Phaph/ 42850e82 same PoB: Early Full 65,913 -> 22,074, Mid 183,922 -> 103,399, Uber 154,254 -> 109,601.
+  tests/test_play.py: 3 new tests, fail on old runner / pass new. (2) JEWELS (gear.py + jewels.py): jewel_roll 0.5
+  (was the stage roll, 0.9 at Uber), jewel_affixes mid 3->2, end 4->3. Measuring on /Phaph/ Uber: p9.py in the
+  session scratchpad kyle/ (re-craft jewels + final_passives: does the Greatsword path to 24912 drop?). (3) UPGRADE
+  FROM KYLE'S CHARACTER: scratchpad kyle/upgrade.py (his gear kept; Stormblast supports + tree swaps, same points)
+  -> kyle/upgrade_mapping.json. Suite running ~/xb/suite1213e_latest.log. THEN: ENGINE_VERSION bump, commit, deploy
+  when green + idle, rebuild /Phaph/, re-check saved guides with Mana Burst / Herald of Blood / Gouge.
   ~16:40 UTC 12-13: KYLE'S PoB CODE (his real character; decoded XML in the session scratchpad kyle/kyle.xml, NOT in
   git: his gear): Gemling Legionnaire lvl 68, Stormblast (EA II, Conc Area, Rapid Attacks I, Electrocute), Herald of
   Thunder, Mortar Cannon + Oil Grenade, Virtuous Barrier, Shard Scavenger; 2 jewel sockets 23788 + 54127 (both
