@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~06:35 UTC 12-13: /Phaph/ 42850e82 DONE (13.3, 96 min) + imported by prov_sync: Uber boss 273,413 -> 287,678, EHP
+  13,610 (same); Mid boss 127,034; Marked for Death now taken. Uber STILL has the Greatsword path to socket 24912. Measured
+  on the new tree: path out + 4 points re-spent = -1.08% boss score, EHP +4.6% -> now a fair damage pick (it was
+  +2.07% the other way before Marked for Death). Tree page tooltip now says "On the path to X (n): taken to reach it,
+  not for itself" (c108d3a, live on Pages). prov10 still finishing e66e0c11 on img12; swap13.sh waits for it.
   ~05:05 UTC 12-13: 13.3 LIVE 04:52 UTC (suite 318 passed / 3 skipped). prov10b on prov10img13: /Phaph/ rebuild
   42850e82 running (started 04:53; check the Uber tree no longer has the Greatsword path, then import). prov10 still
   on img12 finishing e66e0c11; swap13.sh moves it + resubmits after. (Old TODO "JobStore key should include the PoB
