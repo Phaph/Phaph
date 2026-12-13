@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 23:00 UTC",
+ "updated": "2026-12-13 23:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1587,6 +1587,23 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "theory",
+   "link": "/?b=32dd88e590ae46acb457d5427d533f13",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Flicker Strike",
+   "weapon": "Quarterstaff",
+   "boss_dps": 502062,
+   "clear_dps": 588856,
+   "ehp": 39166,
+   "engine": "2026-12-13.5",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 2137102
+  },
+  {
    "kind": "provisional",
    "class": "Huntress",
    "ascendancy": "Amazon",
@@ -1651,24 +1668,6 @@
    "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "theory",
-   "link": "/?b=43c460897d634fe6b9658e87729535e7",
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Flicker Strike",
-   "weapon": "Quarterstaff",
-   "boss_dps": 406709,
-   "clear_dps": 705919,
-   "ehp": 31009,
-   "engine": "2026-12-13.1",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 2137102,
-   "caveat": "About 33% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "provisional",
