@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~14:45 UTC 12-13: swap14 done 14:23 (prov10b + prov10c on img14 = 13.4). prov10c (1 job at a time): Duplicity
+  92011a0f running, then Dagger Stab 6cf4213f, then the Duelist generate 63606c38 (queued; classes.py waits on it).
+  prov10b: 5 Bonestorm Wand rebuilds, then /Phaph/ rebuild 53429f86 (13.4; its Uber has no triggers, so little change
+  expected). Cobra Lash Assassin imported (boss 1,516,303). Memory 4 GB free: nothing else heavy. PoB dev still
+  868135ae (no new commits since 12-12 23:20 UTC). Plasma Blast in PoB 1.0 data: channelTimeMultiplier forced to 1,
+  channel_end_duration 35% of use time, no charge-time stat: still needs Kyle's tooltip.
   ~14:20 UTC 12-13: LINEAGE-WARNING BUG (8923cba, engine 2026-12-13.4, NOT live yet). Bonestorm Wand rebuilds on 13.3
   STILL had 0 Uber supports when the Uber had 2 trigger setups (Infernalist fa5d313b, Smith of Kitava 55bb047e,
   Warbringer d4f8c8da; 1-trigger guides fine). Cause: Cast on Critical + Cast on Elemental Ailment share a support
@@ -1699,6 +1705,8 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
+- **/Phaph/ = BigDaddy's Auto Shock Witchhunter, optimised (Kyle 12-12 evening):** Mobalytics 403s scripts, so we need
+  his PoB code or screenshots of that build. Until then /Phaph/ stays the Stormblast Bolts Gemling spec.
 - **Plasma Blast charge time (12-12):** what does the gem tooltip say (charge / channel time, and does attack speed
   speed it up)? PoB ignores the charge, so every Plasma Blast build is far too high until we count it.
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
