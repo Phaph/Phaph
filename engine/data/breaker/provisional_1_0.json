@@ -583,19 +583,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "4062e6c741e04318b87da52d5d67f2ef",
+   "job": "6b42d4d2a4e2467499ed60f6a08e74a1",
    "status": "imported",
-   "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "boss_dps": 1940001,
-   "clear_dps": 1778351,
-   "ehp": 28366,
-   "replaced_by": {
-    "job": "6b42d4d2a4e2467499ed60f6a08e74a1",
-    "builder": "prov10",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=6b42d4d2a4e2467499ed60f6a08e74a1",
+   "engine": "2026-12-13.3",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 2106348,
+   "clear_dps": 2065622,
+   "ehp": 31056,
+   "replaced_by": null,
+   "builder": "prov10"
   },
   "Bonestorm | Blood Mage | Wand": {
    "spec": {
@@ -1266,7 +1263,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "20fbcde1440d4d4ca873686d4def33c6",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10",
    "submitted": "2026-12-13 07:50 UTC"
@@ -1416,7 +1413,62 @@
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-13 07:31 UTC"
+  },
+  "Duplicity | Assassin | Dagger": {
+   "spec": {
+    "name": "Duplicity Assassin",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Duplicity",
+    "weapon_type": "Dagger",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "2fd2036483964d26aae1b358619aa4e6",
+   "status": "running",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-13 10:23 UTC"
+  },
+  "Dagger Stab | Assassin | Dagger": {
+   "spec": {
+    "name": "Dagger Stab Assassin",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Dagger Stab",
+    "weapon_type": "Dagger",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "2a0ca186af184dd99b7a11cd93c84590",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-13 10:23 UTC"
+  },
+  "Cobra Lash | Assassin | Dagger": {
+   "spec": {
+    "name": "Cobra Lash Assassin",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Cobra Lash",
+    "weapon_type": "Dagger",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "boss_skill": "Duplicity",
+    "boss_weapon_type": "Dagger",
+    "boss_weapon_subtype": null,
+    "clear_skill": "Dagger Stab"
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "348cb4bdb7684cd3b1b93a8d085913bf",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-13 10:23 UTC"
   }
  },
- "updated": "2026-12-13 10:20 UTC"
+ "updated": "2026-12-13 10:30 UTC"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 10:20 UTC",
+ "updated": "2026-12-13 10:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -206,21 +206,20 @@
   },
   {
    "kind": "guide",
-   "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
+   "link": "/?b=6b42d4d2a4e2467499ed60f6a08e74a1",
    "class": "Witch",
    "ascendancy": "Infernalist",
    "skill": "Candlemaker's Incinerate",
    "weapon": "Staff",
-   "boss_dps": 1940001,
-   "clear_dps": 1778351,
-   "ehp": 28366,
+   "boss_dps": 2106348,
+   "clear_dps": 2065622,
+   "ehp": 31056,
    "boss_skill": null,
-   "engine": "2026-12-12.4",
+   "engine": "2026-12-13.3",
    "data": "1.0.provisional",
    "tested": "PoB through our engine; not tested in game",
    "old": false,
-   "lodestone": true,
-   "caveat": "About 54% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
+   "lodestone": false
   }
  ],
  "by_class": {
@@ -737,6 +736,22 @@
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
+   "kind": "provisional",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Candlemaker's Incinerate",
+   "weapon": "Staff",
+   "boss_dps": 2106348,
+   "clear_dps": 2065622,
+   "ehp": 31056,
+   "link": "/?b=6b42d4d2a4e2467499ed60f6a08e74a1",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.3",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": null,
    "class": "Monk",
@@ -749,23 +764,6 @@
    "engine": "Lodestone finalists, deep search",
    "data": "0.5 data patched with the 1.0 notes (provisional)",
    "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"
-  },
-  {
-   "kind": "provisional",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Candlemaker's Incinerate",
-   "weapon": "Staff",
-   "boss_dps": 1940001,
-   "clear_dps": 1778351,
-   "ehp": 28366,
-   "link": "/?b=4062e6c741e04318b87da52d5d67f2ef",
-   "pending": false,
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 54% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
    "kind": "provisional",
@@ -1611,6 +1609,54 @@
    "ascendancy": "Disciple of Varashta",
    "skill": "Bonestorm",
    "weapon": "Staff",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Duplicity",
+   "weapon": "Dagger",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Dagger Stab",
+   "weapon": "Dagger",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Cobra Lash",
+   "weapon": "Dagger",
    "boss_dps": null,
    "clear_dps": null,
    "ehp": null,
