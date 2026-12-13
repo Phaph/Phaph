@@ -309,6 +309,7 @@ def optimise_supports(
         active_gems = [active]
     base = pob.try_skill(group, active_gems, fields, keep_main=keep_main)
     base_score = score_of(base["output"], field_name)
+    base_warn = list(base.get("warnings") or [])   # other groups' warnings: not this skill's supports' fault
     # Supports can raise a skill's spirit reservation ("Cost & Reservation Multiplier"): never one that overdraws spirit.
     # And never one that costs more toughness than keep_ehp allows.
     ehp_floor = (base["output"].get("TotalEHP") or 0) * keep_ehp
@@ -347,7 +348,8 @@ def optimise_supports(
                 if combo in scored:
                     continue
                 res = pob.try_skill(group, [*active_gems, *combo], fields, keep_main=keep_main)
-                if not all(res["supported"].get(s) for s in combo) or res.get("warnings") or not spirit_ok(res["output"]):
+                if not all(res["supported"].get(s) for s in combo) or new_warning(res, base_warn, combo) \
+                        or not spirit_ok(res["output"]):
                     continue
                 scored[combo] = Result([*required, *combo], score_of(res["output"], field_name), res["output"])
         if not scored:
@@ -362,7 +364,7 @@ def optimise_supports(
     # A player fills every socket: top the best set up with any support that still adds something, best first.
     if len(best.supports) < slots + len(required):
         best = _fill_sockets(pob, group, active_gems, best, required, [n for n in sorted(solo, key=lambda n: -solo[n]) if solo[n] > base_score], family,
-                             slots + len(required), fields, field_name, keep_main, ehp_floor)
+                             slots + len(required), fields, field_name, keep_main, ehp_floor, base_warn)
     # Leave the build holding the winning setup, and return it first (callers read [0]).
     pob.try_skill(group, [active, *best.supports], fields, keep_main=keep_main)
     log(f"Best: {best.supports}. Done in {time.time() - t0:.1f}s")
@@ -372,7 +374,21 @@ def optimise_supports(
 FILL_GAIN = 0.001   # a support fills an empty socket only if it adds at least 0.1% (no do-nothing filler)
 
 
-def _fill_sockets(pob, group, active_gems, best, required, ranked, family, total, fields, field_name, keep_main, ehp_floor=0.0):
+LINEAGE_WARN = "lineageSupportGemLimitWarning: "
+
+
+def new_warning(res: dict, base_warn: list[str], combo) -> bool:
+    """A PoB rule warning this support combo causes. Warnings the build already had (another group's) don't veto the
+    combo (12-13: two trigger setups each carrying Atalui's Bloodletting gave a lineage warning that vetoed every
+    Bonestorm support, so Uber stages had 0 supports), but a combo may not add a lineage gem that is already over."""
+    if set(res.get("warnings") or []) - set(base_warn):
+        return True
+    over = {w[len(LINEAGE_WARN):].rsplit(" ", 1)[0] for w in base_warn if w.startswith(LINEAGE_WARN)}
+    return bool(over & set(combo))
+
+
+def _fill_sockets(pob, group, active_gems, best, required, ranked, family, total, fields, field_name, keep_main, ehp_floor=0.0,
+                  base_warn=()):
     """Add supports to `best` one at a time (the strongest that fits) while each still adds at least FILL_GAIN."""
     while len(best.supports) < total:
         used = {family.get(s, s) for s in best.supports}
@@ -382,7 +398,7 @@ def _fill_sockets(pob, group, active_gems, best, required, ranked, family, total
                 continue
             combo = [s for s in best.supports if s not in required] + [name]
             res = pob.try_skill(group, [*active_gems, *combo], fields, keep_main=keep_main)
-            if not all(res["supported"].get(s) for s in combo) or res.get("warnings") \
+            if not all(res["supported"].get(s) for s in combo) or new_warning(res, base_warn, combo) \
                     or (res["output"].get("TotalEHP") or 0) < ehp_floor \
                     or (res["output"].get("SpiritUnreserved") or 0) < 0 <= (best.output.get("SpiritUnreserved") or 0):
                 continue

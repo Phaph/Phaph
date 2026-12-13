@@ -113,7 +113,11 @@ def do_import() -> None:
     for key, b in d["builds"].items():
         if b.get("status") == "imported" and b.get("replaced_by"):   # a rebuild on newer data: swap in when done
             rb = b["replaced_by"]
-            st = _get(f"/jobs/{rb['job']}", BUILDERS[rb["builder"]][0])["status"]
+            try:
+                st = _get(f"/jobs/{rb['job']}", BUILDERS[rb["builder"]][0])["status"]
+            except OSError as e:   # a stopped builder (12-13: prov10 stopped for memory) must not stop every import
+                print(f"{key}: rebuild builder {rb['builder']} unreachable ({e})")
+                continue
             if st == "done":
                 b.update(job=rb["job"], builder=rb["builder"], data=rb["data"], status="done", replaced_by=None)
             elif st == "failed":
