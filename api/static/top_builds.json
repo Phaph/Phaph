@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 16:30 UTC",
+ "updated": "2026-12-13 16:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -307,6 +307,23 @@
     "boss_dps": 3004110,
     "clear_dps": 2052822,
     "ehp": 27347,
+    "boss_skill": null,
+    "engine": "2026-12-13.4",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=6cf4213fdf064346b92e774902d39fa8",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Dagger Stab",
+    "weapon": "Dagger",
+    "boss_dps": 1587226,
+    "clear_dps": 1561689,
+    "ehp": 35346,
     "boss_skill": null,
     "engine": "2026-12-13.4",
     "data": "1.0.provisional",
@@ -946,6 +963,22 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
+  },
+  {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Dagger Stab",
+   "weapon": "Dagger",
+   "boss_dps": 1587226,
+   "clear_dps": 1561689,
+   "ehp": 35346,
+   "link": "/?b=6cf4213fdf064346b92e774902d39fa8",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
@@ -1701,22 +1734,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
-   "class": "Shadow",
-   "ascendancy": "Assassin",
-   "skill": "Dagger Stab",
-   "weapon": "Dagger",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   }
  ],
  "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides are replaced as 1.0 builds are proven."
