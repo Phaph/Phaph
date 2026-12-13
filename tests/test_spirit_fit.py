@@ -25,7 +25,7 @@ def test_fit_spirit_turns_off_granted_heralds(pob):
     out = pob.calc(["SpiritUnreserved"])
     assert out["SpiritUnreserved"] < 0, "three granted heralds should overdraw 50 spirit"
     res = pob.send("fit_spirit")
-    assert res["off"] and all("Herald" in n for n in res["off"])
+    assert res["off"] and all("Herald" in n and n.endswith("granted by The Coming Calamity") for n in res["off"])
     assert pob.calc(["SpiritUnreserved"])["SpiritUnreserved"] >= 0
     # Nothing to do when spirit already fits.
     assert pob.send("fit_spirit")["off"] in ([], {})

@@ -1220,7 +1220,11 @@ function handlers.fit_spirit(cmd)
 		local now = left()
 		if now > before then
 			local gem = g.gemList[1]
-			table.insert(off, (gem and (gem.nameSpec ~= "" and gem.nameSpec or gem.skillId)) or g.label or "?")
+			local name = (gem and (gem.nameSpec ~= "" and gem.nameSpec or gem.skillId)) or g.label or "?"
+			-- A copy an item grants (The Coming Calamity's heralds): say so, or "Herald of Thunder is turned off" reads
+			-- as the player's own socketed herald, which stays on (12-13, Kyle's /Phaph/).
+			local item = type(g.source) == "string" and g.source:match("^Item:%d+:([^,]+)")
+			table.insert(off, item and (name .. " granted by " .. item) or name)
 			before = now
 			if now >= 0 then break end
 		else
