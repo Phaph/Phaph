@@ -124,6 +124,17 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~08:35 UTC 12-13: swap13b done 07:50 (prov10 + prov10b on img13; Galvanic Rounds Deadeye imported, boss 630,932).
+  /top-builds BY CLASS: Shadow 0, Duelist 0, Warrior 0, Huntress 0, Ranger 1, Sorceress 2: every guide we had for them is
+  a Lodestone off-class row (wand / staff / crossbow), and the per-class lists use the class-weapon rule. PoB dev
+  868135ae HAS the 1.0 class skills now (dagger/claw 39 attack skills incl. Blade Vortex, Viper Strike, Shadow Assault;
+  sword 53 incl. Eviscerate, Rending Dash). NEW third builder prov10c (img13, port 8005, 3 cpus, 7g, JOB_WORKERS=1;
+  provisional.BUILDERS has it): ~/p10c/classes.py (log ~/p10c/classes.log, resumable state ~/p10c/state.json) runs a
+  Whetstone generate per class (class locked = class-weapon rule; ENDGAME_DECIDER=1) for Shadow, Duelist, Warrior,
+  Huntress, Ranger, Sorceress, then queues full guides for the top 3 different skills (source "Whetstone class build
+  (provisional)"); prov_sync imports them. Shadow generate 34ee2a43 started 08:32 UTC. Time guess (not measured):
+  ~1 h search + ~1 h per guide on 3 cpus -> ~4 h per class. Shadow / Duelist ascendancy lines still only partly parsed
+  by PoB (underrated). Re-run tools/top_builds.py when they land (prov_sync does).
   ~07:55 UTC 12-13: prov10b sat idle (one-job builder) while prov10 had 12 queued on 2 cpus: 6 moved to prov10b (engine
   13.3). swap13.sh's "0 running" wait could never fire (the pool starts the next queued job at once): replaced by
   ~/p10b/swap13b.sh (waits for prov10's running job d13884ed Galvanic Rounds Deadeye, imports, then prov10 onto img13 +
