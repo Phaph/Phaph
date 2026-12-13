@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 20:50 UTC",
+ "updated": "2026-12-13 21:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -316,6 +316,23 @@
    },
    {
     "kind": "guide",
+    "link": "/?b=9566d29718b1489699773078bb7710c3",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Cobra Lash",
+    "weapon": "Dagger",
+    "boss_dps": 2821133,
+    "clear_dps": 212335,
+    "ehp": 20365,
+    "boss_skill": "Duplicity",
+    "engine": "2026-12-13.5",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   },
+   {
+    "kind": "guide",
     "link": "/?b=6cf4213fdf064346b92e774902d39fa8",
     "class": "Shadow",
     "ascendancy": "Assassin",
@@ -330,24 +347,6 @@
     "tested": "PoB through our engine; not tested in game",
     "old": false,
     "lodestone": false
-   },
-   {
-    "kind": "guide",
-    "link": "/?b=9b014a703cf9439185040a7fbf18a5e9",
-    "class": "Shadow",
-    "ascendancy": "Assassin",
-    "skill": "Cobra Lash",
-    "weapon": "Dagger",
-    "boss_dps": 1516303,
-    "clear_dps": 184388,
-    "ehp": 38411,
-    "boss_skill": "Duplicity",
-    "engine": "2026-12-13.3",
-    "data": "1.0.provisional",
-    "tested": "PoB through our engine; not tested in game",
-    "old": false,
-    "lodestone": false,
-    "caveat": "About 13% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
    }
   ],
   "Warrior": [],
@@ -801,6 +800,22 @@
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Cobra Lash",
+   "weapon": "Dagger",
+   "boss_dps": 2821133,
+   "clear_dps": 212335,
+   "ehp": 20365,
+   "link": "/?b=9566d29718b1489699773078bb7710c3",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.5",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": "/?b=35543d84fede481b8c680b5b9c991d2b",
    "class": "Huntress",
@@ -1029,23 +1044,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
-   "class": "Shadow",
-   "ascendancy": "Assassin",
-   "skill": "Cobra Lash",
-   "weapon": "Dagger",
-   "boss_dps": 1516303,
-   "clear_dps": 184388,
-   "ehp": 38411,
-   "link": "/?b=9b014a703cf9439185040a7fbf18a5e9",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 13% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "provisional",
