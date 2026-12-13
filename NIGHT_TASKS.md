@@ -124,6 +124,9 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~11:35 UTC 12-13: prov10c had 4 more OOM kills 10:42-10:48 UTC in the Duplicity guide (8962a1ca; guides run several
+  PoBs at once: prov10 / prov10b have 14g / 12g); job survived, still running. Cap raised to 11g live (docker update).
+  RULE for builders: >= 11g for guides; the host guard pauses prov10 when memory runs low.
   ~10:35 UTC 12-13: SHADOW search done (34ee2a43): Uber check Duplicity Assassin boss 3,004,110 / clear 1,707,103,
   Duplicity Infiltrator 2,374,832, Dagger Stab Assassin 1,587,226 (search ranks 1-3). Guides: Duplicity, Dagger Stab,
   Cobra Lash (all Assassin). No OOM kill since the 9g raise, but prov10c sat at 8.78/9 GB (GENERATE_WORKERS default 8
