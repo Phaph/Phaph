@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~03:15 UTC 12-13: KYLE: "my build has greatsword nodes on the passive tree, makes no sense" (cdd1ff78; same path on
+  dee23cfe Uber). They are the path to Jewel Socket 24912 (socket + Greatsword + 2x Two Handed Damage = 4 points; the
+  2 Intelligence nodes before it are shared trunk). MEASURED on dee23cfe Uber (bossing score, prov10b, scratch handler
+  dbg_dealloc): jewel out -7.24%; socket path out and the 4 points re-spent greedily (Marked for Death 1 pt 5.26%/pt,
+  Enduring Deflection, Repeating Explosives) = +2.07% boss score and EHP 10,770 -> 11,265 vs the saved tree. So the
+  socket was a small mistake on the finished build. Likely cause (NOT checked): the tree is picked before the final
+  gear / jewels and the swap phase did not revisit it. TODO: a last tree swap pass after the final gear (or re-run
+  the swap phase at the end of each stage) + a test; then rebuild /Phaph/.
   ~02:45 UTC 12-13: PoB BUMP TO DEV 868135ae (23:15 UTC 12-12; still no 1.0 release, newest v0.25.0) = engine 2026-12-13.2
   (b24ce51; also carries the fit_spirit note fix 2c3e928). 8 PoB commits: Abyssal Lich nodes added to the 1.0 tree,
   granted skills restored on unique shields, Darkness renamed Nightguard (config/defence; we reference neither), a
