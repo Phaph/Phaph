@@ -124,6 +124,16 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~16:40 UTC 12-13: KYLE'S PoB CODE (his real character; decoded XML in the session scratchpad kyle/kyle.xml, NOT in
+  git: his gear): Gemling Legionnaire lvl 68, Stormblast (EA II, Conc Area, Rapid Attacks I, Electrocute), Herald of
+  Thunder, Mortar Cannon + Oil Grenade, Virtuous Barrier, Shard Scavenger; 2 jewel sockets 23788 + 54127 (both
+  bottom right, both also in /Phaph/). PoB (img14, bossing config, main group set to Stormblast): Stormblast 2,934,
+  Full 4,242 (Oil Grenade 31%), life 1,368, EHP 2,511; Spirit 1 / unreserved -68 (PoB import lacks quest spirit? not
+  checked). /Phaph/ 42850e82 same PoB: Early (lvl 72) Full 65,913 but Stormblast only 14.8% of it: Herald of Blood
+  17.6%, Oil Grenade 15%, Mana Flare (Attack) listed 3x (32% together: DOUBLE COUNT? not checked), Full Culling 10%,
+  Flesh Chunks 9.7%. Uber: Stormblast 37%, Flesh Chunks 26%, Oil Grenade 26%, Culling 10%. TODO: check Mana Flare x3,
+  Herald of Blood / Flesh Chunks on a single boss, culling as DPS; jewel realism (same perfect jewel in all 7
+  sockets) + the 24912 path (Greatsword, 2x Two Handed MELEE Damage: dead for a crossbow, Kyle right).
   ~14:45 UTC 12-13: swap14 done 14:23 (prov10b + prov10c on img14 = 13.4). prov10c (1 job at a time): Duplicity
   92011a0f running, then Dagger Stab 6cf4213f, then the Duelist generate 63606c38 (queued; classes.py waits on it).
   prov10b: 5 Bonestorm Wand rebuilds, then /Phaph/ rebuild 53429f86 (13.4; its Uber has no triggers, so little change
