@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 15:30 UTC",
+ "updated": "2026-12-13 15:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -206,16 +206,16 @@
   },
   {
    "kind": "guide",
-   "link": "/?b=6b42d4d2a4e2467499ed60f6a08e74a1",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Candlemaker's Incinerate",
-   "weapon": "Staff",
-   "boss_dps": 2106348,
-   "clear_dps": 2065622,
-   "ehp": 31056,
+   "link": "/?b=92011a0fcecb400c9b6f64b15bf61167",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Duplicity",
+   "weapon": "Dagger",
+   "boss_dps": 3004110,
+   "clear_dps": 2052822,
+   "ehp": 27347,
    "boss_skill": null,
-   "engine": "2026-12-13.3",
+   "engine": "2026-12-13.4",
    "data": "1.0.provisional",
    "tested": "PoB through our engine; not tested in game",
    "old": false,
@@ -297,6 +297,23 @@
   ],
   "Duelist": [],
   "Shadow": [
+   {
+    "kind": "guide",
+    "link": "/?b=92011a0fcecb400c9b6f64b15bf61167",
+    "class": "Shadow",
+    "ascendancy": "Assassin",
+    "skill": "Duplicity",
+    "weapon": "Dagger",
+    "boss_dps": 3004110,
+    "clear_dps": 2052822,
+    "ehp": 27347,
+    "boss_skill": null,
+    "engine": "2026-12-13.4",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   },
    {
     "kind": "guide",
     "link": "/?b=9b014a703cf9439185040a7fbf18a5e9",
@@ -682,6 +699,22 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up (the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the rankings until the engine counts it."
+  },
+  {
+   "kind": "provisional",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Duplicity",
+   "weapon": "Dagger",
+   "boss_dps": 3004110,
+   "clear_dps": 2052822,
+   "ehp": 27347,
+   "link": "/?b=92011a0fcecb400c9b6f64b15bf61167",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
@@ -1668,22 +1701,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
-   "class": "Shadow",
-   "ascendancy": "Assassin",
-   "skill": "Duplicity",
-   "weapon": "Dagger",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",

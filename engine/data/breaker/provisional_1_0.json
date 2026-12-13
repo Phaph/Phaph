@@ -1454,10 +1454,15 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "92011a0fcecb400c9b6f64b15bf61167",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-13 14:23 UTC"
+   "submitted": "2026-12-13 14:23 UTC",
+   "link": "/?b=92011a0fcecb400c9b6f64b15bf61167",
+   "engine": "2026-12-13.4",
+   "boss_dps": 3004110,
+   "clear_dps": 2052822,
+   "ehp": 27347
   },
   "Dagger Stab | Assassin | Dagger": {
    "spec": {
@@ -1471,7 +1476,7 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "6cf4213fdf064346b92e774902d39fa8",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-13 14:23 UTC"
@@ -1503,5 +1508,5 @@
    "ehp": 38411
   }
  },
- "updated": "2026-12-13 15:30 UTC"
+ "updated": "2026-12-13 15:40 UTC"
 }
