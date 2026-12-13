@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~10:35 UTC 12-13: SHADOW search done (34ee2a43): Uber check Duplicity Assassin boss 3,004,110 / clear 1,707,103,
+  Duplicity Infiltrator 2,374,832, Dagger Stab Assassin 1,587,226 (search ranks 1-3). Guides: Duplicity, Dagger Stab,
+  Cobra Lash (all Assassin). No OOM kill since the 9g raise, but prov10c sat at 8.78/9 GB (GENERATE_WORKERS default 8
+  PoBs x ~1.1 GB on 3 cpus): recreated with GENERATE_WORKERS=3, 8g (the 3 Shadow guides resubmitted: 8962a1ca,
+  803a969f, 9b014a70; Duelist generate restarted 2b3d784f). Host had 2 GB free before.
   ~09:40 UTC 12-13: prov10c's Shadow generate (34ee2a43) hit its 7g cap in the endgame check (3 Uber builds at once;
   3 luajit OOM kills 09:2x UTC): raised to 9g live (docker update). Round 2 best: Duplicity Assassin 466,852, Dagger
   Stab Infiltrator 384,141, Cobra Lash Assassin 344,332 (search scores). Shockburst Shards Deadeye failed on prov10
