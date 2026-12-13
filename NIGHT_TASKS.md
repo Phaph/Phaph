@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~03:55 UTC 12-13: 13.2 LIVE 03:21 UTC (PoB dev 868135ae; suite 317 passed / 3 skipped). FIX for the Greatsword
+  path = engine 2026-12-13.3 (4363bed): ascendancy.final_passives runs the tree's swap phase once more after the
+  final gear + jewels (focus config, kept only if better(); jewels in sockets that went are dropped; steps re-ordered).
+  On saved /Phaph/ Uber: +3.5% boss score, EHP 10,770 -> 11,265, 2 swaps, 202 s (adds ~3 min per non-light stage,
+  estimate ~10 min a guide). Test test_final_passives_swap_out_a_worthless_socket passed (205 s). Full suite
+  ~/xb/suite1213c_latest.log -> ~/xb/deploy_1213_3.sh deploys when green + idle -> ~/p10b/swap13.sh: latest tagged
+  prov10img13, prov10b recreated + /Phaph/ rebuilt (force), prov10 moved once its running job ends + queue resubmitted.
   ~03:15 UTC 12-13: KYLE: "my build has greatsword nodes on the passive tree, makes no sense" (cdd1ff78; same path on
   dee23cfe Uber). They are the path to Jewel Socket 24912 (socket + Greatsword + 2x Two Handed Damage = 4 points; the
   2 Intelligence nodes before it are shared trunk). MEASURED on dee23cfe Uber (bossing score, prov10b, scratch handler
