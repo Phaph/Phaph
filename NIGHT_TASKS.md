@@ -124,6 +124,16 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~17:10 UTC 12-13: ENGINE 13.5 COMMITTED (9d19dfd): fake damage + realistic jewels + tree swap phase also tries the 3
+  cheapest 3+ point branches + final_passives 300 s (900 s Uber). Why: the swap phase keeps the first improving swap
+  per round; on /Phaph/ Uber the Greatsword socket branch went only in round 7 (~15 min), 120 s gave 1-2 swaps.
+  Suite on 9d19dfd ~/xb/suite1213f_latest.log -> ~/xb/deploy_1213_5.sh (green + idle) -> ~/p10b/swap15.sh (img15,
+  /Phaph/ first, queues resubmitted, classes.py resumed). Earlier suite (fixes 1+2 only): 326 passed, 3 skipped.
+  KYLE'S CHARACTER (scratchpad kyle/upgrade_*.json): bossing, standing: Stormblast 2,934 -> 6,242, EHP 2,511 -> 2,167;
+  supports Ambrosia II + Elemental Focus for Rapid Attacks I + Electrocute. The engine never sets PoB's
+  conditionMoving, so all "while moving" nodes count 0 (his tree has Spray and Pray, Run and Gun, 5 moving nodes):
+  re-run with moving on (upgrade_*_moving). TODO after: send Kyle both lists; re-check saved guides with Mana Burst /
+  Herald of Blood / Gouge; decide whether builds should count moving (crossbow players shoot while moving).
   ~16:30 UTC 12-13 KYLE OK'D 3 STEPS (uncommitted work in progress, engine files edited in ~/phaph):
   (1) FAKE DAMAGE (runner.lua): Mana Burst's Mana Flare zeroed (full-mana trigger, shared pool); Herald of Blood's
   explosion zeroed (on kill); Gouge's Flesh Chunks zeroed when the chunks have 0 BleedChance. Herald + Gouge via a
