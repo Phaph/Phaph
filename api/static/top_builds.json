@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 03:20 UTC",
+ "updated": "2026-12-13 03:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -669,6 +669,23 @@
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
+   "kind": "theory",
+   "link": "/?b=35543d84fede481b8c680b5b9c991d2b",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Supercharged Slam",
+   "weapon": "Two Hand Mace",
+   "boss_dps": 2567580,
+   "clear_dps": 3047890,
+   "ehp": 19688,
+   "engine": "2026-12-13.1",
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 6423936
+  },
+  {
    "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Assassin",
@@ -735,24 +752,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
-  },
-  {
-   "kind": "theory",
-   "link": "/?b=5a7986bdc02e4c04818367955333ad0f",
-   "class": "Huntress",
-   "ascendancy": "Ritualist",
-   "skill": "Supercharged Slam",
-   "weapon": "Two Hand Mace",
-   "boss_dps": 2252184,
-   "clear_dps": 3048726,
-   "ehp": 17911,
-   "engine": "2026-12-12.4",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 6423936,
-   "caveat": "About 35% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
   },
   {
    "kind": "theory",
