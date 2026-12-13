@@ -124,6 +124,15 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~07:55 UTC 12-13: prov10b sat idle (one-job builder) while prov10 had 12 queued on 2 cpus: 6 moved to prov10b (engine
+  13.3). swap13.sh's "0 running" wait could never fire (the pool starts the next queued job at once): replaced by
+  ~/p10b/swap13b.sh (waits for prov10's running job d13884ed Galvanic Rounds Deadeye, imports, then prov10 onto img13 +
+  resubmit.py; moved builds have builder prov10b so they aren't resubmitted twice). 0-SUPPORT UBERS: 4 of 56 imported
+  1.0 guides (Bonestorm Wand Infernalist 73c7685d, Oracle 1135d2b4, Shaman c90cdd8a, Titan 4c20eeb8; all Lodestone
+  handoffs of PC factory rows) had 0 supports at Uber: the saved code has 10 skill groups vs PoB 1.0's 9 slots = the
+  12.10 skill-slot bug (rows built before the fix). Rebuilt from scratch on prov10b (queued behind the 6; old guides stay
+  listed until done). handoff.unusable() now refuses 0-support stages (handoff send + provisional local_guides build
+  those from scratch; test passes). PC factory files still hold such rows (pc1b: 3): never hand them off as-is.
   ~06:35 UTC 12-13: /Phaph/ 42850e82 DONE (13.3, 96 min) + imported by prov_sync: Uber boss 273,413 -> 287,678, EHP
   13,610 (same); Mid boss 127,034; Marked for Death now taken. Uber STILL has the Greatsword path to socket 24912. Measured
   on the new tree: path out + 4 points re-spent = -1.08% boss score, EHP +4.6% -> now a fair damage pick (it was

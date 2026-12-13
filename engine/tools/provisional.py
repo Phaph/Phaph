@@ -178,7 +178,8 @@ def local_guides(factory: str, outdir: str, label: str, workers: int, skip: list
     def one(item):
         name, r = item
         req = {"spec": r["spec"], "stages": list(STAGE_DEFS), "source": r.get("source") or "Lodestone (provisional)"}
-        if r.get("stage"):
+        from handoff import unusable
+        if r.get("stage") and not unusable(r["stage"]):   # a 0-support stage (pre-12.10 bug) is built from scratch instead
             req["end_stage"] = r["stage"]
         t0 = time.time()
         try:

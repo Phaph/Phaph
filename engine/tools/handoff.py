@@ -33,9 +33,22 @@ def rows(path: Path) -> dict[str, dict]:
     return out
 
 
+def unusable(stage: dict | None) -> str | None:
+    """Why a saved Uber stage must not be handed off as-is, or None.
+    12-13: rows built before engine 2026-12-12.10 can have 0 supports on the main skill (PoB 1.0's skill-slot warning
+    vetoed every support combo): Bonestorm Wand Infernalist / Oracle / Shaman / Titan went live like that."""
+    if not stage:
+        return "no saved stage"
+    if not stage.get("supports"):
+        return "main skill has 0 supports (pre-2026-12-12.10 skill-slot bug): build it from scratch"
+    return None
+
+
 def send(row: dict, api: str, source: str) -> dict:
     if not row.get("stage") or not row.get("spec"):
         raise SystemExit("this row has no saved stage + spec (built before the handoff existed): build it again first")
+    if unusable(row["stage"]):
+        raise SystemExit(f"not handed off: {unusable(row['stage'])}")
     body = json.dumps({"spec": row["spec"], "end_stage": row["stage"], "source": source}).encode()
     req = urllib.request.Request(f"{api}/guides/handoff", data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -50,7 +63,7 @@ def main(argv: list[str]) -> None:
     found = rows(path)
     if argv[0] == "list":
         for k, r in sorted(found.items(), key=lambda kv: -(kv[1].get("boss_dps") or 0)):
-            ok = "ready" if r.get("stage") and r.get("spec") else "no stage saved"
+            ok = "ready" if r.get("spec") and not unusable(r.get("stage")) else (unusable(r.get("stage")) or "no spec")
             print(f"{k:<55} boss {r.get('boss_dps') or 0:>12,}  clear {r.get('clear') or 0:>12,}  {ok}")
         return
     key = argv[2]

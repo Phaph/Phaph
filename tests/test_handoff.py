@@ -37,3 +37,14 @@ def test_run_guide_uses_the_handed_off_stage(monkeypatch):
     assert built == ["mid"]                       # the Uber stage was not built again
     assert end["dps"] == 1234.0 and end["boss_dps"] == 98765.0 and end["code"] == "eNrX"
     assert any(n.startswith("Uber Endgame from Lodestone") for n in end["notes"])
+
+
+def test_zero_support_stage_is_not_handed_off():
+    """12-13: pre-2026-12-12.10 factory rows can have 0 supports on the main skill (skill-slot bug): never hand off."""
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "engine" / "tools"))
+    from handoff import unusable
+    assert unusable(dataclasses.asdict(_stage())) is None
+    assert "0 supports" in unusable(dataclasses.asdict(_stage(supports=[])))
+    assert unusable(None) == "no saved stage"
