@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 17:50 UTC",
+ "updated": "2026-12-13 18:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -346,7 +346,8 @@
     "data": "1.0.provisional",
     "tested": "PoB through our engine; not tested in game",
     "old": false,
-    "lodestone": false
+    "lodestone": false,
+    "caveat": "About 13% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
    }
   ],
   "Warrior": [],
@@ -438,7 +439,7 @@
     "tested": "PoB through our engine; not tested in game",
     "old": false,
     "lodestone": false,
-    "caveat": "About 91% too high (measured on the saved build): Path of Building counted a triggered support on every hit or a crossbow reload as a second attack (Armour Explosion / Implosion fire only on a Fully Broken enemy, Deadly Resolve only when you are hit, Dismember only on a killing blow). Will be rebuilt."
+    "caveat": "About 30% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
    },
    {
     "kind": "guide",
@@ -1027,7 +1028,8 @@
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.3",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "About 13% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "provisional",
@@ -1633,7 +1635,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 2137102
+   "search_boss_dps": 2137102,
+   "caveat": "About 33% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "provisional",
@@ -1649,7 +1652,8 @@
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.3",
    "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "About 30% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "theory",
@@ -1666,7 +1670,8 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "pending": false,
    "provisional": true,
-   "search_boss_dps": 5804791
+   "search_boss_dps": 5804791,
+   "caveat": "About 64% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "provisional",
