@@ -1322,10 +1322,15 @@
    },
    "source": "Lodestone (provisional)",
    "job": "55bb047e47624a73801c6bb2082a53d2",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
-   "submitted": "2026-12-13 07:31 UTC"
+   "submitted": "2026-12-13 07:31 UTC",
+   "link": "/?b=55bb047e47624a73801c6bb2082a53d2",
+   "engine": "2026-12-13.3",
+   "boss_dps": 1037266,
+   "clear_dps": 1167002,
+   "ehp": 11564
   },
   "Arohongui's Bloodmoon | Smith of Kitava | Wand": {
    "spec": {
@@ -1356,7 +1361,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "45c046797eea466fb20ecd242c300c42",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-13 07:31 UTC"
@@ -1413,5 +1418,5 @@
    "submitted": "2026-12-13 07:31 UTC"
   }
  },
- "updated": "2026-12-13 10:00 UTC"
+ "updated": "2026-12-13 10:10 UTC"
 }
