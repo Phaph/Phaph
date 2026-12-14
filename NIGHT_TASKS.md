@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~10:05 UTC 12-14 (keepalive): Kyle's Shockburst job 5ae68734 FAILED 09:33 (BrokenPipe = luajit OOM-killed at prov10d's
+  6g cap, kernel log 09:15). prov10d raised to 9g, RESUBMITTED as fc382104fc274eb2b091ae23e2c4997d (running). 14.2 suite
+  GREEN (329 passed, 3 skipped, on b6922cc): ~/xb/deploy_1214_2.sh waits for 0 live jobs then deploys 14.2 (log
+  ~/xb/deploy_1214_2.log). prov10b also had a luajit OOM-kill at 10:00 (12g cap); not checked which job.
   ~08:15 UTC 12-14: KYLE: "Gemling Legionnaire build that uses Shockburst Shards for mapping ... upload it tomorrow;
   can't make it clear faster than Galvanic Rounds". FOUND: 1.0 Shockburst Shards has never_shock + its Pulse (stat set
   2) only goes off on enemies with a lightning ailment; the engine scored bolts alone, unshocked. ENGINE 2026-12-14.2
