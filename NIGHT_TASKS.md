@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~05:10 UTC 12-14 (keepalive): CHAIN DONE: 14.1 LIVE 01:08 UTC (/health checked 05:00), builders on img16. /Phaph/ on
+  14.1: Uber boss 220,992 (was 213,353 on 13.5). PLASMA BLAST MaA on 14.1 (3dc26ae1): boss 3,657,647 -> 4,075,945, UP.
+  Checked: the +2 s DOES apply (Uber Speed 0.39 attacks/s, was crossbow speed); the build re-specced into IGNITE (Fire
+  Attunement, Scouring Flame; IgniteDPS 3,371,049 = 89%, Plasma hit 368,986). So slow big hits feed PoB's ignite.
+  NOT checked: whether that ignite size is right (one ignite at a time in PoE 2, so the hit rate barely matters; the
+  magnitude multiplier looks large). Rapid Shot Deadeye 1,315,418 (13.1) -> 812,351 (14.1, always moving): -38%, cause
+  not checked (stationary bonuses lost? other changes since 13.1?). Builder queue still going (Plasma Knight running).
   ~01:30 UTC 12-14: KYLE ANSWERED BOTH: (1) bow / crossbow builds count as ALWAYS MOVING (runner auto_config sets
   conditionMoving when weapon 1 is a Bow / Crossbow); (2) Plasma Blast tooltip (gem lvl 14): 'Added Attack Time: +2.00s',
   2210% attack damage (= PoB's 22.1), 80% phys->lightning. runner adds Speed BASE 2.0 (PoB's added-attack-time mod;
