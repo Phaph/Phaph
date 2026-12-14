@@ -124,6 +124,9 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~11:00 UTC 12-14 (keepalive): 14.2 LIVE 10:01 UTC (/health engine 2026-12-14.2). Kyle's job fc382104 still running
+  (58 min, acts stage, 322 progress steps); prov10d at 8.1/9 G with 3 luajit OOM-kills since 10:01 but the job carried on
+  (stage sub-processes; failed run died with BrokenPipe in the main one). Host 6 G available, so cap NOT raised further.
   ~10:05 UTC 12-14 (keepalive): Kyle's Shockburst job 5ae68734 FAILED 09:33 (BrokenPipe = luajit OOM-killed at prov10d's
   6g cap, kernel log 09:15). prov10d raised to 9g, RESUBMITTED as fc382104fc274eb2b091ae23e2c4997d (running). 14.2 suite
   GREEN (329 passed, 3 skipped, on b6922cc): ~/xb/deploy_1214_2.sh waits for 0 live jobs then deploys 14.2 (log
