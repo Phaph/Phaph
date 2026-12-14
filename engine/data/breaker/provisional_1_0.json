@@ -52,20 +52,16 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "49aa9d8419254b4e9ac2b55be57e74af",
+   "job": "011b22f752d7443395e2a48b336bafe6",
    "status": "imported",
-   "link": "/?b=49aa9d8419254b4e9ac2b55be57e74af",
-   "engine": "2026-12-13.1",
-   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
-   "boss_dps": 1315418,
-   "clear_dps": 1882168,
-   "ehp": 16023,
-   "replaced_by": {
-    "job": "011b22f752d7443395e2a48b336bafe6",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   },
-   "builder": "prov10"
+   "link": "/?b=011b22f752d7443395e2a48b336bafe6",
+   "engine": "2026-12-14.1",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 812351,
+   "clear_dps": 1555045,
+   "ehp": 19169,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Shockburst Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -1570,5 +1566,5 @@
    "ehp": 152690
   }
  },
- "updated": "2026-12-14 03:40 UTC"
+ "updated": "2026-12-14 03:50 UTC"
 }

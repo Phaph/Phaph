@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 03:40 UTC",
+ "updated": "2026-12-14 03:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1246,23 +1246,6 @@
    "search_boss_dps": 5280341
   },
   {
-   "kind": "theory",
-   "link": "/?b=49aa9d8419254b4e9ac2b55be57e74af",
-   "class": "Ranger",
-   "ascendancy": "Deadeye",
-   "skill": "Rapid Shot",
-   "weapon": "Crossbow",
-   "boss_dps": 1315418,
-   "clear_dps": 1882168,
-   "ehp": 16023,
-   "engine": "2026-12-13.1",
-   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 8464451
-  },
-  {
    "kind": "provisional",
    "class": "Monk",
    "ascendancy": "Martial Artist",
@@ -1505,6 +1488,23 @@
    "engine": "2026-12-13.5",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=011b22f752d7443395e2a48b336bafe6",
+   "class": "Ranger",
+   "ascendancy": "Deadeye",
+   "skill": "Rapid Shot",
+   "weapon": "Crossbow",
+   "boss_dps": 812351,
+   "clear_dps": 1555045,
+   "ehp": 19169,
+   "engine": "2026-12-14.1",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 8464451
   },
   {
    "kind": "provisional",
