@@ -1596,10 +1596,15 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "578a2570110a40e2ae40da3be595f810",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-14 04:51 UTC"
+   "submitted": "2026-12-14 04:51 UTC",
+   "link": "/?b=578a2570110a40e2ae40da3be595f810",
+   "engine": "2026-12-14.1",
+   "boss_dps": 579800,
+   "clear_dps": 393862,
+   "ehp": 11525
   },
   "Sunder | Titan | One Hand Mace": {
    "spec": {
@@ -1616,11 +1621,11 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "6a7071ebb1194c1bba51ff10f27e2b8b",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-14 04:51 UTC"
   }
  },
- "updated": "2026-12-14 06:50 UTC"
+ "updated": "2026-12-14 07:00 UTC"
 }
