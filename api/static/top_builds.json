@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 09:50 UTC",
+ "updated": "2026-12-14 10:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1624,6 +1624,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Ranger",
+   "ascendancy": "Deadeye",
+   "skill": "Galvanic Rounds",
+   "weapon": "Crossbow",
+   "boss_dps": 692230,
+   "clear_dps": 1024125,
+   "ehp": 20819,
+   "link": "/?b=eb06b953ced84696a647b88a9ed990f0",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Duelist",
    "ascendancy": "Knight",
    "skill": "Bonestorm",
@@ -1635,22 +1651,6 @@
    "pending": false,
    "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
    "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Ranger",
-   "ascendancy": "Deadeye",
-   "skill": "Galvanic Rounds",
-   "weapon": "Crossbow",
-   "boss_dps": 630932,
-   "clear_dps": 929186,
-   "ehp": 20440,
-   "link": "/?b=d13884ed34184facb7e783d90e784e00",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
