@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 14:10 UTC",
+ "updated": "2026-12-14 14:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -474,19 +474,19 @@
    },
    {
     "kind": "guide",
-    "link": "/?b=d57a36f048e845318bca587131169625",
+    "link": "/?b=c773b68834714d10a8182e5786dccac7",
     "class": "Sorceress",
-    "ascendancy": "Disciple of Varashta",
-    "skill": "Flame Wall",
-    "weapon": "Wand",
-    "boss_dps": 848170,
-    "clear_dps": 4217281,
-    "ehp": 35523,
-    "boss_skill": "Wind Serpent's Fury",
-    "engine": "before 2026-11-18",
-    "data": "0.5 (pre-1.0)",
+    "ascendancy": "Stormweaver",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon": "Staff",
+    "boss_dps": 952695,
+    "clear_dps": 944679,
+    "ehp": 24625,
+    "boss_skill": null,
+    "engine": "2026-12-14.1",
+    "data": "1.0.provisional",
     "tested": "PoB through our engine; not tested in game",
-    "old": true,
+    "old": false,
     "lodestone": false
    }
   ],
@@ -1509,6 +1509,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Sorceress",
+   "ascendancy": "Stormweaver",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 952695,
+   "clear_dps": 944679,
+   "ehp": 24625,
+   "link": "/?b=c773b68834714d10a8182e5786dccac7",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Infiltrator",
    "skill": "Bonestorm",
@@ -1898,23 +1914,6 @@
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Sorceress",
-   "ascendancy": "Stormweaver",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Staff",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
   },
   {
    "kind": "provisional",
