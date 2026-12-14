@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~00:05 UTC 12-14: Flame Breath (boss 138,258), Flicker (502,062), Fangs of Agnar MaA (1,969,479), Skewer MaA
+  (818,259) imported. prov10b went idle -> the 4 rows stranded on stopped prov10 resubmitted on prov10b (engine 13.5):
+  Shockburst Shards Deadeye 0de6dd14 (running), Bloodmoon Warbringer a2085a6c, Smith a343a345, Stormweaver 3cd36f17.
+  prov10 stays stopped (old image; not needed). Plasma Blast rows untouched (waiting on Kyle). Shockburst Rounds row
+  sits on the old 12-11 'prov' builder as 'queued' forever (skill removed in 1.0: ignore). prov10c: Eviscerate MaA
+  running; classes.py Warrior generate next. Quiet until 02:00 UTC.
   ~21:40 UTC 12-13 (keepalive check): all healthy, nothing to start. Load 10 / 8 cores, 12 GB free. prov10b: Flame
   Breath rebuild 1436970d running (21:19), Flicker 32dd88e5 next; prov10c: Fangs of Agnar MaA 2fe54f9c running (21:00),
   Skewer + Eviscerate MaA queued; classes.py on Warrior generate 3974e5c2. PoB dev still 868135ae, release v0.25.0.
