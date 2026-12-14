@@ -124,6 +124,9 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~19:05 UTC 12-14 (keepalive): rel_v0.26.0b baselines 7 done (shards 2/3/2), ~2.5 cpus each; guess ~5 h more
+  (estimate from the rate). prov10c paused (waiter unpauses it), prov10b idle, 13 GB free. Nothing new started: launch
+  usage override ends 12-14, so back to the normal budget. When it goes live: /Phaph/ rebuild + top_builds.py re-run.
   17:05 UTC 12-14: baselines 2 of 15 in 3 h (Guillotine Titan 1,669,986). prov10c PAUSED (docker pause) to free its CPU;
   a waiter unpauses it when ~/launch10/pipeline.lock goes (log ~/launch10/prov10c_pause.log).
   16:00 UTC 12-14: rel_v0.26.0b baselines 1 of 15 done in ~2 h (Skeletal Storm Mage Lich 946,403); waiter in session.
