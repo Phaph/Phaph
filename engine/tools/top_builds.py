@@ -93,6 +93,7 @@ ELEMENTAL_DISCHARGE_FIX = "2026-12-13.1"
 # guides, 13.4 runner vs 13.5 (bossing config): the 4 below drop; Rapid Shot / Galvanic Deadeye, Stampede Invoker,
 # Duplicity / Dagger Stab Assassin, Wind Serpent's Fury Gemling are unchanged at Uber (Mana Burst only earlier).
 FAKE_TRIGGER_FIX = "2026-12-13.5"
+PLASMA_FIX = "2026-12-14.1"   # +2.00 s added attack time (Kyle's screenshot of the tooltip)
 FAKE_TRIGGER_OVERRATED = {("Flame Breath", "Invoker"): 64, ("Flicker Strike", "Gemling Legionnaire"): 33,
                           ("Stormblast Bolts", "Gemling Legionnaire"): 30, ("Cobra Lash", "Assassin"): 13}
 ELEMENTAL_DISCHARGE_OVERRATED = {"candlemaker's incinerate": "About 54%",
@@ -101,10 +102,12 @@ ELEMENTAL_DISCHARGE_OVERRATED = {"candlemaker's incinerate": "About 54%",
 
 def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: str | None = None) -> str | None:
     version = engine if (engine or "").startswith("20") else ""   # theory rows carry a label, not a version
-    if (skill or "").lower() == "plasma blast":   # every PoB so far (0.23.1 and 1.0 dev), so every data version
-        return ("Far too high: Path of Building fires Plasma Blast at weapon speed and doesn't count its charge-up "
-                "(the game says a lengthy charge; web guides say about 2-4 s, not checked in game). Off the "
-                "rankings until the engine counts it.")
+    if (skill or "").lower() == "plasma blast":   # every PoB so far (0.23.1 and 1.0 dev) leaves out its charge
+        if _ev(version) < _ev(PLASMA_FIX):
+            return ("Far too high: built before the engine counted Plasma Blast's charge (the game's tooltip: "
+                    "+2.00 s added attack time). Being rebuilt.")
+        return ("Counts Plasma Blast's +2.00 s charge from the game's tooltip (level 14 gem); assumed the same at "
+                "every gem level and shortened by attack speed: not checked in game.")
     if old_data:
         return None
     if (skill or "").lower() == "flameblast" and _ev(version) < _ev(FLAMEBLAST_FIX):

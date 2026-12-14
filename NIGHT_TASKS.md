@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~01:30 UTC 12-14: KYLE ANSWERED BOTH: (1) bow / crossbow builds count as ALWAYS MOVING (runner auto_config sets
+  conditionMoving when weapon 1 is a Bow / Crossbow); (2) Plasma Blast tooltip (gem lvl 14): 'Added Attack Time: +2.00s',
+  2210% attack damage (= PoB's 22.1), 80% phys->lightning. runner adds Speed BASE 2.0 (PoB's added-attack-time mod;
+  assumed same at every level + scaled by attack speed, not checked). Naked lvl 70: 1.425 -> 3.425 s/shot, DPS 50.8 ->
+  21.1. ENGINE 2026-12-14.1 (4a38ec3), tests plasma/moving/bloodmoon pass. Chain: ~/xb/suite_1214a.sh ->
+  deploy_1214_1.sh (green + live idle; log ~/xb/chain_1214_1.log) -> ~/p10b/swap16.sh (img16; /Phaph/ first, then all
+  bow/crossbow guides incl. 4 Plasma Blast rows rebuilt on prov10b; running jobs cancelled; classes.py resumed; log
+  ~/p10b/swap16.log). /top-builds: Plasma caveat 'Far too high' only below 14.1 (PLASMA_FIX), then an assumptions note.
   ~00:05 UTC 12-14: Flame Breath (boss 138,258), Flicker (502,062), Fangs of Agnar MaA (1,969,479), Skewer MaA
   (818,259) imported. prov10b went idle -> the 4 rows stranded on stopped prov10 resubmitted on prov10b (engine 13.5):
   Shockburst Shards Deadeye 0de6dd14 (running), Bloodmoon Warbringer a2085a6c, Smith a343a345, Stormweaver 3cd36f17.
@@ -1761,8 +1769,6 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Glory decay (wiki: -2/s after 15 s without gain). STEP 3: look at real 1.0 rotation builds (PC, poe.ninja) after launch.
 
 ## Waiting for Kyle
-- **Plasma Blast charge time (12-12):** what does the gem tooltip say (charge / channel time, and does attack speed
-  speed it up)? PoB ignores the charge, so every Plasma Blast build is far too high until we count it.
 - **Several slot orders in Whetstone guides?** Measured 2026-11-25 on 4 specs: best of 3 gains 0-39% boss damage over the default order (0, 5, 22, 39) at about 3x the Uber
   stage's time. Claude's recommendation: not by default; maybe as a slower "best" option later. Nothing is blocked on it.
 - Class-weapon rule for Whetstone's default search: after blind_unlocked lands, show what the rule costs a player
