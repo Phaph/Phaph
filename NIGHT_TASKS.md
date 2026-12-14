@@ -129,8 +129,9 @@
   Checked: the +2 s DOES apply (Uber Speed 0.39 attacks/s, was crossbow speed); the build re-specced into IGNITE (Fire
   Attunement, Scouring Flame; IgniteDPS 3,371,049 = 89%, Plasma hit 368,986). So slow big hits feed PoB's ignite.
   NOT checked: whether that ignite size is right (one ignite at a time in PoE 2, so the hit rate barely matters; the
-  magnitude multiplier looks large). Rapid Shot Deadeye 1,315,418 (13.1) -> 812,351 (14.1, always moving): -38%, cause
-  not checked (stationary bonuses lost? other changes since 13.1?). Builder queue still going (Plasma Knight running).
+  magnitude multiplier looks large). Rapid Shot Deadeye 1,315,418 (13.1) -> 812,351 (14.1, always moving): -38%. Same
+  supports; old build had 8 jewel sockets, new 4 (13.5 'realistic jewels' change), so most of the drop is likely jewels,
+  not moving (likely, not measured: no same-build A/B with moving off). Builder queue still going (Plasma Knight running).
   ~01:30 UTC 12-14: KYLE ANSWERED BOTH: (1) bow / crossbow builds count as ALWAYS MOVING (runner auto_config sets
   conditionMoving when weapon 1 is a Bow / Crossbow); (2) Plasma Blast tooltip (gem lvl 14): 'Added Attack Time: +2.00s',
   2210% attack damage (= PoB's 22.1), 80% phys->lightning. runner adds Speed BASE 2.0 (PoB's added-attack-time mod;
