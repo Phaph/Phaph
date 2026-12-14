@@ -124,6 +124,8 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~12:05 UTC 12-14 (keepalive): Kyle's Shockburst job fc382104 still running (2 h, Early/Mid re-gear done, Mid mapping
+  180,098); waiter in this session. When done: prov_sync imports it -> send Kyle the link + clear vs /Phaph/, stop prov10d.
   ~11:00 UTC 12-14 (keepalive): 14.2 LIVE 10:01 UTC (/health engine 2026-12-14.2). Kyle's job fc382104 still running
   (58 min, acts stage, 322 progress steps); prov10d at 8.1/9 G with 3 luajit OOM-kills since 10:01 but the job carried on
   (stage sub-processes; failed run died with BrokenPipe in the main one). Host 6 G available, so cap NOT raised further.
