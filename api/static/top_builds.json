@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 05:40 UTC",
+ "updated": "2026-12-14 05:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -401,7 +401,25 @@
     "lodestone": false
    }
   ],
-  "Warrior": [],
+  "Warrior": [
+   {
+    "kind": "guide",
+    "link": "/?b=ca6be89da46549a2aaa78866540808d8",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "skill": "Supercharged Slam",
+    "weapon": "Two Hand Mace",
+    "boss_dps": 2594798,
+    "clear_dps": 2736659,
+    "ehp": 88912,
+    "boss_skill": null,
+    "engine": "2026-12-14.1",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   }
+  ],
   "Sorceress": [
    {
     "kind": "guide",
@@ -864,6 +882,22 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.5",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Titan",
+   "skill": "Supercharged Slam",
+   "weapon": "Two Hand Mace",
+   "boss_dps": 2594798,
+   "clear_dps": 2736659,
+   "ehp": 88912,
+   "link": "/?b=ca6be89da46549a2aaa78866540808d8",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
@@ -1834,22 +1868,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
-   "class": "Warrior",
-   "ascendancy": "Titan",
-   "skill": "Supercharged Slam",
-   "weapon": "Two Hand Mace",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
