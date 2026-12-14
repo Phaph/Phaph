@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 13:00 UTC",
+ "updated": "2026-12-14 13:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -882,6 +882,22 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.5",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Smith of Kitava",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Wand",
+   "boss_dps": 2708232,
+   "clear_dps": 2686972,
+   "ehp": 36618,
+   "link": "/?b=5fa29e7ebdda4f9a86429fc4b3865e88",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
@@ -1835,6 +1851,22 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Stormblast Bolts",
+   "weapon": "Crossbow",
+   "boss_dps": 161054,
+   "clear_dps": 217865,
+   "ehp": 44819,
+   "link": "/?b=fc382104fc274eb2b091ae23e2c4997d",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.2",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": "/?b=1436970d651c4210855c0d972cf97e1c",
    "class": "Monk",
@@ -1869,23 +1901,6 @@
   },
   {
    "kind": "provisional",
-   "class": "Warrior",
-   "ascendancy": "Smith of Kitava",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Wand",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
    "class": "Sorceress",
    "ascendancy": "Stormweaver",
    "skill": "Arohongui's Bloodmoon",
@@ -1916,23 +1931,6 @@
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Stormblast Bolts",
-   "weapon": "Crossbow",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "About 30% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
   },
   {
    "kind": "provisional",

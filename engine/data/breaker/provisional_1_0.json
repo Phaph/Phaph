@@ -1329,10 +1329,15 @@
    },
    "source": "Lodestone (provisional)",
    "job": "5fa29e7ebdda4f9a86429fc4b3865e88",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
-   "submitted": "2026-12-14 01:08 UTC"
+   "submitted": "2026-12-14 01:08 UTC",
+   "link": "/?b=5fa29e7ebdda4f9a86429fc4b3865e88",
+   "engine": "2026-12-14.1",
+   "boss_dps": 2708232,
+   "clear_dps": 2686972,
+   "ehp": 36618
   },
   "Bonestorm | Stormweaver | Wand": {
    "spec": {
@@ -1368,7 +1373,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "c773b68834714d10a8182e5786dccac7",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-14 01:08 UTC"
@@ -1654,10 +1659,15 @@
    },
    "source": "Kyle 2026-12-14: his /Phaph/ build with Shockburst Shards for mapping, Galvanic Rounds as the shock opener",
    "job": "fc382104fc274eb2b091ae23e2c4997d",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10d",
-   "submitted": "2026-12-14 10:00 UTC"
+   "submitted": "2026-12-14 10:00 UTC",
+   "link": "/?b=fc382104fc274eb2b091ae23e2c4997d",
+   "engine": "2026-12-14.2",
+   "boss_dps": 161054,
+   "clear_dps": 217865,
+   "ehp": 44819
   },
   "Spear of Solaris | Spirit Walker | Spear": {
    "spec": {
@@ -1715,5 +1725,5 @@
    "submitted": "2026-12-14 11:14 UTC"
   }
  },
- "updated": "2026-12-14 13:00 UTC"
+ "updated": "2026-12-14 13:10 UTC"
 }
