@@ -1019,6 +1019,26 @@ do
 		end
 	end
 end
+-- Plasma Blast (1.0): the in-game tooltip (Kyle's screenshot, 2026-12-14, gem level 14) says "Added Attack Time: +2.00s"
+-- (the "lengthy charging period"); PoB's 1.0 data has no such stat, so it fired Plasma Blast at plain crossbow speed
+-- and every Plasma Blast build was far too high. Added here as PoB's own added-attack-time mod (Speed BASE, the
+-- mapping of additional_weapon_base_attack_time_ms): it joins the base attack time, so attack speed shortens it.
+-- ASSUMPTIONS, not checked in game: 2.00 s at every gem level (only level 14 seen), and attack speed scales the charge.
+local PLASMA_ADDED_ATTACK_TIME = 2.0
+do
+	local ge = data.skills and data.skills["PlasmaBlastPlayer"]
+	if ge then
+		local pre = ge.preDamageFunc
+		ge.preDamageFunc = function(activeSkill, output, breakdown)
+			if pre then pre(activeSkill, output, breakdown) end
+			local ml = activeSkill.skillModList
+			if ml and not ml._plasmaCharge then
+				ml._plasmaCharge = true
+				ml:NewMod("Speed", "BASE", PLASMA_ADDED_ATTACK_TIME, "Plasma Blast added attack time (in-game tooltip)", ModFlag.Attack)
+			end
+		end
+	end
+end
 local function applyStageRules(group)
 	for _, gem in ipairs(group.gemList or {}) do
 		local ge = gem.gemData and gem.gemData.grantedEffect
@@ -2165,7 +2185,7 @@ local AILMENT_DEFAULT_DURATION = { Bleed = 5, Poison = 2, Ignite = 4, Shock = 4,
 local MANAGED_VARS = {
 	"conditionHitRecently", "conditionUsedSkillRecently", "conditionKilledRecently", "conditionCritRecently",
 	"usePowerCharges", "useFrenzyCharges", "useEnduranceCharges", "conditionEnemyArmourBroken",
-	"conditionEnemyFireExposure", "conditionEnemyColdExposure", "conditionEnemyLightningExposure",
+	"conditionEnemyFireExposure", "conditionEnemyColdExposure", "conditionEnemyLightningExposure", "conditionMoving",
 }
 for _, vars in pairs(AILMENT_VARS) do for _, v in ipairs(vars) do table.insert(MANAGED_VARS, v) end end
 
@@ -2260,6 +2280,12 @@ function handlers.auto_config(cmd)
 	local rangedSkill = isRangedSkill()
 	input.enemyDistance = rangedSkill and 40 or nil
 	if rangedSkill then table.insert(applied, { var = "enemyDistance", value = 40, why = "projectile skill: played from about 4 m" }) end
+	-- Bow and crossbow builds count as always moving (Kyle 2026-12-14: "they should be treated as always moving"; players
+	-- shoot while walking). Before this every "while moving" node counted 0 (Kyle's own tree has 5 of them).
+	local wd = build.calcsTab.mainEnv and build.calcsTab.mainEnv.player and build.calcsTab.mainEnv.player.weaponData1
+	if wd and (wd.type == "Bow" or wd.type == "Crossbow") then
+		set("conditionMoving", wd.type:lower() .. " build: shoots while moving")
+	end
 	-- Two passes: turning conditions on changes chances and speed.
 	for _ = 1, 2 do
 		build.configTab:BuildModList()

@@ -493,3 +493,34 @@ def test_channel_end_duration_use_time_alias(pob):
     o = pob.calc(["HitTime", "Time"])
     assert o.get("Time") and o.get("HitTime")
     assert abs(o["HitTime"] / o["Time"] - 0.35) < 0.01
+
+
+def test_plasma_blast_added_attack_time(pob):
+    """Plasma Blast's charge: the in-game tooltip (Kyle 2026-12-14) says "Added Attack Time: +2.00s"; PoB's 1.0 data
+    leaves it out and fired it at plain crossbow speed. runner adds 2 s to the base attack time."""
+    pob.new()
+    pob.set_class("Mercenary", None)
+    pob.set_level(70)
+    if "Plasma Blast" not in {s["name"] for s in pob.send("skill_catalog")["skills"]}:
+        pytest.skip("this PoB has no Plasma Blast")
+    pob.add_item("Rarity: NORMAL\nMakeshift Crossbow\nMakeshift Crossbow")
+    pob.add_skill(["Plasma Blast"])
+    o = pob.calc(["Speed", "Time", "TotalDPS"])
+    # Makeshift Crossbow: 1.6 attacks/s base (0.625 s) -> 2.625 s with the charge, no attack speed on a naked level 70
+    assert o["Speed"] > 0 and 1 / o["Speed"] >= 2.0
+
+
+def test_crossbow_builds_count_as_moving(pob):
+    """Kyle 2026-12-14: bow / crossbow builds are treated as always moving (auto_config sets conditionMoving)."""
+    pob.new()
+    pob.set_class("Mercenary", None)
+    pob.set_level(70)
+    pob.add_item("Rarity: NORMAL\nMakeshift Crossbow\nMakeshift Crossbow")
+    pob.add_skill(["Galvanic Rounds"])
+    assert "conditionMoving" in {a["var"] for a in pob.auto_config("bossing")}
+    pob.new()
+    pob.set_class("Warrior", None)
+    pob.set_level(70)
+    pob.add_item("Rarity: NORMAL\nWooden Club\nWooden Club")
+    pob.add_skill(["Boneshatter"])
+    assert "conditionMoving" not in {a["var"] for a in pob.auto_config("bossing")}
