@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 12:00 UTC",
+ "updated": "2026-12-14 12:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -987,6 +987,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Warbringer",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Wand",
+   "boss_dps": 2365546,
+   "clear_dps": 2367172,
+   "ehp": 30359,
+   "link": "/?b=691bc005ae134a90a6c4fe870288481f",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Assassin",
    "skill": "Arohongui's Bloodmoon",
@@ -1850,23 +1866,6 @@
    "engine": "",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Warrior",
-   "ascendancy": "Warbringer",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Wand",
-   "boss_dps": null,
-   "clear_dps": null,
-   "ehp": null,
-   "link": null,
-   "pending": true,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
   },
   {
    "kind": "provisional",

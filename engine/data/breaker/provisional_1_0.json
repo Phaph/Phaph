@@ -1284,10 +1284,15 @@
    },
    "source": "Lodestone (provisional)",
    "job": "691bc005ae134a90a6c4fe870288481f",
-   "status": "running",
+   "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
-   "submitted": "2026-12-14 01:08 UTC"
+   "submitted": "2026-12-14 01:08 UTC",
+   "link": "/?b=691bc005ae134a90a6c4fe870288481f",
+   "engine": "2026-12-14.1",
+   "boss_dps": 2365546,
+   "clear_dps": 2367172,
+   "ehp": 30359
   },
   "Bonestorm | Smith of Kitava | Wand": {
    "spec": {
@@ -1324,7 +1329,7 @@
    },
    "source": "Lodestone (provisional)",
    "job": "5fa29e7ebdda4f9a86429fc4b3865e88",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-14 01:08 UTC"
@@ -1710,5 +1715,5 @@
    "submitted": "2026-12-14 11:14 UTC"
   }
  },
- "updated": "2026-12-14 12:00 UTC"
+ "updated": "2026-12-14 12:10 UTC"
 }
