@@ -276,19 +276,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "34c92d30293e41ae912f54847793a30f",
+   "job": "7c0464aac5de4de79f710699812f097d",
    "status": "imported",
-   "link": "/?b=34c92d30293e41ae912f54847793a30f",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 3249862,
-   "clear_dps": 5477382,
-   "ehp": 69916,
-   "replaced_by": {
-    "job": "7c0464aac5de4de79f710699812f097d",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=7c0464aac5de4de79f710699812f097d",
+   "engine": "2026-12-14.1",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 5492983,
+   "clear_dps": 4843108,
+   "ehp": 9107,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Arohongui's Bloodmoon | Assassin | Wand": {
    "spec": {
@@ -1625,5 +1622,5 @@
    "submitted": "2026-12-14 04:51 UTC"
   }
  },
- "updated": "2026-12-14 06:10 UTC"
+ "updated": "2026-12-14 06:20 UTC"
 }

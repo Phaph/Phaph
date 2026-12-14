@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 06:10 UTC",
+ "updated": "2026-12-14 06:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -689,6 +689,23 @@
   },
   {
    "kind": "provisional",
+   "class": "Duelist",
+   "ascendancy": "Knight",
+   "skill": "Plasma Blast",
+   "weapon": "Crossbow",
+   "boss_dps": 5492983,
+   "clear_dps": 4843108,
+   "ehp": 9107,
+   "link": "/?b=7c0464aac5de4de79f710699812f097d",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "caveat": "Counts Plasma Blast's +2.00 s charge from the game's tooltip (level 14 gem); assumed the same at every gem level and shortened by attack speed: not checked in game."
+  },
+  {
+   "kind": "provisional",
    "class": "Ranger",
    "ascendancy": "Deadeye",
    "skill": "Arohongui's Bloodmoon",
@@ -801,23 +818,6 @@
    "engine": "2026-12-13.5",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Duelist",
-   "ascendancy": "Knight",
-   "skill": "Plasma Blast",
-   "weapon": "Crossbow",
-   "boss_dps": 3249862,
-   "clear_dps": 5477382,
-   "ehp": 69916,
-   "link": "/?b=34c92d30293e41ae912f54847793a30f",
-   "pending": false,
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "engine": "2026-12-11.6",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Far too high: built before the engine counted Plasma Blast's charge (the game's tooltip: +2.00 s added attack time). Being rebuilt."
   },
   {
    "kind": "provisional",
