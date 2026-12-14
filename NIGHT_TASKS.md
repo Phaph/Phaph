@@ -124,6 +124,8 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  17:05 UTC 12-14: baselines 2 of 15 in 3 h (Guillotine Titan 1,669,986). prov10c PAUSED (docker pause) to free its CPU;
+  a waiter unpauses it when ~/launch10/pipeline.lock goes (log ~/launch10/prov10c_pause.log).
   16:00 UTC 12-14: rel_v0.26.0b baselines 1 of 15 done in ~2 h (Skeletal Storm Mage Lich 946,403); waiter in session.
   /Phaph/ is still on 14.1 (NOT rebuilt after 14.2 went live: missed). Told Kyle; plan = rebuild /Phaph/ once 0.26.0
   is live (or on 14.2 now if he says so). Kyle asked about Greentusk (1.0 sword, endless Frenzy via Parried): PoB
