@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  16:00 UTC 12-14: rel_v0.26.0b baselines 1 of 15 done in ~2 h (Skeletal Storm Mage Lich 946,403); waiter in session.
+  /Phaph/ is still on 14.1 (NOT rebuilt after 14.2 went live: missed). Told Kyle; plan = rebuild /Phaph/ once 0.26.0
+  is live (or on 14.2 now if he says so). Kyle asked about Greentusk (1.0 sword, endless Frenzy via Parried): PoB
+  has no Greentusk item; PR #2756 adds it WITHOUT the Engage/Parried line. Offered a faked-effect test (no answer yet).
   14:05 UTC 12-14: rel_v0.26.0b SUITE GREEN (329 passed, 3 skipped, 48:05); baselines running (base10_0-2).
   ~13:20 UTC 12-14 (keepalive): KYLE'S SHOCKBURST GUIDE DONE 13:03, imported: /?b=fc382104fc274eb2b091ae23e2c4997d
   (Uber clear 217,865 / boss 161,054 vs /Phaph/ 1,335,810 / 220,992; boss gap cause not checked). Link + numbers in
