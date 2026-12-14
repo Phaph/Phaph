@@ -234,19 +234,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "8951af777cc6448c94ebabc32c96ba03",
+   "job": "3dc26ae1a5a341b28196f4176e0033a8",
    "status": "imported",
-   "link": "/?b=8951af777cc6448c94ebabc32c96ba03",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 3657647,
-   "clear_dps": 6299298,
-   "ehp": 80578,
-   "replaced_by": {
-    "job": "3dc26ae1a5a341b28196f4176e0033a8",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=3dc26ae1a5a341b28196f4176e0033a8",
+   "engine": "2026-12-14.1",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 4075945,
+   "clear_dps": 3631445,
+   "ehp": 18515,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Arohongui's Bloodmoon | Knight | Wand": {
    "spec": {
@@ -1564,7 +1561,64 @@
    "boss_dps": 527637,
    "clear_dps": 485483,
    "ehp": 152690
+  },
+  "Supercharged Slam | Titan | Two Hand Mace": {
+   "spec": {
+    "name": "Supercharged Slam Titan",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "skill": "Supercharged Slam",
+    "weapon_type": "Two Hand Mace",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "ca6be89da46549a2aaa78866540808d8",
+   "status": "running",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-14 04:51 UTC"
+  },
+  "Earthquake | Titan | One Hand Mace": {
+   "spec": {
+    "name": "Earthquake Titan",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "skill": "Earthquake",
+    "weapon_type": "One Hand Mace",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "boss_skill": "Supercharged Slam",
+    "boss_weapon_type": "Two Hand Mace",
+    "boss_weapon_subtype": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "578a2570110a40e2ae40da3be595f810",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-14 04:51 UTC"
+  },
+  "Sunder | Titan | One Hand Mace": {
+   "spec": {
+    "name": "Sunder Titan",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "skill": "Sunder",
+    "weapon_type": "One Hand Mace",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "boss_skill": "Supercharged Slam",
+    "boss_weapon_type": "Two Hand Mace",
+    "boss_weapon_subtype": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "6a7071ebb1194c1bba51ff10f27e2b8b",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-14 04:51 UTC"
   }
  },
- "updated": "2026-12-14 04:50 UTC"
+ "updated": "2026-12-14 05:00 UTC"
 }

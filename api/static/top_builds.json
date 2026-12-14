@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 04:50 UTC",
+ "updated": "2026-12-14 05:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -725,16 +725,16 @@
    "ascendancy": "Master at Arms",
    "skill": "Plasma Blast",
    "weapon": "Crossbow",
-   "boss_dps": 3657647,
-   "clear_dps": 6299298,
-   "ehp": 80578,
-   "link": "/?b=8951af777cc6448c94ebabc32c96ba03",
+   "boss_dps": 4075945,
+   "clear_dps": 3631445,
+   "ehp": 18515,
+   "link": "/?b=3dc26ae1a5a341b28196f4176e0033a8",
    "pending": false,
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "engine": "2026-12-11.6",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-14.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Far too high: built before the engine counted Plasma Blast's charge (the game's tooltip: +2.00 s added attack time). Being rebuilt."
+   "caveat": "Counts Plasma Blast's +2.00 s charge from the game's tooltip (level 14 gem); assumed the same at every gem level and shortened by attack speed: not checked in game."
   },
   {
    "kind": "provisional",
@@ -1834,6 +1834,54 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
+  },
+  {
+   "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Titan",
+   "skill": "Supercharged Slam",
+   "weapon": "Two Hand Mace",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Titan",
+   "skill": "Earthquake",
+   "weapon": "One Hand Mace",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Titan",
+   "skill": "Sunder",
+   "weapon": "One Hand Mace",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   }
  ],
  "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides are replaced as 1.0 builds are proven."
