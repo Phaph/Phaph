@@ -124,6 +124,19 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~08:15 UTC 12-14: KYLE: "Gemling Legionnaire build that uses Shockburst Shards for mapping ... upload it tomorrow;
+  can't make it clear faster than Galvanic Rounds". FOUND: 1.0 Shockburst Shards has never_shock + its Pulse (stat set
+  2) only goes off on enemies with a lightning ailment; the engine scored bolts alone, unshocked. ENGINE 2026-12-14.2
+  (813ccf6, NOT LIVE; suite running ~/xb/suite1214sb_latest.log): partners.GATED_SETS/apply_gated_sets = Galvanic
+  Rounds opener (k shots for 90% shock) per shock duration, then bolts + 1 pulse shocked; guide clear step uses it +
+  a 'Clearing routine' note; opener never gets Elemental Focus (stops ailments); runner set_part reaches a crossbow
+  ammo gem's bolts; API with_skills / helper_groups max 4. Kyle's Uber gear (PoB, engine's way): Galvanic Rounds
+  873,319 (1,026,149 vs shocked) at 10.66/s; Shockburst shocked bolts 83,232 + pulse 76,380 at 1.77/s (PoB counts 1
+  bolt + 1 pulse per use; in game several of 8 bolts can hit one big target: not modelled). So on PoB numbers Galvanic
+  out-damages Shockburst ~6x per second single target. BUILD: one-off builder prov10d (port 8006, img
+  prov10img17sb, 2 cpus 6g), job 5ae687348d3440498a24dfff3407f343 = /Phaph/ spec + clear_skill Shockburst Shards +
+  Galvanic Rounds in with_skills. prov_sync imports it; then SEND KYLE THE LINK with clear numbers vs /Phaph/ (Galvanic
+  clear 1,335,810). After: deploy 14.2 live when idle (suite green), stop prov10d.
   ~05:10 UTC 12-14 (keepalive): CHAIN DONE: 14.1 LIVE 01:08 UTC (/health checked 05:00), builders on img16. /Phaph/ on
   14.1: Uber boss 220,992 (was 213,353 on 13.5). PLASMA BLAST MaA on 14.1 (3dc26ae1): boss 3,657,647 -> 4,075,945, UP.
   Checked: the +2 s DOES apply (Uber Speed 0.39 attacks/s, was crossbow speed); the build re-specced into IGNITE (Fire
