@@ -137,6 +137,8 @@
   prov10img17sb, 2 cpus 6g), job 5ae687348d3440498a24dfff3407f343 = /Phaph/ spec + clear_skill Shockburst Shards +
   Galvanic Rounds in with_skills. prov_sync imports it; then SEND KYLE THE LINK with clear numbers vs /Phaph/ (Galvanic
   clear 1,335,810). After: deploy 14.2 live when idle (suite green), stop prov10d.
+  07:38 UTC MEMORY 1 GB free (prov10b 10.75/12 G, prov10d 5.5/6 G, prov10c 4 G): Claude Code killed my job waiter;
+  suite_latest STOPPED by hand at 21% (rerun ~/xb/suite_1214sb.sh later); prov10c cap 11g -> 6g (docker update, live).
   ~05:10 UTC 12-14 (keepalive): CHAIN DONE: 14.1 LIVE 01:08 UTC (/health checked 05:00), builders on img16. /Phaph/ on
   14.1: Uber boss 220,992 (was 213,353 on 13.5). PLASMA BLAST MaA on 14.1 (3dc26ae1): boss 3,657,647 -> 4,075,945, UP.
   Checked: the +2 s DOES apply (Uber Speed 0.39 attacks/s, was crossbow speed); the build re-specced into IGNITE (Fire
