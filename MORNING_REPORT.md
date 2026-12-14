@@ -1,42 +1,39 @@
-# Morning report: Sunday 2026-12-13 (08:00 Mazatlan)
+# Morning report: 2026-12-14
 
-## Overnight sweep
-- **No nightly sweep last night.** It was skipped on purpose: the server is busy building 1.0 guides for launch, and
-  the old-version sweep is paused until that's done (paused 12-12 by the server session).
-- The last sweep that ran (12-11, old pre-1.0 game data): **5 builds finished, 0 passed every check.** The only
-  failure on all 5 was **"too slow"** (30 to 55 minutes each). **No builds hung or timed out.**
-- The Lodestone (Breaker) queue has been waiting since 12-12 behind the 1.0 guide builders. No new Lodestone results.
-- No messages were held back overnight (the pending list was already empty).
+## In short
+- **No nightly test sweep last night.** It was skipped on purpose (12-13 and 12-14) because the 1.0 build machines are using the server during launch. The last sweep was on 12-11, on the old PoB.
+- **Your Shockburst Shards mapping build is done:** https://phaphofbuilding.com/?b=fc382104fc274eb2b091ae23e2c4997d
+  At Uber Endgame, PoB rates its clear at 217,865 vs 1,335,810 for Galvanic Rounds on /Phaph/ (about 6x lower, as you found). Boss damage is 161,054 vs 220,992. Nobody has checked why the boss numbers differ.
+- **Moving to the PoB 1.0 release:** the first try failed 1 test (shield skills lost their "needs a shield" tag). This was fixed and the run was restarted at 13:16 UTC. All tests passed at 14:05 UTC (329 passed, 3 skipped). It is now running the sample builds. It goes live only if every check passes. Until then the live site stays on the old PoB.
 
-## What the server session did (from its notes, latest 14:45 UTC today)
-- **Fixed a bug** where some builds with two auto-cast setups got no support gems at the final stage (one test build
-  went from 535,712 to 1,445,959 damage, x2.70). New engine version is ready; the notes say it deploys itself once the
-  tests pass and the site is idle. Whether it's live yet was not checked.
-- **Class pages:** Shadow is done. Its best endgame build is Duplicity Assassin (3,004,110 boss damage). Full guides
-  for Duplicity and Dagger Stab are building now. Duelist is next, then Warrior, Huntress, Ranger and Sorceress (the
-  server's own guess is about 4 hours per class).
-- **Your /Phaph/ page** is queued to rebuild on the newest engine. The server expects little change.
-- **Memory is tight:** the server ran out of memory once around 12:40 UTC (3 guides at once). Two Shadow guides
-  failed and were restarted, and one builder is stopped until the class list is done. The rule now is at most 2 guide
-  builders at a time.
+## What the server session finished (from its notes)
+- Engine 2026-12-14.2 went live at 10:01 UTC. It fixes how Shockburst Shards is scored: the extra hit only goes off on shocked enemies, so the build now opens with Galvanic Rounds to shock first.
+- Your Shockburst guide: the first run ran out of memory at 09:33. It was given more memory, resubmitted, and finished at 13:03.
+- Fixed the shield-skill bug that blocked the 1.0 release.
 
-## Looks like bugs / leads
-- **Plasma Blast** is still rated far too high (the game data doesn't include its charge time). It's kept off the
-  ranked lists until we have the number.
-- Shadow and Duelist ascendancy bonuses are only partly read by Path of Building, so those builds probably come out
-  a bit lower than they really are (that's an estimate).
-- No new Lodestone leads.
+## What it is on now
+- Running the sample builds for the PoB 1.0 release before it can go live.
+
+## Last test sweep (12-11, old PoB 0.23.1)
+- 5 builds finished, **0 passed every check**. The only problem on all 5 was "slow" (each took 31 to 55 minutes). There were no other failures.
+- No builds hung or timed out.
+- Strongest: Bonestorm Chronomancer 6,646,292 and Bonestorm Infernalist 4,644,306 (PoB numbers, old PoB).
+
+## Breaker (Lodestone) queue
+- Idle since 12-12 15:00 UTC. It was stopped by hand so the 1.0 builders could use the server. No new results and no new leads.
+
+## Things that look off
+- Shockburst vs Galvanic Rounds boss damage gap: the cause has not been checked.
+- Plasma Blast is still rated far too high in PoB. Fixing it needs the gem's charge time from the in-game tooltip.
+- Builds keep running out of memory on the server (several times on 12-13 and 12-14).
 
 ## Waiting for you
-1. **Plasma Blast tooltip:** how long it charges, and whether attack speed makes the charge faster.
-2. ~~/Phaph/ build code~~ WITHDRAWN 12-13 16:10 UTC: not needed. /Phaph/ already is BigDaddy's build on Gemling
-   Legionnaire (from the Mobalytics page you saved on 12-12); asking again was Claude's mistake.
+- Should Whetstone guides try several gear-slot orders? The server session suggests not by default, maybe later as a slower "best" option.
+- Class-weapon rule for Whetstone: show what the rule costs a player first, then decide.
 
 ## 3 most useful next steps
-1. Send the Plasma Blast tooltip numbers. That fixes a whole family of builds that are currently hidden.
-2. Send the Witchhunter build so /Phaph/ can switch over to it.
-3. Let the class builds finish (Duelist through Sorceress). After that, turn the stopped builder back on and resume
-   the paused nightly sweep on 1.0 data.
+1. Let the 1.0 release finish its sample builds and go live. Then rebuild /Phaph/ on it.
+2. Check why Shockburst's boss damage trails Galvanic Rounds.
+3. Restart the nightly sweep and the Breaker queue once launch traffic calms down, on the 1.0 PoB.
 
-Not checked this morning: I couldn't update the repo first (this session had no permission to run git pull), so the
-notes above may be a few minutes behind. I also didn't check the live site.
+Not checked by this report: git pull was blocked here, so the notes may be a few minutes out of date.
