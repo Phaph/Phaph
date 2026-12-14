@@ -318,19 +318,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "291a230dd90c44f1821afb800d266b8f",
+   "job": "abb75d460f8e4a26b030e19f0e809f26",
    "status": "imported",
-   "link": "/?b=291a230dd90c44f1821afb800d266b8f",
-   "engine": "2026-12-11.6",
-   "data": "own10: PoB dev 0.24.0 code + our export of the 1.0 game files (build 27312575), before PoB's own 1.0 data",
-   "boss_dps": 6828326,
-   "clear_dps": 7977903,
-   "ehp": 10631,
-   "replaced_by": {
-    "job": "abb75d460f8e4a26b030e19f0e809f26",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=abb75d460f8e4a26b030e19f0e809f26",
+   "engine": "2026-12-14.1",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 3210195,
+   "clear_dps": 2705635,
+   "ehp": 14517,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Arohongui's Bloodmoon | Infiltrator | Wand": {
    "spec": {
@@ -1665,5 +1662,5 @@
    "submitted": "2026-12-14 07:19 UTC"
   }
  },
- "updated": "2026-12-14 07:20 UTC"
+ "updated": "2026-12-14 07:30 UTC"
 }
