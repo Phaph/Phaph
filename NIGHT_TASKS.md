@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~13:20 UTC 12-14 (keepalive): KYLE'S SHOCKBURST GUIDE DONE 13:03, imported: /?b=fc382104fc274eb2b091ae23e2c4997d
+  (Uber clear 217,865 / boss 161,054 vs /Phaph/ 1,335,810 / 220,992; boss gap cause not checked). Link + numbers in
+  ~/routines/pending.txt (Mazatlan night); prov10d stopped. REL v0.26.0 (PoB 1.0 release) had FAILED its suite 09:14
+  (nobody had picked it up): test_weapon_options, Shield Wall lost RequiresShield. Cause: SkillType ids 7/10/21/32/33
+  have two names in PoB 1.0 and runner's id->name map kept one by pairs() order. FIX 28181df (all names listed);
+  test_generate 32 passed on pob10 (0.26.0) + latest. Release pipeline RESTARTED BY HAND as rel_v0.26.0b 13:16 UTC
+  (lock written; goes live only if every gate passes; status ~/launch10/status).
   ~13:00 UTC 12-14: fc382104 at 3 h: 6 of 7 stages done (Mid final 96,802 mapping / 96,009 boss), only Uber left.
   ~12:05 UTC 12-14 (keepalive): Kyle's Shockburst job fc382104 still running (2 h, Early/Mid re-gear done, Mid mapping
   180,098); waiter in this session. When done: prov_sync imports it -> send Kyle the link + clear vs /Phaph/, stop prov10d.
