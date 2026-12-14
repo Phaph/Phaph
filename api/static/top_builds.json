@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 11:10 UTC",
+ "updated": "2026-12-14 11:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1934,6 +1934,54 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "About 30% too high (measured on the saved build): Path of Building counted Mana Burst's flare every second (it needs full mana), Herald of Blood's explosion (only on a kill) and Gouge's Flesh Chunks without any bleeding. Being rebuilt."
+  },
+  {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Spirit Walker",
+   "skill": "Spear of Solaris",
+   "weapon": "Spear",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Thunderous Leap",
+   "weapon": "Spear",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Blood Hunt",
+   "weapon": "Spear",
+   "boss_dps": null,
+   "clear_dps": null,
+   "ehp": null,
+   "link": null,
+   "pending": true,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   }
  ],
  "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides are replaced as 1.0 builds are proven."

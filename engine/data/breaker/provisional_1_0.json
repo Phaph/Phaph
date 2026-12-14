@@ -1611,7 +1611,7 @@
    },
    "source": "Whetstone class build (provisional)",
    "job": "4aabbfaf2ae8407d9b7cea4ae819a825",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-14 08:30 UTC"
@@ -1653,7 +1653,62 @@
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10d",
    "submitted": "2026-12-14 10:00 UTC"
+  },
+  "Spear of Solaris | Spirit Walker | Spear": {
+   "spec": {
+    "name": "Spear of Solaris Spirit Walker",
+    "class": "Huntress",
+    "ascendancy": "Spirit Walker",
+    "skill": "Spear of Solaris",
+    "weapon_type": "Spear",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "54e479511b584cc1abcf5a778e43071c",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-14 11:14 UTC"
+  },
+  "Thunderous Leap | Ritualist | Spear": {
+   "spec": {
+    "name": "Thunderous Leap Ritualist",
+    "class": "Huntress",
+    "ascendancy": "Ritualist",
+    "skill": "Thunderous Leap",
+    "weapon_type": "Spear",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "b59ef2a90ee249db80c4e3e8c4594b95",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-14 11:14 UTC"
+  },
+  "Blood Hunt | Ritualist | Spear": {
+   "spec": {
+    "name": "Blood Hunt Ritualist",
+    "class": "Huntress",
+    "ascendancy": "Ritualist",
+    "skill": "Blood Hunt",
+    "weapon_type": "Spear",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "boss_skill": "Spear of Solaris",
+    "boss_weapon_type": "Spear",
+    "boss_weapon_subtype": null,
+    "clear_skill": "Thunderous Leap"
+   },
+   "source": "Whetstone class build (provisional)",
+   "job": "a01496ff0494467c8b8720aed425dcef",
+   "status": "queued",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
+   "submitted": "2026-12-14 11:14 UTC"
   }
  },
- "updated": "2026-12-14 11:10 UTC"
+ "updated": "2026-12-14 11:20 UTC"
 }
