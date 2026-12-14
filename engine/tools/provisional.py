@@ -40,6 +40,8 @@ BUILDERS = {
                 "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"),
     "prov10c": ("http://127.0.0.1:8005", "prov10c",   # 12-13: Whetstone class-weapon builds per class (~/p10c)
                 "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"),
+    "prov10d": ("http://127.0.0.1:8006", "prov10d",   # 12-14: one-off, Kyle's Shockburst Shards clear variant (engine 14.2)
+                "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"),
 }
 BUILDER = __import__("os").environ.get("PROV_BUILDER", "prov10")   # prov10b: a second one-job builder (12-12, Kyle's own build)
 PROV, PROV_CONTAINER, DATA = BUILDERS[BUILDER]

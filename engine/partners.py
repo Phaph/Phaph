@@ -269,6 +269,69 @@ def apply_exposure(p, skill: str, group: int, out: dict, fields: list[str],
     return scaled, {"setup": setup, "factor": round(f, 3), "drop_support": dropped, "why": why}
 
 
+# Ailment-gated parts (Kyle 2026-12-14, Shockburst Shards for mapping). 1.0's Shockburst Shards never shocks
+# ("never_shock" in PoB's data; GGG's 1.0 notes per a guide: "can no longer Shock"), and its Pulse part (stat set 2,
+# 1.5 m area) only goes off when a bolt hits an enemy that already has a lightning ailment. So the engine scored its
+# bolts alone, unshocked, and it lost to Galvanic Rounds every time. Players open with a shock skill: Galvanic Rounds
+# (1.0: "400% more chance to shock", per the same guide; not checked in game). One cycle per shock duration D: k opener
+# shots (enough for a 90% chance to shock), then Shockburst Shards for the rest of D on shocked enemies, bolts plus
+# one pulse per use:
+#     cycle DPS = (k x opener damage per shot + (D - k / opener speed) x (bolts + pulse, shocked)) / D
+# Conservative: one pulse per use (in game each bolt that hits a shocked enemy pulses; PoB counts one), the pulse's
+# area growth per hit count ignored, the opener's DPS is its own single-target number.
+GATED_SETS = {"Shockburst Shards": {"part": 2, "ailment": "Shock", "var": "conditionEnemyShocked",
+                                    "openers": ["Galvanic Rounds"]}}
+
+
+def apply_gated_sets(p, skill: str, group: int, out: dict, fields: list[str]) -> tuple[dict, dict | None]:
+    import math
+    rule = GATED_SETS.get(skill)
+    if not rule:
+        return out, None
+    base = _dps(out)
+    if base <= 0:
+        return out, None
+    groups = p.send("groups")["groups"]
+    opener = next((g for g in groups if g["gems"] and g["group"] != group
+                   and any(g["gems"][0].startswith(o) for o in rule["openers"])), None)
+    if not opener:
+        return out, None
+    was = (p.send("get_config", keys=[rule["var"]]).get("values") or {}).get(rule["var"])
+    try:
+        p.send("set_main", group=opener["group"])
+        rates = p.send("ailment_rates")
+        o_out = p.calc(["TotalDPS", "Speed"])
+        a = (rates.get("ailments") or {}).get(rule["ailment"]) or {}
+        c, dur, o_speed = min((a.get("chance") or 0) / 100, 1), a.get("duration") or 0, o_out.get("Speed") or 0
+        o_dps = _dps(o_out)
+        p.send("set_main", group=group)
+        p.set_config(**{rule["var"]: True})
+        bolts = _dps(p.calc(["TotalDPS", "TotalDotDPS"]))
+        r = p.send("set_part", group=group, part=rule["part"])
+        pulse = p.calc(["TotalDPS"]).get("TotalDPS") or 0
+    finally:
+        p.send("set_part", group=group, part=1)
+        p.set_config(**{rule["var"]: bool(was)})
+        p.send("set_main", group=group)
+    if c <= 0 or dur <= 0 or o_speed <= 0:
+        return out, None
+    k = 1 if c >= 1 else math.ceil(math.log(0.1) / math.log(1 - c))
+    t_open = k / o_speed
+    if t_open >= dur:
+        return out, None
+    cycle = (k * o_dps / o_speed + (dur - t_open) * (bolts + pulse)) / dur
+    if cycle <= base:
+        return out, None
+    f = cycle / base
+    scaled = {kk: (v * f if kk in DPS_FIELDS and isinstance(v, (int, float)) else v) for kk, v in out.items()}
+    label = (r.get("parts") or [None, "Pulse"])[rule["part"] - 1] if r.get("parts") else "Pulse"
+    why = (f"{opener['gems'][0]} shocks the pack first ({k} shot{'s' if k > 1 else ''} every {dur:.1f} s, "
+           f"{c * 100:.0f}% shock chance per hit); then {skill} hits Shocked enemies and its {label} goes off: "
+           f"x{f:.2f} DPS")
+    return scaled, {"setup": opener["gems"][0], "factor": round(f, 3), "shots": k, "shock_duration": round(dur, 2),
+                    "bolts_shocked": round(bolts), "pulse": round(pulse), "opener_dps": round(o_dps), "why": why}
+
+
 def apply_all(p, skill: str, group: int, out: dict, fields: list[str], supports: list[str] | None = None,
               setups: bool = True) -> tuple[dict, dict | None]:
     """Every rule above in one place (search rounds and the finished guide): a partner setup or an infusion, the
@@ -280,6 +343,9 @@ def apply_all(p, skill: str, group: int, out: dict, fields: list[str], supports:
             out, n = apply_infusion(p, skill, group, out, fields)
         if n:
             note.update(n)
+    out, gated = apply_gated_sets(p, skill, group, out, fields)
+    if gated:
+        note["gated"] = gated
     out, extra = apply_extra_sets(p, skill, group, out, fields)
     if extra:
         note["extra"] = extra
@@ -302,4 +368,6 @@ def notes_for(skill: str, note: dict | None) -> list[str]:
                      f"part in its skill dropdown).")
     if note.get("exposure"):
         lines.append(f"Boss routine: {note['exposure']['why']}.")
+    if note.get("gated"):
+        lines.append(f"Routine: {note['gated']['why']}. Fire {note['gated']['setup']} at each pack before {skill}.")
     return lines

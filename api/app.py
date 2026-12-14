@@ -40,7 +40,7 @@ from .jobs import JobStore  # noqa: E402
 
 StageKey = Literal["act1", "act2", "act34", "interludes", "early", "mid", "end"]
 # Bump when the engine's results change shape or quality, so cached builds from before are rebuilt.
-ENGINE_VERSION = "2026-12-14.1"
+ENGINE_VERSION = "2026-12-14.2"
 MAX_ACTIVE_JOBS_PER_CLIENT = int(os.environ.get("MAX_ACTIVE_JOBS_PER_CLIENT", "2"))
 # PoB processes a search runs side by side (one CPU thread each).
 GENERATE_WORKERS = int(os.environ.get("GENERATE_WORKERS", "8"))
@@ -69,10 +69,10 @@ class BuildSpec(BaseModel):
     ailment: Literal["bleed", "poison", "ignite"] | None = None   # optimise for this ailment
     goals: list[str] = Field(default_factory=list, max_length=8)  # beyond damage: goals.GOAL_LABELS
     # Skills the player asked for that boost the main skill instead of dealing damage (e.g. Charged Staff).
-    with_skills: list[str] = Field(default_factory=list, max_length=3)
+    with_skills: list[str] = Field(default_factory=list, max_length=4)
     with_types: list[str] = Field(default_factory=list, max_length=3)   # "warcry": the best one is picked
     # Skill groups kept exactly as given (a meta gem + its socketed skills, e.g. Mortar Cannon + Oil Grenade).
-    helper_groups: list[list[str]] = Field(default_factory=list, max_length=3)
+    helper_groups: list[list[str]] = Field(default_factory=list, max_length=4)
     # What the build is made around (engine/anchors.py), kept at every stage.
     anchor_unique: str | None = Field(None, max_length=80)
     anchor_keystone: str | None = Field(None, max_length=80)

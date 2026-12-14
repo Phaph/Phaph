@@ -30,7 +30,7 @@ from jewels import craft_jewels, proxy_jewel
 from weaponsets import specialise_set2
 from triggers import best_triggers, cast_on_crit, find_groups
 from generate import add_helpers, best_helper
-from partners import apply_all, notes_for
+from partners import apply_all, apply_gated_sets, notes_for
 from optimize import (CLEAR_FIELDS, MINION_AILMENT_FIELDS, MODE_CONFIG, clear_score, metric_for, optimise_supports,
                       seed_ailment, side_skill_counts, reaching_supports,
                       score_of, total_dps)
@@ -440,7 +440,7 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
         for t in triggers:
             t["mapping"] = cast_on_crit(pob, group, find_groups(pob, t["gem"])[0], mode="mapping", gem=t["gem"])
             t.pop("group", None)
-        clear, clear_dps = None, 0.0
+        clear, clear_dps, clear_notes, clear_gated = None, 0.0, [], None
         if clear_group:
             # The clear skill gets its own supports (none the main skill already uses), scored on clearing.
             pob.send("set_main", group=clear_group)
@@ -448,7 +448,13 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
             res = optimise_supports(pob, clear_group, clear_skill, slots=slots, metric=map_metric, log=quiet,
                                     )
             clear = res[0] if res else None
-            clear_dps = total_dps(pob.calc(STAT_FIELDS))
+            clear_out = pob.calc(STAT_FIELDS)
+            # An opener the clear skill needs (Galvanic Rounds shocks, then Shockburst Shards pulses: partners.py)
+            clear_out, clear_gated = apply_gated_sets(pob, clear_skill, clear_group, clear_out, STAT_FIELDS)
+            clear_dps = total_dps(clear_out)
+            if clear_gated:
+                clear_notes.append(f"Clearing routine: {clear_gated['why']}. Fire {clear_gated['setup']} at each "
+                                   f"pack before {clear_skill}.")
             pob.send("set_main", group=group)
             conditions = pob.auto_config("mapping")
         alloc = pob.send("allocated")
@@ -461,6 +467,19 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
         setups = kit_out(pob, group, spirit, utility + [{"skill": h} for h in helpers], mobility[:1], map_metric, slots,
                          used, log=quiet, skip={n for n in skip if n})
         setups += [{"skill": g[0], "role": "utility", "supports": g[1:]} for g in helper_groups]
+        if clear_gated:
+            # The opener must be able to shock: no support that stops ailments (Elemental Focus) on it.
+            texts = pob.send("gem_texts")["gems"]
+            for x in setups:
+                if x["skill"] != clear_gated["setup"]:
+                    continue
+                bad = [s for s in x["supports"] if any(t in (texts.get(s, {}).get("desc") or "").lower()
+                                                       for t in ("unable to inflict elemental ailments", "cannot inflict elemental ailments",
+                                                                "cannot shock", "unable to shock"))]
+                if bad:
+                    x["supports"] = [s for s in x["supports"] if s not in bad]
+                    gid = next(g["group"] for g in pob.send("groups")["groups"] if g["gems"] and g["gems"][0] == x["skill"])
+                    pob.try_skill(gid, [x["skill"], *x["supports"]], ["TotalDPS"], keep_main=True)
         for x in setups:
             if x["skill"] in {d["skill"] for d in defence} or x["skill"] in spare:
                 x["role"] = "defence"
@@ -533,6 +552,7 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
             guide.rating = rate(boss_dps or total_dps(stats), guide.clear, stats.get("TotalEHP") or 0)
         if notes_slots:
             guide.notes.append(notes_slots)
+        guide.notes.extend(clear_notes)
         if isinstance(lowered, dict) and lowered:
             guide.notes.append("Lower-level gems so the attributes work out: "
                                + ", ".join(f"{n} level {lv}" for n, lv in sorted(lowered.items())))

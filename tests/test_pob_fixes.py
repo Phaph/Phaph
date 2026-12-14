@@ -524,3 +524,28 @@ def test_crossbow_builds_count_as_moving(pob):
     pob.add_item("Rarity: NORMAL\nWooden Club\nWooden Club")
     pob.add_skill(["Boneshatter"])
     assert "conditionMoving" not in {a["var"] for a in pob.auto_config("bossing")}
+
+
+def test_shockburst_pulse_needs_a_shock_opener(pob):
+    """Kyle 2026-12-14: 1.0 Shockburst Shards never shocks; its Pulse (stat set 2) goes off only on shocked enemies.
+    partners.apply_gated_sets counts it only when a Galvanic Rounds group opens; set_part reaches the bolts' parts."""
+    from partners import apply_gated_sets
+    pob.new()
+    pob.set_class("Mercenary", None)
+    pob.set_level(70)
+    if "Shockburst Shards" not in {s["name"] for s in pob.send("skill_catalog")["skills"]}:
+        pytest.skip("this PoB has no Shockburst Shards")
+    pob.add_item("Rarity: NORMAL\nMakeshift Crossbow\nMakeshift Crossbow")
+    g = pob.add_skill(["Shockburst Shards"])["group"]
+    assert "Pulse" in (pob.send("set_part", group=g, part=1).get("parts") or [])
+    out = pob.calc(["TotalDPS", "Speed"])
+    assert apply_gated_sets(pob, "Shockburst Shards", g, out, ["TotalDPS"])[1] is None   # no opener: bolts only
+    pob.add_skill(["Galvanic Rounds"], main=False)
+    pob.send("set_main", group=g)
+    pob.send("set_custom_mods", text="Adds 20000 to 40000 Lightning Damage to Attacks")   # naked level 70 hits too weakly to shock
+    out = pob.calc(["TotalDPS", "Speed"])
+    scaled, note = apply_gated_sets(pob, "Shockburst Shards", g, out, ["TotalDPS"])
+    assert note and note["setup"] == "Galvanic Rounds" and note["pulse"] > 0
+    assert scaled["TotalDPS"] > out["TotalDPS"]
+    assert not (pob.send("get_config", keys=["conditionEnemyShocked"])["values"].get("conditionEnemyShocked"))
+    pob.send("set_custom_mods", text="")

@@ -1625,7 +1625,45 @@
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-14 04:51 UTC"
+  },
+  "Shockburst Shards clear (Stormblast Bolts) | Gemling Legionnaire | Crossbow": {
+   "spec": {
+    "name": "Shockburst Clear Stormblast Gemling Legionnaire",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Stormblast Bolts",
+    "weapon_type": "Crossbow",
+    "clear_skill": "Shockburst Shards",
+    "with_skills": [
+     "Galvanic Rounds",
+     "Herald of Thunder",
+     "Voltaic Mark",
+     "Emergency Reload"
+    ],
+    "helper_groups": [
+     [
+      "Projected Mirage",
+      "Explosive Shot"
+     ],
+     [
+      "Mortar Cannon",
+      "Oil Grenade",
+      "Potent Exposure"
+     ],
+     [
+      "Mana Remnants",
+      "Harmonic Remnants II"
+     ]
+    ],
+    "support_slots": 5
+   },
+   "source": "Kyle 2026-12-14: his /Phaph/ build with Shockburst Shards for mapping, Galvanic Rounds as the shock opener",
+   "job": "5ae687348d3440498a24dfff3407f343",
+   "status": "running",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10d",
+   "submitted": "2026-12-14 07:19 UTC"
   }
  },
- "updated": "2026-12-14 07:10 UTC"
+ "updated": "2026-12-14 07:19 UTC"
 }

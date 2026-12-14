@@ -1618,6 +1618,13 @@ function handlers.set_part(cmd)
 	if not g then error("no socket group " .. tostring(cmd.group)) end
 	local gem = g.gemList[cmd.gem or 1]
 	local ge = gem.gemData and gem.gemData.grantedEffect
+	-- Crossbow ammo gems ("Load Shockburst Shards"): the gem's own effect is the loading, the bolts (and their parts)
+	-- are the additional effect PoB scores as the main skill: set the part there (2026-12-14).
+	if ge and ge.skillTypes and ge.skillTypes[SkillType.CrossbowAmmoSkill] then
+		local active = g.displaySkillList and g.displaySkillList[g.mainActiveSkill or 1]
+		local ae = active and active.activeEffect
+		if ae and ae.srcInstance == gem and ae.grantedEffect then ge = ae.grantedEffect end
+	end
 	-- PoE 2 PoB: a skill's parts are stat sets, picked per granted effect (gem.statSet[id] / statSetCalcs[id])
 	if cmd.part and ge then
 		gem.statSet = gem.statSet or {}; gem.statSetCalcs = gem.statSetCalcs or {}
