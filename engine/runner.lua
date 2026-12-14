@@ -3328,8 +3328,14 @@ end
 
 -- Every castable (non-support) gem with what the build generator needs to reason about it:
 -- skill types (Attack, Spell, Minion, Persistent...), required weapon types, spirit cost, tags.
-local skillTypeName = {}
-for n, v in pairs(SkillType) do skillTypeName[v] = n end
+-- PoB 1.0 gives some ids two names (7 Damage/Hit, 10 RequiresShield/ShieldSkill, 21 MeleeSingleTarget/Strike,
+-- 32, 33). A one-name map kept whichever pairs() met last, which changed between PoB builds (0.26.0 listed
+-- Shield Wall as ShieldSkill only), so every name of an id is listed.
+local skillTypeNames = {}
+for n, v in pairs(SkillType) do
+	skillTypeNames[v] = skillTypeNames[v] or {}
+	table.insert(skillTypeNames[v], n)
+end
 
 function handlers.skill_catalog(cmd)
 	local out = {}
@@ -3338,7 +3344,7 @@ function handlers.skill_catalog(cmd)
 		if ge and not ge.support and not (gem.tags and gem.tags.support) and gem.name and gem.name ~= "" then
 			local types, weapons, tags = {}, {}, {}
 			for k in pairs(ge.skillTypes or {}) do
-				if skillTypeName[k] then table.insert(types, skillTypeName[k]) end
+				for _, n in ipairs(skillTypeNames[k] or {}) do table.insert(types, n) end
 			end
 			-- A totem gem's own effect only places the totem; what the totem does (Attack, Physical...) is in
 			-- its additional effects, so those types count too.
@@ -3347,8 +3353,9 @@ function handlers.skill_catalog(cmd)
 				for _, t in ipairs(types) do have[t] = true end
 				for _, extra in ipairs(gem.additionalGrantedEffects or {}) do
 					for k in pairs(extra.skillTypes or {}) do
-						local n = skillTypeName[k]
-						if n and not have[n] then have[n] = true; table.insert(types, n) end
+						for _, n in ipairs(skillTypeNames[k] or {}) do
+							if not have[n] then have[n] = true; table.insert(types, n) end
+						end
 					end
 				end
 			end
