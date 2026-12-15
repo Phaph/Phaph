@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  12:45 UTC 12-15: GEMLING GUIDES DONE + IMPORTED (live, curl /jobs checked): Supercharged Slam 2H Mace
+  /?b=5b9a7e769f1d4db2b04f0be5b9f506fc (factory boss 3,540,506; guide Uber stage 2,748,603), Earthquake 1H Mace
+  /?b=5eec6203ed5b4bb1bd4aaa16416cc0cb (1,571,377; 1,363,445), Rapid Shot Crossbow /?b=83a95a85cb554710b3275729077937a6
+  (1,134,979; 926,259). Plasma Blast Crossbow (factory 2,224,430) skipped as overrated. Why the guide Uber number is
+  below the factory boss number: not checked. Links in ~/routines/pending.txt (quiet hours); SEND KYLE at 15:00 UTC.
+  prov10b unpaused, prov10c restarted (restart_builder). Next: top_builds.py re-run; new-build search for
+  non-Duelist/Shadow classes.
   ~10:00 UTC 12-15: Slam guide OOM'd AGAIN (gem15g cgroup 9g: a guide runs all 7 stages at once, ~1 GB PoB each, so
   2 guides at once don't fit). redo.sh killed; ~/gem15/redo2.sh waits for gem15g (Earthquake guide) + gem15x (crossbow
   builds) to end, then ONE guide at a time (7 cpus, 11g) on ~/gem15/xb/all_pick.json = Slam + Earthquake + best
