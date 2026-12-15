@@ -220,7 +220,9 @@ def _ev(v) -> tuple:
 def _wait_prov_sync() -> None:
     """prov_sync (cron */10) loads this file, polls for minutes, then saves its copy: a write made meanwhile is lost
     (the 3 Gemling guides imported 12:45:22 UTC 12-15 vanished at its 12:45:38 save). Wait until no run is active."""
-    import subprocess, time
+    import shutil, subprocess, time
+    if not shutil.which("pgrep"):
+        return
     while subprocess.run(["pgrep", "-f", "[p]rov_sync.sh"], capture_output=True).returncode == 0:
         time.sleep(10)
 
