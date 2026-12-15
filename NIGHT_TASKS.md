@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~01:35 UTC 12-15 (keepalive): rel_v0.26.0b baselines 13 of 15 ok (shard1 done; running: 'lightning arrow with
+  heralds' since 22:13, 'highest dps build possible' since 00:00). Guess ~1-2 h more. launch_pipeline switches live
+  itself if all 15 pass. AFTER IT GOES LIVE: /Phaph/ rebuild (PROV_BUILDER=prov10b) + top_builds.py re-run; check
+  prov10c unpaused. Normal usage budget: no new heavy work started. quiet_until set to 03:45 UTC.
   ~19:05 UTC 12-14 (keepalive): rel_v0.26.0b baselines 7 done (shards 2/3/2), ~2.5 cpus each; guess ~5 h more
   (estimate from the rate). prov10c paused (waiter unpauses it), prov10b idle, 13 GB free. Nothing new started: launch
   usage override ends 12-14, so back to the normal budget. When it goes live: /Phaph/ rebuild + top_builds.py re-run.
