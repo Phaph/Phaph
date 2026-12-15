@@ -223,7 +223,19 @@ def _wait_prov_sync() -> None:
     import shutil, subprocess, time
     if not shutil.which("pgrep"):
         return
-    while subprocess.run(["pgrep", "-f", "[p]rov_sync.sh"], capture_output=True).returncode == 0:
+    import os
+    mine, pid = set(), os.getpid()      # prov_sync itself runs import-files: never wait for our own parents
+    while pid > 1:
+        mine.add(pid)
+        try:
+            pid = int(Path(f"/proc/{pid}/stat").read_text().rsplit(")", 1)[1].split()[1])
+        except (OSError, ValueError, IndexError):
+            break
+    while True:
+        r = subprocess.run(["pgrep", "-f", "[p]rov_sync.sh"], capture_output=True, text=True)
+        sync = {int(x) for x in r.stdout.split()}
+        if not sync or sync & mine:     # none running, or prov_sync is our caller (it waits for nothing: as before)
+            return
         time.sleep(10)
 
 

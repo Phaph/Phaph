@@ -423,19 +423,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "be9e689cf677461084e9c88723cdb920",
+   "job": "ba4b6610aac94c8dbfada5e7a128fdf9",
    "status": "imported",
-   "link": "/?b=be9e689cf677461084e9c88723cdb920",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "boss_dps": 2978602,
-   "clear_dps": 2932943,
-   "ehp": 31536,
-   "replaced_by": {
-    "job": "ba4b6610aac94c8dbfada5e7a128fdf9",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=ba4b6610aac94c8dbfada5e7a128fdf9",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 2063466,
+   "clear_dps": 1958272,
+   "ehp": 57895,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Galvanic Rounds | Deadeye | Crossbow": {
    "spec": {
@@ -831,19 +828,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "1387952f00f14bfd80b52b4e3164d2a7",
+   "job": "02516790bdc84d0992386a241a76cb78",
    "status": "imported",
-   "link": "/?b=1387952f00f14bfd80b52b4e3164d2a7",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 2380877,
-   "clear_dps": 1743502,
-   "ehp": 51604,
-   "replaced_by": {
-    "job": "02516790bdc84d0992386a241a76cb78",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=02516790bdc84d0992386a241a76cb78",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 1755160,
+   "clear_dps": 1573882,
+   "ehp": 32961,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Bonestorm | Amazon | Wand": {
    "spec": {
@@ -2041,5 +2035,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 18:00 UTC"
+ "updated": "2026-12-15 20:00 UTC"
 }
