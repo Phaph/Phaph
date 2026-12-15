@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~10:00 UTC 12-15: Slam guide OOM'd AGAIN (gem15g cgroup 9g: a guide runs all 7 stages at once, ~1 GB PoB each, so
+  2 guides at once don't fit). redo.sh killed; ~/gem15/redo2.sh waits for gem15g (Earthquake guide) + gem15x (crossbow
+  builds) to end, then ONE guide at a time (7 cpus, 11g) on ~/gem15/xb/all_pick.json = Slam + Earthquake + best
+  crossbow row EXCEPT Plasma Blast (crossbow search top 2: Plasma Blast, Rapid Shot; Plasma is "Far too high"), then
+  import, unpause prov10b, restart prov10c. Log ~/gem15/guides2.log ("ALL DONE"). Tell Kyle Plasma Blast was skipped.
   ~09:10 UTC 12-15 (keepalive): GEMLING GUIDES FAILED 08:56 (host OOM 08:22 UTC, BrokenPipe: paused prov10c held 8.4 GB +
   prov10b + 3 guide workers). Factory top rows (boss/clear): Supercharged Slam 2H Mace 3,540,506 / 3,039,282; Earthquake
   1H Mace 1,571,377 / 1,296,580; Bonestorm Wand 1,320,173 / 3,919,041; Rain of Arrows Bow died (PoB exited). NO crossbow
