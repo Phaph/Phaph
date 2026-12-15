@@ -124,6 +124,20 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~16:15 UTC 12-15 (keepalive): SUPERCHARGED SLAM OVERRATED ~27% (ae49dd5, engine 2026-12-15.11): PoB 0.26.0 still
+  leaves out the 1.0 release (channel_skill_end_animation_duration_override_ms: Slam 1000, Flameblast 600 = already
+  fixed 7b0d5b2; other.lua 35/83 ms skills ignored). runner now adds 1 s x weapon base APS 'stages' (same assumption
+  as Flameblast: scales with attack speed; not checked in game). Gemling Slam Uber code: hit time 1.43 -> 2.09 s, DPS
+  1,496,604 -> 1,096,158 (x0.732; the code alone, without the engine's config). Estimate: Gemling Slam boss ~2.59M,
+  still above Earthquake 1,571,377. CHAIN ~/xb/chain_1215sl.log: suite (~/xb/suite1215sl_latest.log) -> deploy if
+  green + no live jobs. ~/slam15/run.sh (log ~/slam15/run.log, 'ALL DONE'): factory --redo 'Supercharged Slam' on a
+  copy of the Gemling file -> after the suite: pause prov10b, Slam guide (6 cpus 9g), unpause, import-files.
+  STILL OVERRATED after that: Slam Titan /?b=ca6be89d (2,594,798) + Ritualist /?b=35543d84 (2,567,580): rebuild on a
+  builder image with ae49dd5 (prov10img19, like swap17); s26f copied old code at start: when it reaches Warrior /
+  Druid rows, resume with --redo 'Supercharged Slam'. ALSO FOUND: the 3 Gemling guides had vanished from
+  provisional_1_0.json at 12:45:38 (prov_sync ran past minute 5 and saved its stale copy over the 12:45:22 import;
+  the page kept them: top/by_class come from the live DB). Restored ef31037; import-files now waits for prov_sync
+  (5e36e15), restart_builder.sh too.
   16:10 UTC 12-15 (keepalive): CHECKED 'guide Uber below factory boss': NOT A GAP. Each guide's Uber stage equals its
   factory stage field for field (dps, boss_dps, code, rating: no key differs, all 3 guides). The 12:45 note compared the
   factory BOSS number (boss_dps) with the guide's MAPPING number (dps): Slam 3,540,506 boss / 2,748,603 mapping, both in
