@@ -889,19 +889,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "9d69b2b544ae4ad8a8447f030faf4c64",
+   "job": "1d4cd7ff95d242ba9adde1d5a2e1e273",
    "status": "imported",
-   "link": "/?b=9d69b2b544ae4ad8a8447f030faf4c64",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 1756459,
-   "clear_dps": 943952,
-   "ehp": 24238,
-   "replaced_by": {
-    "job": "1d4cd7ff95d242ba9adde1d5a2e1e273",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=1d4cd7ff95d242ba9adde1d5a2e1e273",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 1379083,
+   "clear_dps": 759783,
+   "ehp": 30749,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Bonestorm | Spirit Walker | Wand": {
    "spec": {
@@ -2010,5 +2007,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 23:30 UTC"
+ "updated": "2026-12-15 23:40 UTC"
 }
