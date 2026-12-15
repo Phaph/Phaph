@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 15:40 UTC",
+ "updated": "2026-12-15 15:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -772,22 +772,6 @@
   },
   {
    "kind": "provisional",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 3469319,
-   "clear_dps": 6030984,
-   "ehp": 11216,
-   "link": "/?b=9c8ebcb29ec9491e8257bb878e4fe57b",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
    "class": "Warrior",
    "ascendancy": "Warbringer",
    "skill": "Bonestorm",
@@ -1224,6 +1208,22 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.3",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1466148,
+   "clear_dps": 2528904,
+   "ehp": 14005,
+   "link": "/?b=971c4d5431b844a09abe25f9477df553",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
