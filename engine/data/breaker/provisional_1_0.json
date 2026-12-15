@@ -98,17 +98,14 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "fefa4e015b084e45bd8ef88f015ac216",
+   "job": "76a695ae3ecf40809ba60e09338c734a",
    "status": "imported",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10b",
-   "submitted": "2026-12-12 10:13 UTC",
-   "link": "/?b=fefa4e015b084e45bd8ef88f015ac216",
-   "engine": "2026-12-15.10",
-   "boss_dps": 2906222,
-   "clear_dps": 3131770,
-   "ehp": 17528,
-   "replaced_by": null
+   "link": "/?b=76a695ae3ecf40809ba60e09338c734a",
+   "engine": "2026-12-15.11",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "boss_dps": 2258347,
+   "clear_dps": 2429799,
+   "ehp": 15201
   },
   "Flame Breath | Invoker | Talisman": {
    "spec": {
@@ -1780,17 +1777,14 @@
     "offhand_type": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "15fe303ae6064d2fa49e0528a731ebe0",
+   "job": "016b13029d8748598363271084c45104",
    "status": "imported",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10c",
-   "submitted": "2026-12-14 04:51 UTC",
-   "link": "/?b=15fe303ae6064d2fa49e0528a731ebe0",
-   "engine": "2026-12-15.10",
-   "boss_dps": 2594798,
-   "clear_dps": 2736659,
-   "ehp": 88912,
-   "replaced_by": null
+   "link": "/?b=016b13029d8748598363271084c45104",
+   "engine": "2026-12-15.11",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "boss_dps": 1957722,
+   "clear_dps": 2401748,
+   "ehp": 85406
   },
   "Earthquake | Titan | One Hand Mace": {
    "spec": {
@@ -2016,5 +2010,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 22:50 UTC"
+ "updated": "2026-12-15 23:00 UTC"
 }
