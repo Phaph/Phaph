@@ -425,11 +425,11 @@
     "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)"
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
-   "job": "a3e520b0c2f74613adf3ca4d7f50e2ae",
-   "status": "failed",
+   "job": "0e4df705b47f45d197676a4ddd4bd0b2",
+   "status": "queued",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
-   "submitted": "2026-12-14 01:08 UTC"
+   "submitted": "2026-12-15 04:31 UTC"
   },
   "Arohongui's Bloodmoon | Blood Mage | Staff": {
    "spec": {
@@ -533,7 +533,11 @@
    "boss_dps": 220992,
    "clear_dps": 1335810,
    "ehp": 43226,
-   "replaced_by": null
+   "replaced_by": {
+    "job": "840fb7e9f1cd4b74a46503990e217ffb",
+    "builder": "prov10b",
+    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
+   }
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -1625,11 +1629,11 @@
     "boss_weapon_subtype": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "4aabbfaf2ae8407d9b7cea4ae819a825",
+   "job": "189bce16478e49e8af58690b38e3e90e",
    "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-14 08:30 UTC"
+   "submitted": "2026-12-15 04:31 UTC"
   },
   "Shockburst Shards clear (Stormblast Bolts) | Gemling Legionnaire | Crossbow": {
    "spec": {
@@ -1685,11 +1689,11 @@
     "offhand_type": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "54e479511b584cc1abcf5a778e43071c",
+   "job": "792104ca3278409e908c3856f0d2a22c",
    "status": "queued",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-14 11:14 UTC"
+   "submitted": "2026-12-15 04:31 UTC"
   },
   "Thunderous Leap | Ritualist | Spear": {
    "spec": {
@@ -1702,11 +1706,11 @@
     "offhand_type": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "b59ef2a90ee249db80c4e3e8c4594b95",
+   "job": "48a2da02f7c54cad9e847edfdf162fe2",
    "status": "queued",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-14 11:14 UTC"
+   "submitted": "2026-12-15 04:31 UTC"
   },
   "Blood Hunt | Ritualist | Spear": {
    "spec": {
@@ -1723,12 +1727,12 @@
     "clear_skill": "Thunderous Leap"
    },
    "source": "Whetstone class build (provisional)",
-   "job": "a01496ff0494467c8b8720aed425dcef",
+   "job": "68d42d73695d452db8c326ea3d61a52c",
    "status": "queued",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
-   "submitted": "2026-12-14 11:14 UTC"
+   "submitted": "2026-12-15 04:31 UTC"
   }
  },
- "updated": "2026-12-15 04:30 UTC"
+ "updated": "2026-12-15 04:31 UTC"
 }
