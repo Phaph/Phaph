@@ -512,7 +512,7 @@
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
    "job": "0e4df705b47f45d197676a4ddd4bd0b2",
-   "status": "queued",
+   "status": "running",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-15 04:31 UTC"
@@ -623,22 +623,18 @@
     "support_slots": 5
    },
    "source": "Kyle's league build: BigDaddy's [1.0] Mercenary Xbow (Mobalytics, Act 4-6 variant) on Gemling Legionnaire, optimised",
-   "job": "ea89db5b6dd4422abc8f64ed9490904c",
+   "job": "840fb7e9f1cd4b74a46503990e217ffb",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-12 07:51 UTC",
    "phaph": true,
-   "link": "/?b=ea89db5b6dd4422abc8f64ed9490904c",
-   "engine": "2026-12-14.1",
+   "link": "/?b=840fb7e9f1cd4b74a46503990e217ffb",
+   "engine": "2026-12-15.10",
    "boss_dps": 220992,
-   "clear_dps": 1335810,
+   "clear_dps": 1361331,
    "ehp": 43226,
-   "replaced_by": {
-    "job": "840fb7e9f1cd4b74a46503990e217ffb",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "replaced_by": null
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -2092,5 +2088,5 @@
    "submitted": "2026-12-15 04:31 UTC"
   }
  },
- "updated": "2026-12-15 06:46 UTC"
+ "updated": "2026-12-15 06:56 UTC"
 }
