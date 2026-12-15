@@ -50,6 +50,9 @@ WARD_COST = {"animus splinters", "bitter dead", "conductive runes", "detonate li
 # model Glory at all and prices them cast back to back, and no engine rule limits them yet. Left off the page.
 GLORY_UNMODELLED = {"hammer of the gods", "spear of solaris", "walking calamity", "starborn onslaught", "apocalypse",
                     "archon of chayula", "ancestral cry"}
+# Supercharged Slam's 1 s release (1.0 data) was left out of its hit time before engine 2026-12-15.11 (~20-27% too
+# high): older Slam guides are known wrong (12-15: the old Gemling guide 3,540,506 vs 2,931,059 rebuilt).
+SLAM_FIX = "2026-12-15.11"
 
 
 # Skills PoB's 1.0 export removed (catalog_diff 0.23.1 -> PoB dev d6633d64, 2026-12-11): no 1.0 build can use them.
@@ -138,6 +141,8 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
 def known_wrong(skill: str | None, engine: str | None) -> bool:
     s = (skill or "").lower()
     if s in GLORY_UNMODELLED:
+        return True
+    if s == "supercharged slam" and (not engine or _ev(engine) < _ev(SLAM_FIX)):
         return True
     return s in WARD_COST and (not engine or _ev(engine) < _ev(WARD_FIX))
 
