@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 13:40 UTC",
+ "updated": "2026-12-15 13:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -721,23 +721,6 @@
    "caveat": "Far too high: built before the engine knew only one Bloodmoon exists at a time (one impact per 1.3 s moon, not one per cast; -70% on a naked level 70 test, more with cast speed; engine 12-12.3 also let it skip its cooldown). Will be rebuilt."
   },
   {
-   "kind": "theory",
-   "link": "/?b=a6e431e7390d45f2abf42d0c9566a9b0",
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Flameblast",
-   "weapon": "Staff",
-   "boss_dps": 4370175,
-   "clear_dps": 2561583,
-   "ehp": 32431,
-   "engine": "2026-12-12.3",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 38119077
-  },
-  {
    "kind": "provisional",
    "class": "Warrior",
    "ascendancy": "Titan",
@@ -769,6 +752,23 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Counts Plasma Blast's +2.00 s charge from the game's tooltip (level 14 gem); assumed the same at every gem level and shortened by attack speed: not checked in game."
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=c52a87134ff14c648c9cbf02fe720782",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Flameblast",
+   "weapon": "Staff",
+   "boss_dps": 3973709,
+   "clear_dps": 2262125,
+   "ehp": 54744,
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 38119077
   },
   {
    "kind": "provisional",
