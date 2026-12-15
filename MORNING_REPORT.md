@@ -1,39 +1,35 @@
-# Morning report: 2026-12-14
+# Morning report: 2026-12-15
 
-## In short
-- **No nightly test sweep last night.** It was skipped on purpose (12-13 and 12-14) because the 1.0 build machines are using the server during launch. The last sweep was on 12-11, on the old PoB.
-- **Your Shockburst Shards mapping build is done:** https://phaphofbuilding.com/?b=fc382104fc274eb2b091ae23e2c4997d
-  At Uber Endgame, PoB rates its clear at 217,865 vs 1,335,810 for Galvanic Rounds on /Phaph/ (about 6x lower, as you found). Boss damage is 161,054 vs 220,992. Nobody has checked why the boss numbers differ.
-- **Moving to the PoB 1.0 release:** the first try failed 1 test (shield skills lost their "needs a shield" tag). This was fixed and the run was restarted at 13:16 UTC. All tests passed at 14:05 UTC (329 passed, 3 skipped). It is now running the sample builds. It goes live only if every check passes. Until then the live site stays on the old PoB.
+## New builds for you (held overnight)
+Three Gemling Legionnaire top builds are live on PoB 0.26.0:
+- Supercharged Slam, two-hand mace: https://phaphofbuilding.com/?b=5b9a7e769f1d4db2b04f0be5b9f506fc (search 3,540,506 boss DPS; guide's Uber stage 2,748,603)
+- Earthquake, one-hand mace: https://phaphofbuilding.com/?b=5eec6203ed5b4bb1bd4aaa16416cc0cb (1,571,377; guide 1,363,445)
+- Rapid Shot, crossbow: https://phaphofbuilding.com/?b=83a95a85cb554710b3275729077937a6 (1,134,979; guide 926,259)
+- Plasma Blast crossbow was skipped on purpose: PoB rates it far too high (it skips the charge time).
+- Not checked yet: why each guide's Uber number is lower than the search number.
 
-## What the server session finished (from its notes)
-- Engine 2026-12-14.2 went live at 10:01 UTC. It fixes how Shockburst Shards is scored: the extra hit only goes off on shocked enemies, so the build now opens with Galvanic Rounds to shock first.
-- Your Shockburst guide: the first run ran out of memory at 09:33. It was given more memory, resubmitted, and finished at 13:03.
-- Fixed the shield-skill bug that blocked the 1.0 release.
+## What the server session did overnight
+- 0.26.0 went live at 02:59 UTC (all 15 test builds passed).
+- Built and published the three Gemling guides above. Getting there took three tries because the server ran out of memory twice.
+- Started the 0.26.0 build search for 22 ascendancies (everything except Duelist, Shadow and Gemling). It is on Infernalist now. Rough guess: 2-3 hours per ascendancy, so a few days in all.
+- Now: running that search, with a memory guard that pauses it when the server gets low on memory.
 
-## What it is on now
-- Running the sample builds for the PoB 1.0 release before it can go live.
+## Checks and failures
+- No nightly A-to-Z check has run since Dec 12. It is paused while the 1.0 builders run. The last one (Dec 11, old PoB) finished 5 builds; none passed every check, and every one failed only because it was slow (30-55 minutes each).
+- Lodestone queue: idle since Dec 12. It is waiting for the builders. No new results, no hung builds, no new leads.
+- Most common failure in the last 24 hours: running out of memory. Shockburst Shards Deadeye and two Bloodmoon Wand builds (Lich, Deadeye) died this way. Other builds were stopped by restarts and have been sent again.
 
-## Last test sweep (12-11, old PoB 0.23.1)
-- 5 builds finished, **0 passed every check**. The only problem on all 5 was "slow" (each took 31 to 55 minutes). There were no other failures.
-- No builds hung or timed out.
-- Strongest: Bonestorm Chronomancer 6,646,292 and Bonestorm Infernalist 4,644,306 (PoB numbers, old PoB).
-
-## Breaker (Lodestone) queue
-- Idle since 12-12 15:00 UTC. It was stopped by hand so the 1.0 builders could use the server. No new results and no new leads.
-
-## Things that look off
-- Shockburst vs Galvanic Rounds boss damage gap: the cause has not been checked.
-- Plasma Blast is still rated far too high in PoB. Fixing it needs the gem's charge time from the in-game tooltip.
-- Builds keep running out of memory on the server (several times on 12-13 and 12-14).
+## Looks like a bug
+- Out-of-memory crashes keep happening when several builders run at once. There was another one at ~14:00 UTC today.
+- Plasma Blast still scores too high (needs its real charge time from the in-game tooltip).
+- Bloodmoon still scores too high.
 
 ## Waiting for you
-- Should Whetstone guides try several gear-slot orders? The server session suggests not by default, maybe later as a slower "best" option.
-- Class-weapon rule for Whetstone: show what the rule costs a player first, then decide.
+- Nothing new. The two old questions are still open: several slot orders in guides (Claude says not by default) and whether Whetstone should keep the class-weapon rule.
 
 ## 3 most useful next steps
-1. Let the 1.0 release finish its sample builds and go live. Then rebuild /Phaph/ on it.
-2. Check why Shockburst's boss damage trails Galvanic Rounds.
-3. Restart the nightly sweep and the Breaker queue once launch traffic calms down, on the 1.0 PoB.
+1. Look at the three Gemling builds and say whether they look right to you.
+2. Pick a fix for the memory crashes: either fewer builders at once or more memory on the server.
+3. When the 0.26.0 search gives its first results, make guides for the best builds of each ascendancy.
 
-Not checked by this report: git pull was blocked here, so the notes may be a few minutes out of date.
+Note: this check-in couldn't run `git pull` because it needed approval, so it read the files already on the server.
