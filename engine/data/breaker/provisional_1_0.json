@@ -1391,20 +1391,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "81cd3b81be284386ae26d5d7bc75d590",
+   "job": "61380827ac4e44508886d5682d153518",
    "status": "imported",
-   "link": "/?b=81cd3b81be284386ae26d5d7bc75d590",
-   "engine": "2026-12-13.4",
+   "link": "/?b=61380827ac4e44508886d5682d153518",
+   "engine": "2026-12-15.10",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "boss_dps": 3390040,
-   "clear_dps": 6443752,
-   "ehp": 10686,
-   "replaced_by": {
-    "job": "61380827ac4e44508886d5682d153518",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   },
-   "builder": "prov10b"
+   "boss_dps": 2887327,
+   "clear_dps": 5281902,
+   "ehp": 16231,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Arohongui's Bloodmoon | Gemling Legionnaire | Staff": {
    "spec": {
@@ -1444,21 +1440,17 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "20fbcde1440d4d4ca873686d4def33c6",
+   "job": "ab97b6e37fb04d1390ae2965e7a1f255",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
+   "builder": "prov10b",
    "submitted": "2026-12-13 07:50 UTC",
-   "link": "/?b=20fbcde1440d4d4ca873686d4def33c6",
-   "engine": "2026-12-13.3",
-   "boss_dps": 4219790,
-   "clear_dps": 4519223,
-   "ehp": 73821,
-   "replaced_by": {
-    "job": "ab97b6e37fb04d1390ae2965e7a1f255",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=ab97b6e37fb04d1390ae2965e7a1f255",
+   "engine": "2026-12-15.10",
+   "boss_dps": 3949317,
+   "clear_dps": 3839738,
+   "ehp": 85499,
+   "replaced_by": null
   },
   "Bonestorm | Warbringer | Wand": {
    "spec": {
@@ -2004,5 +1996,5 @@
    "submitted": "2026-12-15 12:46 UTC"
   }
  },
- "updated": "2026-12-15 14:40 UTC"
+ "updated": "2026-12-15 14:50 UTC"
 }
