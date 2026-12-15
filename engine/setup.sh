@@ -8,7 +8,7 @@ mkdir -p vendor && cd vendor
 POB_REPO=https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git
 # Pinned so a rebuild never changes the engine by surprise. Move to a new PoB (e.g. 1.0) by changing this line,
 # testing on staging first (LAUNCH_1.0.md). POB_REF=dev builds whatever is newest.
-POB_REF=${POB_REF:-868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9}   # PoB dev 2026-12-12 23:15 UTC: unfinished 1.0 (no release yet); Kyle 12-12: site uses the most accurate numbers
+POB_REF=${POB_REF:-3d6df1a6600976d50131baa5698e606f31e51db5}   # PoB 0.26.0 (1.0), switched 2026-12-15 by launch_pipeline
 # PoB uses compound assignment (a += 1), which needs this LuaJIT commit or newer.
 LUAJIT_REF=2460b3ff93a1c955de3d62cfc825de7d68dc272e
 

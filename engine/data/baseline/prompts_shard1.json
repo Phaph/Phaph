@@ -1,0 +1,117 @@
+{
+ "pob_version": "0.26.0",
+ "results": {
+  "lightning minion build": {
+   "prompt": "lightning minion build",
+   "read_as": [
+    "Damage: lightning",
+    "Kind: minion"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Skeletal Storm Mage",
+   "ascendancy": "Lich",
+   "weapon": "Sceptre",
+   "seconds": 3606,
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Lightning Mastery",
+    "Sniper's Mark + Uhtred's Exodus",
+    "Transience + Atmospheric Mana, Clarity II",
+    "Dreamer's Path + Chaos Mastery, Cooldown Recovery II, Uhtred's Rite"
+   ],
+   "focus": {},
+   "total_dps": 946403,
+   "off_theme": []
+  },
+  "poison bow build": {
+   "prompt": "poison bow build",
+   "read_as": [
+    "Ailment: poison",
+    "Weapon: Bow"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Perfect Squall",
+   "ascendancy": "Assassin",
+   "weapon": "Bow",
+   "seconds": 7314,
+   "setups": [
+    "Wind Dancer + Clarity I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Time of Need + Second Wind III, Cooldown Recovery II",
+    "Despair + Dialla's Desire, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex"
+   ],
+   "ailment": "poison",
+   "ailment_share": 0.806,
+   "focus": {},
+   "total_dps": 298168,
+   "off_theme": []
+  },
+  "two hand mace slam warrior": {
+   "prompt": "two hand mace slam warrior",
+   "read_as": [
+    "Class: Warrior",
+    "Kind: slam",
+    "Weapon: Two Hand Mace"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Supercharged Slam",
+   "ascendancy": "Titan",
+   "weapon": "Two Hand Mace",
+   "seconds": 4952,
+   "setups": [
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Cannibalism I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Elemental Weakness + Heightened Curse, Cold Mastery, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery"
+   ],
+   "focus": {},
+   "total_dps": 2198138,
+   "off_theme": []
+  },
+  "warcry build": {
+   "prompt": "warcry build",
+   "read_as": [
+    "With: best warcry"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Infernalist",
+   "weapon": "Wand",
+   "seconds": 10894,
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Infernal Cry + Corrupting Cry II, Enraged Warcry II, Echoing Cry, Exposing Cry, Ice Bite II",
+    "Demon Form + "
+   ],
+   "focus": {},
+   "total_dps": 1053930,
+   "off_theme": []
+  },
+  "minion build for a new player": {
+   "prompt": "minion build for a new player",
+   "read_as": [
+    "Kind: minion"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Wolf Pack",
+   "ascendancy": "Lich",
+   "weapon": "Sceptre",
+   "seconds": 9770,
+   "setups": [
+    "Skeletal Brute + Bone Shrapnel, Chaos Attunement, Brutality II, Poison II, Bleed III",
+    "Ravenous Swarm + Bone Shrapnel, Concentrated Area, Chaos Attunement, Brutality II, Pinpoint Critical",
+    "Despair + Dialla's Desire, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Sniper's Mark + Uhtred's Exodus"
+   ],
+   "focus": {},
+   "total_dps": 2042433,
+   "off_theme": []
+  }
+ },
+ "updated": "2026-12-15 00:14"
+}

@@ -1,0 +1,368 @@
+{
+ "pob_version": "0.26.0",
+ "results": {
+  "crossbow crit bleed build": {
+   "prompt": "crossbow crit bleed build",
+   "read_as": [
+    "Focus: Critical hits (crit chance)",
+    "Ailment: bleed",
+    "Weapon: Crossbow"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Guillotine",
+   "ascendancy": "Titan",
+   "weapon": "Crossbow",
+   "seconds": 7116,
+   "setups": [
+    "Wind Dancer + Clarity I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Time of Need + Second Wind III, Cooldown Recovery II",
+    "Sniper's Mark + Uhtred's Exodus"
+   ],
+   "ailment": "bleed",
+   "ailment_share": 0.88,
+   "focus": {
+    "crit": {
+     "value": 21.2,
+     "target": 40
+    }
+   },
+   "total_dps": 1094819,
+   "off_theme": [
+    "Off theme: Critical hits (crit chance) is 21%; a build built on it should reach 40%."
+   ]
+  },
+  "cast on crit fire spells": {
+   "prompt": "cast on crit fire spells",
+   "read_as": [
+    "With: Cast on Critical",
+    "Damage: fire",
+    "Kind: spell"
+   ],
+   "unused": [],
+   "relaxed": [
+    "Cast on Critical is kept with the main spell socketed in it. How often it triggers isn't modelled yet, so the damage shown is the spell cast normally."
+   ],
+   "skill": "Candlemaker's Incinerate",
+   "ascendancy": "Infernalist",
+   "weapon": "Staff",
+   "seconds": 7077,
+   "setups": [
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Lightning Mastery",
+    "Demon Form + ",
+    "Pyromantic Pact + Fire Mastery, Atziri's Communion"
+   ],
+   "focus": {},
+   "total_dps": 1463285,
+   "off_theme": []
+  },
+  "cold spell build": {
+   "prompt": "cold spell build",
+   "read_as": [
+    "Damage: cold",
+    "Kind: spell"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Arohongui's Bloodmoon",
+   "ascendancy": "Infernalist",
+   "weapon": "Staff",
+   "seconds": 7184,
+   "setups": [
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Lightning Mastery",
+    "Demon Form + ",
+    "Pyromantic Pact + Fire Mastery, Atmospheric Mana, Cannibalism II, Clarity II, Precision II"
+   ],
+   "focus": {},
+   "total_dps": 2610971,
+   "off_theme": []
+  },
+  "chaos damage over time witch": {
+   "prompt": "chaos damage over time witch",
+   "read_as": [
+    "Class: Witch",
+    "Damage: chaos",
+    "Kind: dot"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Essence Drain",
+   "ascendancy": "Infernalist",
+   "weapon": "Staff",
+   "seconds": 4296,
+   "setups": [
+    "Archmage + Lightning Mastery",
+    "Despair + Dialla's Desire, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Sniper's Mark + Uhtred's Exodus",
+    "Demon Form + "
+   ],
+   "focus": {},
+   "total_dps": 1127436,
+   "off_theme": []
+  },
+  "lightning arrow with heralds": {
+   "prompt": "lightning arrow with heralds",
+   "read_as": [
+    "Skill: Lightning Arrow",
+    "With: best herald"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Lightning Arrow",
+   "ascendancy": "Pathfinder",
+   "weapon": "Bow",
+   "seconds": 15906,
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Lightning Mastery",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Herald of Ash + ",
+    "Bow Shot + "
+   ],
+   "focus": {},
+   "total_dps": 201273,
+   "off_theme": []
+  },
+  "lightning minion build": {
+   "prompt": "lightning minion build",
+   "read_as": [
+    "Damage: lightning",
+    "Kind: minion"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Skeletal Storm Mage",
+   "ascendancy": "Lich",
+   "weapon": "Sceptre",
+   "seconds": 3606,
+   "setups": [
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Lightning Mastery",
+    "Sniper's Mark + Uhtred's Exodus",
+    "Transience + Atmospheric Mana, Clarity II",
+    "Dreamer's Path + Chaos Mastery, Cooldown Recovery II, Uhtred's Rite"
+   ],
+   "focus": {},
+   "total_dps": 946403,
+   "off_theme": []
+  },
+  "poison bow build": {
+   "prompt": "poison bow build",
+   "read_as": [
+    "Ailment: poison",
+    "Weapon: Bow"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Perfect Squall",
+   "ascendancy": "Assassin",
+   "weapon": "Bow",
+   "seconds": 7314,
+   "setups": [
+    "Wind Dancer + Clarity I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Time of Need + Second Wind III, Cooldown Recovery II",
+    "Despair + Dialla's Desire, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex"
+   ],
+   "ailment": "poison",
+   "ailment_share": 0.806,
+   "focus": {},
+   "total_dps": 298168,
+   "off_theme": []
+  },
+  "two hand mace slam warrior": {
+   "prompt": "two hand mace slam warrior",
+   "read_as": [
+    "Class: Warrior",
+    "Kind: slam",
+    "Weapon: Two Hand Mace"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Supercharged Slam",
+   "ascendancy": "Titan",
+   "weapon": "Two Hand Mace",
+   "seconds": 4952,
+   "setups": [
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Cannibalism I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Elemental Weakness + Heightened Curse, Cold Mastery, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery"
+   ],
+   "focus": {},
+   "total_dps": 2198138,
+   "off_theme": []
+  },
+  "warcry build": {
+   "prompt": "warcry build",
+   "read_as": [
+    "With: best warcry"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Infernalist",
+   "weapon": "Wand",
+   "seconds": 10894,
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Infernal Cry + Corrupting Cry II, Enraged Warcry II, Echoing Cry, Exposing Cry, Ice Bite II",
+    "Demon Form + "
+   ],
+   "focus": {},
+   "total_dps": 1053930,
+   "off_theme": []
+  },
+  "minion build for a new player": {
+   "prompt": "minion build for a new player",
+   "read_as": [
+    "Kind: minion"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Wolf Pack",
+   "ascendancy": "Lich",
+   "weapon": "Sceptre",
+   "seconds": 9770,
+   "setups": [
+    "Skeletal Brute + Bone Shrapnel, Chaos Attunement, Brutality II, Poison II, Bleed III",
+    "Ravenous Swarm + Bone Shrapnel, Concentrated Area, Chaos Attunement, Brutality II, Pinpoint Critical",
+    "Despair + Dialla's Desire, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Sniper's Mark + Uhtred's Exodus"
+   ],
+   "focus": {},
+   "total_dps": 2042433,
+   "off_theme": []
+  },
+  "dagger bleed build": {
+   "prompt": "dagger bleed build",
+   "read_as": [
+    "Ailment: bleed",
+    "Weapon: Dagger"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Guillotine",
+   "ascendancy": "Titan",
+   "weapon": "Dagger",
+   "seconds": 8050,
+   "setups": [
+    "Wind Dancer + Clarity I",
+    "Ghost Dance + Second Wind III, Cooldown Recovery II",
+    "Time of Need + Second Wind III, Cooldown Recovery II",
+    "Sniper's Mark + Uhtred's Exodus"
+   ],
+   "ailment": "bleed",
+   "ailment_share": 0.892,
+   "focus": {},
+   "total_dps": 1669986,
+   "off_theme": []
+  },
+  "tanky ignite build": {
+   "prompt": "tanky ignite build",
+   "read_as": [
+    "Goal: tanky",
+    "Ailment: ignite"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Tear Through Reality",
+   "ascendancy": "Master at Arms",
+   "weapon": "One Hand Sword",
+   "seconds": 4680,
+   "setups": [
+    "Elemental Conflux + Dialla's Desire, Cold Mastery, Clarity II",
+    "Wind Dancer + ",
+    "Elemental Weakness + Cold Mastery, Heightened Curse, Burning Inscription, Cursed Ground, Decaying Hex",
+    "Sniper's Mark + Uhtred's Exodus"
+   ],
+   "ailment": "ignite",
+   "ailment_share": 0.896,
+   "focus": {},
+   "total_dps": 1132221,
+   "off_theme": []
+  },
+  "spear attack speed build": {
+   "prompt": "spear attack speed build",
+   "read_as": [
+    "Focus: Attack / cast speed",
+    "Weapon: Spear"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Blood Hunt",
+   "ascendancy": "Assassin",
+   "weapon": "Spear",
+   "seconds": 11202,
+   "setups": [
+    "Arcane Parry + Uhtred's Exodus",
+    "Voltaic Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Lightning Mastery",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Spear Throw + Phasing, Spectral Staggershot, Caltrops, Heightened Charges, Perpetual Charge"
+   ],
+   "focus": {
+    "speed": {
+     "value": 4.2,
+     "target": null
+    }
+   },
+   "total_dps": 1260349,
+   "off_theme": []
+  },
+  "block energy shield build": {
+   "prompt": "block energy shield build",
+   "read_as": [
+    "Focus: Energy shield",
+    "Focus: Block chance"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Infernalist",
+   "weapon": "Wand",
+   "seconds": 8159,
+   "setups": [
+    "Sniper's Mark + Uhtred's Exodus",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Raise Shield + Styrn's Ferocity, Styrn's Mountain, Vanguard II, Burgeon II, Deadly Resolve",
+    "Demon Form + "
+   ],
+   "focus": {
+    "es": {
+     "value": 9599,
+     "target": 1000
+    },
+    "block": {
+     "value": 32,
+     "target": 30
+    }
+   },
+   "total_dps": 1194132,
+   "off_theme": []
+  },
+  "highest dps build possible": {
+   "prompt": "highest dps build possible",
+   "read_as": [
+    "Deep search: every skill gets a fair chance",
+    "Focus: bossing (raw damage)"
+   ],
+   "unused": [],
+   "relaxed": [],
+   "skill": "Bonestorm",
+   "ascendancy": "Infernalist",
+   "weapon": "Wand",
+   "seconds": 14279,
+   "setups": [
+    "Sniper's Mark + Breachlord's Rift, Dialla's Desire, Charged Mark, Mark for Death II, Mark of Siphoning II",
+    "Freezing Mark + Charged Mark, Mark for Death II, Mark of Siphoning II, Eternal Mark, Cold Mastery",
+    "Demon Form + ",
+    "Pyromantic Pact + Fire Mastery, Atmospheric Mana, Clarity II"
+   ],
+   "focus": {},
+   "total_dps": 5655802,
+   "off_theme": []
+  }
+ }
+}
