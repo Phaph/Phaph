@@ -1990,7 +1990,67 @@
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-15 12:46 UTC"
+  },
+  "Earthquake | Gemling Legionnaire | One Hand Mace": {
+   "spec": {
+    "name": "Earthquake Gemling Legionnaire",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Earthquake",
+    "weapon_type": "One Hand Mace",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "5eec6203ed5b4bb1bd4aaa16416cc0cb",
+   "status": "imported",
+   "link": "/?b=5eec6203ed5b4bb1bd4aaa16416cc0cb",
+   "engine": "2026-12-15.10",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
+   "boss_dps": 1571377,
+   "clear_dps": 1296580,
+   "ehp": 31371
+  },
+  "Rapid Shot | Gemling Legionnaire | Crossbow": {
+   "spec": {
+    "name": "Rapid Shot Gemling Legionnaire",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Rapid Shot",
+    "weapon_type": "Crossbow",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "83a95a85cb554710b3275729077937a6",
+   "status": "imported",
+   "link": "/?b=83a95a85cb554710b3275729077937a6",
+   "engine": "2026-12-15.10",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
+   "boss_dps": 1134979,
+   "clear_dps": 1604328,
+   "ehp": 32642
+  },
+  "Supercharged Slam | Gemling Legionnaire | Two Hand Mace": {
+   "spec": {
+    "name": "Supercharged Slam Gemling Legionnaire",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Supercharged Slam",
+    "weapon_type": "Two Hand Mace",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "5b9a7e769f1d4db2b04f0be5b9f506fc",
+   "status": "imported",
+   "link": "/?b=5b9a7e769f1d4db2b04f0be5b9f506fc",
+   "engine": "2026-12-15.10",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
+   "boss_dps": 3540506,
+   "clear_dps": 3039282,
+   "ehp": 24312
   }
  },
- "updated": "2026-12-15 16:00 UTC"
+ "updated": "2026-12-15 16:06 UTC"
 }
