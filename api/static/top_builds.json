@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 20:01 UTC",
+ "updated": "2026-12-15 20:04 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -155,23 +155,6 @@
   },
   {
    "kind": "guide",
-   "link": "/?b=5b9a7e769f1d4db2b04f0be5b9f506fc",
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Supercharged Slam",
-   "weapon": "Two Hand Mace",
-   "boss_dps": 3540506,
-   "clear_dps": 3039282,
-   "ehp": 24312,
-   "boss_skill": null,
-   "engine": "2026-12-15.10",
-   "data": "1.0.provisional",
-   "tested": "PoB through our engine; not tested in game",
-   "old": false,
-   "lodestone": true
-  },
-  {
-   "kind": "guide",
    "link": "/?b=61022ae8878d4295a5297483e1f7eead",
    "class": "Monk",
    "ascendancy": "Invoker",
@@ -217,6 +200,23 @@
    "boss_skill": "Hexblast",
    "engine": "2026-11-18.4",
    "data": "0.5 (pre-1.0)",
+   "tested": "PoB through our engine; not tested in game",
+   "old": false,
+   "lodestone": false
+  },
+  {
+   "kind": "guide",
+   "link": "/?b=92011a0fcecb400c9b6f64b15bf61167",
+   "class": "Shadow",
+   "ascendancy": "Assassin",
+   "skill": "Duplicity",
+   "weapon": "Dagger",
+   "boss_dps": 3004110,
+   "clear_dps": 2052822,
+   "ehp": 27347,
+   "boss_skill": null,
+   "engine": "2026-12-13.4",
+   "data": "1.0.provisional",
    "tested": "PoB through our engine; not tested in game",
    "old": false,
    "lodestone": false
@@ -404,23 +404,6 @@
   "Warrior": [
    {
     "kind": "guide",
-    "link": "/?b=ca6be89da46549a2aaa78866540808d8",
-    "class": "Warrior",
-    "ascendancy": "Titan",
-    "skill": "Supercharged Slam",
-    "weapon": "Two Hand Mace",
-    "boss_dps": 2594798,
-    "clear_dps": 2736659,
-    "ehp": 88912,
-    "boss_skill": null,
-    "engine": "2026-12-14.1",
-    "data": "1.0.provisional",
-    "tested": "PoB through our engine; not tested in game",
-    "old": false,
-    "lodestone": false
-   },
-   {
-    "kind": "guide",
     "link": "/?b=189bce16478e49e8af58690b38e3e90e",
     "class": "Warrior",
     "ascendancy": "Titan",
@@ -511,16 +494,16 @@
   "Mercenary": [
    {
     "kind": "guide",
-    "link": "/?b=5b9a7e769f1d4db2b04f0be5b9f506fc",
+    "link": "/?b=46a8735289e548aba874190af56d1348",
     "class": "Mercenary",
     "ascendancy": "Gemling Legionnaire",
     "skill": "Supercharged Slam",
     "weapon": "Two Hand Mace",
-    "boss_dps": 3540506,
-    "clear_dps": 3039282,
+    "boss_dps": 2931059,
+    "clear_dps": 3149002,
     "ehp": 24312,
     "boss_skill": null,
-    "engine": "2026-12-15.10",
+    "engine": "2026-12-15.11",
     "data": "1.0.provisional",
     "tested": "PoB through our engine; not tested in game",
     "old": false,
@@ -884,8 +867,7 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
-   "kind": "theory",
-   "link": "/?b=35543d84fede481b8c680b5b9c991d2b",
+   "kind": "provisional",
    "class": "Huntress",
    "ascendancy": "Ritualist",
    "skill": "Supercharged Slam",
@@ -893,12 +875,12 @@
    "boss_dps": 2567580,
    "clear_dps": 3047890,
    "ehp": 19688,
-   "engine": "2026-12-13.1",
-   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "link": "/?b=35543d84fede481b8c680b5b9c991d2b",
    "pending": false,
+   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-13.1",
    "provisional": true,
-   "search_boss_dps": 6423936
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
@@ -1060,6 +1042,20 @@
    "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "theory",
+   "link": null,
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Shield Wall",
+   "weapon": "Spear",
+   "boss_dps": 2022976,
+   "clear_dps": 1830447,
+   "ehp": null,
+   "engine": "Lodestone finalists, deep search",
+   "data": "0.5 data patched with the 1.0 notes (provisional)",
+   "tested": "UNTESTED theory: no real 1.0 PoB yet, no guide yet"
   },
   {
    "kind": "provisional",
