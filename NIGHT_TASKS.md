@@ -124,6 +124,20 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~06:30 UTC 12-15 KYLE: move everything to 0.26.0 (PoB notes read: v0.26.0 2026-12-14, dev ahead 0; asc lines still
+  partial: Assassin 13/28, Infiltrator 17/42, Knight 18/32, MaA 30/86, Martial Artist 12/27, Spirit Walker 18/35).
+  KYLE: Duelist / Shadow LATER (nobody plays them; wait for a PoB that reads them) -> OP builds for the other classes.
+  PRIORITY (Kyle, due ~15:00 UTC = 8 am his time): highest-DPS GEMLING LEGIONNAIRE builds: top 2 any weapon + best
+  crossbow, as guide pages. RUNNING: ~/gem15/run.sh (factory --only 'Gemling Legionnaire' --top 4 --builds 4 --deep,
+  img18, 4 cpus -> ~/gem15/out/gemling_026.json, log ~/gem15/run.log); prov10c PAUSED for CPU. Chain ~/gem15/after.sh:
+  picks top 2 by boss + best Crossbow row (~/gem15/pick.log; IF NO CROSSBOW ROW: run a crossbow Gemling search by hand),
+  local-guides on 6 cpus -> ~/gem15/guides, import-files, then ~/p10b/restart_builder.sh prov10c. SEND KYLE THE 3 LINKS.
+  Rebuild queue: all 75 saved guides resubmitted on 0.26.0 strongest first (~/p10b/rebuild_all.py). Builders hold
+  their queue in memory (no cancel), so Duelist/Shadow rebuilds drop by restart: ~/p10b/after_phaph17.sh restarts
+  prov10b when /Phaph/ 840fb7e9 ends, then ~/p10b/resub_nosd.py (held = old guide stays). LESSON: provisional.py edits
+  race prov_sync (cron */10 loads, polls ~2 min, saves): write only at minute%10 in 3..6 (restart_builder.sh does).
+  Morning: send Kyle top-builds state + Gemling links; then new-build search (factory) for non-Duelist/Shadow classes.
+  Low priority: Shockburst Shards / Galvanic Rounds build(s) (Galvanic Shards removed in 1.0; Galvanic Rounds exists).
   ~04:35 UTC 12-15 (keepalive): 0.26.0 LIVE 02:59 UTC (engine 2026-12-15.10, /health checked; all 15 baselines ok).
   ~/p10b/swap17.sh: prov10b + prov10c on prov10img18 (= latest, PoB 0.26.0); /Phaph/ rebuild job 840fb7e9 on prov10b
   (old guide stays until done, guess ~3 h); prov10c's Sunder + 3 Spear jobs and the failed Shockburst Shards Deadeye
