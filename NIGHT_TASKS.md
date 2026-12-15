@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  13:35 UTC 12-15 (keepalive): top_builds already re-run by prov_sync (Slam Gemling in the top 10). FACTORY 0.26.0
+  STARTED: ~/s26/f26.sh (container s26f, 22 ascendancies = all but Duelist / Shadow / Gemling, top 2, deep, 2 cpus,
+  5g, 1 build at a time) -> ~/s26/out/factory_026.json, log ~/s26/f26.log; resumable. Guess: days at 2 cpus (~2-3 h per
+  ascendancy). Memory guard now ~/p10b/guard26.sh (pauses s26f below 1.2 GB). prov10c classes.py: Ranger generate
+  cc69368f queued, then Sorceress (Shadow/Duelist/Warrior/Huntress done). Then: guides for the factory's best rows.
   12:45 UTC 12-15: GEMLING GUIDES DONE + IMPORTED (live, curl /jobs checked): Supercharged Slam 2H Mace
   /?b=5b9a7e769f1d4db2b04f0be5b9f506fc (factory boss 3,540,506; guide Uber stage 2,748,603), Earthquake 1H Mace
   /?b=5eec6203ed5b4bb1bd4aaa16416cc0cb (1,571,377; 1,363,445), Rapid Shot Crossbow /?b=83a95a85cb554710b3275729077937a6
