@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~23:00 UTC 12-15 (keepalive): SLAM GUIDES ON .11 IMPORTED + SENT (ntfy 22:56): Titan /?b=016b13029d8748598363271084c45104
+  boss 1,957,722 (was 2,594,798), Ritualist /?b=76a695ae3ecf40809ba60e09338c734a boss 2,258,347 (was 2,567,580);
+  both /jobs return 200. Slam rebuild work DONE. Still running: s26f factory (Blood Mage), prov10b/prov10c queues.
+  Next when s26f has rows: guides for its best rows (one at a time, GUIDE_STAGE_WORKERS=2, 5g).
   ~22:35 UTC 12-15 (keepalive): ~/slam15/others.sh: Titan Slam guide DONE 21:30 (5376 s), Uber boss 1,957,722 (old
   /?b=ca6be89d said 2,594,798: x0.75, matches the ~27% estimate); Ritualist Slam building (guess done ~23:00), then
   import-files (both) -> SEND KYLE the 2 new links (old Titan/Ritualist Slam guides were overrated). s26f factory:
