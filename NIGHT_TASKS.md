@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~20:10 UTC 12-15 (keepalive): MY BUG FIXED: 5e36e15's prov_sync wait deadlocked prov_sync itself (it runs import-files)
+  -> no sync 16:10-20:00 UTC, 24 hung runs (killed). 93da879: prov_sync's own import never waits. prov_sync ran OK
+  by hand 20:01 + 20:04. GEMLING SLAM GUIDE on .11 IMPORTED: /?b=46a8735289e548aba874190af56d1348 boss 2,931,059 (ntfy
+  sent to Kyle 20:05). top_builds: Slam guides before .11 = known wrong (9132f32), off the ranked lists. Running:
+  ~/slam15/others.sh (Titan + Ritualist Slam, 2 stages at a time, started 20:01; log ~/slam15/others.log).
   ~18:25 UTC 12-15 (keepalive): ENGINE 2026-12-15.11 LIVE 17:01 UTC (suite 329 passed / 4 skipped; /health checked).
   Slam Gemling factory redo: boss 2,931,059 / clear 3,149,002 (was 3,540,506; my 2.59M ratio estimate was low: the
   redo re-optimises). Redo container stopped after the Slam row (it went on to retry Rain of Arrows: not needed).
