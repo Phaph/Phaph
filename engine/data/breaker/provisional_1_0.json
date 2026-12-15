@@ -98,21 +98,17 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "35543d84fede481b8c680b5b9c991d2b",
+   "job": "fefa4e015b084e45bd8ef88f015ac216",
    "status": "imported",
-   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10b",
    "submitted": "2026-12-12 10:13 UTC",
-   "link": "/?b=35543d84fede481b8c680b5b9c991d2b",
-   "engine": "2026-12-13.1",
-   "boss_dps": 2567580,
-   "clear_dps": 3047890,
-   "ehp": 19688,
-   "replaced_by": {
-    "job": "fefa4e015b084e45bd8ef88f015ac216",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=fefa4e015b084e45bd8ef88f015ac216",
+   "engine": "2026-12-15.10",
+   "boss_dps": 2906222,
+   "clear_dps": 3131770,
+   "ehp": 17528,
+   "replaced_by": null
   },
   "Flame Breath | Invoker | Talisman": {
    "spec": {
@@ -2027,5 +2023,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 21:10 UTC"
+ "updated": "2026-12-15 21:20 UTC"
 }

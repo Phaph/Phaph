@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 21:10 UTC",
+ "updated": "2026-12-15 21:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -820,6 +820,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Huntress",
+   "ascendancy": "Ritualist",
+   "skill": "Supercharged Slam",
+   "weapon": "Two Hand Mace",
+   "boss_dps": 2906222,
+   "clear_dps": 3131770,
+   "ehp": 17528,
+   "link": "/?b=fefa4e015b084e45bd8ef88f015ac216",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Warrior",
    "ascendancy": "Titan",
    "skill": "Bonestorm",
@@ -863,22 +879,6 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-15.10",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Huntress",
-   "ascendancy": "Ritualist",
-   "skill": "Supercharged Slam",
-   "weapon": "Two Hand Mace",
-   "boss_dps": 2567580,
-   "clear_dps": 3047890,
-   "ehp": 19688,
-   "link": "/?b=35543d84fede481b8c680b5b9c991d2b",
-   "pending": false,
-   "data": "PoB dev 76a451c4 (PoB's 1.0 export + its fixes to 2026-12-12 09:00 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
