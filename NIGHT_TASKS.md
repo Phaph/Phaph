@@ -124,6 +124,14 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~18:25 UTC 12-15 (keepalive): ENGINE 2026-12-15.11 LIVE 17:01 UTC (suite 329 passed / 4 skipped; /health checked).
+  Slam Gemling factory redo: boss 2,931,059 / clear 3,149,002 (was 3,540,506; my 2.59M ratio estimate was low: the
+  redo re-optimises). Redo container stopped after the Slam row (it went on to retry Rain of Arrows: not needed).
+  Memory tight (builders ~7.5 GB each, all live jobs, no leak), so guides now run with GUIDE_STAGE_WORKERS=2 (new env,
+  f0a59af; default unchanged) at 5g: ~/slam15/guide.sh (Gemling Slam, waits for 5 GB free; log ~/slam15/run.log
+  'ALL DONE') then ~/slam15/others.sh (Titan + Ritualist Slam from scratch; log ~/slam15/others.log 'ALL DONE'); both
+  import-files. Builders stay on img18 (.10): only Slam differs in .11, and imports never swap in an older engine.
+  restart_builder.sh still names img18: tag latest as prov10img19 before its next use. SEND KYLE the new Slam link.
   ~16:15 UTC 12-15 (keepalive): SUPERCHARGED SLAM OVERRATED ~27% (ae49dd5, engine 2026-12-15.11): PoB 0.26.0 still
   leaves out the 1.0 release (channel_skill_end_animation_duration_override_ms: Slam 1000, Flameblast 600 = already
   fixed 7b0d5b2; other.lua 35/83 ms skills ignored). runner now adds 1 s x weapon base APS 'stages' (same assumption
