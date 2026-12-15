@@ -124,6 +124,13 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~09:10 UTC 12-15 (keepalive): GEMLING GUIDES FAILED 08:56 (host OOM 08:22 UTC, BrokenPipe: paused prov10c held 8.4 GB +
+  prov10b + 3 guide workers). Factory top rows (boss/clear): Supercharged Slam 2H Mace 3,540,506 / 3,039,282; Earthquake
+  1H Mace 1,571,377 / 1,296,580; Bonestorm Wand 1,320,173 / 3,919,041; Rain of Arrows Bow died (PoB exited). NO crossbow
+  row in the top 4. REDO ~/gem15/redo.sh: prov10c STOPPED (restart_builder recreates it at the end), prov10b PAUSED;
+  mace guides -> ~/gem15/guides2 (2 workers, 9g) in parallel with a Crossbow-only Gemling search (factory.py --weapons,
+  new) -> ~/gem15/xb/; then the best crossbow guide, import-files, unpause prov10b, restart prov10c. Logs
+  ~/gem15/guides2.log ("ALL DONE"), ~/gem15/xb/run.log. SEND KYLE THE 3 LINKS (due ~15:00 UTC).
   ~06:30 UTC 12-15 KYLE: move everything to 0.26.0 (PoB notes read: v0.26.0 2026-12-14, dev ahead 0; asc lines still
   partial: Assassin 13/28, Infiltrator 17/42, Knight 18/32, MaA 30/86, Martial Artist 12/27, Spirit Walker 18/35).
   KYLE: Duelist / Shadow LATER (nobody plays them; wait for a PoB that reads them) -> OP builds for the other classes.
