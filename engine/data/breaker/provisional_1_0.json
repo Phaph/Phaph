@@ -627,20 +627,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "6b42d4d2a4e2467499ed60f6a08e74a1",
+   "job": "dad9316204bb4b29a6e688c887b01116",
    "status": "imported",
-   "link": "/?b=6b42d4d2a4e2467499ed60f6a08e74a1",
-   "engine": "2026-12-13.3",
+   "link": "/?b=dad9316204bb4b29a6e688c887b01116",
+   "engine": "2026-12-15.10",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "boss_dps": 2106348,
-   "clear_dps": 2065622,
-   "ehp": 31056,
-   "replaced_by": {
-    "job": "dad9316204bb4b29a6e688c887b01116",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   },
-   "builder": "prov10"
+   "boss_dps": 2240589,
+   "clear_dps": 2189565,
+   "ehp": 23342,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Bonestorm | Blood Mage | Wand": {
    "spec": {
@@ -2031,5 +2027,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 20:20 UTC"
+ "updated": "2026-12-15 20:30 UTC"
 }

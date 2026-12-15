@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 20:20 UTC",
+ "updated": "2026-12-15 20:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -968,6 +968,22 @@
   {
    "kind": "provisional",
    "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Candlemaker's Incinerate",
+   "weapon": "Staff",
+   "boss_dps": 2240589,
+   "clear_dps": 2189565,
+   "ehp": 23342,
+   "link": "/?b=dad9316204bb4b29a6e688c887b01116",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
    "ascendancy": "Blood Mage",
    "skill": "Arohongui's Bloodmoon",
    "weapon": "Staff",
@@ -994,22 +1010,6 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-15.10",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Candlemaker's Incinerate",
-   "weapon": "Staff",
-   "boss_dps": 2106348,
-   "clear_dps": 2065622,
-   "ehp": 31056,
-   "link": "/?b=6b42d4d2a4e2467499ed60f6a08e74a1",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
