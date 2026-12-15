@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~04:35 UTC 12-15 (keepalive): 0.26.0 LIVE 02:59 UTC (engine 2026-12-15.10, /health checked; all 15 baselines ok).
+  ~/p10b/swap17.sh: prov10b + prov10c on prov10img18 (= latest, PoB 0.26.0); /Phaph/ rebuild job 840fb7e9 on prov10b
+  (old guide stays until done, guess ~3 h); prov10c's Sunder + 3 Spear jobs and the failed Shockburst Shards Deadeye
+  resubmitted; classes.py restarted. Other 75 saved guides NOT rebuilt on 0.26.0 (days of CPU: ask Kyle first).
+  top_builds: re-run when /Phaph/ is imported (prov_sync syncs guides). quiet_until 07:45 UTC.
   ~01:35 UTC 12-15 (keepalive): rel_v0.26.0b baselines 13 of 15 ok (shard1 done; running: 'lightning arrow with
   heralds' since 22:13, 'highest dps build possible' since 00:00). Guess ~1-2 h more. launch_pipeline switches live
   itself if all 15 pass. AFTER IT GOES LIVE: /Phaph/ rebuild (PROV_BUILDER=prov10b) + top_builds.py re-run; check
