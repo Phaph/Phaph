@@ -1522,21 +1522,17 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "5fa29e7ebdda4f9a86429fc4b3865e88",
+   "job": "1daa6f03a406494a8da5d3ca02274c3c",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-14 01:08 UTC",
-   "link": "/?b=5fa29e7ebdda4f9a86429fc4b3865e88",
-   "engine": "2026-12-14.1",
-   "boss_dps": 2708232,
-   "clear_dps": 2686972,
-   "ehp": 36618,
-   "replaced_by": {
-    "job": "1daa6f03a406494a8da5d3ca02274c3c",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=1daa6f03a406494a8da5d3ca02274c3c",
+   "engine": "2026-12-15.10",
+   "boss_dps": 2951175,
+   "clear_dps": 2927959,
+   "ehp": 21609,
+   "replaced_by": null
   },
   "Bonestorm | Stormweaver | Wand": {
    "spec": {
@@ -2035,5 +2031,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 20:04 UTC"
+ "updated": "2026-12-15 20:10 UTC"
 }

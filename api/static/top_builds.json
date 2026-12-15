@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 20:04 UTC",
+ "updated": "2026-12-15 20:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -788,6 +788,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Warrior",
+   "ascendancy": "Smith of Kitava",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Wand",
+   "boss_dps": 2951175,
+   "clear_dps": 2927959,
+   "ehp": 21609,
+   "link": "/?b=1daa6f03a406494a8da5d3ca02274c3c",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Mercenary",
    "ascendancy": "Gemling Legionnaire",
    "skill": "Supercharged Slam",
@@ -831,22 +847,6 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.5",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Warrior",
-   "ascendancy": "Smith of Kitava",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Wand",
-   "boss_dps": 2708232,
-   "clear_dps": 2686972,
-   "ehp": 36618,
-   "link": "/?b=5fa29e7ebdda4f9a86429fc4b3865e88",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-14.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
