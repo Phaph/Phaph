@@ -95,6 +95,28 @@ def test_flameblast_without_cooldown_blasts_once_per_channel(pob):
     assert abs(pob.calc(["TotalDPS"])["TotalDPS"] - before["TotalDPS"]) < 1e-6
 
 
+def test_supercharged_slam_counts_its_release(pob):
+    """1.0 data gives Supercharged Slam a 1 s release (channel_skill_end_animation_duration_override_ms 1000) that PoB
+    leaves out of its hit time; runner adds 1 s x the weapon's base attack rate in attack times (2026-12-15)."""
+    pob.new()
+    pob.set_class("Warrior", None)
+    pob.set_level(70)
+    pob.add_item("Rarity: Rare\nTest Mace\nMarauding Mace\nAdds 100 to 200 Physical Damage")
+    g = pob.add_skill(["Supercharged Slam"])["group"]
+    r = pob.send("set_stages", group=g)
+    out = pob.calc(["TotalDPS", "HitSpeed", "Speed"])
+    if not out.get("HitSpeed"):
+        pytest.skip("this PoB reports no Supercharged Slam hit rate")
+    extra = out["Speed"] / out["HitSpeed"] - min(r["max"], r["count"])   # attack times beyond the stages
+    sets = pob.send("gem_dump", keys=["SuperchargedSlamPlayer"])["gems"]["SuperchargedSlamPlayer"]["constant"]
+    sets = sets.values() if isinstance(sets, dict) else sets
+    has_release = any((cs or {}).get("channel_skill_end_animation_duration_override_ms") for cs in sets)
+    if not has_release:
+        assert abs(extra) < 1e-6
+    else:
+        assert 0.7 < extra < 1.8          # 1 s at a mace's base 0.7-1.8 attacks per second
+
+
 def test_wolf_pack_counts_the_pack(pob):
     """Wolf Pack's pack size maps to its wolf limit (PoB had no mapping: one wolf counted)."""
     pob.new()

@@ -986,6 +986,26 @@ do
 		end
 	end
 end
+-- Supercharged Slam has the same gap (1.0 data: channel_skill_end_animation_duration_override_ms 1000). PoB times a
+-- slam as stages x attack time and leaves the 1 s release out (3 stages at 0.9 s per attack: 2.7 s instead of 3.7 s,
+-- ~37% too high; 2026-12-15, it was the top Gemling Legionnaire build). Same ASSUMPTION as Flameblast, not checked in
+-- game: the release scales with attack speed, so it is 1 s x the weapon's base attacks per second more "stages".
+do
+	local ge = data.skills and data.skills["SuperchargedSlamPlayer"]
+	local pre = ge and ge.preDamageFunc
+	local ms = ge and releaseMs(ge) or 0
+	if pre and ms > 0 then
+		ge.preDamageFunc = function(activeSkill, output, breakdown)
+			pre(activeSkill, output, breakdown)
+			local sd = activeSkill.skillData
+			local w = activeSkill.actor and activeSkill.actor.weaponData1
+			local rate = (w and w.AttackRate) or 0
+			if sd.hitTimeMultiplier and rate > 0 then
+				sd.hitTimeMultiplier = sd.hitTimeMultiplier + ms / 1000 * rate
+			end
+		end
+	end
+end
 -- Arohongui's Bloodmoon (1.0): one moon at a time (blazing_cluster_maximum_number_of_projectiles_allowed 1); recasts
 -- only grow it (area, freeze / bleed chance), and it launches after its duration (base 1.3 s). PoB has no rule for it
 -- and priced every 0.4 s cast as a full impact: the factory's #1 skill on nearly every ascendancy (2026-12-12).

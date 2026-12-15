@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  16:10 UTC 12-15 (keepalive): CHECKED 'guide Uber below factory boss': NOT A GAP. Each guide's Uber stage equals its
+  factory stage field for field (dps, boss_dps, code, rating: no key differs, all 3 guides). The 12:45 note compared the
+  factory BOSS number (boss_dps) with the guide's MAPPING number (dps): Slam 3,540,506 boss / 2,748,603 mapping, both in
+  both. Morning report (15:00, sent) said 'not checked': tell Kyle it's resolved. All builders + s26f healthy, 14 GB free.
   14:35 UTC 12-15 (keepalive): one host OOM ~13:58 UTC after s26f started (killed a prov10b luajit); builders also hit
   their own caps (cgroup kills 12:56 / 14:02). guard26 now pauses s26f below 2.5 GB available (resumes above 5 GB).
   prov10b last 24 h: 1 done (/Phaph/ 840fb7e9 06:31), failed Shockburst Shards Deadeye (PoB exited 07:35), Lich +
