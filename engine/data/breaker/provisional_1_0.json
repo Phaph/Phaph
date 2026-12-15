@@ -492,19 +492,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "e9c1278308b1439489513feb55cbe87f",
+   "job": "76f90a7a1df54f65b973fbd5b511238a",
    "status": "imported",
-   "link": "/?b=e9c1278308b1439489513feb55cbe87f",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "boss_dps": 3002336,
-   "clear_dps": 2801168,
-   "ehp": 34313,
-   "replaced_by": {
-    "job": "76f90a7a1df54f65b973fbd5b511238a",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=76f90a7a1df54f65b973fbd5b511238a",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 2164483,
+   "clear_dps": 2621938,
+   "ehp": 40353,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Arohongui's Bloodmoon | Lich | Wand": {
    "spec": {
@@ -1459,21 +1456,17 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "61a6d0bf1f1b45fb8494b3afeb9a30b9",
+   "job": "3891f50b68a842ebbf3101bf99ef9ee9",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-13 07:31 UTC",
-   "link": "/?b=61a6d0bf1f1b45fb8494b3afeb9a30b9",
-   "engine": "2026-12-13.5",
-   "boss_dps": 3358093,
-   "clear_dps": 6161300,
-   "ehp": 10636,
-   "replaced_by": {
-    "job": "3891f50b68a842ebbf3101bf99ef9ee9",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=3891f50b68a842ebbf3101bf99ef9ee9",
+   "engine": "2026-12-15.10",
+   "boss_dps": 2121203,
+   "clear_dps": 4060854,
+   "ehp": 17197,
+   "replaced_by": null
   },
   "Arohongui's Bloodmoon | Warbringer | Wand": {
    "spec": {
@@ -1812,21 +1805,17 @@
     "offhand_type": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "ca6be89da46549a2aaa78866540808d8",
+   "job": "15fe303ae6064d2fa49e0528a731ebe0",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10c",
    "submitted": "2026-12-14 04:51 UTC",
-   "link": "/?b=ca6be89da46549a2aaa78866540808d8",
-   "engine": "2026-12-14.1",
+   "link": "/?b=15fe303ae6064d2fa49e0528a731ebe0",
+   "engine": "2026-12-15.10",
    "boss_dps": 2594798,
    "clear_dps": 2736659,
    "ehp": 88912,
-   "replaced_by": {
-    "job": "15fe303ae6064d2fa49e0528a731ebe0",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "replaced_by": null
   },
   "Earthquake | Titan | One Hand Mace": {
    "spec": {
@@ -2052,5 +2041,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-15 16:06 UTC"
+ "updated": "2026-12-15 18:00 UTC"
 }

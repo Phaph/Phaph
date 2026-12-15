@@ -919,7 +919,10 @@ def build_guide(spec: dict, stages: list[str] | None = None, log=print, progress
             progress({"stage": k, "step": "stage_result", "result": asdict(g)})
         return g
 
-    with ThreadPoolExecutor(max_workers=len(keys)) as ex:
+    # GUIDE_STAGE_WORKERS (default: every stage at once, ~1 GB of PoB each) lets a tight server build fewer at a time.
+    import os
+    n = int(os.environ.get("GUIDE_STAGE_WORKERS") or 0) or len(keys)
+    with ThreadPoolExecutor(max_workers=min(n, len(keys))) as ex:
         return list(ex.map(one, keys))
 
 
