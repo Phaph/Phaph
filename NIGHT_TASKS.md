@@ -124,6 +124,10 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~22:35 UTC 12-15 (keepalive): ~/slam15/others.sh: Titan Slam guide DONE 21:30 (5376 s), Uber boss 1,957,722 (old
+  /?b=ca6be89d said 2,594,798: x0.75, matches the ~27% estimate); Ritualist Slam building (guess done ~23:00), then
+  import-files (both) -> SEND KYLE the 2 new links (old Titan/Ritualist Slam guides were overrated). s26f factory:
+  Infernalist done (Bonestorm Wand boss 5,234,142), Blood Mage on row 2. 6 GB available, load 17 on 8 cpus.
   ~20:10 UTC 12-15 (keepalive): MY BUG FIXED: 5e36e15's prov_sync wait deadlocked prov_sync itself (it runs import-files)
   -> no sync 16:10-20:00 UTC, 24 hung runs (killed). 93da879: prov_sync's own import never waits. prov_sync ran OK
   by hand 20:01 + 20:04. GEMLING SLAM GUIDE on .11 IMPORTED: /?b=46a8735289e548aba874190af56d1348 boss 2,931,059 (ntfy
