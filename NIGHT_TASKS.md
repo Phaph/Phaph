@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  14:35 UTC 12-15 (keepalive): one host OOM ~13:58 UTC after s26f started (killed a prov10b luajit); builders also hit
+  their own caps (cgroup kills 12:56 / 14:02). guard26 now pauses s26f below 2.5 GB available (resumes above 5 GB).
+  prov10b last 24 h: 1 done (/Phaph/ 840fb7e9 06:31), failed Shockburst Shards Deadeye (PoB exited 07:35), Lich +
+  Deadeye Bloodmoon Wand (BrokenPipe 08:55, 13:39; Bloodmoon is overrated anyway); rest "server restarted" (resubmitted
+  by restart_builder). s26f: Infernalist search running. Gemling links wait in pending.txt for the 15:00 UTC morning report.
   13:35 UTC 12-15 (keepalive): top_builds already re-run by prov_sync (Slam Gemling in the top 10). FACTORY 0.26.0
   STARTED: ~/s26/f26.sh (container s26f, 22 ascendancies = all but Duelist / Shadow / Gemling, top 2, deep, 2 cpus,
   5g, 1 build at a time) -> ~/s26/out/factory_026.json, log ~/s26/f26.log; resumable. Guess: days at 2 cpus (~2-3 h per
