@@ -101,7 +101,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
 </div>
 <script>
 (() => {
-  const PAGE_VERSION = "2026-12-16.1";
+  const PAGE_VERSION = "2026-12-16.2";
   console.info("Class builds page", PAGE_VERSION);
   // /mercenary -> Mercenary; the same page works for any class folder
   const CLS = (location.pathname.split("/").filter(Boolean)[0] || "mercenary").replace(/^./, c => c.toUpperCase());
@@ -140,7 +140,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
     if (CLS !== "Mercenary") document.getElementById("lede").textContent = `Every ${CLS} build the engine has checked on Path of Building's 1.0 release, strongest boss damage first. Each is a full guide, Act 1 to Uber Endgame. Builds with weapons outside the ${CLS}'s usual ones are included and marked.`;
     list = (d.all_by_class || {})[CLS] || [];
     document.getElementById("updated").textContent = `${list.length} build${list.length === 1 ? "" : "s"} · updated ${d.updated}.`;
-    const opts = [["", "All"], ...d.classes[CLS].map(a => [a, a])];
+    const opts = [["", "All"], ...d.classes[CLS].filter(a => list.some(e => e.ascendancy === a)).map(a => [a, a])];   // no empty filters (Kyle 12-16: skip Tactician)
     document.getElementById("filters").innerHTML = opts.map(([v, t]) =>
       `<button type="button" data-asc="${esc(v)}">${esc(t)} <span class="num">${v ? list.filter(e => e.ascendancy === v).length : list.length}</span></button>`).join("");
     document.getElementById("filters").addEventListener("click", ev => {
