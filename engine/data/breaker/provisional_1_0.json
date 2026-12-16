@@ -594,16 +594,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "971c4d5431b844a09abe25f9477df553",
+   "job": "9a79cf70e18e4078939ef2257c3e724b",
    "status": "imported",
-   "link": "/?b=971c4d5431b844a09abe25f9477df553",
-   "engine": "2026-12-15.10",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "boss_dps": 1466148,
-   "clear_dps": 2528904,
-   "ehp": 14005,
-   "replaced_by": null,
-   "builder": "prov10b"
+   "link": "/?b=9a79cf70e18e4078939ef2257c3e724b",
+   "engine": "2026-12-15.11",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "boss_dps": 5234142,
+   "clear_dps": 10789649,
+   "ehp": 11129
   },
   "Candlemaker's Incinerate | Infernalist | Staff": {
    "spec": {
@@ -1984,7 +1982,27 @@
    "boss_dps": 2931059,
    "clear_dps": 3149002,
    "ehp": 24312
+  },
+  "Living Bomb | Blood Mage | Wand": {
+   "spec": {
+    "name": "Living Bomb Blood Mage",
+    "class": "Witch",
+    "ascendancy": "Blood Mage",
+    "skill": "Living Bomb",
+    "weapon_type": "Wand",
+    "weapon_subtype": null,
+    "offhand_type": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "fd4db2e362a84d4d8e5bdf75c6d4cae7",
+   "status": "imported",
+   "link": "/?b=fd4db2e362a84d4d8e5bdf75c6d4cae7",
+   "engine": "2026-12-15.11",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "boss_dps": 2601842,
+   "clear_dps": 2249441,
+   "ehp": 80011
   }
  },
- "updated": "2026-12-16 03:20 UTC"
+ "updated": "2026-12-16 03:30 UTC"
 }
