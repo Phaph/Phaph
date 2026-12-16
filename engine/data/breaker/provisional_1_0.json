@@ -1125,19 +1125,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "bf056d1c5ff34eb489c0402b79287e26",
+   "job": "0fc3bfc0d0ee44a48e00b510b931259d",
    "status": "imported",
-   "link": "/?b=bf056d1c5ff34eb489c0402b79287e26",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 1275213,
-   "clear_dps": 894786,
-   "ehp": 21249,
-   "replaced_by": {
-    "job": "0fc3bfc0d0ee44a48e00b510b931259d",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=0fc3bfc0d0ee44a48e00b510b931259d",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 2074719,
+   "clear_dps": 1891649,
+   "ehp": 26127,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Bonestorm | Oracle | Wand": {
    "spec": {
@@ -1978,5 +1975,5 @@
    "ehp": 80011
   }
  },
- "updated": "2026-12-16 08:08 UTC"
+ "updated": "2026-12-16 08:18 UTC"
 }
