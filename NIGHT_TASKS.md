@@ -133,6 +133,8 @@
   726,986), imports (log ~/lx16/guides.log "ALL DONE"). Then: send Kyle the link + compare with /Phaph/ Stormblast.
   13:30 UTC: lx16b built Titan boss 1,090,848 (new best) + Witchhunter 729,680; Gemling + Invoker building. s26f: Lich
   Flameblast Wand boss 5,272,175. 8 GB free.
+  ~14:30 UTC 12-16 KYLE: /top-builds = ONLY builds on PoB 1.0 release (0.26.0+) + 1.0 data (c4c9ab68, live, curl-checked):
+  top_builds.on_release_pob; provisional/theory section hidden. Guide runs must be labelled "PoB 0.26.x (1.0 release)".
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
