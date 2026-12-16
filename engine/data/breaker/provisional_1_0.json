@@ -10,21 +10,17 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "c52a87134ff14c648c9cbf02fe720782",
+   "job": "3007f1a018124d4b8163b5faaef5bdbc",
    "status": "imported",
-   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
-   "builder": "prov10c",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-16.1",
+   "builder": "prov10d",
    "submitted": "2026-12-12 07:18 UTC",
-   "link": "/?b=c52a87134ff14c648c9cbf02fe720782",
-   "engine": "2026-12-15.10",
-   "boss_dps": 3973709,
-   "clear_dps": 2262125,
-   "ehp": 54744,
-   "replaced_by": {
-    "job": "3007f1a018124d4b8163b5faaef5bdbc",
-    "builder": "prov10d",
-    "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code"
-   }
+   "link": "/?b=3007f1a018124d4b8163b5faaef5bdbc",
+   "engine": "2026-12-16.1",
+   "boss_dps": 419490,
+   "clear_dps": 242140,
+   "ehp": 30956,
+   "replaced_by": null
   },
   "Bonestorm | Infernalist | Staff": {
    "spec": {
@@ -2039,5 +2035,5 @@
    "ehp": 95519
   }
  },
- "updated": "2026-12-16 22:50 UTC"
+ "updated": "2026-12-16 23:00 UTC"
 }
