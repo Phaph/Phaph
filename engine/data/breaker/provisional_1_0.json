@@ -843,19 +843,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "52e7f20fe0ee4f27b66ce1f696d6f16a",
+   "job": "966f866527c64386a6e81f70dcc4f9be",
    "status": "imported",
-   "link": "/?b=52e7f20fe0ee4f27b66ce1f696d6f16a",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 899411,
-   "clear_dps": 1132599,
-   "ehp": 19500,
-   "replaced_by": {
-    "job": "966f866527c64386a6e81f70dcc4f9be",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=966f866527c64386a6e81f70dcc4f9be",
+   "engine": "2026-12-15.10",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
+   "boss_dps": 1489100,
+   "clear_dps": 1380837,
+   "ehp": 26906,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Arohongui's Bloodmoon | Spirit Walker | Staff": {
    "spec": {
@@ -2059,5 +2056,5 @@
    "ehp": 95519
   }
  },
- "updated": "2026-12-16 16:20 UTC"
+ "updated": "2026-12-16 16:30 UTC"
 }
