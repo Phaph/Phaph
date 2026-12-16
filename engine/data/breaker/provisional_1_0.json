@@ -574,7 +574,11 @@
    "boss_dps": 220992,
    "clear_dps": 1361331,
    "ehp": 43226,
-   "replaced_by": null
+   "replaced_by": {
+    "job": "5e1c0c02e341477e8137e247a27d317a",
+    "builder": "prov10d",
+    "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code"
+   }
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -2001,7 +2005,59 @@
    "boss_dps": 1090848,
    "clear_dps": 1164260,
    "ehp": 76283
+  },
+  "Galvanic Rounds | Gemling Legionnaire | Crossbow": {
+   "spec": {
+    "name": "Galvanic Rounds Gemling Legionnaire",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Galvanic Rounds",
+    "weapon_type": "Crossbow",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "damage": [
+     "lightning"
+    ],
+    "boss_skill": "Plasma Blast",
+    "boss_weapon_type": "Crossbow",
+    "boss_weapon_subtype": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "49b0aab7df054844a21a87f77593db72",
+   "status": "imported",
+   "link": "/?b=49b0aab7df054844a21a87f77593db72",
+   "engine": "2026-12-16.1",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-16.1",
+   "boss_dps": 607445,
+   "clear_dps": 751987,
+   "ehp": 216146
+  },
+  "Galvanic Rounds | Witchhunter | Crossbow": {
+   "spec": {
+    "name": "Galvanic Rounds Witchhunter",
+    "class": "Mercenary",
+    "ascendancy": "Witchhunter",
+    "skill": "Galvanic Rounds",
+    "weapon_type": "Crossbow",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "damage": [
+     "lightning"
+    ],
+    "boss_skill": "Plasma Blast",
+    "boss_weapon_type": "Crossbow",
+    "boss_weapon_subtype": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "0d99b2f7a507434a9b8bceac2a56f04c",
+   "status": "imported",
+   "link": "/?b=0d99b2f7a507434a9b8bceac2a56f04c",
+   "engine": "2026-12-16.1",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-16.1",
+   "boss_dps": 729680,
+   "clear_dps": 925931,
+   "ehp": 95519
   }
  },
- "updated": "2026-12-16 16:00 UTC"
+ "updated": "2026-12-16 16:04 UTC"
 }
