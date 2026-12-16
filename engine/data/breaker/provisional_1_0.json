@@ -1510,21 +1510,17 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "45c046797eea466fb20ecd242c300c42",
+   "job": "0eacda48aa5a415fb4f9fc05add4e7d2",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "builder": "prov10b",
    "submitted": "2026-12-13 07:31 UTC",
-   "link": "/?b=45c046797eea466fb20ecd242c300c42",
-   "engine": "2026-12-13.3",
-   "boss_dps": 1492521,
-   "clear_dps": 2388417,
-   "ehp": 10166,
-   "replaced_by": {
-    "job": "0eacda48aa5a415fb4f9fc05add4e7d2",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=0eacda48aa5a415fb4f9fc05add4e7d2",
+   "engine": "2026-12-15.10",
+   "boss_dps": 2072775,
+   "clear_dps": 3664255,
+   "ehp": 11772,
+   "replaced_by": null
   },
   "Arohongui's Bloodmoon | Stormweaver | Staff": {
    "spec": {
@@ -1993,5 +1989,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-16 02:10 UTC"
+ "updated": "2026-12-16 02:20 UTC"
 }
