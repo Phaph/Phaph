@@ -1046,19 +1046,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "e9706134495346d5a59e14bd640bd64c",
+   "job": "b43c1ae4327444c6918978c45ab4f61d",
    "status": "imported",
-   "link": "/?b=e9706134495346d5a59e14bd640bd64c",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 1166550,
-   "clear_dps": 2628298,
-   "ehp": 20179,
-   "replaced_by": {
-    "job": "b43c1ae4327444c6918978c45ab4f61d",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=b43c1ae4327444c6918978c45ab4f61d",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 746533,
+   "clear_dps": 1392356,
+   "ehp": 27453,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Bonestorm | Acolyte of Chayula | Wand": {
    "spec": {
@@ -2000,5 +1997,5 @@
    "ehp": 80011
   }
  },
- "updated": "2026-12-16 04:10 UTC"
+ "updated": "2026-12-16 04:20 UTC"
 }

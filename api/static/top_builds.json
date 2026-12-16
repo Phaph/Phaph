@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 04:10 UTC",
+ "updated": "2026-12-16 04:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1468,22 +1468,6 @@
   },
   {
    "kind": "provisional",
-   "class": "Mercenary",
-   "ascendancy": "Witchhunter",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 1166550,
-   "clear_dps": 2628298,
-   "ehp": 20179,
-   "link": "/?b=e9706134495346d5a59e14bd640bd64c",
-   "pending": false,
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
    "class": "Monk",
    "ascendancy": "Acolyte of Chayula",
    "skill": "Bonestorm",
@@ -1755,6 +1739,22 @@
    "pending": false,
    "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
    "engine": "2026-12-12.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Witchhunter",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 746533,
+   "clear_dps": 1392356,
+   "ehp": 27453,
+   "link": "/?b=b43c1ae4327444c6918978c45ab4f61d",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
