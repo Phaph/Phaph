@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:50 UTC",
+ "updated": "2026-12-16 01:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1029,6 +1029,22 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "provisional",
+   "class": "Monk",
+   "ascendancy": "Invoker",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 2038080,
+   "clear_dps": 3198903,
+   "ehp": 8045,
+   "link": "/?b=9d2c23e28a874912ba0fb383e22cbbbe",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
    "kind": "theory",
    "link": null,
    "class": "Mercenary",
@@ -1106,22 +1122,6 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
-   "class": "Monk",
-   "ascendancy": "Invoker",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 1793479,
-   "clear_dps": 2600717,
-   "ehp": 13741,
-   "link": "/?b=be82c114f5954e05985f7186816ec24a",
-   "pending": false,
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",

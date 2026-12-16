@@ -1130,19 +1130,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "be82c114f5954e05985f7186816ec24a",
+   "job": "9d2c23e28a874912ba0fb383e22cbbbe",
    "status": "imported",
-   "link": "/?b=be82c114f5954e05985f7186816ec24a",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 1793479,
-   "clear_dps": 2600717,
-   "ehp": 13741,
-   "replaced_by": {
-    "job": "9d2c23e28a874912ba0fb383e22cbbbe",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=9d2c23e28a874912ba0fb383e22cbbbe",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 2038080,
+   "clear_dps": 3198903,
+   "ehp": 8045,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Arohongui's Bloodmoon | Martial Artist | Staff": {
    "spec": {
@@ -2000,5 +1997,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-16 00:50 UTC"
+ "updated": "2026-12-16 01:00 UTC"
 }
