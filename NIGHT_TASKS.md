@@ -124,6 +124,12 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~01:35 UTC 12-16 (keepalive): s26f done Infernalist + Blood Mage (Lich searching). Factory Infernalist Bonestorm Wand
+  boss 5,234,142 vs the live .10 guide's 1,466,148; Blood Mage Living Bomb Wand 2,601,842 (no guide yet). Bonestorm
+  rows' boss_dps = 1.77x boss_sources: BY DESIGN (explosion counted, row note; sources are taken before setups).
+  RUNNING ~/f26g/run.sh (container f26g, img18 + repo code .11, 3 cpus 5g, GUIDE_STAGE_WORKERS=2) -> ~/f26g/guides,
+  import-files at the end (log ~/f26g/guides.log 'ALL DONE'; guess ~3 h for both). SEND KYLE the 2 links (daytime).
+  Also running: dev_3f6f739a pipeline (new PoB dev commit, suite only).
   ~23:00 UTC 12-15 (keepalive): SLAM GUIDES ON .11 IMPORTED + SENT (ntfy 22:56): Titan /?b=016b13029d8748598363271084c45104
   boss 1,957,722 (was 2,594,798), Ritualist /?b=76a695ae3ecf40809ba60e09338c734a boss 2,258,347 (was 2,567,580);
   both /jobs return 200. Slam rebuild work DONE. Still running: s26f factory (Blood Mage), prov10b/prov10c queues.
