@@ -84,8 +84,8 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
     <p class="back"><a href="/">&larr; Whetstone</a></p>
     <p class="eyebrow">Whetstone</p>
     <h1>Top builds</h1>
-    <p class="lede">The strongest builds the engine has found so far, each a full Whetstone guide (Act 1 to Uber Endgame). The ten most broken first, then the best three for every class.</p>
-    <p class="honest" id="honest">Every number is Path of Building's, calculated by our engine. None of it has been tested in game.</p>
+    <p class="lede">The strongest builds the engine has found so far, each a full Whetstone guide (Act 1 to Uber Endgame). Only builds checked on Path of Building's 1.0 release with 1.0 game data are listed. The ten most broken first, then the best three for every class.</p>
+    <p class="honest" id="honest">Every number is Path of Building's (1.0 release), calculated by our engine. None of it has been tested in game.</p>
     <p class="muted" id="updated" style="font-size:14px"></p>
   </header>
   <section id="top">
@@ -93,7 +93,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
     <p class="intro" id="top-intro">Ranked by pinnacle-boss damage per second. A build also needs real toughness to make this list, so a glass cannon can't top it.</p>
     <div class="cards" id="top-cards"></div>
   </section>
-  <section id="theory">
+  <section id="theory" hidden>
     <h2>1.0 provisional builds</h2>
     <p class="intro">Builds made today, before Path of Building's 1.0 release, on our own provisional 1.0 data (the old game data with the 1.0 patch notes applied, and soon the 1.0 game files themselves). Each gets a full guide to follow. <b>Rough numbers, not tested in game</b>: they are rebuilt when Path of Building's 1.0 version lands.</p>
     <div class="cards" id="theory-cards"></div>
@@ -102,7 +102,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
 </main>
 <aside aria-label="Jump to a class">
   <h2>Jump to</h2>
-  <nav id="jump"><a class="top" href="#top">Most broken</a><a class="top" href="#theory">1.0 provisional</a></nav>
+  <nav id="jump"><a class="top" href="#top">Most broken</a></nav>
   <label>Filter by ascendancy
     <select id="asc"><option value="">All ascendancies</option></select>
   </label>
@@ -110,7 +110,7 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
 </div>
 <script>
 (() => {
-  const PAGE_VERSION = "2026-12-12.2";
+  const PAGE_VERSION = "2026-12-16.1";
   console.info("Top builds page", PAGE_VERSION);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const big = n => n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 1 : 2) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
@@ -149,13 +149,13 @@ select { background: var(--iron2); color: var(--ink); border: 1px solid var(--ed
       if (asc && !data.classes[cls].includes(asc)) return "";
       const isNew = cls === "Shadow" || cls === "Duelist";
       const empty = isNew ? `${cls} is new in 1.0. Path of Building's 1.0 tree has it, but not the 1.0 skills yet, so no guide yet. Builds go here as soon as they're proven.`
-                          : `No saved ${cls} guide strong enough yet.`;
+                          : `No ${cls} build checked on Path of Building's 1.0 release yet. More are being built.`;
       return `<section id="${slug(cls)}"><h2>${esc(cls)}</h2><p class="intro">${esc(data.classes[cls].join(" · "))}</p>
         <div class="cards" data-cls="${esc(cls)}"></div></section>`;
     }).join("");
     for (const el of wrap.querySelectorAll(".cards")) {
       const cls = el.dataset.cls, isNew = cls === "Shadow" || cls === "Duelist";
-      fill(el, data.by_class[cls] || [], false, isNew ? `${cls} is new in 1.0. Path of Building's 1.0 tree has it, but not the 1.0 skills yet, so no guide yet. Builds go here as soon as they're proven.` : `No saved ${cls} guide strong enough yet.`);
+      fill(el, data.by_class[cls] || [], false, isNew ? `${cls} is new in 1.0. Path of Building's 1.0 tree has it, but not the 1.0 skills yet, so no guide yet. Builds go here as soon as they're proven.` : `No ${cls} build checked on Path of Building's 1.0 release yet. More are being built.`);
     }
   }
   fetch("/top_builds.json", { cache: "no-store" }).then(r => r.json()).then(d => {

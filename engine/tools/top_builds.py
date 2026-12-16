@@ -12,6 +12,7 @@ ascendancy + skill + weapon (the strongest save). Per class: 3 different main sk
 from __future__ import annotations
 
 import json
+import re
 import sys
 import time
 from pathlib import Path
@@ -268,11 +269,28 @@ def _prov_fields(b: dict) -> dict:
             "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"}
 
 
+# Kyle 2026-12-16: the page shows only builds checked on Path of Building's 1.0 release (0.26.0, out 12-14) with
+# 1.0 game data. Pre-1.0 guides, provisional builds on PoB dev / our own exports and theory rows are left off.
+RELEASE_POB = (0, 26, 0)
+
+
+def on_release_pob(pob: str | None, patch: str | None) -> bool:
+    """Live guides store pob "0.26.0" + patch "1_0"; provisional imports store the label, e.g.
+    "provisional: PoB 0.26.0 (1.0 release), engine ..." + patch "1_0_provisional". PoB dev builds name a commit or
+    an older version ("PoB dev 0.24.0 code + our export"), so they don't pass."""
+    if not (patch or "").startswith("1_0") or " dev " in f" {pob or ''} ":
+        return False
+    m = re.search(r"(?<![\d.])(\d+)\.(\d+)\.(\d+)(?![\d.])", pob or "")
+    return bool(m) and tuple(int(x) for x in m.groups()) >= RELEASE_POB
+
+
 def build(guides_file: str) -> None:
     guides = json.loads(Path(guides_file).read_text())
     best: dict[tuple, dict] = {}
     for g in guides:
         if not g.get("asc") or not g.get("skill"):
+            continue
+        if not on_release_pob(g.get("pob"), g.get("patch")):
             continue
         if not weapon_ok(g):
             continue   # Whetstone's class-weapon rule (data/class_weapons.json): guides saved before it (2026-11-18) may break it
@@ -302,9 +320,9 @@ def build(guides_file: str) -> None:
                 break
         by_class[cls] = picked
     out = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "min_ehp": MIN_EHP,
-           "classes": CLASSES, "top": top, "by_class": by_class, "theory": provisional_rows(theory_rows()),
-           "note": "Numbers are Path of Building's, calculated by our engine; none are tested in game. Pre-1.0 guides "
-                   "are replaced as 1.0 builds are proven."}
+           "classes": CLASSES, "top": top, "by_class": by_class, "theory": [],   # Kyle 12-16: release-PoB builds only
+           "release_only": "Path of Building 0.26.0 (1.0 release) or later, 1.0 game data",
+           "note": "Numbers are Path of Building's 1.0 release, calculated by our engine; none are tested in game."}
     OUT.write_text(json.dumps(out, indent=1) + "\n")
     write_phaph()
     print(f"wrote {OUT}: top {len(top)}, classes {sum(len(v) for v in by_class.values())} entries, theory {len(out['theory'])}")
