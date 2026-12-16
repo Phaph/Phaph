@@ -172,7 +172,7 @@ def main_skills(catalog: list[dict], req: dict) -> list[dict]:
         # Boneshatter): those are offered as totem skills too.
         catalog = list(catalog) + [as_totem(s, g) for s in catalog if (g := totem_gem(s)) in totem_gems]
     for s in catalog:
-        types = damage_types(s["types"])
+        types = damage_types(s["types"], s.get("tags"))
         if s["name"] in seen or types & NOT_MAIN:
             continue
         is_minion = "Minion" in types

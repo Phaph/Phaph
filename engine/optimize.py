@@ -124,10 +124,14 @@ ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
 ELEMENT_TYPES = {"Fire", "Cold", "Lightning", "Chaos"}
 
 
-def damage_types(types) -> set[str]:
+def damage_types(types, tags=None) -> set[str]:
     """A skill's damage types. Attacks with no element tag hit with the weapon's physical damage, so they count as
-    physical (crossbow ammo, most bow and melee attacks carry no "Physical" tag in PoB)."""
+    physical (crossbow ammo, most bow and melee attacks carry no "Physical" tag in PoB).
+    `tags`: the gem's tags (skill_catalog "tags"). PoB gives crossbow ammo skills no element TYPE even when the gem is
+    an element skill (Galvanic Rounds, Stormblast Bolts, Plasma Blast: tag "lightning" only), so the gem's element
+    tags count too (2026-12-16: "lightning crossbow" offered only the grenades)."""
     types = set(types)
+    types |= {t.capitalize() for t in tags or () if t.capitalize() in ELEMENT_TYPES | {"Physical"}}
     if "Attack" in types and not types & ELEMENT_TYPES:
         types.add("Physical")
     return types

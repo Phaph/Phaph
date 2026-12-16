@@ -11,6 +11,7 @@ Split the ascendancies over several processes / machines with --only (comma list
   python tools/factory.py run [--only Assassin,Infiltrator] [--top 2] [--orders 1] [--builds 2] [--workers 3]
                               [--deep] [--out data/breaker/factory_1_0.json] [--redo "Skill A,Skill B"]
                               [--weapons Crossbow]   (search only these weapon types)
+                              [--damage lightning]   (only skills of these damage types, comma list: a theme search)
       --redo: (part of a skill name, any case: --redo Bloodmoon) after an engine fix to those skills, a resume rebuilds their rows (old result kept as "before_redo")
               and also builds the next reserve skill of that ascendancy (the search ranked them on the old numbers).
               Done once per ascendancy and skill (rec["redone"]).
@@ -50,7 +51,7 @@ def pick(ranked: list[dict], top: int) -> list[dict]:
 
 def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int, deep: bool, out: Path,
         redo: set[str] | None = None, exclude: set[str] | None = None,
-        weapons: list[str] | None = None) -> None:
+        weapons: list[str] | None = None, damage: list[str] | None = None) -> None:
     from generate import generate, plan_build
     from path_luck import best_of
     from pob import PoB
@@ -102,7 +103,7 @@ def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int,
             found: dict = {}
             try:
                 req = {"class": cls, "ascendancy": asc, "_class_unlocked": True, **({"deep": True} if deep else {}),
-                       **({"weapons": weapons} if weapons else {})}
+                       **({"weapons": weapons} if weapons else {}), **({"damage": damage} if damage else {})}
                 res = generate(req, workers=workers, log=lambda *a: None)
                 rows = pick([r for r in res["ranked"] if r.get("ascendancy") == asc
                              and not any(x.lower() in r["skill"].lower() for x in exclude or ())], top + RESERVE)
@@ -169,7 +170,8 @@ if __name__ == "__main__":
             Path(a[a.index("--out") + 1]) if "--out" in a else OUT,
             set(a[a.index("--redo") + 1].split(",")) if "--redo" in a else None,
             set(a[a.index("--exclude") + 1].split(",")) if "--exclude" in a else None,
-            a[a.index("--weapons") + 1].split(",") if "--weapons" in a else None)
+            a[a.index("--weapons") + 1].split(",") if "--weapons" in a else None,
+            a[a.index("--damage") + 1].split(",") if "--damage" in a else None)
     elif a and a[0] == "report":
         print(report([json.loads(Path(f).read_text(encoding="utf-8")) for f in a[1:]]))
     else:

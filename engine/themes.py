@@ -25,7 +25,7 @@ def check(spec: dict, stats: dict, catalog: list[dict]) -> list[str]:
             label, need = FOCUS[g][2], FOCUS[g][3]
             unit = "%" if g in ("crit", "block") else ""
             issues.append(f"{label} is {focus_value(stats, g):,.0f}{unit}; a build built on it should reach {need:,}{unit}.")
-    skills = {s["name"]: damage_types(s["types"]) for s in catalog}
+    skills = {s["name"]: damage_types(s["types"], s.get("tags")) for s in catalog}
     types = skills.get(spec["skill"], set())
     for d in spec.get("damage") or []:
         if d.capitalize() not in types:

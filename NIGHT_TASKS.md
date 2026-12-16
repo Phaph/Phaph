@@ -124,6 +124,18 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~07:45 UTC 12-16 KYLE: (1) 2 MORE GEMLING BUILDS by 3 pm his time 12-17 = 22:00 UTC 12-17; (2) "the lightning crossbow
+  build figured out, highest DPS possible". BUG FOUND: PoB gives crossbow ammo skills no element TYPE (Galvanic Rounds,
+  Shockburst Shards, Stormblast Bolts, Plasma Blast: tag 'lightning' only), so 'lightning crossbow' searches saw only
+  Voltaic / Sulphite Grenade + Voltaic Barrier. FIX (not deployed): optimize.damage_types(types, tags) counts the gem's
+  element tags (generate.main_skills, themes, leveling) + test. Suites ~/xb/suite_1216.sh -> ~/xb/suite1216_{latest,pob10}.log,
+  ~/xb/suite1216.done; when green: ENGINE_VERSION bump + deploy (no live jobs). factory.py --damage added.
+  RUNNING: ~/lx16/run.sh (container lx16, 4 cpus 6g): Crossbow + lightning, 23 ascendancies (no Duelist/Shadow), deep,
+  top 1, Plasma Blast excluded (charge time missing) -> ~/lx16/out/lightning_xbow.json, log ~/lx16/run.log. Then: guide
+  for the best row (and compare with /Phaph/ Stormblast). ~/gx16/run.sh (gx16): Gemling factory copy, retries Rain of
+  Arrows Bow (died 12-15) -> ~/gx16/guides.sh: guides Bonestorm Wand (boss 1,320,173) + Rain of Arrows Bow, import
+  (log ~/gx16/guides.log 'ALL DONE'). s26f STOPPED + prov10c PAUSED for CPU: resume both after (~/s26/f26.sh; docker
+  unpause prov10c).
   ~05:45 UTC 12-16 (keepalive): f26g DONE + imported 03:23 (/jobs 200): Bonestorm Infernalist Wand
   /?b=9a79cf70e18e4078939ef2257c3e724b boss 5,234,142; Living Bomb Blood Mage Wand /?b=fd4db2e362a84d4d8e5bdf75c6d4cae7
   boss 2,601,842. In ~/routines/pending.txt: SEND KYLE at 15:00 UTC (quiet hours now). s26f had copied PRE-.11 code
