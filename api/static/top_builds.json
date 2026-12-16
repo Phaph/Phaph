@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 12:20 UTC",
+ "updated": "2026-12-16 12:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1590,6 +1590,22 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.3",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Rain of Arrows",
+   "weapon": "Bow",
+   "boss_dps": 957870,
+   "clear_dps": 1060973,
+   "ehp": 28917,
+   "link": "/?b=c2e33677b16a4428848361f6aac69fe3",
+   "pending": false,
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "engine": "2026-12-16.1",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
