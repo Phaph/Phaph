@@ -173,6 +173,11 @@
   QUEUE: pb16 (Plasma rows) -> ~/gr16/run.sh (Galvanic Titan/Witchhunter/Gemling redo on 16.2 -> guides -> import,
   log ~/gr16/run.log) -> ~/pb16/guides.sh (guides for all built Plasma rows -> import, log ~/pb16/guides.log).
   prov10d: /Phaph/ e51db8d0 then Flameblast Gemling 3007f1a0. SEND KYLE new links + numbers as they land.
+  21:05 UTC pb16 Titan Plasma Blast Crossbow: boss 6,277,346 / clear 5,308,959, EHP 14,248 (under MIN_EHP 15k), but
+  it is a FIRE-IGNITE build (Avatar of Fire, Fire Attunement, Eternal Flame II; damage_split fire only; ignite 92% =
+  5.08M vs hit 524k, one shot / 2.6 s). Same pattern as Flameblast Gemling; no PoB bug seen (not dug into ignite
+  magnitude). Tell Kyle: strongest crossbow row by far, but not 'lightning' in play. Bloodmoon gap ESTIMATE given
+  to Kyle: ~10-25% overrated (half a cast per moon), not checked; tag offered, waiting on him.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
