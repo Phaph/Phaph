@@ -147,6 +147,7 @@
   16:30 UTC: MERCENARY LINKS SENT (ntfy): Witchhunter /?b=0d99b2f7a507434a9b8bceac2a56f04c 729,680, Gemling
   /?b=49b0aab7df054844a21a87f77593db72 607,445 (both /jobs 200). /Phaph/ rebuild 5e1c0c02 running on prov10d since 16:04
   (prov_sync swaps it in). s26f restarted by mx16. Memory 4-5 GB free.
+  17:30 UTC: Phaph rebuild 5e1c0c02 at early/mid gear (~3700 s in). s26f: Abyssal Lich Candlemaker Staff 1,185,366. 9 GB free.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
