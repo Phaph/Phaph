@@ -150,6 +150,15 @@
   17:30 UTC: Phaph rebuild 5e1c0c02 at early/mid gear (~3700 s in). s26f: Abyssal Lich Candlemaker Staff 1,185,366. 9 GB free.
   18:35 UTC: Phaph rebuild 5e1c0c02 FAILED 17:41 (PoB OOM-killed at prov10d 8g; GENERATE_WORKERS default 8 x ~1.2 GB).
   Retry e51db8d0 on prov10d 10g, GENERATE_WORKERS=3, GUIDE_STAGE_WORKERS=2 (started 18:33). Old guide still shown.
+  ~19:50 UTC 12-16 (keepalive): PLASMA BLAST CHARGE COUNTED TWICE (fixed 54c9c59e, engine 2026-12-16.2): PoB 0.26.0
+  has additionalAttackTime = 2 natively (all our images, live too); runner's 12-14 patch added another 2 s (naked
+  Makeshift Crossbow 5.425 -> 3.425 s/shot). EFFECTS: (1) Kyle's 3 Galvanic links get most boss DPS from Plasma Blast
+  as boss skill (Titan 85%, Witchhunter 76%, Gemling 83%): their boss numbers are LOW -> rebuild those guides after
+  deploy. (2) lx16 EXCLUDED Plasma Blast on a stale note, yet it ranked #1 by search on 21 of 23 even at 4 s (Titan
+  768,921 vs Galvanic 276,303). RUNNING: chain ~/xb/chain_1216pl.log (suite latest -> deploy when green + no live
+  jobs); ~/pb16/run.sh (waits for the suite; Plasma Blast main builds on lx16's searches: Titan, Gemling, Witchhunter,
+  Smith of Kitava, Oracle; -> ~/pb16/out/plasma_xbow.json, log ~/pb16/run.log). NEXT: guide the best Plasma row(s),
+  rebuild the 3 Galvanic guides, tell Kyle (daytime). Shadow/Duelist: PoB dev 732031fa still under 60% (no change).
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
