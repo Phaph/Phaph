@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 15:20 UTC",
+ "updated": "2026-12-16 15:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -326,6 +326,23 @@
     "boss_dps": 2072775,
     "clear_dps": 3664255,
     "ehp": 11772,
+    "boss_skill": null,
+    "engine": "2026-12-15.10",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=7c4947900d704e388ec28d9170171e67",
+    "class": "Sorceress",
+    "ascendancy": "Stormweaver",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon": "Staff",
+    "boss_dps": 949405,
+    "clear_dps": 938620,
+    "ehp": 24625,
     "boss_skill": null,
     "engine": "2026-12-15.10",
     "data": "1.0.provisional",

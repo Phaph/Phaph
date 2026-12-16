@@ -1494,21 +1494,17 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "c773b68834714d10a8182e5786dccac7",
+   "job": "7c4947900d704e388ec28d9170171e67",
    "status": "imported",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
    "builder": "prov10b",
    "submitted": "2026-12-14 01:08 UTC",
-   "link": "/?b=c773b68834714d10a8182e5786dccac7",
-   "engine": "2026-12-14.1",
-   "boss_dps": 952695,
-   "clear_dps": 944679,
+   "link": "/?b=7c4947900d704e388ec28d9170171e67",
+   "engine": "2026-12-15.10",
+   "boss_dps": 949405,
+   "clear_dps": 938620,
    "ehp": 24625,
-   "replaced_by": {
-    "job": "7c4947900d704e388ec28d9170171e67",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "replaced_by": null
   },
   "Bonestorm | Chronomancer | Wand": {
    "spec": {
@@ -2007,5 +2003,5 @@
    "ehp": 76283
   }
  },
- "updated": "2026-12-16 15:20 UTC"
+ "updated": "2026-12-16 15:30 UTC"
 }
