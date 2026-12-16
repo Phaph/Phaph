@@ -54,6 +54,8 @@ GLORY_UNMODELLED = {"hammer of the gods", "spear of solaris", "walking calamity"
 # Supercharged Slam's 1 s release (1.0 data) was left out of its hit time before engine 2026-12-15.11 (~20-27% too
 # high): older Slam guides are known wrong (12-15: the old Gemling guide 3,540,506 vs 2,931,059 rebuilt).
 SLAM_FIX = "2026-12-15.11"
+# Plasma Blast's 2 s charge: PoB 0.26.0 has it natively and runner added its own too (12-14 to 12-16.2): too LOW.
+PLASMA_ONCE_FIX = "2026-12-16.2"
 
 
 # Skills PoB's 1.0 export removed (catalog_diff 0.23.1 -> PoB dev d6633d64, 2026-12-11): no 1.0 build can use them.
@@ -110,8 +112,10 @@ def caveat(skill: str | None, engine: str | None, old_data: bool = False, asc: s
         if _ev(version) < _ev(PLASMA_FIX):
             return ("Far too high: built before the engine counted Plasma Blast's charge (the game's tooltip: "
                     "+2.00 s added attack time). Being rebuilt.")
-        return ("Counts Plasma Blast's +2.00 s charge from the game's tooltip (level 14 gem); assumed the same at "
-                "every gem level and shortened by attack speed: not checked in game.")
+        if _ev(version) < _ev(PLASMA_ONCE_FIX):
+            return None   # the 2 s counted twice (PoB 0.26.0's own + ours): too LOW, flagged "underrated" in build()
+        return ("Counts Plasma Blast's +2.00 s charge (PoB 0.26.0's data; the game's tooltip says the same at level "
+                "14); shortened by attack speed as PoB does: not checked in game.")
     if old_data:
         return None
     if (skill or "").lower() == "flameblast" and _ev(version) < _ev(FLAMEBLAST_FIX):
@@ -292,8 +296,7 @@ def build(guides_file: str) -> None:
             continue
         if not on_release_pob(g.get("pob"), g.get("patch")):
             continue
-        if not weapon_ok(g):
-            continue   # Whetstone's class-weapon rule (data/class_weapons.json): guides saved before it (2026-11-18) may break it
+        g["_off_class"] = not weapon_ok(g)   # Whetstone's class-weapon rule (data/class_weapons.json): off the ranked lists, kept for all_by_class
         if not g.get("engine") and g["skill"] in KNOWN_WRONG_BEFORE_1118:
             continue   # saved before the fix that changed its numbers: known to be wrong, not just old
         if known_wrong(g["skill"], g.get("engine")):
@@ -301,11 +304,20 @@ def build(guides_file: str) -> None:
         k = (g["asc"], g["skill"], g["weapon"])
         if k not in best or (g["boss"] or 0) > (best[k]["boss"] or 0):
             best[k] = g
-    entries = sorted((_entry(g) for g in best.values()), key=lambda e: -e["boss_dps"])
+    entries = sorted(({**_entry(g), **({"off_class": True} if g["_off_class"] else {})} for g in best.values()),
+                     key=lambda e: -e["boss_dps"])
     for e in entries:   # 1.0-data guides only (0.5 data: Flameblast had its cooldown, no Bloodmoon)
         c = caveat(e["skill"], e["engine"], old_data=e["data"].startswith("0.5"), asc=e.get("ascendancy"))
         if c:
             e["caveat"] = c
+    for e in entries:   # 12-16 (54c9c59e): PoB 0.26.0's own Plasma Blast charge + runner's = counted twice before PLASMA_ONCE_FIX
+        if "Plasma Blast" in (e["skill"], e.get("boss_skill")) and _ev(e["engine"]) < _ev(PLASMA_ONCE_FIX):
+            e["underrated"] = ("Plasma Blast's 2 s charge was counted twice before engine " + PLASMA_ONCE_FIX + ", so this "
+                               "guide's numbers are too LOW where Plasma Blast is used (here: boss DPS). Being rebuilt.")
+    # Kyle 12-16: class pages (/mercenary) list EVERY release-PoB guide of the class, off-class weapons too (Lodestone
+    # has no class rules: Kyle 11-22), flagged off_class; the ranked lists below keep Whetstone's class-weapon rule.
+    all_by_class = {cls: [e for e in entries if e["class"] == cls] for cls in CLASSES}
+    entries = [e for e in entries if not e.get("off_class")]
     # far off (Bloodmoon, -70%+): left off the ranked lists like the Ward-cost guides; still listed with its caveat below
     entries = [e for e in entries if not (e.get("caveat") or "").startswith("Far")]
     top = [e for e in entries if e["ehp"] >= MIN_EHP][:TOP_N]
@@ -320,7 +332,7 @@ def build(guides_file: str) -> None:
                 break
         by_class[cls] = picked
     out = {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "min_ehp": MIN_EHP,
-           "classes": CLASSES, "top": top, "by_class": by_class, "theory": [],   # Kyle 12-16: release-PoB builds only
+           "classes": CLASSES, "top": top, "by_class": by_class, "all_by_class": all_by_class, "theory": [],   # Kyle 12-16: release-PoB builds only
            "release_only": "Path of Building 0.26.0 (1.0 release) or later, 1.0 game data",
            "note": "Numbers are Path of Building's 1.0 release, calculated by our engine; none are tested in game."}
     OUT.write_text(json.dumps(out, indent=1) + "\n")

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mercenary builds · Whetstone: every Mercenary build our engine has checked on Path of Building's 1.0 release.">
+<title>Mercenary builds · Whetstone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;600;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Same smithy as the main page: forged iron, ember light, brass. */
+:root {
+  --ground: #0e0d0c; --iron: #171513; --iron2: #1f1c19; --iron3: #2a2622; --seam: #070606; --edge: #3a342d;
+  --ink: #ece4d6; --muted: #a39a8b; --faint: #6f675c;
+  --brass: #d0a45a; --brass-hi: #f0c97f; --ember: #e0703a; --good: #9cc183; --bad: #d4805f;
+  --display: "Grenze Gotisch", "Iowan Old Style", Georgia, serif;
+  --body: "Alegreya Sans", "Gill Sans", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+html, body { margin: 0; }
+body { background: var(--ground); color: var(--ink); font: 17px/1.55 var(--body); min-height: 100vh; overflow-x: hidden; }
+body::after { content: ""; position: fixed; left: -10%; right: -10%; bottom: -30vh; height: 70vh; pointer-events: none; z-index: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(224,112,58,.16), rgba(208,164,90,.06) 45%, transparent 70%); }
+.layout { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; padding: 28px max(16px, env(safe-area-inset-right)) 80px max(16px, env(safe-area-inset-left));
+  display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 32px; align-items: start; }
+main { display: grid; gap: 44px; min-width: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(48px, 10vw, 96px); line-height: .85; font-weight: 700;
+  background: linear-gradient(180deg, #fff1d6 0%, #f0c97f 46%, #a8742e 54%, #f3d79c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { font-size: clamp(28px, 4.4vw, 38px); line-height: 1; }
+p { margin: 0; }
+a { color: var(--brass); }
+.eyebrow { font: italic 500 17px/1.2 var(--body); color: var(--brass); }
+.muted { color: var(--muted); }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+header { display: grid; gap: 12px; }
+header .lede { max-width: 64ch; color: var(--muted); }
+.honest { max-width: 70ch; font-size: 15px; color: var(--muted); border-left: 3px solid var(--brass); padding: 4px 0 4px 12px; }
+section { display: grid; gap: 14px; }
+section > .intro { max-width: 70ch; color: var(--muted); font-size: 16px; }
+.cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); }
+.card { background: var(--iron); border: 1px solid var(--edge); border-radius: 6px; box-shadow: 0 1px 0 var(--seam) inset;
+  padding: 14px 16px; display: grid; gap: 8px; align-content: start; position: relative; }
+.card .rank { position: absolute; top: 10px; right: 14px; font: 700 26px/1 var(--display); color: var(--faint); }
+.card h3 { font-size: 24px; line-height: 1.05; padding-right: 36px; }
+.card .who { font-size: 15px; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 2px 18px; font-size: 13px; color: var(--faint); }
+.stats b { display: block; font: 600 16px/1.2 var(--mono); color: var(--ink); font-variant-numeric: tabular-nums; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-block; font: 600 11px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase; padding: 5px 7px; border-radius: 4px; border: 1px solid currentColor; }
+.c-untested { color: var(--brass-hi); } .c-lode { color: #8fa6b8; } .c-old { color: var(--bad); } .c-pre { color: var(--faint); }
+.open { justify-self: start; font-weight: 700; text-decoration: none; border: 1px solid var(--brass); padding: 6px 12px; border-radius: 4px; }
+.open:hover, .open:focus-visible { background: var(--brass); color: var(--ground); }
+.nolink { font-size: 14px; color: var(--faint); font-style: italic; }
+.empty { background: var(--iron); border: 1px dashed var(--edge); border-radius: 6px; padding: 14px 16px; color: var(--muted); font-size: 15px; }
+/* Jump-to-class rail */
+aside { position: sticky; top: 16px; display: grid; gap: 14px; background: var(--iron); border: 1px solid var(--edge); border-radius: 6px; padding: 14px; }
+aside h2 { font-size: 22px; }
+aside nav { display: grid; gap: 2px; }
+aside nav a { text-decoration: none; color: var(--muted); padding: 4px 8px; border-radius: 4px; font-size: 15px; }
+aside nav a:hover, aside nav a:focus-visible { color: var(--ink); background: var(--iron2); }
+aside nav a.top { color: var(--brass); }
+label { font-size: 13px; color: var(--faint); display: grid; gap: 4px; }
+select { background: var(--iron2); color: var(--ink); border: 1px solid var(--edge); border-radius: 4px; padding: 6px 8px; font: 15px var(--body); }
+.back { font-size: 15px; }
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  aside { order: -1; position: sticky; top: 0; z-index: 5; border-radius: 0 0 6px 6px; padding: 10px; gap: 8px; }
+  aside h2 { display: none; }
+  aside nav { display: flex; overflow-x: auto; gap: 4px; -webkit-overflow-scrolling: touch; }
+  aside nav a { white-space: nowrap; background: var(--iron2); }
+}
+.c-off { color: #b7a3d6; } .c-under { color: var(--good); }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.filters button { background: var(--iron2); color: var(--muted); border: 1px solid var(--edge); border-radius: 4px; padding: 6px 10px; font: 15px var(--body); cursor: pointer; }
+.filters button[aria-pressed="true"] { color: var(--ground); background: var(--brass); border-color: var(--brass); }
+.layout { grid-template-columns: minmax(0, 1fr); max-width: 1000px; }
+</style>
+</head>
+<body>
+<div class="layout">
+<main>
+  <header>
+    <p class="back"><a href="/">&larr; Whetstone</a> · <a href="/top-builds">Top builds</a></p>
+    <p class="eyebrow">Whetstone</p>
+    <h1 id="title">Mercenary</h1>
+    <p class="lede" id="lede">Every Mercenary build the engine has checked on Path of Building's 1.0 release, strongest boss damage first. Each is a full guide, Act 1 to Uber Endgame. Builds with weapons outside the Mercenary's usual ones (staff, wand) are included and marked.</p>
+    <p class="honest">Every number is Path of Building's (1.0 release), calculated by our engine. None of it has been tested in game.</p>
+    <p class="muted" id="updated" style="font-size:14px"></p>
+  </header>
+  <section>
+    <div class="filters" id="filters" role="group" aria-label="Filter by ascendancy"></div>
+    <div class="cards" id="cards"></div>
+  </section>
+</main>
+</div>
+<script>
+(() => {
+  const PAGE_VERSION = "2026-12-16.1";
+  console.info("Class builds page", PAGE_VERSION);
+  // /mercenary -> Mercenary; the same page works for any class folder
+  const CLS = (location.pathname.split("/").filter(Boolean)[0] || "mercenary").replace(/^./, c => c.toUpperCase());
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const big = n => n == null ? "–" : n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 1 : 2) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
+  let list = [], asc = "";
+
+  function card(e, rank) {
+    const chips = [];
+    if (e.lodestone) chips.push(`<span class="chip c-lode" title="Found and fully built by Lodestone, the engine's build-breaking search">Lodestone find</span>`);
+    if (e.off_class) chips.push(`<span class="chip c-off" title="Not one of the ${esc(CLS)}'s usual weapons: a Lodestone build, any class with any weapon">${esc(e.weapon)} ${esc(CLS)}</span>`);
+    if (e.underrated) chips.push(`<span class="chip c-under" title="${esc(e.underrated)}">Underrated, rebuilding</span>`);
+    if (e.caveat && !e.caveat.startsWith("Counts")) chips.push(`<span class="chip c-old" title="${esc(e.caveat)}">${e.caveat.startsWith("Far") ? "Overrated" : "Caveat"}</span>`);
+    if (e.old) chips.push(`<span class="chip c-old" title="Saved by an older engine; later fixes may change its numbers">Older engine</span>`);
+    const boss = e.boss_skill ? `<p class="who">Boss skill on weapon set 2: ${esc(e.boss_skill)}</p>` : "";
+    return `<article class="card">
+      <span class="rank num">${rank}</span>
+      <h3>${esc(e.skill)}</h3>
+      <p class="who">${esc(e.ascendancy)} · ${esc(e.weapon)}</p>${boss}
+      <div class="stats"><span>Boss DPS<b>${big(e.boss_dps)}</b></span><span>Clear DPS<b>${big(e.clear_dps)}</b></span><span>Toughness (EHP)<b>${big(e.ehp)}</b></span></div>
+      ${chips.length ? `<div class="chips">${chips.join("")}</div>` : ""}
+      ${e.link ? `<a class="open" href="${esc(e.link)}">Open the guide &rarr;</a>` : `<p class="nolink">No guide yet</p>`}
+    </article>`;
+  }
+  function render() {
+    const shown = list.filter(e => !asc || e.ascendancy === asc);
+    document.getElementById("cards").innerHTML = shown.length
+      ? shown.map(e => card(e, list.indexOf(e) + 1)).join("")
+      : `<p class="empty">${esc(asc ? `No ${asc} build checked on Path of Building's 1.0 release yet. More are being built.` : `No ${CLS} build checked on Path of Building's 1.0 release yet.`)}</p>`;
+    for (const b of document.querySelectorAll("#filters button")) b.setAttribute("aria-pressed", String(b.dataset.asc === asc));
+  }
+  fetch("/top_builds.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+    if (!d.classes[CLS]) throw new Error("no class");
+    document.title = `${CLS} builds · Whetstone`;
+    document.getElementById("title").textContent = CLS;
+    if (CLS !== "Mercenary") document.getElementById("lede").textContent = `Every ${CLS} build the engine has checked on Path of Building's 1.0 release, strongest boss damage first. Each is a full guide, Act 1 to Uber Endgame. Builds with weapons outside the ${CLS}'s usual ones are included and marked.`;
+    list = (d.all_by_class || {})[CLS] || [];
+    document.getElementById("updated").textContent = `${list.length} build${list.length === 1 ? "" : "s"} · updated ${d.updated}.`;
+    const opts = [["", "All"], ...d.classes[CLS].map(a => [a, a])];
+    document.getElementById("filters").innerHTML = opts.map(([v, t]) =>
+      `<button type="button" data-asc="${esc(v)}">${esc(t)} <span class="num">${v ? list.filter(e => e.ascendancy === v).length : list.length}</span></button>`).join("");
+    document.getElementById("filters").addEventListener("click", ev => {
+      const b = ev.target.closest("button"); if (!b) return; asc = b.dataset.asc; render();
+    });
+    render();
+  }).catch(() => {
+    document.getElementById("cards").innerHTML = `<p class="empty">Couldn't load the build list. Try again in a minute.</p>`;
+  });
+})();
+</script>
+</body>
+</html>
