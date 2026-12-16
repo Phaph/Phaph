@@ -138,6 +138,10 @@
   ~14:35 UTC KYLE: "link new mercenary lightning builds": ~/mx16/run.sh guides Galvanic Rounds Xbow Witchhunter (729,680)
   now + Gemling (607,445) after lx16g (Titan guide), imports, restarts s26f (stopped for memory). Log ~/mx16/guides.log
   "ALL DONE": SEND KYLE BOTH LINKS (+ Titan from ~/lx16/guides.log; Titan is Warrior, best lightning xbow 1,090,848).
+  ~14:50 UTC: LABEL BUG FIXED (aaf8c2e5): prov10b/c run PoB 0.26.0 since 12-15 08:06 but were labelled PoB dev; 31 guides
+  relabelled (list + live DB); import now labels from the job row. KYLE: "update /phaph": ~/phaph16/run.sh waits for mx16
+  ALL DONE, recreates prov10d (img18 + repo code, engine 16.1, tested), submits the Phaph spec (replaced_by), prov_sync
+  imports it. Log ~/phaph16/run.log. Then tell Kyle the new /Phaph/ numbers vs 220,992 boss. Stop prov10d after.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
