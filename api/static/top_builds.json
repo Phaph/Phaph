@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 22:10 UTC",
+ "updated": "2026-12-16 22:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1123,6 +1123,24 @@
     "old": false,
     "lodestone": true,
     "underrated": "Plasma Blast's 2 s charge was counted twice before engine 2026-12-16.2, so this guide's numbers are too LOW where Plasma Blast is used (here: boss DPS). Being rebuilt."
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=b70c0aa7c7bf49ef91a0033e08d1f96b",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Wind Serpent's Fury",
+    "weapon": "Spear",
+    "boss_dps": 570458,
+    "clear_dps": 727194,
+    "ehp": 339517,
+    "boss_skill": null,
+    "engine": "2026-12-15.10",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false,
+    "off_class": true
    },
    {
     "kind": "guide",

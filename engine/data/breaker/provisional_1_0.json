@@ -182,19 +182,16 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "7652ea62573946b191bf44e5d5d9f103",
+   "job": "b70c0aa7c7bf49ef91a0033e08d1f96b",
    "status": "imported",
-   "link": "/?b=7652ea62573946b191bf44e5d5d9f103",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "boss_dps": 610474,
-   "clear_dps": 306996,
-   "ehp": 155819,
-   "replaced_by": {
-    "job": "b70c0aa7c7bf49ef91a0033e08d1f96b",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=b70c0aa7c7bf49ef91a0033e08d1f96b",
+   "engine": "2026-12-15.10",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
+   "boss_dps": 570458,
+   "clear_dps": 727194,
+   "ehp": 339517,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Flicker Strike | Gemling Legionnaire | Quarterstaff": {
    "spec": {
@@ -2042,5 +2039,5 @@
    "ehp": 95519
   }
  },
- "updated": "2026-12-16 22:10 UTC"
+ "updated": "2026-12-16 22:20 UTC"
 }
