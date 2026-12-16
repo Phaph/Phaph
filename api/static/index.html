@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>
+// Pages serves this page for any unknown path, so /Mercenary or /phaph (wrong case, e.g. a phone's auto-capital)
+// landed here: send them to the real page (Kyle 12-16).
+(() => { const to = { "/mercenary": "/mercenary/", "/phaph": "/Phaph/", "/top-builds": "/top-builds", "/top-builds.html": "/top-builds" };
+  const p = location.pathname, k = p.toLowerCase().replace(/\/+$/, "");
+  if (to[k] && p !== to[k]) location.replace(to[k] + location.search + location.hash); })();
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Whetstone: PoE 2 build forge</title>
@@ -595,7 +602,7 @@ canvas.fire { display: block; width: 100%; height: 210px; margin-top: -6px; -web
   // Where the engine lives. On phaphofbuilding.com the page comes from Cloudflare Pages (always up) and the engine
   // from the home PC through the tunnel at api.phaphofbuilding.com. Anywhere else (local runs, tests) the page and
   // the engine share one host.
-  const PAGE_VERSION = "2026-12-11.4";   // shown in the console, so a report can say which page a tab was running
+  const PAGE_VERSION = "2026-12-16.1";   // shown in the console, so a report can say which page a tab was running
   console.info("Whetstone page", PAGE_VERSION);
   const API = /(^|\.)phaphofbuilding\.com$|\.pages\.dev$/.test(location.hostname) && !location.hostname.startsWith("api.")
     ? "https://api.phaphofbuilding.com" : "";
