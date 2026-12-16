@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~02:35 UTC 12-16 (keepalive): MEMORY 1 GB free (no swap): prov10b 8.2 + prov10c 7.1 + s26f 2.7 (guard-paused) +
+  f26g 2.0 + dev suite 1.6 GB. STOPPED dev_3f6f739a's suite (64%, staged-only check; history says FAILED = my stop,
+  not a test failure) -> 2.1 GB free. launch_watch.py: dev runs now wait while MemAvailable < 5 GB (backup
+  .bak-1216; release runs not held). Newer dev bad4982 waits for that. f26g: Infernalist Bonestorm guide done (3163 s),
+  Blood Mage Living Bomb building. (My session's background waiter was reaped for memory; check ~/f26g/guides.log.)
   ~01:35 UTC 12-16 (keepalive): s26f done Infernalist + Blood Mage (Lich searching). Factory Infernalist Bonestorm Wand
   boss 5,234,142 vs the live .10 guide's 1,466,148; Blood Mage Living Bomb Wand 2,601,842 (no guide yet). Bonestorm
   rows' boss_dps = 1.77x boss_sources: BY DESIGN (explosion counted, row note; sources are taken before setups).
