@@ -1044,10 +1044,16 @@ end
 -- and every Plasma Blast build was far too high. Added here as PoB's own added-attack-time mod (Speed BASE, the
 -- mapping of additional_weapon_base_attack_time_ms): it joins the base attack time, so attack speed shortens it.
 -- ASSUMPTIONS, not checked in game: 2.00 s at every gem level (only level 14 seen), and attack speed scales the charge.
+-- PoB 0.26.0 (2026-12-14) has it natively (levels' additionalAttackTime = 2): add ours only when PoB's data lacks it,
+-- or the charge counts twice (4 s; found 2026-12-16).
 local PLASMA_ADDED_ATTACK_TIME = 2.0
 do
 	local ge = data.skills and data.skills["PlasmaBlastPlayer"]
-	if ge then
+	local native = false
+	for _, lv in pairs(ge and ge.levels or {}) do
+		if type(lv) == "table" and lv.additionalAttackTime then native = true break end
+	end
+	if ge and not native then
 		local pre = ge.preDamageFunc
 		ge.preDamageFunc = function(activeSkill, output, breakdown)
 			if pre then pre(activeSkill, output, breakdown) end

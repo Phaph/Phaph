@@ -528,8 +528,9 @@ def test_plasma_blast_added_attack_time(pob):
     pob.add_item("Rarity: NORMAL\nMakeshift Crossbow\nMakeshift Crossbow")
     pob.add_skill(["Plasma Blast"])
     o = pob.calc(["Speed", "Time", "TotalDPS"])
-    # Makeshift Crossbow: 1.6 attacks/s base (0.625 s) -> 2.625 s with the charge, no attack speed on a naked level 70
-    assert o["Speed"] > 0 and 1 / o["Speed"] >= 2.0
+    # naked level 70, Makeshift Crossbow: 3.425 s with ONE 2 s charge (PoB 0.26.0 native, or runner's patch on older
+    # PoB); 5.425 s was the double count (runner's patch on top of PoB's own additionalAttackTime, 12-14 to 12-16)
+    assert o["Speed"] > 0 and 2.0 <= 1 / o["Speed"] < 4.0
 
 
 def test_crossbow_builds_count_as_moving(pob):
