@@ -1979,7 +1979,33 @@
    "boss_dps": 957870,
    "clear_dps": 1060973,
    "ehp": 28917
+  },
+  "Galvanic Rounds | Titan | Crossbow": {
+   "spec": {
+    "name": "Galvanic Rounds Titan",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "skill": "Galvanic Rounds",
+    "weapon_type": "Crossbow",
+    "weapon_subtype": null,
+    "offhand_type": null,
+    "damage": [
+     "lightning"
+    ],
+    "boss_skill": "Plasma Blast",
+    "boss_weapon_type": "Crossbow",
+    "boss_weapon_subtype": null
+   },
+   "source": "Lodestone (provisional)",
+   "job": "68891b9128b64847ac3f18ed2a79e4b1",
+   "status": "imported",
+   "link": "/?b=68891b9128b64847ac3f18ed2a79e4b1",
+   "engine": "2026-12-16.1",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-16.1",
+   "boss_dps": 1090848,
+   "clear_dps": 1164260,
+   "ehp": 76283
   }
  },
- "updated": "2026-12-16 14:50 UTC"
+ "updated": "2026-12-16 15:00 UTC"
 }
