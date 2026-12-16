@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 11:00 UTC",
+ "updated": "2026-12-16 11:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1285,6 +1285,23 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
+   "kind": "theory",
+   "link": "/?b=43222e70046a49b89832a3f36b02957e",
+   "class": "Monk",
+   "ascendancy": "Martial Artist",
+   "skill": "Oil Barrage",
+   "weapon": "Talisman",
+   "boss_dps": 1473923,
+   "clear_dps": 3483290,
+   "ehp": 23945,
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 4007341
+  },
+  {
    "kind": "provisional",
    "class": "Sorceress",
    "ascendancy": "Disciple of Varashta",
@@ -1462,23 +1479,6 @@
    "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "theory",
-   "link": "/?b=eebcc787f54d43eaa16a4a4b36447099",
-   "class": "Monk",
-   "ascendancy": "Martial Artist",
-   "skill": "Oil Barrage",
-   "weapon": "Talisman",
-   "boss_dps": 1174167,
-   "clear_dps": 3099666,
-   "ehp": 17162,
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 4007341
   },
   {
    "kind": "provisional",
