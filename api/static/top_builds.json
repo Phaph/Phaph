@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 05:20 UTC",
+ "updated": "2026-12-16 05:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1499,22 +1499,6 @@
   },
   {
    "kind": "provisional",
-   "class": "Sorceress",
-   "ascendancy": "Chronomancer",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 1134190,
-   "clear_dps": 2031732,
-   "ehp": 30819,
-   "link": "/?b=a3cfcbcad2394aa8b9c38c222226dead",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
    "class": "Mercenary",
    "ascendancy": "Witchhunter",
    "skill": "Arohongui's Bloodmoon",
@@ -1559,6 +1543,22 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.4",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Sorceress",
+   "ascendancy": "Chronomancer",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1006506,
+   "clear_dps": 1756195,
+   "ehp": 30393,
+   "link": "/?b=87ccea79217d4f54a0855478dd746cac",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
