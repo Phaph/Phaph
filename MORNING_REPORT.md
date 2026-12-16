@@ -1,35 +1,40 @@
-# Morning report: 2026-12-15
+# Morning report: Wed Dec 16, 2026 (08:00 Mazatlan / 15:00 UTC)
 
-## New builds for you (held overnight)
-Three Gemling Legionnaire top builds are live on PoB 0.26.0:
-- Supercharged Slam, two-hand mace: https://phaphofbuilding.com/?b=5b9a7e769f1d4db2b04f0be5b9f506fc (search 3,540,506 boss DPS; guide's Uber stage 2,748,603)
-- Earthquake, one-hand mace: https://phaphofbuilding.com/?b=5eec6203ed5b4bb1bd4aaa16416cc0cb (1,571,377; guide 1,363,445)
-- Rapid Shot, crossbow: https://phaphofbuilding.com/?b=83a95a85cb554710b3275729077937a6 (1,134,979; guide 926,259)
-- Plasma Blast crossbow was skipped on purpose: PoB rates it far too high (it skips the charge time).
-- Not checked yet: why each guide's Uber number is lower than the search number.
+## Your two Gemling builds are done
+- Bonestorm, Wand: /?b=603415e393954d2eb3bc7fe86418cf81 (boss DPS 1,320,173)
+- Rain of Arrows, Bow: /?b=c2e33677b16a4428848361f6aac69fe3 (boss DPS 957,870)
 
-## What the server session did overnight
-- 0.26.0 went live at 02:59 UTC (all 15 test builds passed).
-- Built and published the three Gemling guides above. Getting there took three tries because the server ran out of memory twice.
-- Started the 0.26.0 build search for 22 ascendancies (everything except Duelist, Shadow and Gemling). It is on Infernalist now. Rough guess: 2-3 hours per ascendancy, so a few days in all.
-- Now: running that search, with a memory guard that pauses it when the server gets low on memory.
+Both are on the site, a day ahead of your 3 pm Dec 17 deadline.
 
-## Checks and failures
-- No nightly A-to-Z check has run since Dec 12. It is paused while the 1.0 builders run. The last one (Dec 11, old PoB) finished 5 builds; none passed every check, and every one failed only because it was slow (30-55 minutes each).
-- Lodestone queue: idle since Dec 12. It is waiting for the builders. No new results, no hung builds, no new leads.
-- Most common failure in the last 24 hours: running out of memory. Shockburst Shards Deadeye and two Bloodmoon Wand builds (Lich, Deadeye) died this way. Other builds were stopped by restarts and have been sent again.
+## Other builds finished overnight (all on the 1.0 PoB, all on the site)
+- Bonestorm Infernalist, Wand: /?b=9a79cf70e18e4078939ef2257c3e724b (boss 5,234,142; the old guide said 1,466,148)
+- Living Bomb Blood Mage, Wand: /?b=fd4db2e362a84d4d8e5bdf75c6d4cae7 (boss 2,601,842)
+- Lightning crossbow, best version found: **Galvanic Rounds on Titan**, boss 1,090,848. Its guide finished at 14:53 UTC
+  and is on the site. I did not copy its link here: the server session will send it.
+- Fix now live: "lightning crossbow" requests now see Galvanic Rounds, Shockburst, Stormblast and Plasma Blast.
+  Before, they were missing.
+- Fix: 31 guides said "PoB dev" when they were really built on the 1.0 release PoB. Their labels are fixed.
 
-## Looks like a bug
-- Out-of-memory crashes keep happening when several builders run at once. There was another one at ~14:00 UTC today.
-- Plasma Blast still scores too high (needs its real charge time from the in-game tooltip).
-- Bloodmoon still scores too high.
+## Running now
+- Lightning crossbow guides for Mercenary (Witchhunter, boss 729,680, then Gemling, 607,445). Started 14:33 UTC, not done yet.
+- After that, /Phaph/ (your own build) gets rebuilt on the newest engine. Then you get the new numbers next to the old 220,992.
+
+## Checks, timeouts, Lodestone
+- **Nightly A-to-Z check: did not run.** It skips while the 1.0 builders run, and has done so every night since Dec 12.
+  The last full check was Dec 11. So there are no pass/fail counts, failure lists or hung builds to report today.
+- **Lodestone (Breaker) queue: idle.** It has been "waiting for the running scan to finish" since Dec 12. No new
+  leads and no timeouts.
+- Known issue, not fixed: Plasma Blast still scores far too high in PoB because it has no charge time. It is kept
+  off the lists.
 
 ## Waiting for you
-- Nothing new. The two old questions are still open: several slot orders in guides (Claude says not by default) and whether Whetstone should keep the class-weapon rule.
+- Nothing urgent. Two old questions remain (more than one gear-slot order in guides; whether Whetstone keeps the
+  class-weapon rule).
 
 ## 3 most useful next steps
-1. Look at the three Gemling builds and say whether they look right to you.
-2. Pick a fix for the memory crashes: either fewer builders at once or more memory on the server.
-3. When the 0.26.0 search gives its first results, make guides for the best builds of each ascendancy.
+1. Read the in-game Plasma Blast tooltip (its charge time) so it can be fixed and scored fairly.
+2. Once the Mercenary guides and /Phaph/ finish, start the nightly A-to-Z check again. It has not run in 5 nights.
+3. Check whether the Lodestone queue is stuck or just paused for the 1.0 work, and restart it if it is stuck.
 
-Note: this check-in couldn't run `git pull` because it needed approval, so it read the files already on the server.
+Not checked by this report: I could not run git pull (it needed approval), so this is based on the files already
+on the server. Timestamps of the Lodestone status file were not readable.
