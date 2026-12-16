@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 03:30 UTC",
+ "updated": "2026-12-16 03:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1254,6 +1254,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Sorceress",
+   "ascendancy": "Disciple of Varashta",
+   "skill": "Bonestorm",
+   "weapon": "Staff",
+   "boss_dps": 1459194,
+   "clear_dps": 3027064,
+   "ehp": 25395,
+   "link": "/?b=acccdb2819b94a689260edf602bfefff",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Duelist",
    "ascendancy": "Master at Arms",
    "skill": "Arohongui's Bloodmoon",
@@ -1282,22 +1298,6 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-15.10",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Sorceress",
-   "ascendancy": "Disciple of Varashta",
-   "skill": "Bonestorm",
-   "weapon": "Staff",
-   "boss_dps": 1398564,
-   "clear_dps": 2901470,
-   "ehp": 31654,
-   "link": "/?b=b2353a94480148a4bc0b1a510cd75510",
-   "pending": false,
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "engine": "2026-12-13.3",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
