@@ -124,6 +124,11 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~12:35 UTC 12-16 (keepalive): GEMLING #2 DONE: Rain of Arrows Bow /?b=c2e33677b16a4428848361f6aac69fe3 boss 957,870
+  (7g retry worked, 3949 s build + 6261 s guide; imported 12:23, /jobs 200; in pending.txt). Kyle's 2-Gemling ask is
+  DONE (send both links at 15:00 UTC, quiet hours). lx16 searched all 23 (Galvanic Rounds #1 everywhere); lx16b building
+  the top 4 by search (Gemling Legionnaire, Titan, Invoker, Witchhunter; 2 at once, 8g) -> then guide for the best row.
+  s26f RESTARTED 12:35 UTC (~/s26/f26.sh, --redo dropped: Slam rows already redone). prov10c still stopped.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
