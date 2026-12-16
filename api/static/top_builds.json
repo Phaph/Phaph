@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:40 UTC",
+ "updated": "2026-12-16 00:50 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1189,23 +1189,6 @@
   },
   {
    "kind": "provisional",
-   "class": "Mercenary",
-   "ascendancy": "Witchhunter",
-   "skill": "Arohongui's Bloodmoon",
-   "weapon": "Staff",
-   "boss_dps": 1567809,
-   "clear_dps": 1326950,
-   "ehp": 43519,
-   "link": "/?b=2df5f6641a2240deae3932faee935479",
-   "pending": false,
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
-  },
-  {
-   "kind": "provisional",
    "class": "Sorceress",
    "ascendancy": "Stormweaver",
    "skill": "Bonestorm",
@@ -1528,6 +1511,22 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-13.3",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Witchhunter",
+   "skill": "Arohongui's Bloodmoon",
+   "weapon": "Staff",
+   "boss_dps": 1099284,
+   "clear_dps": 940458,
+   "ehp": 180841,
+   "link": "/?b=7f7c36b25ad748a9b91c1f8637d026b2",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },

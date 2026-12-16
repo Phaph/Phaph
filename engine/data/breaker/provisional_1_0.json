@@ -986,19 +986,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "2df5f6641a2240deae3932faee935479",
+   "job": "7f7c36b25ad748a9b91c1f8637d026b2",
    "status": "imported",
-   "link": "/?b=2df5f6641a2240deae3932faee935479",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 1567809,
-   "clear_dps": 1326950,
-   "ehp": 43519,
-   "replaced_by": {
-    "job": "7f7c36b25ad748a9b91c1f8637d026b2",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=7f7c36b25ad748a9b91c1f8637d026b2",
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "boss_dps": 1099284,
+   "clear_dps": 940458,
+   "ehp": 180841,
+   "replaced_by": null,
+   "builder": "prov10c"
   },
   "Bonestorm | Gemling Legionnaire | Wand": {
    "spec": {
@@ -2003,5 +2000,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-16 00:40 UTC"
+ "updated": "2026-12-16 00:50 UTC"
 }
