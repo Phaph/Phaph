@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 06:58 UTC",
+ "updated": "2026-12-16 07:08 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1350,23 +1350,6 @@
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
-   "kind": "theory",
-   "link": "/?b=e66e0c11f7a14667bc1399e85dfc7171",
-   "class": "Monk",
-   "ascendancy": "Invoker",
-   "skill": "Stampede",
-   "weapon": "One Hand Mace",
-   "boss_dps": 1329342,
-   "clear_dps": 1846919,
-   "ehp": 27417,
-   "engine": "2026-12-13.1",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 5280341
-  },
-  {
    "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Infiltrator",
@@ -1399,6 +1382,23 @@
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
+  },
+  {
+   "kind": "theory",
+   "link": "/?b=38a215ddba0e4f9984602c0cab296314",
+   "class": "Monk",
+   "ascendancy": "Invoker",
+   "skill": "Stampede",
+   "weapon": "One Hand Mace",
+   "boss_dps": 1257552,
+   "clear_dps": 1836369,
+   "ehp": 25541,
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 5280341
   },
   {
    "kind": "provisional",
