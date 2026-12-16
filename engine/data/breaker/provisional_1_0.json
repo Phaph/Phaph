@@ -989,19 +989,14 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "cb850a11a5594fbb9e010eb6c5330e3c",
+   "job": "603415e393954d2eb3bc7fe86418cf81",
    "status": "imported",
-   "link": "/?b=cb850a11a5594fbb9e010eb6c5330e3c",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "boss_dps": 981350,
-   "clear_dps": 1744883,
-   "ehp": 39086,
-   "replaced_by": {
-    "job": "39a0488878b34266a11d8937a2edc7e1",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=603415e393954d2eb3bc7fe86418cf81",
+   "engine": "2026-12-15.11",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "boss_dps": 1320173,
+   "clear_dps": 3919041,
+   "ehp": 84482
   },
   "Bonestorm | Martial Artist | Wand": {
    "spec": {
@@ -1983,5 +1978,5 @@
    "ehp": 80011
   }
  },
- "updated": "2026-12-16 07:58 UTC"
+ "updated": "2026-12-16 08:08 UTC"
 }

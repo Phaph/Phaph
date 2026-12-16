@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 07:58 UTC",
+ "updated": "2026-12-16 08:08 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1351,6 +1351,22 @@
   },
   {
    "kind": "provisional",
+   "class": "Mercenary",
+   "ascendancy": "Gemling Legionnaire",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1320173,
+   "clear_dps": 3919041,
+   "ehp": 84482,
+   "link": "/?b=603415e393954d2eb3bc7fe86418cf81",
+   "pending": false,
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.11",
+   "engine": "2026-12-15.11",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
    "class": "Shadow",
    "ascendancy": "Infiltrator",
    "skill": "Plasma Blast",
@@ -1559,22 +1575,6 @@
    "pending": false,
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
    "engine": "2026-12-15.10",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "provisional",
-   "class": "Mercenary",
-   "ascendancy": "Gemling Legionnaire",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 981350,
-   "clear_dps": 1744883,
-   "ehp": 39086,
-   "link": "/?b=cb850a11a5594fbb9e010eb6c5330e3c",
-   "pending": false,
-   "data": "pob10: PoB dev 591a6aab, PoB's own 1.0 export, before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
