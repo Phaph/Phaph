@@ -124,6 +124,9 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
+  Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
+  flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
   ~09:55 UTC 12-16 (keepalive): GEMLING #1 DONE: Bonestorm Wand /?b=603415e393954d2eb3bc7fe86418cf81 boss 1,320,173
   (imported 07:58, /jobs 200; in pending.txt). Rain of Arrows OOM'd again at 4g (cgroup kill): retrying ~/gx16/run.sh
   at 7g, 1 worker, then ~/gx16/guides.sh (Rain only; Bonestorm file moved to ~/gx16/guides_done). IF RAIN FAILS AGAIN:
