@@ -40,8 +40,9 @@ BUILDERS = {
                 "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"),
     "prov10c": ("http://127.0.0.1:8005", "prov10c",   # 12-13: Whetstone class-weapon builds per class (~/p10c)
                 "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"),
-    "prov10d": ("http://127.0.0.1:8006", "prov10d",   # 12-14: one-off, Kyle's Shockburst Shards clear variant (engine 14.2)
-                "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"),
+    "prov10d": ("http://127.0.0.1:8006", "prov10d",   # 12-14: one-off, Kyle's Shockburst Shards clear variant (engine 14.2);
+                # 12-16: recreated on prov10img18 + repo code for the /Phaph/ rebuild (import labels it from the job row)
+                "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code"),
 }
 BUILDER = __import__("os").environ.get("PROV_BUILDER", "prov10")   # prov10b: a second one-job builder (12-12, Kyle's own build)
 PROV, PROV_CONTAINER, DATA = BUILDERS[BUILDER]
@@ -105,6 +106,16 @@ def submit_theory(n: int) -> None:
     _save(d)
 
 
+def release_label(pob: str | None, engine: str | None) -> str | None:
+    """12-16: prov10b / prov10c run PoB 0.26.0 (the 1.0 release) since 12-15 08:06 UTC (image prov10img18), but their
+    static DATA label still named PoB dev 868135ae, so /top-builds (release-only) hid their guides. Label from the
+    builder's own job row instead: a release PoB (0.26.0 or later) gets the release label top_builds looks for."""
+    parts = (pob or "").split(".")
+    if len(parts) == 3 and all(x.isdigit() for x in parts) and tuple(map(int, parts)) >= (0, 26, 0):
+        return f"PoB {pob} (1.0 release), engine {engine}"
+    return None
+
+
 def _live_sql(script: str, payload: str) -> str:
     return subprocess.run(["docker", "exec", "-i", LIVE_CONTAINER, "python", "-c", script], input=payload, text=True,
                           capture_output=True, check=True).stdout
@@ -145,6 +156,7 @@ def do_import() -> None:
                               f"print(json.dumps(dict(c.execute('select * from jobs where id=?',('{b['job']}',)).fetchone())))"],
                              capture_output=True, text=True, check=True).stdout
         r = json.loads(row)
+        data = release_label(r.get("pob_version"), r.get("engine_version")) or data
         r.update(game_patch=PATCH_LABEL, pob_version="provisional: " + data, client="provisional")
         _live_sql("import sqlite3,json,sys;r=json.load(sys.stdin);c=sqlite3.connect('/data/jobs.sqlite3');"
                   "c.execute('insert or replace into jobs ('+','.join(r)+') values ('+','.join('?'*len(r))+')',list(r.values()));"
