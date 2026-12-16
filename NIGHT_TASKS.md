@@ -124,6 +124,17 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~09:55 UTC 12-16 (keepalive): GEMLING #1 DONE: Bonestorm Wand /?b=603415e393954d2eb3bc7fe86418cf81 boss 1,320,173
+  (imported 07:58, /jobs 200; in pending.txt). Rain of Arrows OOM'd again at 4g (cgroup kill): retrying ~/gx16/run.sh
+  at 7g, 1 worker, then ~/gx16/guides.sh (Rain only; Bonestorm file moved to ~/gx16/guides_done). IF RAIN FAILS AGAIN:
+  pick another Gemling skill (search list: Candlemaker's Incinerate Staff, Flameblast Wand, Living Bomb Wand...).
+  prov10c STOPPED (was paused, 6.8 GB): recreate later with ~/p10b/restart_builder.sh prov10c.
+  LIGHTNING XBOW: Galvanic Rounds is #1 by search on all 14 ascendancies searched (Plasma Blast excluded); Stormblast
+  (/Phaph/) ~1/5 of its score. Built: Infernalist boss 726,986, Blood Mage 483,206. lx16 OOMs at 6g (12 cgroup kills of
+  PoB workers 05:37-09:18 UTC: some search candidates may have died silently). ~/lx16/after.sh: when all 23 are
+  searched, stops lx16 and builds the top 4 by search (lx16b, 2 at once, 8g). Then guide for the best row.
+  SUITE: pob10 330 passed / 4 skipped; latest 5 failed + 4 errors in test_engine (PoB state cascade, nil mainEnv; not in
+  changed code); re-running test_engine + test_goals alone on latest (~/xb/suite1216_te.log).
   ~07:45 UTC 12-16 KYLE: (1) 2 MORE GEMLING BUILDS by 3 pm his time 12-17 = 22:00 UTC 12-17; (2) "the lightning crossbow
   build figured out, highest DPS possible". BUG FOUND: PoB gives crossbow ammo skills no element TYPE (Galvanic Rounds,
   Shockburst Shards, Stormblast Bolts, Plasma Blast: tag 'lightning' only), so 'lightning crossbow' searches saw only
