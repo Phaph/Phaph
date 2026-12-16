@@ -32,21 +32,17 @@
     "support_slots": 5
    },
    "source": "theory (Lodestone finalists)",
-   "job": "41036cc2f4bb47cbbf19c2abe013f130",
+   "job": "0d721e07368c4c0995c5d75f803125c9",
    "status": "imported",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "builder": "prov10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "builder": "prov10c",
    "submitted": "2026-12-12 07:18 UTC",
-   "link": "/?b=41036cc2f4bb47cbbf19c2abe013f130",
-   "engine": "2026-12-12.3",
-   "boss_dps": 1360752,
-   "clear_dps": 1535327,
-   "ehp": 67370,
-   "replaced_by": {
-    "job": "0d721e07368c4c0995c5d75f803125c9",
-    "builder": "prov10c",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=0d721e07368c4c0995c5d75f803125c9",
+   "engine": "2026-12-15.10",
+   "boss_dps": 1851886,
+   "clear_dps": 2146251,
+   "ehp": 31263,
+   "replaced_by": null
   },
   "Rapid Shot | Deadeye | Crossbow": {
    "spec": {
@@ -1997,5 +1993,5 @@
    "ehp": 24312
   }
  },
- "updated": "2026-12-16 01:50 UTC"
+ "updated": "2026-12-16 02:00 UTC"
 }

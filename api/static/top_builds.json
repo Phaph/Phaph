@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 01:50 UTC",
+ "updated": "2026-12-16 02:00 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1124,6 +1124,23 @@
    "caveat": "Up to about 50% too high (measured on the saved builds): Path of Building fired the Elemental Discharge support on every hit, but it only fires by consuming an ignite, shock or freeze, and the supported spell can't apply them itself. Will be rebuilt."
   },
   {
+   "kind": "theory",
+   "link": "/?b=0d721e07368c4c0995c5d75f803125c9",
+   "class": "Witch",
+   "ascendancy": "Infernalist",
+   "skill": "Bonestorm",
+   "weapon": "Staff",
+   "boss_dps": 1851886,
+   "clear_dps": 2146251,
+   "ehp": 31263,
+   "engine": "2026-12-15.10",
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
+   "pending": false,
+   "provisional": true,
+   "search_boss_dps": 9361687
+  },
+  {
    "kind": "provisional",
    "class": "Huntress",
    "ascendancy": "Amazon",
@@ -1283,23 +1300,6 @@
    "engine": "2026-12-15.10",
    "provisional": true,
    "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
-  },
-  {
-   "kind": "theory",
-   "link": "/?b=41036cc2f4bb47cbbf19c2abe013f130",
-   "class": "Witch",
-   "ascendancy": "Infernalist",
-   "skill": "Bonestorm",
-   "weapon": "Staff",
-   "boss_dps": 1360752,
-   "clear_dps": 1535327,
-   "ehp": 67370,
-   "engine": "2026-12-12.3",
-   "data": "PoB dev d6633d64 (PoB's own 1.0 game-data export, 2026-12-11 18:12 UTC); before PoB's 1.0 release",
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game",
-   "pending": false,
-   "provisional": true,
-   "search_boss_dps": 9361687
   },
   {
    "kind": "provisional",
