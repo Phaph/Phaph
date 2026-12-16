@@ -124,6 +124,15 @@
   prov10 + prov10b recreated on poe2-optimizer:prov10img3 (PoB d6633d64 + engine 2026-12-12.4) 10:13 UTC, queue
   resubmitted (~/p10b/swap3.log). Rapid Shot Deadeye failed again "PoB process exited" (before the swap; cause not
   checked) and is resubmitted.
+  ~05:45 UTC 12-16 (keepalive): f26g DONE + imported 03:23 (/jobs 200): Bonestorm Infernalist Wand
+  /?b=9a79cf70e18e4078939ef2257c3e724b boss 5,234,142; Living Bomb Blood Mage Wand /?b=fd4db2e362a84d4d8e5bdf75c6d4cae7
+  boss 2,601,842. In ~/routines/pending.txt: SEND KYLE at 15:00 UTC (quiet hours now). s26f had copied PRE-.11 code
+  (started 13:35 12-15, Slam fix ae49dd5 came 16:15), so its Lich Slam row (boss 2,433,281) was ~27% high and the
+  Abyssal Lich Slam row was being built on it: RESTARTED s26f 05:31 UTC on repo code (.11) with --redo 'Supercharged
+  Slam' (~/s26/f26.sh, backup .bak-1216); it keeps the searches; Slam picks still come from the old-code search ranking.
+  Task 77's 'Spellslinger kept with 0 DPS': cause = 1.0's Dueling Wand base grants Spellslinger (implicit); kit_out
+  lists item-granted skills ('granted') + filler supports; PoB doesn't model what it triggers. Not a math bug; not changed.
+  prov10b/c queues: 80 imported, 4 queued, 1 failed (Shockburst Shards Deadeye). 9 GB free.
   ~02:35 UTC 12-16 (keepalive): MEMORY 1 GB free (no swap): prov10b 8.2 + prov10c 7.1 + s26f 2.7 (guard-paused) +
   f26g 2.0 + dev suite 1.6 GB. STOPPED dev_3f6f739a's suite (64%, staged-only check; history says FAILED = my stop,
   not a test failure) -> 2.1 GB free. launch_watch.py: dev runs now wait while MemAvailable < 5 GB (backup
@@ -1786,7 +1795,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
        Not changed: combo_scan.py (Lodestone tool) still uses speed x hit chance without DpsMultiplier.
    Left: why the 0.23.1 crafter/setup search misses this build (worth ~2.4x on Skyfall; next step: craft gear for the
    latest spec on both PoBs and diff the base candidates); Spellslinger kept with 0 DPS; decide PoB's trigger DPS vs ours
-   on real builds (on the 1.0 PoB).
+   on real builds (on the 1.0 PoB). (12-16: Spellslinger = Dueling Wand implicit, listed as a granted skill: see START HERE 05:45.)
 
 78. [ ] (added 03:15 UTC 12-11, Kyle) **1.0 launch: engine on 1.0 data as soon as PoB has it; Shadow + Duelist builds ASAP.**
    Game goes live ~18:00 UTC 12-11 (11 am Mountain). Kyle: switch live overnight ONLY if every gate passes (memory
