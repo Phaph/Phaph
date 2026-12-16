@@ -159,6 +159,13 @@
   jobs); ~/pb16/run.sh (waits for the suite; Plasma Blast main builds on lx16's searches: Titan, Gemling, Witchhunter,
   Smith of Kitava, Oracle; -> ~/pb16/out/plasma_xbow.json, log ~/pb16/run.log). NEXT: guide the best Plasma row(s),
   rebuild the 3 Galvanic guides, tell Kyle (daytime). Shadow/Duelist: PoB dev 732031fa still under 60% (no change).
+  ~20:05 UTC KYLE: "add all the Merc builds to /mercenary" + "make sure the Flameblast Gemling is updated and added".
+  /mercenary LIVE (3b5a2b7f, curl-checked 12 builds): reads top_builds.json all_by_class (every release-PoB guide per
+  class, best per asc+skill+weapon, off-class weapons INCLUDED + flagged; ranked lists unchanged). Flameblast Gemling
+  (Staff = off-class, so /top-builds hid it) is #1 there (c52a8713, 3,973,709); rebuild 3007f1a0 queued on prov10d
+  behind /Phaph/ (prov_sync swaps it in). 'underrated' chip on Plasma-boss-skill guides before engine 16.2.
+  TODO: pb16 Plasma rows -> guides (Witchhunter / Gemling show on /mercenary automatically once imported); rebuild
+  the 3 Galvanic guides after deploy; tell Kyle the new Flameblast number.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
