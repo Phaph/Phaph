@@ -767,19 +767,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "a6473c6cd6214fee867a3e1f95baa5f8",
+   "job": "fee21debe8b14e54b6c99e148d5a128c",
    "status": "imported",
-   "link": "/?b=a6473c6cd6214fee867a3e1f95baa5f8",
-   "engine": "2026-12-12.4",
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "boss_dps": 762225,
-   "clear_dps": 1060635,
-   "ehp": 36235,
-   "replaced_by": {
-    "job": "fee21debe8b14e54b6c99e148d5a128c",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "link": "/?b=fee21debe8b14e54b6c99e148d5a128c",
+   "engine": "2026-12-15.10",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-15.10",
+   "boss_dps": 868599,
+   "clear_dps": 1625583,
+   "ehp": 18517,
+   "replaced_by": null,
+   "builder": "prov10b"
   },
   "Arohongui's Bloodmoon | Amazon | Staff": {
    "spec": {
@@ -2049,5 +2046,5 @@
    "ehp": 95519
   }
  },
- "updated": "2026-12-16 18:50 UTC"
+ "updated": "2026-12-16 19:00 UTC"
 }
