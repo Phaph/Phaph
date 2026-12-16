@@ -178,6 +178,9 @@
   5.08M vs hit 524k, one shot / 2.6 s). Same pattern as Flameblast Gemling; no PoB bug seen (not dug into ignite
   magnitude). Tell Kyle: strongest crossbow row by far, but not 'lightning' in play. Bloodmoon gap ESTIMATE given
   to Kyle: ~10-25% overrated (half a cast per moon), not checked; tag offered, waiting on him.
+  22:05 UTC: /Phaph/ e51db8d0 imported: boss 220,992 / clear 1,361,331 / EHP 43,226 (identical to 840fb7e9: no
+  fix since touches Stormblast). Flameblast Gemling 3007f1a0 running on prov10d. pb16 Smith of Kitava Plasma: boss
+  5,909,820, same fire-ignite pattern (92% ignite), EHP 11,118. Gemling / Witchhunter / Oracle building.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
