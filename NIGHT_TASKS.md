@@ -135,6 +135,9 @@
   Flameblast Wand boss 5,272,175. 8 GB free.
   ~14:30 UTC 12-16 KYLE: /top-builds = ONLY builds on PoB 1.0 release (0.26.0+) + 1.0 data (c4c9ab68, live, curl-checked):
   top_builds.on_release_pob; provisional/theory section hidden. Guide runs must be labelled "PoB 0.26.x (1.0 release)".
+  ~14:35 UTC KYLE: "link new mercenary lightning builds": ~/mx16/run.sh guides Galvanic Rounds Xbow Witchhunter (729,680)
+  now + Gemling (607,445) after lx16g (Titan guide), imports, restarts s26f (stopped for memory). Log ~/mx16/guides.log
+  "ALL DONE": SEND KYLE BOTH LINKS (+ Titan from ~/lx16/guides.log; Titan is Warrior, best lightning xbow 1,090,848).
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
