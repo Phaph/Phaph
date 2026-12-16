@@ -1772,21 +1772,17 @@
     "boss_weapon_subtype": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "189bce16478e49e8af58690b38e3e90e",
+   "job": "6a293600dfca4cefabd5a1efa23af180",
    "status": "imported",
    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10c",
+   "builder": "prov10b",
    "submitted": "2026-12-15 04:31 UTC",
-   "link": "/?b=189bce16478e49e8af58690b38e3e90e",
+   "link": "/?b=6a293600dfca4cefabd5a1efa23af180",
    "engine": "2026-12-15.10",
    "boss_dps": 1220289,
    "clear_dps": 192403,
    "ehp": 33034,
-   "replaced_by": {
-    "job": "6a293600dfca4cefabd5a1efa23af180",
-    "builder": "prov10b",
-    "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release"
-   }
+   "replaced_by": null
   },
   "Shockburst Shards clear (Stormblast Bolts) | Gemling Legionnaire | Crossbow": {
    "spec": {
@@ -1972,5 +1968,5 @@
    "ehp": 80011
   }
  },
- "updated": "2026-12-16 10:10 UTC"
+ "updated": "2026-12-16 10:20 UTC"
 }
