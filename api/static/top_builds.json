@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 08:58 UTC",
+ "updated": "2026-12-16 09:08 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1336,6 +1336,22 @@
   {
    "kind": "provisional",
    "class": "Witch",
+   "ascendancy": "Lich",
+   "skill": "Bonestorm",
+   "weapon": "Wand",
+   "boss_dps": 1412517,
+   "clear_dps": 3022271,
+   "ehp": 16217,
+   "link": "/?b=6861629c857e434188c86ba0d0ce69c2",
+   "pending": false,
+   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
+   "engine": "2026-12-15.10",
+   "provisional": true,
+   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
+  },
+  {
+   "kind": "provisional",
+   "class": "Witch",
    "ascendancy": "Blood Mage",
    "skill": "Bonestorm",
    "weapon": "Wand",
@@ -1414,22 +1430,6 @@
    "pending": false,
    "provisional": true,
    "search_boss_dps": 5280341
-  },
-  {
-   "kind": "provisional",
-   "class": "Witch",
-   "ascendancy": "Lich",
-   "skill": "Bonestorm",
-   "weapon": "Wand",
-   "boss_dps": 1255866,
-   "clear_dps": 2474837,
-   "ehp": 16569,
-   "link": "/?b=89958ee18a6c42698e844dafa9b6abe5",
-   "pending": false,
-   "data": "pob10: PoB dev 591a6aab (PoB's own 1.0 export), before PoB's 1.0 release",
-   "engine": "2026-12-12.4",
-   "provisional": true,
-   "tested": "Provisional 1.0 build, before Path of Building's 1.0 release; not tested in game"
   },
   {
    "kind": "provisional",
