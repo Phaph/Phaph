@@ -166,6 +166,13 @@
   behind /Phaph/ (prov_sync swaps it in). 'underrated' chip on Plasma-boss-skill guides before engine 16.2.
   TODO: pb16 Plasma rows -> guides (Witchhunter / Gemling show on /mercenary automatically once imported); rebuild
   the 3 Galvanic guides after deploy; tell Kyle the new Flameblast number.
+  20:28 UTC: ENGINE 2026-12-16.2 LIVE (suite 330 passed / 4 skipped; /health checked). Kyle: /Mercenary (capital)
+  hit the home page -> home-page case redirect (e0cddab8, browser-checked); empty ascendancy filters hidden; Kyle
+  "hate Tactician, don't worry about it" (memory skip-tactician). Kyle asked why Bloodmoon is everywhere: answered
+  (leftovers of the 12-12 overrated searches, rebuilt since; 'no gap between moons' unchecked); asked tag vs remove.
+  QUEUE: pb16 (Plasma rows) -> ~/gr16/run.sh (Galvanic Titan/Witchhunter/Gemling redo on 16.2 -> guides -> import,
+  log ~/gr16/run.log) -> ~/pb16/guides.sh (guides for all built Plasma rows -> import, log ~/pb16/guides.log).
+  prov10d: /Phaph/ e51db8d0 then Flameblast Gemling 3007f1a0. SEND KYLE new links + numbers as they land.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
