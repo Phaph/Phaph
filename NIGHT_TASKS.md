@@ -190,6 +190,7 @@
   pb16 DONE 00:02 UTC 12-17 (all fire-ignite, damage_split fire only): Titan 6,277,346 (EHP 14,248), Smith 5,909,820
   (11,118), Witchhunter 3,795,449 (25,000), Oracle 3,770,541 (21,928), Gemling 3,097,255 (60,043). gr16 (Galvanic redo)
   started 00:02 UTC; pb16/guides.sh waits on its ALL DONE, then guides + imports the Plasma rows. Send Kyle links.
+  01:00 UTC 12-17: gr16 Titan Galvanic 1,390,800 (was 1,090,848 before the 16.2 fixes, +27%); Witchhunter/Gemling next.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
