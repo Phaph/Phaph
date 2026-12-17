@@ -199,6 +199,14 @@
   and HEAD is fine. Not the cause: no end_stage in either request; an OOM kill would fail the job (prov10d cgroup:
   1 oom_kill since 18:30, job unknown). Testing: ub17c = Uber alone on prov10d's own code (image ub17:prov10d, engine
   16.1); ub17d = full 7-stage guide on HEAD with GUIDE_STAGE_WORKERS=2 (3007's setting). Logs ~/ub17/{c,d}.log.
+  03:45 UTC: CAUSE NARROWED. ub17c (prov10d code, 16.1) = 419,490 + Atziri's Rule, exactly 3007f1a0: deterministic per
+  code version. Only engine diff vs HEAD: runner.lua (Plasma patch); 15.10 vs 16.1: runner.lua only (Slam patch).
+  Neither touches Flameblast (no Plasma/Slam anywhere in either build; env vars unused by build_stage). So 15.10 ->
+  3.97M, 16.1 -> 0.42M, HEAD -> 3.97M from Lua changes unrelated to the build: THEORY (not proven) = the Uber search
+  is order/allocation fragile (e.g. pairs() over object-keyed tables, tie-breaks). TEST running: ub17e/f = HEAD runner
+  + a meaningless padding table (1000 / 37 entries), Uber alone -> ~/ub17/{e,f}.log. If they differ from 3,973,709,
+  the fragility is confirmed: next = find the order-dependent step (diff verbose logs). ub17d stopped (not needed).
+  gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
