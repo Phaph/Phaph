@@ -191,6 +191,10 @@
   (11,118), Witchhunter 3,795,449 (25,000), Oracle 3,770,541 (21,928), Gemling 3,097,255 (60,043). gr16 (Galvanic redo)
   started 00:02 UTC; pb16/guides.sh waits on its ALL DONE, then guides + imports the Plasma rows. Send Kyle links.
   01:00 UTC 12-17: gr16 Titan Galvanic 1,390,800 (was 1,090,848 before the 16.2 fixes, +27%); Witchhunter/Gemling next.
+  02:15 UTC 12-17 (keepalive): gr16 Witchhunter Galvanic 1,467,184 (was 729,680); Gemling building. UBER PICK
+  UNSTABLE, digging: 3007f1a0 (Atziri's Rule) is worse than c52a8713 (rare Ravenous Staff + Mageblood) on BOTH boss DPS
+  (419,490 vs 3,973,709) and EHP (30,956 vs 54,744): a stuck search, not a trade. ~/ub17/run.sh runs the Uber stage
+  twice on HEAD code (ub17a/b, 2 cpus 6g each, logs ~/ub17/{a,b}.log, "RESULT" line at the end) to see if it varies.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
