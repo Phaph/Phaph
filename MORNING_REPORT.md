@@ -1,40 +1,33 @@
-# Morning report: Wed Dec 16, 2026 (08:00 Mazatlan / 15:00 UTC)
+# Morning report: Thursday 2026-12-17
 
-## Your two Gemling builds are done
-- Bonestorm, Wand: /?b=603415e393954d2eb3bc7fe86418cf81 (boss DPS 1,320,173)
-- Rain of Arrows, Bow: /?b=c2e33677b16a4428848361f6aac69fe3 (boss DPS 957,870)
+Written 15:00 UTC (08:00 Mazatlan). Note: this check-in was not allowed to run `git pull`, so it read the server's copy of the notes as they were, which may be a little behind GitHub.
 
-Both are on the site, a day ahead of your 3 pm Dec 17 deadline.
+## What the server finished (latest notes: 13:35 UTC today)
+- **Your 2 extra Gemling builds** (due 3 pm today): both done yesterday. Bonestorm Wand: 1,320,173 boss DPS. Rain of Arrows Bow: 957,870.
+- **Galvanic Rounds crossbow guides rebuilt** after the Plasma charge fix. Boss DPS went up: Witchhunter 1,467,184 (was 729,680), Titan 1,390,800 (was 1,090,848), Gemling 1,069,412 (was 607,445).
+- **Plasma Blast crossbow guides, 5 of them.** All of them actually play as fire ignite, with about 92% of the damage coming from ignite. Titan 6,277,346, Smith of Kitava 5,909,820, Witchhunter 3,795,449, Oracle 3,770,541, Gemling 3,097,255.
+- **A real bug was found and fixed overnight. It is live as engine 2026-12-17.1.** When the Uber gear search hit a tie, it picked by list order, and that order could shift after unrelated code edits. On one build this moved the result almost tenfold (Flameblast Gemling: 0.42M vs 3.95M). The fix builds Uber both ways and keeps the better one. Every check passed before it went live (333 passed, 4 skipped).
+- **Rebuilt on the new engine:** /Phaph/ stayed exactly the same at 220,992. Flameblast Gemling came out at 3,482,858 with more toughness (EHP 66,667, up from 54,744), so it gave up about 12% damage for about 22% more toughness. The page still shows the older 3.97M guide as the best.
 
-## Other builds finished overnight (all on the 1.0 PoB, all on the site)
-- Bonestorm Infernalist, Wand: /?b=9a79cf70e18e4078939ef2257c3e724b (boss 5,234,142; the old guide said 1,466,148)
-- Living Bomb Blood Mage, Wand: /?b=fd4db2e362a84d4d8e5bdf75c6d4cae7 (boss 2,601,842)
-- Lightning crossbow, best version found: **Galvanic Rounds on Titan**, boss 1,090,848. Its guide finished at 14:53 UTC
-  and is on the site. I did not copy its link here: the server session will send it.
-- Fix now live: "lightning crossbow" requests now see Galvanic Rounds, Shockburst, Stormblast and Plasma Blast.
-  Before, they were missing.
-- Fix: 31 guides said "PoB dev" when they were really built on the 1.0 release PoB. Their labels are fixed.
+## What it is working on now
+- It is building the 3 Spear builds that were stuck on an old worker (Spear of Solaris Spirit Walker, Thunderous Leap and Blood Hunt Ritualist), plus a retry of Shockburst Shards Deadeye. That build failed on 12-15 and the cause was never checked.
+- The ascendancy "factory" restarted on the new engine at 12:02 UTC. Warbringer Rain of Arrows came in at 261,328.
 
-## Running now
-- Lightning crossbow guides for Mercenary (Witchhunter, boss 729,680, then Gemling, 607,445). Started 14:33 UTC, not done yet.
-- After that, /Phaph/ (your own build) gets rebuilt on the newest engine. Then you get the new numbers next to the old 220,992.
-
-## Checks, timeouts, Lodestone
-- **Nightly A-to-Z check: did not run.** It skips while the 1.0 builders run, and has done so every night since Dec 12.
-  The last full check was Dec 11. So there are no pass/fail counts, failure lists or hung builds to report today.
-- **Lodestone (Breaker) queue: idle.** It has been "waiting for the running scan to finish" since Dec 12. No new
-  leads and no timeouts.
-- Known issue, not fixed: Plasma Blast still scores far too high in PoB because it has no charge time. It is kept
-  off the lists.
+## Nightly sweep and Breaker queue
+- **There was no nightly sweep last night, or any night since 12-14.** The sweep is paused while the 1.0 builders run. The last sweep (12-11, on the old pre-1.0 PoB) finished, but 0 builds passed every check. Every failure was "slow" (a run over 30 minutes, the longest about 55 minutes). No builds hung or timed out.
+- **The Breaker queue has not moved since 12-12.** Its last line says it is "waiting for the running Breaker scan to finish". There were no new results and no new leads.
+- 4 messages were held back during quiet hours: the Galvanic rebuilds, the tie-order fix, the Plasma Blast guides and the /Phaph/ + Flameblast rebuilds. All 4 are covered above, and that list has the guide links. This check-in did not have permission to empty the list, so it still holds them.
 
 ## Waiting for you
-- Nothing urgent. Two old questions remain (more than one gear-slot order in guides; whether Whetstone keeps the
-  class-weapon rule).
+- Should Whetstone guides try several gear-slot orders? Claude's advice: not by default. Nothing is waiting on this.
+- After the class-weapon test lands, should Whetstone keep the class-weapon rule?
+
+## Open issues
+- Factory builds made before today's fix (8 ascendancies) only tried one tie order, so some may be rated too low. They have not been redone.
+- Flameblast's release time (about 0.6 s) isn't counted, so Flameblast may be rated about 19% too high. This is an estimate and is not fixed yet.
+- The Breaker queue looks stuck since 12-12. Its "running scan" may not exist anymore. This was not checked.
 
 ## 3 most useful next steps
-1. Read the in-game Plasma Blast tooltip (its charge time) so it can be fixed and scored fairly.
-2. Once the Mercenary guides and /Phaph/ finish, start the nightly A-to-Z check again. It has not run in 5 nights.
-3. Check whether the Lodestone queue is stuck or just paused for the 1.0 work, and restart it if it is stuck.
-
-Not checked by this report: I could not run git pull (it needed approval), so this is based on the files already
-on the server. Timestamps of the Lodestone status file were not readable.
+1. Redo the 8 older factory ascendancies on the new engine so their numbers are fair.
+2. Find out why the Breaker queue has been waiting since 12-12, and clear it if the scan is gone.
+3. Count Flameblast's release time so the top theory builds aren't overrated.
