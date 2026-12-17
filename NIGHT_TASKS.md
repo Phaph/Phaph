@@ -216,6 +216,15 @@
   the Slam fix. Running: ~/ub17/trace.py logs every PoB command + hash of args / answer for runner_bad.lua vs
   runner_good.lua (containers ub17tbad/tgood) -> ~/ub17/trace_{bad,good}.txt: the first answer that differs names the
   Lua command that is not deterministic across code shapes.
+  05:40 UTC: ROOT CAUSE FOUND. Trace of every PoB command (bad vs good runner): first differing answer = command 8,
+  'bases' (same args). runner's bases / affixes / list_uniques build their lists with pairs(), whose order shifts with
+  unrelated Lua edits; gear search breaks score ties by list order (hand_bases / _top_bases stable sort on level, 11-12
+  armour bases tie at top level; _fill/_best_base keep the first of equal scores), and one different tie sends the
+  greedy search elsewhere (here x9.5). FIX (UNCOMMITTED in the working tree, engine/runner.lua): sort those 3 lists
+  (name / mod id / name+raw) + tag lists. Verifying: ub17i (fixed runner) vs ub17j (fixed + a dead-code edit in the
+  Slam wrapper) must match -> ~/ub17/{i,j}.log. Then commit, full suites, deploy. NOTE: deterministic != better: the
+  search still lands in poor optima by luck; the result simply stops moving with unrelated edits. A better fix (try
+  a few tie orders at Uber, keep the best) is design work, not started.
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
