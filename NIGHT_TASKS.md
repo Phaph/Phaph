@@ -270,6 +270,9 @@
   next ascendancy searching). prov_sync logged 'rebuild builder prov10c unreachable' for 5 guides still on PRE-RELEASE
   PoB (hidden from /top-builds): Bonestorm Wand Spirit Walker / Ritualist / Oracle + Bloodmoon Pathfinder Staff
   RESUBMITTED on prov10d (17.1) by ~/rs17/run.sh (log ~/rs17/run.log); Bonestorm Tactician left (Kyle: skip Tactician).
+  20:35 UTC 12-17 (keepalive): Bloodmoon Wand Deadeye + Lich rebuilds had FAILED on prov10b 12-15 (BrokenPipe = PoB
+  died; likely memory, not checked); old guides are engine 12-11.6 (before the Bloodmoon one-moon fix, 4.57M / 5.78M,
+  hidden by the release-only rule). Resubmitted on prov10d (~/rs17/run2.sh). prov10d queue now 6 rebuilds + its own.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
