@@ -187,7 +187,9 @@
   Magnified Area II) vs 3007 Atziri's Rule (+Inexorable Critical). No engine change since 15.10 touches Flameblast.
   top_builds keeps best per key -> /mercenary still shows 3.97M (correct). OPEN (not fixed): Uber weapon pick is
   unstable (x9.5 between runs); c52a87's Mid->Uber x11.8 is an outlier (others 0.8-4.1), not dug into.
-  pb16: Witchhunter Plasma 3,795,449 / Gemling 3,097,255; Oracle still building.
+  pb16 DONE 00:02 UTC 12-17 (all fire-ignite, damage_split fire only): Titan 6,277,346 (EHP 14,248), Smith 5,909,820
+  (11,118), Witchhunter 3,795,449 (25,000), Oracle 3,770,541 (21,928), Gemling 3,097,255 (60,043). gr16 (Galvanic redo)
+  started 00:02 UTC; pb16/guides.sh waits on its ALL DONE, then guides + imports the Plasma rows. Send Kyle links.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
