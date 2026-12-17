@@ -20,6 +20,8 @@ CLI:  python3 guide.py spec.json [--stages early,end] [--json]
 from __future__ import annotations
 
 import argparse
+import math
+import os
 import json
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass, field
@@ -132,7 +134,34 @@ STAGE_SOCKETS = {k: st.sockets for k, st in STAGE_DEFS.items()}
 SOCKET_ORB = {3: "a Lesser Jeweller's Orb", 4: "a Greater Jeweller's Orb", 5: "a Perfect Jeweller's Orb"}
 
 
+# Uber Endgame is built under both tie orders (pob.tie_reverse) and the better kept: the gear search breaks score ties by
+# list order and one tie can send the whole stage elsewhere (2026-12-17, same spec, same code: Flameblast Gemling
+# 419,490 vs 3,950,107 boss DPS; Titan Galvanic Rounds 1,390,800 vs 1,561,719). UBER_TIE_STARTS=1 turns it off.
+UBER_TIE_STARTS = int(os.environ.get("UBER_TIE_STARTS") or 2)
+
+
+def tie_score(g: "StageGuide", def_weight: float) -> float:
+    """Which of two builds of one stage is better: boss DPS, and toughness at the stage's defence weight."""
+    ehp = (g.stats or {}).get("TotalEHP") or 1
+    return math.log(max(g.boss_dps or g.dps or 0, 1)) + def_weight * math.log(max(ehp, 1))
+
+
 def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) -> StageGuide:
+    if (stage_key == "end" and UBER_TIE_STARTS > 1 and "_tie_reverse" not in spec
+            and not spec.get("_light", make_stage(stage_key).light)):
+        with ThreadPoolExecutor(max_workers=2) as ex:
+            a = ex.submit(_build_stage, {**spec, "_tie_reverse": False}, stage_key, log, progress)
+            b = ex.submit(_build_stage, {**spec, "_tie_reverse": True}, stage_key, lambda *x: None, None)
+            ga, gb = a.result(), b.result()
+        dw = spec.get("defence_weight", 0.4) * make_stage(stage_key).def_mult
+        sa, sb = tie_score(ga, dw), tie_score(gb, dw)
+        log(f"Uber tie orders: sorted boss {ga.boss_dps:,.0f} / reversed boss {gb.boss_dps:,.0f}: "
+            f"{'reversed' if sb > sa else 'sorted'} kept")
+        return gb if sb > sa else ga
+    return _build_stage(spec, stage_key, log, progress)
+
+
+def _build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) -> StageGuide:
     """One stage of a guide. Gear and passives are built for mapping (where players spend most
     of their time); then a bossing setup is picked: a support swap, or a separate boss skill
     (on weapon set 2 when it needs a different weapon).
@@ -167,6 +196,8 @@ def build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None) 
     focus = stage.focus
     focus_metric = boss_metric if focus == "bossing" else map_metric
     with PoB() as pob:
+        if "_tie_reverse" in spec:
+            pob.tie_reverse = bool(spec["_tie_reverse"])
         catalog = pob.send("skill_catalog")["skills"]
         minion_build = any(s["name"] == spec["skill"] and "Minion" in s["types"] for s in catalog)
         pob.new()
