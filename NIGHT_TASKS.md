@@ -210,6 +210,12 @@
   Mageblood. So plain allocation shifts don't flip it; theory unconfirmed. Running: ub17g = 16.1 runner logging when
   the Slam / Plasma wrappers fire (~/ub17/fire_g.txt; Flameblast's fires 3,228x in 90 s, Slam/Plasma 0 so far);
   ub17h = 16.1 runner with the Slam wrapper inert. Logs ~/ub17/{g,h}.log.
+  05:05 UTC: KEY RESULT. ub17g (16.1 runner + fire logging): 419,490 (bad), and the Slam + Plasma wrappers fire 0
+  times (Flameblast's 96,634x). ub17h (16.1 runner, a 'do return end' inside the NEVER-CALLED Slam wrapper): 3,973,709
+  (good). So a semantics-free change to Lua code flips the Uber build x9.5: code-shape fragility in PoB/LuaJIT, not
+  the Slam fix. Running: ~/ub17/trace.py logs every PoB command + hash of args / answer for runner_bad.lua vs
+  runner_good.lua (containers ub17tbad/tgood) -> ~/ub17/trace_{bad,good}.txt: the first answer that differs names the
+  Lua command that is not deterministic across code shapes.
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
