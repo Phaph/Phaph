@@ -252,6 +252,11 @@
   build); a handoff guide from them reuses that stage as is. Not redone. PoB dev 01b8050f (staged 04:12 UTC, suite
   330 passed): Shadow/Duelist parse up (Assassin 13/28, Infiltrator 17/42, Knight 18/32, Master at Arms 30/86) but all
   still under 60%: Kyle's 'later' (memory duelist-shadow-later) still holds.
+  13:35 UTC 12-17 (keepalive): /Phaph/ afc2be3a (17.1, 13,110 s) = boss 220,992 again (identical). Flameblast Gemling
+  50481174 (17.1, 5,824 s) = boss 3,482,858 / EHP 66,667 vs c52a8713 3,973,709 / 54,744 (the 2-order pick scores
+  boss + toughness; which order won not checked); top_builds keeps c52a8713. pb16 guides ALL DONE 12:15 (5 imported,
+  links /jobs 200 live, in pending.txt). s26f restarted 12:02 on 17.1 (Warbringer Rain of Arrows 261,328 landed first).
+  prov_sync logs 'prov10c unreachable' for 3 Spear rows (prov10c stopped since 12-16): not resubmitted.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
