@@ -206,6 +206,10 @@
   is order/allocation fragile (e.g. pairs() over object-keyed tables, tie-breaks). TEST running: ub17e/f = HEAD runner
   + a meaningless padding table (1000 / 37 entries), Uber alone -> ~/ub17/{e,f}.log. If they differ from 3,973,709,
   the fragility is confirmed: next = find the order-dependent step (diff verbose logs). ub17d stopped (not needed).
+  04:15 UTC: PADDING TEST NEGATIVE: ub17e/f (HEAD runner + 1000 / 37-entry dummy table) both 3,973,709, Ravenous +
+  Mageblood. So plain allocation shifts don't flip it; theory unconfirmed. Running: ub17g = 16.1 runner logging when
+  the Slam / Plasma wrappers fire (~/ub17/fire_g.txt; Flameblast's fires 3,228x in 90 s, Slam/Plasma 0 so far);
+  ub17h = 16.1 runner with the Slam wrapper inert. Logs ~/ub17/{g,h}.log.
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
