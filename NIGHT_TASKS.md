@@ -245,6 +245,13 @@
   numbers vs 220,992 / 3,973,709). pb16g (Plasma guides) copied code at 06:43 = sorted runner WITHOUT the 2-order Uber,
   labelled 'engine 2026-12-16.2': label slightly off (not fixed). pob10 suite not run for 17.1 (latest only).
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
+  09:15 UTC 12-17 (keepalive): all running, nothing failed: prov10d /Phaph/ afc2be3a then Flameblast 50481174; pb16g
+  Plasma guides 2 of 5 (Titan 3059 s, Gemling 4652 s); s26f on Warbringer Rain of Arrows (old 16.1 code, one tie order).
+  WAITER ~/s26/restart17.sh: when that row lands, restarts s26f on HEAD (17.1, both tie orders, 7g; f26.sh edited).
+  Factory rows built before 17.1 (8 ascendancies so far) are one-order Uber: may be underrated (up to x9 seen on one
+  build); a handoff guide from them reuses that stage as is. Not redone. PoB dev 01b8050f (staged 04:12 UTC, suite
+  330 passed): Shadow/Duelist parse up (Assassin 13/28, Infiltrator 17/42, Knight 18/32, Master at Arms 30/86) but all
+  still under 60%: Kyle's 'later' (memory duelist-shadow-later) still holds.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
