@@ -230,6 +230,13 @@
   Running: ub17k = Flameblast reversed; ub17ts / ub17tr = Titan Galvanic Xbow Uber sorted / reversed (fresh build;
   the gr16 guide's Uber was the prebuilt factory stage 1,390,800). If tie order swings builds often, plan: build the
   Uber stage under both orders (2 PoBs in parallel) and keep the better (cost: +1 PoB, ~same wall time). Then suite.
+  07:15 UTC: TIE ORDER MATTERS: Flameblast Gemling sorted 419,490 / REVERSED 3,950,107 (Ravenous); Titan Galvanic
+  Xbow sorted 1,390,800 / REVERSED 1,561,719 (+12%; Decree of Acuity + Kalandra's Touch vs Mageblood). FIX 15c09e17 (not
+  deployed): guide.build_stage builds 'end' (non-light) under both orders in 2 threads, keeps the better by
+  log(boss) + def_weight x log(EHP) (UBER_TIE_STARTS=1 = off); tests/test_tie_order.py 3 passed. Full suite on latest:
+  ~/xb/suite_1217tie.sh -> ~/xb/suite1217tie_latest.log. WHEN GREEN: bump ENGINE_VERSION, deploy (no live jobs),
+  then rebuild Flameblast Gemling (should land ~3.95M) + /Phaph/ (Kyle's build page: rebuild after engine changes).
+  Past A/B numbers ('fix X moved build Y by Z%') carry this tie noise (up to x9 on one Uber build): not re-checked.
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
