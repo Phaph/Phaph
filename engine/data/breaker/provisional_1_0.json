@@ -443,11 +443,11 @@
     "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)"
    },
    "source": "1.0 rename of Shockburst Rounds / Galvanic Shards (Kyle 2026-12-11)",
-   "job": "0e4df705b47f45d197676a4ddd4bd0b2",
-   "status": "failed",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10b",
-   "submitted": "2026-12-15 04:31 UTC"
+   "job": "429624ac70d84296843133bcbdd11e4c",
+   "status": "queued",
+   "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code",
+   "builder": "prov10d",
+   "submitted": "2026-12-17 13:31 UTC"
   },
   "Arohongui's Bloodmoon | Blood Mage | Staff": {
    "spec": {
@@ -1809,11 +1809,11 @@
     "offhand_type": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "5be3dc0f71af4fe1a8bf343e5cf8db85",
+   "job": "735c49eb3a9c489bab9acf756894b66e",
    "status": "queued",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10c",
-   "submitted": "2026-12-15 12:46 UTC"
+   "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code",
+   "builder": "prov10d",
+   "submitted": "2026-12-17 13:31 UTC"
   },
   "Thunderous Leap | Ritualist | Spear": {
    "spec": {
@@ -1826,11 +1826,11 @@
     "offhand_type": null
    },
    "source": "Whetstone class build (provisional)",
-   "job": "5b2bd541ea344c0bb19151f5969e8ef3",
+   "job": "857af2e5c52e44b38849e10a8baa6cfa",
    "status": "queued",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10c",
-   "submitted": "2026-12-15 12:46 UTC"
+   "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code",
+   "builder": "prov10d",
+   "submitted": "2026-12-17 13:31 UTC"
   },
   "Blood Hunt | Ritualist | Spear": {
    "spec": {
@@ -1847,11 +1847,11 @@
     "clear_skill": "Thunderous Leap"
    },
    "source": "Whetstone class build (provisional)",
-   "job": "db80b5eea1af404b83fdfa01f1d7a655",
+   "job": "e35e65342f534112ab9ab8b1608c5d92",
    "status": "queued",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "builder": "prov10c",
-   "submitted": "2026-12-15 12:46 UTC"
+   "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code",
+   "builder": "prov10d",
+   "submitted": "2026-12-17 13:31 UTC"
   },
   "Earthquake | Gemling Legionnaire | One Hand Mace": {
    "spec": {
@@ -2150,5 +2150,5 @@
    "ehp": 25000
   }
  },
- "updated": "2026-12-17 13:30 UTC"
+ "updated": "2026-12-17 13:31 UTC"
 }
