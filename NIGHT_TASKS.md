@@ -259,6 +259,13 @@
   prov10c stopped since 12-16 held 3 queued Spear class builds (Spear of Solaris Spirit Walker, Thunderous Leap +
   Blood Hunt Ritualist): RESUBMITTED 13:45 on prov10d (17.1) with Shockburst Shards Deadeye (failed on prov10b 12-15,
   cause not checked) (f61b49e9); prov_sync imports. Left alone: Shockburst Rounds Deadeye 'queued' since 12-11 (old prov).
+  16:45 UTC 12-17 (keepalive): all healthy (s26f, prov10d, prov10b; 13 GB free). FACTORY CHANGE: search ranks Rain of
+  Arrows | Bow #2 on EVERY ascendancy (score ~2.2x its dps: clear weight), but its 6 full builds were all boss
+  250-415k vs Bonestorm Wand 0.87-3.4M, at 1.7-3.2 h each. f26.sh now --exclude 'Rain of Arrows' (reserve skill takes
+  the slot: Candlemaker's Incinerate / Snap / Slam, more skill variety per class) and Tactician dropped (Kyle 12-16).
+  WAITER ~/s26/swap1217.sh: when Smith of Kitava's Bonestorm row lands, stops s26f, swaps Smith's Rain of Arrows pick
+  for its reserve (Candlemaker's Incinerate Staff), restarts f26.sh (log ~/s26/f26.log 'swap1217 restart'). Not
+  fixed: the search's Rain of Arrows over-rating itself (search vs full build gap, like Twister in task 75).
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
