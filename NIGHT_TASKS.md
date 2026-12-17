@@ -195,6 +195,10 @@
   UNSTABLE, digging: 3007f1a0 (Atziri's Rule) is worse than c52a8713 (rare Ravenous Staff + Mageblood) on BOTH boss DPS
   (419,490 vs 3,973,709) and EHP (30,956 vs 54,744): a stuck search, not a trade. ~/ub17/run.sh runs the Uber stage
   twice on HEAD code (ub17a/b, 2 cpus 6g each, logs ~/ub17/{a,b}.log, "RESULT" line at the end) to see if it varies.
+  02:45 UTC: ub17a + ub17b BOTH = boss 3,973,709 (same as c52a8713, 2382 s each): the Uber stage is deterministic
+  and HEAD is fine. Not the cause: no end_stage in either request; an OOM kill would fail the job (prov10d cgroup:
+  1 oom_kill since 18:30, job unknown). Testing: ub17c = Uber alone on prov10d's own code (image ub17:prov10d, engine
+  16.1); ub17d = full 7-stage guide on HEAD with GUIDE_STAGE_WORKERS=2 (3007's setting). Logs ~/ub17/{c,d}.log.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
