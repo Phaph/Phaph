@@ -743,6 +743,7 @@ function handlers.bases(cmd)
 		if (not cmd.types or want[base.type]) and lvl <= (cmd.max_level or 100) and not base.hidden then
 			local tags = {}
 			for k in pairs(base.tags or {}) do table.insert(tags, k) end
+			table.sort(tags)
 			table.insert(list, {
 				name = name, type = base.type, subType = base.subType, level = lvl, tags = tags,
 				implicit = base.implicit, armour = base.armour, weapon = base.weapon,
@@ -750,6 +751,9 @@ function handlers.bases(cmd)
 			})
 		end
 	end
+	-- Sorted (2026-12-17): pairs() order shifts with unrelated Lua edits, and the gear search breaks ties by list order
+	-- (a never-called wrapper edit flipped the Flameblast Gemling Uber build 3.97M <-> 0.42M boss DPS).
+	table.sort(list, function(a, b) return a.name < b.name end)
 	return { bases = list }
 end
 
@@ -790,6 +794,10 @@ function handlers.affixes(cmd)
 	end
 	local itemTags = {}
 	for k in pairs(tags) do table.insert(itemTags, k) end
+	table.sort(itemTags)
+	-- Sorted (2026-12-17): pairs() order shifts with unrelated Lua edits, and the gear search breaks ties by list order
+	-- (a never-called wrapper edit flipped the Flameblast Gemling Uber build 3.97M <-> 0.42M boss DPS).
+	table.sort(list, function(a, b) return tostring(a.id) < tostring(b.id) end)
 	return { affixes = list, item_tags = itemTags }
 end
 
@@ -3529,6 +3537,12 @@ function handlers.list_uniques(cmd)
 				subType = parsed.base and parsed.base.subType })
 		end
 	end
+	-- Sorted (2026-12-17): pairs() order shifts with unrelated Lua edits, and the gear search breaks ties by list order
+	-- (a never-called wrapper edit flipped the Flameblast Gemling Uber build 3.97M <-> 0.42M boss DPS).
+	table.sort(list, function(a, b)
+		if a.name ~= b.name then return a.name < b.name end
+		return a.raw < b.raw
+	end)
 	return { uniques = list }
 end
 

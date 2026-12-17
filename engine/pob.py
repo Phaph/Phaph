@@ -105,6 +105,9 @@ def apply_reveal_gems(pob: "PoB") -> list[str]:
     return done
 
 
+_TIE_LISTS = {"bases": "bases", "affixes": "affixes", "list_uniques": "uniques"}
+
+
 class PoB:
     """One long-running PoB process. Commands are sent one at a time."""
 
@@ -142,6 +145,10 @@ class PoB:
     off_meta: bool = False   # off-meta toggle: popular uniques score lower (meta.py)
     no_lineage: bool = False   # campaign stages: no lineage supports (optimize.optimise_supports)
     anchor_notes: list | None = None   # what an anchor couldn't do at this stage, for the guide's notes
+    # The runner returns bases / affixes / uniques sorted (2026-12-17); the gear search breaks score ties by list order,
+    # and one tie decides a lot (Flameblast Gemling Uber: 3.97M vs 0.42M boss DPS by tie order alone). tie_reverse
+    # walks those lists the other way, so a stage can be built twice and keep the better. TIE_REVERSE=1 sets it.
+    tie_reverse: bool = os.environ.get("TIE_REVERSE") == "1"
 
     def _with_totem(self, gems: list[str]) -> list[str]:
         meta = (self.totem_for or {}).get(gems[0]) if gems else None
@@ -170,6 +177,8 @@ class PoB:
         _null_outputs_to_zero(res)
         if not res.pop("ok", False):
             raise PoBError(f"{cmd}: {res.get('error')}")
+        if self.tie_reverse and cmd in _TIE_LISTS and isinstance(res.get(_TIE_LISTS[cmd]), list):
+            res[_TIE_LISTS[cmd]].reverse()
         return res
 
     # Convenience wrappers
