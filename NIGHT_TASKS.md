@@ -237,6 +237,8 @@
   ~/xb/suite_1217tie.sh -> ~/xb/suite1217tie_latest.log. WHEN GREEN: bump ENGINE_VERSION, deploy (no live jobs),
   then rebuild Flameblast Gemling (should land ~3.95M) + /Phaph/ (Kyle's build page: rebuild after engine changes).
   Past A/B numbers ('fix X moved build Y by Z%') carry this tie noise (up to x9 on one Uber build): not re-checked.
+  08:05 UTC: gr16 ALL DONE 06:43 (imported: Titan 9c264af4 1,390,800, Witchhunter bfe187f6 1,467,184, Gemling 5d1cff8a
+  1,069,412; links in pending.txt for the 15:00 brief). pb16g guiding 5 Plasma rows (Titan done 3059 s). Suite 42%.
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
