@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 20:20 UTC",
+ "updated": "2026-12-17 20:30 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -354,6 +354,23 @@
    }
   ],
   "Huntress": [
+   {
+    "kind": "guide",
+    "link": "/?b=e35e65342f534112ab9ab8b1608c5d92",
+    "class": "Huntress",
+    "ascendancy": "Ritualist",
+    "skill": "Blood Hunt",
+    "weapon": "Spear",
+    "boss_dps": 674182,
+    "clear_dps": 995619,
+    "ehp": 19242,
+    "boss_skill": "Spear of Solaris",
+    "engine": "2026-12-17.1",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
+   },
    {
     "kind": "guide",
     "link": "/?b=857af2e5c52e44b38849e10a8baa6cfa",
@@ -985,6 +1002,23 @@
     "old": false,
     "lodestone": false,
     "off_class": true
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=e35e65342f534112ab9ab8b1608c5d92",
+    "class": "Huntress",
+    "ascendancy": "Ritualist",
+    "skill": "Blood Hunt",
+    "weapon": "Spear",
+    "boss_dps": 674182,
+    "clear_dps": 995619,
+    "ehp": 19242,
+    "boss_skill": "Spear of Solaris",
+    "engine": "2026-12-17.1",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false
    },
    {
     "kind": "guide",
