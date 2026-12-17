@@ -225,6 +225,11 @@
   Slam wrapper) must match -> ~/ub17/{i,j}.log. Then commit, full suites, deploy. NOTE: deterministic != better: the
   search still lands in poor optima by luck; the result simply stops moving with unrelated edits. A better fix (try
   a few tie orders at Uber, keep the best) is design work, not started.
+  06:10 UTC: SORT VERIFIED STABLE but lands LOW: ub17i (sorted) = ub17j (sorted + dead-code edit) = 419,490 Atziri.
+  Committed (not deployed): runner sorts bases/affixes/uniques; pob.tie_reverse (TIE_REVERSE=1) reverses those lists.
+  Running: ub17k = Flameblast reversed; ub17ts / ub17tr = Titan Galvanic Xbow Uber sorted / reversed (fresh build;
+  the gr16 guide's Uber was the prebuilt factory stage 1,390,800). If tie order swings builds often, plan: build the
+  Uber stage under both orders (2 PoBs in parallel) and keep the better (cost: +1 PoB, ~same wall time). Then suite.
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
