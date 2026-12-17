@@ -239,6 +239,11 @@
   Past A/B numbers ('fix X moved build Y by Z%') carry this tie noise (up to x9 on one Uber build): not re-checked.
   08:05 UTC: gr16 ALL DONE 06:43 (imported: Titan 9c264af4 1,390,800, Witchhunter bfe187f6 1,467,184, Gemling 5d1cff8a
   1,069,412; links in pending.txt for the 15:00 brief). pb16g guiding 5 Plasma rows (Titan done 3059 s). Suite 42%.
+  08:05 UTC: ENGINE 2026-12-17.1 LIVE (suite latest on 15c09e17: 333 passed, 4 skipped; /health checked; no live jobs):
+  runner lists sorted + Uber built under both tie orders. prov10d recreated on repo code (17.1, 11g) by ~/rb17/run.sh:
+  /Phaph/ rebuild afc2be3a running, Flameblast Gemling rebuild 50481174 queued (expect ~3.95M boss; tell Kyle both
+  numbers vs 220,992 / 3,973,709). pb16g (Plasma guides) copied code at 06:43 = sorted runner WITHOUT the 2-order Uber,
+  labelled 'engine 2026-12-16.2': label slightly off (not fixed). pob10 suite not run for 17.1 (latest only).
   gr16 DONE: Gemling Galvanic 1,069,412 (was 607,445); its 3 guides building (gr16g), then pb16 guides.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
