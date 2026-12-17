@@ -20,7 +20,11 @@
    "boss_dps": 419490,
    "clear_dps": 242140,
    "ehp": 30956,
-   "replaced_by": null
+   "replaced_by": {
+    "job": "50481174e2e442049341eeef1a2574ba",
+    "builder": "prov10d",
+    "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code"
+   }
   },
   "Bonestorm | Infernalist | Staff": {
    "spec": {
@@ -563,7 +567,11 @@
    "boss_dps": 220992,
    "clear_dps": 1361331,
    "ehp": 43226,
-   "replaced_by": null
+   "replaced_by": {
+    "job": "afc2be3a464f42b0bd3b0213d28eebca",
+    "builder": "prov10d",
+    "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code"
+   }
   },
   "Bonestorm | Infernalist | Wand": {
    "spec": {
@@ -2035,5 +2043,5 @@
    "ehp": 63384
   }
  },
- "updated": "2026-12-17 08:00 UTC"
+ "updated": "2026-12-17 08:04 UTC"
 }
