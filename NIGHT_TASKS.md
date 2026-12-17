@@ -266,6 +266,10 @@
   WAITER ~/s26/swap1217.sh: when Smith of Kitava's Bonestorm row lands, stops s26f, swaps Smith's Rain of Arrows pick
   for its reserve (Candlemaker's Incinerate Staff), restarts f26.sh (log ~/s26/f26.log 'swap1217 restart'). Not
   fixed: the search's Rain of Arrows over-rating itself (search vs full build gap, like Twister in task 75).
+  19:35 UTC 12-17 (keepalive): Smith of Kitava swap row Candlemaker's Incinerate Staff boss 1,485,025 (s26f on 17.1,
+  next ascendancy searching). prov_sync logged 'rebuild builder prov10c unreachable' for 5 guides still on PRE-RELEASE
+  PoB (hidden from /top-builds): Bonestorm Wand Spirit Walker / Ritualist / Oracle + Bloodmoon Pathfinder Staff
+  RESUBMITTED on prov10d (17.1) by ~/rs17/run.sh (log ~/rs17/run.log); Bonestorm Tactician left (Kyle: skip Tactician).
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
