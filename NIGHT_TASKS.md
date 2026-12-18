@@ -281,6 +281,8 @@
   01:00 UTC 12-18: Stormweaver 2nd row Candlemaker's Incinerate Staff boss 1,005,598; s26f RESTARTED 01:00 on --rank
   boss (lost ~27 min of Chronomancer's search). 11 ascendancies left at ~6-8 h each on 2 cpus (estimate). No 2nd
   factory: memory caps (7+11+12 GB) already exceed 23 GB; revisit when prov10d's rebuild queue empties.
+  04:00 UTC 12-18 (keepalive): all running. PoB dev 18719539 STAGED 02:20 (suite green); Shadow/Duelist parse
+  unchanged from 01b8050f (all under 60%): still 'later'. prov10d: Bloodmoon Pathfinder Staff imported boss 605,589.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
