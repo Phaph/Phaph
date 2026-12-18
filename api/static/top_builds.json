@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 01:10 UTC",
+ "updated": "2026-12-18 01:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -965,6 +965,24 @@
     "tested": "PoB through our engine; not tested in game",
     "old": false,
     "lodestone": true,
+    "off_class": true
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=83e96a323aec4c009eee49e039c8420a",
+    "class": "Huntress",
+    "ascendancy": "Ritualist",
+    "skill": "Bonestorm",
+    "weapon": "Wand",
+    "boss_dps": 1996760,
+    "clear_dps": 3845390,
+    "ehp": 16679,
+    "boss_skill": null,
+    "engine": "2026-12-17.1",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false,
     "off_class": true
    },
    {
