@@ -1117,20 +1117,16 @@
     "offhand_type": null
    },
    "source": "Lodestone (provisional)",
-   "job": "d3fe345ebf174cdb94f6c8da213728d3",
+   "job": "9b6241ef5bb14276a7fa7a4e30ccf7f7",
    "status": "imported",
-   "link": "/?b=d3fe345ebf174cdb94f6c8da213728d3",
-   "engine": "2026-12-13.3",
-   "data": "PoB dev 868135ae (PoB's 1.0 export + its fixes to 2026-12-12 23:15 UTC); before PoB's 1.0 release",
-   "boss_dps": 962544,
-   "clear_dps": 1366236,
-   "ehp": 15015,
-   "replaced_by": {
-    "job": "9b6241ef5bb14276a7fa7a4e30ccf7f7",
-    "builder": "prov10d",
-    "data": "PoB 0.26.0 (1.0 release), one-off builder with the repo's engine code"
-   },
-   "builder": "prov10b"
+   "link": "/?b=9b6241ef5bb14276a7fa7a4e30ccf7f7",
+   "engine": "2026-12-17.1",
+   "data": "PoB 0.26.0 (1.0 release), engine 2026-12-17.1",
+   "boss_dps": 3221892,
+   "clear_dps": 5878013,
+   "ehp": 15337,
+   "replaced_by": null,
+   "builder": "prov10d"
   },
   "Bonestorm | Shaman | Wand": {
    "spec": {
@@ -2164,5 +2160,5 @@
    "ehp": 25000
   }
  },
- "updated": "2026-12-18 02:30 UTC"
+ "updated": "2026-12-18 02:40 UTC"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 02:30 UTC",
+ "updated": "2026-12-18 02:40 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1504,6 +1504,24 @@
     "lodestone": true,
     "off_class": true,
     "caveat": "Counts Plasma Blast's +2.00 s charge (PoB 0.26.0's data; the game's tooltip says the same at level 14); shortened by attack speed as PoB does: not checked in game."
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=9b6241ef5bb14276a7fa7a4e30ccf7f7",
+    "class": "Druid",
+    "ascendancy": "Oracle",
+    "skill": "Bonestorm",
+    "weapon": "Wand",
+    "boss_dps": 3221892,
+    "clear_dps": 5878013,
+    "ehp": 15337,
+    "boss_skill": null,
+    "engine": "2026-12-17.1",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false,
+    "off_class": true
    },
    {
     "kind": "guide",
