@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 05:10 UTC",
+ "updated": "2026-12-18 05:20 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -615,6 +615,24 @@
     "ehp": 15315,
     "boss_skill": null,
     "engine": "2026-12-15.10",
+    "data": "1.0.provisional",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": false,
+    "off_class": true
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=a4052042b37a495db17fe6e811f1dad6",
+    "class": "Ranger",
+    "ascendancy": "Deadeye",
+    "skill": "Arohongui's Bloodmoon",
+    "weapon": "Wand",
+    "boss_dps": 946019,
+    "clear_dps": 899680,
+    "ehp": 96652,
+    "boss_skill": null,
+    "engine": "2026-12-17.1",
     "data": "1.0.provisional",
     "tested": "PoB through our engine; not tested in game",
     "old": false,
