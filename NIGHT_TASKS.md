@@ -289,6 +289,10 @@
   on prov10d (2e3976ce, ~/rs18/run.sh), prov10b STOPPED (frees 12g cap + 1 cpu). prov10d queue now ~12 rebuilds.
   Cause of the spin not looked at (old prov10img2 code). Recurring 'Cannot rebase onto multiple branches' at :00 =
   my pull racing prov_sync's fetch; a retry works.
+  07:05 UTC 12-18 (keepalive): all healthy (s26f on 21 ascendancies after Chronomancer, prov10d, 12 GB free). PoB dev
+  still 18719539 (no release): Shadow/Duelist still 'later'. prov10d: Bloodmoon Lich rebuild 338bc0f6 DONE (prov_sync
+  imports), Earthquake Titan e9d622c5 running (Mid Endgame), 5 queued (Flame Breath Invoker, Flicker Gemling,
+  Bloodmoon Deadeye, Bonestorm Amazon, Shockburst Gemling); Tactician e956aea4 left on dead prov10c (skip Tactician).
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
