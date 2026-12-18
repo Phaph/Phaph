@@ -283,6 +283,12 @@
   factory: memory caps (7+11+12 GB) already exceed 23 GB; revisit when prov10d's rebuild queue empties.
   04:00 UTC 12-18 (keepalive): all running. PoB dev 18719539 STAGED 02:20 (suite green); Shadow/Duelist parse
   unchanged from 01b8050f (all under 60%): still 'later'. prov10d: Bloodmoon Pathfinder Staff imported boss 605,589.
+  06:05 UTC 12-18 (keepalive): Chronomancer (first --rank boss search) picked Bonestorm Wand + Living Bomb Wand;
+  Bonestorm built boss 1,041,642. prov10b WAS STUCK: Earthquake Titan rebuild b6bd7dcf no progress since ~23:30 12-16
+  (luajit spinning 100%), 5 more queued behind it, all pre-release PoB (hidden by release-only rule). All 6 resubmitted
+  on prov10d (2e3976ce, ~/rs18/run.sh), prov10b STOPPED (frees 12g cap + 1 cpu). prov10d queue now ~12 rebuilds.
+  Cause of the spin not looked at (old prov10img2 code). Recurring 'Cannot rebase onto multiple branches' at :00 =
+  my pull racing prov_sync's fetch; a retry works.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
