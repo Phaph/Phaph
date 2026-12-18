@@ -12,11 +12,15 @@ Split the ascendancies over several processes / machines with --only (comma list
                               [--deep] [--out data/breaker/factory_1_0.json] [--redo "Skill A,Skill B"]
                               [--weapons Crossbow]   (search only these weapon types)
                               [--damage lightning]   (only skills of these damage types, comma list: a theme search)
+                              [--rank boss]          (pick skills by boss DPS, not the clear-weighted score)
       --redo: (part of a skill name, any case: --redo Bloodmoon) after an engine fix to those skills, a resume rebuilds their rows (old result kept as "before_redo")
               and also builds the next reserve skill of that ascendancy (the search ranked them on the old numbers).
               Done once per ascendancy and skill (rec["redone"]).
       --exclude: (parts of skill names, comma list) leave those skills out of the search picks, for a second
               round that finds the next-best skills (12-12: round 1 was nearly all Bloodmoon / Plasma Blast / Bonestorm)
+      --rank boss: pick the skills by the search's boss DPS, not its clear-weighted score (12-18, task 75: the score put
+              Rain of Arrows Bow #2 on every ascendancy, ~2.2x its dps from clear, but all 6 of its full builds were
+              boss 250-415k vs Bonestorm 0.87-3.4M; Kyle ranks builds by Uber boss DPS). Default: score (unchanged).
   python tools/factory.py report FILE [FILE...]       every built row, strongest boss DPS first
 """
 from __future__ import annotations
@@ -36,6 +40,13 @@ OUT = ENGINE / "data" / "breaker" / "factory_1_0.json"
 RESERVE = 2
 
 
+def by_rank(ranked: list[dict], rank: str = "score") -> list[dict]:
+    """The search rows in pick order: as ranked (score), or by boss DPS (dps when a row has no boss number). Stable."""
+    if rank != "boss":
+        return list(ranked)
+    return sorted(ranked, key=lambda r: -(r.get("boss") or r.get("dps") or 0))
+
+
 def pick(ranked: list[dict], top: int) -> list[dict]:
     rows, seen = [], set()
     for r in ranked:
@@ -51,7 +62,7 @@ def pick(ranked: list[dict], top: int) -> list[dict]:
 
 def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int, deep: bool, out: Path,
         redo: set[str] | None = None, exclude: set[str] | None = None,
-        weapons: list[str] | None = None, damage: list[str] | None = None) -> None:
+        weapons: list[str] | None = None, damage: list[str] | None = None, rank: str = "score") -> None:
     from generate import generate, plan_build
     from path_luck import best_of
     from pob import PoB
@@ -105,7 +116,7 @@ def run(only: set[str] | None, top: int, orders: int, builds: int, workers: int,
                 req = {"class": cls, "ascendancy": asc, "_class_unlocked": True, **({"deep": True} if deep else {}),
                        **({"weapons": weapons} if weapons else {}), **({"damage": damage} if damage else {})}
                 res = generate(req, workers=workers, log=lambda *a: None)
-                rows = pick([r for r in res["ranked"] if r.get("ascendancy") == asc
+                rows = pick([r for r in by_rank(res["ranked"], rank) if r.get("ascendancy") == asc
                              and not any(x.lower() in r["skill"].lower() for x in exclude or ())], top + RESERVE)
                 found["search"] = [{"skill": r["skill"], "weapon_type": r.get("weapon_type"), "score": round(r["score"]),
                                     "spec": plan_build(without_above(res, rows, i), ascendancy=asc, skill=r["skill"])["spec"]}
@@ -171,7 +182,8 @@ if __name__ == "__main__":
             set(a[a.index("--redo") + 1].split(",")) if "--redo" in a else None,
             set(a[a.index("--exclude") + 1].split(",")) if "--exclude" in a else None,
             a[a.index("--weapons") + 1].split(",") if "--weapons" in a else None,
-            a[a.index("--damage") + 1].split(",") if "--damage" in a else None)
+            a[a.index("--damage") + 1].split(",") if "--damage" in a else None,
+            a[a.index("--rank") + 1] if "--rank" in a else "score")
     elif a and a[0] == "report":
         print(report([json.loads(Path(f).read_text(encoding="utf-8")) for f in a[1:]]))
     else:
