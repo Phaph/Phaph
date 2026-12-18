@@ -273,6 +273,11 @@
   20:35 UTC 12-17 (keepalive): Bloodmoon Wand Deadeye + Lich rebuilds had FAILED on prov10b 12-15 (BrokenPipe = PoB
   died; likely memory, not checked); old guides are engine 12-11.6 (before the Bloodmoon one-moon fix, 4.57M / 5.78M,
   hidden by the release-only rule). Resubmitted on prov10d (~/rs17/run2.sh). prov10d queue now 6 rebuilds + its own.
+  00:20 UTC 12-18 (keepalive): all healthy (s26f on Stormweaver's 2nd pick: Bonestorm Wand 2,293,347 landed; prov10d
+  rebuilding; no new PoB since dev 01b8050f, so Shadow/Duelist still waits). Task 75: factory.py --rank boss (c5412ea0,
+  tools only, tests/test_factory_rank.py 3 passed) picks skills by the search's boss DPS instead of the clear-weighted
+  score; ~/s26/f26.sh now uses it in place of --exclude 'Rain of Arrows' AT ITS NEXT RESTART (s26f not restarted:
+  mid-build). Ascendancies already searched keep their picks.
   09:50 UTC 12-16: ENGINE 2026-12-16.1 LIVE (/health checked; live 'lightning' crossbow list now has Galvanic Rounds,
   Plasma Blast, Shockburst Shards, Stormblast Bolts + the 3 grenades/barrier). latest's full-suite failures were a
   flake: test_engine + test_goals alone 30 passed. prov10b's image still has the old damage_types (leveling picks only).
@@ -1828,7 +1833,7 @@ Lodestone uses are kept; page edits for 9 and 10 are shelved in design/pending_u
    Infernalist ladder check (task 34): blocked on the same thing from the server.
 74. [x] (DONE 01:20 UTC 12-03: same 152 round-1 builds scored on v0.15.0 / + 0_5_0.json / v0.17.0 (tools/patch_dps.py): 129 of 149 unmoved both sides, 4 match to the percent, 1 right way too small (Oil Barrage), 0 false, 15 missed (6 PoB calc code only, rest PoB modelling or unstated numbers); Minion Pact II needed a minion from v0.16.0 on (134 builds, -26% everywhere until removed). BREAKER.md, data/breaker/patch_practice/0_5_0/.) (added 2026-12-03 00:35 UTC, roadmap week 3: "scan the patched game -> compare with what really happened"; task 66's 'Not done: DPS') Damage grade of the blind 0.5.0 changes file: condition_scan run --base-only (new: round-1 builds, no conditions, no tree) on PoB v0.15.0, v0.15.0 + 0_5_0.json, v0.17.0, same engine code; condition_scan grade sorts each skill: match / right way / wrong way / missed / false. Running: ~/pd74.sh -> ~/pd74/{before,patched,real}.json, grade.txt. Then: write the result in BREAKER.md (Patch-notes practice), copy the three scans to data/breaker/patch_practice/.
 
-75. [ ] (18:40 UTC 12-17: SEARCH vs FULL BUILD from the factory (s10 + s26, 26 built rows, engine 16.x-17.1): full boss
+75. [ ] (00:20 UTC 12-18: factory --rank boss added (c5412ea0); s26f uses it from its next restart.) (18:40 UTC 12-17: SEARCH vs FULL BUILD from the factory (s10 + s26, 26 built rows, engine 16.x-17.1): full boss
    / search dps, median per skill: Flameblast 3.68 (n=1), Bloodmoon 2.56 (n=2), Living Bomb 1.65 (1), Candlemaker 1.28 (3),
    Slam 1.25 (2), Bonestorm 0.74 (13, range 0.47-2.40), Rain of Arrows 0.64 (4). Rain of Arrows is #2 everywhere not
    from a dps error but its clear-weighted score (~2.2x its dps; full clear matches the score, x0.98) beating the
