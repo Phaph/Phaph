@@ -1,33 +1,48 @@
-# Morning report: Thursday 2026-12-17
+# Morning report: Sunday 2026-12-20
 
-Written 15:00 UTC (08:00 Mazatlan). Note: this check-in was not allowed to run `git pull`, so it read the server's copy of the notes as they were, which may be a little behind GitHub.
+Written 15:00 UTC (08:00 Mazatlan). This check-in only reads logs. It was not allowed to run `git pull`, so it used the server's own copy.
 
-## What the server finished (latest notes: 13:35 UTC today)
-- **Your 2 extra Gemling builds** (due 3 pm today): both done yesterday. Bonestorm Wand: 1,320,173 boss DPS. Rain of Arrows Bow: 957,870.
-- **Galvanic Rounds crossbow guides rebuilt** after the Plasma charge fix. Boss DPS went up: Witchhunter 1,467,184 (was 729,680), Titan 1,390,800 (was 1,090,848), Gemling 1,069,412 (was 607,445).
-- **Plasma Blast crossbow guides, 5 of them.** All of them actually play as fire ignite, with about 92% of the damage coming from ignite. Titan 6,277,346, Smith of Kitava 5,909,820, Witchhunter 3,795,449, Oracle 3,770,541, Gemling 3,097,255.
-- **A real bug was found and fixed overnight. It is live as engine 2026-12-17.1.** When the Uber gear search hit a tie, it picked by list order, and that order could shift after unrelated code edits. On one build this moved the result almost tenfold (Flameblast Gemling: 0.42M vs 3.95M). The fix builds Uber both ways and keeps the better one. Every check passed before it went live (333 passed, 4 skipped).
-- **Rebuilt on the new engine:** /Phaph/ stayed exactly the same at 220,992. Flameblast Gemling came out at 3,482,858 with more toughness (EHP 66,667, up from 54,744), so it gave up about 12% damage for about 22% more toughness. The page still shows the older 3.97M guide as the best.
+## The short version
+- **The project is paused, as you asked on 12-19**, and the server session is set to stay quiet until 12-30. Little ran overnight.
+- **Path of Building 0.27.0 is out, but the site did not switch to it.** 4 of our checks failed on it. The last switch on record is to 0.26.0.
+- **The nightly sweep is stuck and has not run.** It will not start by itself (reason below).
 
-## What it is working on now
-- It is building the 3 Spear builds that were stuck on an old worker (Spear of Solaris Spirit Walker, Thunderous Leap and Blood Hunt Ritualist), plus a retry of Shockburst Shards Deadeye. That build failed on 12-15 and the cause was never checked.
-- The ascendancy "factory" restarted on the new engine at 12:02 UTC. Warbringer Rain of Arrows came in at 261,328.
+## What got finished
+- **Your current build page is live:** /phaph-current/ (Incendiary Shot + Oil Grenade Gemling), linked from the home page.
+- **The big build run finished on 12-19:** 44 builds, 2 each for 22 ascendancies. Shadow, Duelist and Tactician were left out. Top boss DPS:
+  - Lich, Flameblast Wand: 5,272,175
+  - Infernalist, Bonestorm Wand: 5,234,142
+  - Acolyte of Chayula, Bonestorm Staff: 3,874,119
+  - Acolyte of Chayula, Flameblast Wand: 3,379,823
+  - Warbringer, Bonestorm Wand: 3,358,093
+- These are calculator numbers, not tested in game. Bonestorm was the search's first pick on all 22 ascendancies. An earlier test found the search overrates it, so this is not a new discovery.
+- The server's task notes were last updated on 12-18, so later work may be missing here.
 
 ## Nightly sweep and Breaker queue
-- **There was no nightly sweep last night, or any night since 12-14.** The sweep is paused while the 1.0 builders run. The last sweep (12-11, on the old pre-1.0 PoB) finished, but 0 builds passed every check. Every failure was "slow" (a run over 30 minutes, the longest about 55 minutes). No builds hung or timed out.
-- **The Breaker queue has not moved since 12-12.** Its last line says it is "waiting for the running Breaker scan to finish". There were no new results and no new leads.
-- 4 messages were held back during quiet hours: the Galvanic rebuilds, the tie-order fix, the Plasma Blast guides and the /Phaph/ + Flameblast rebuilds. All 4 are covered above, and that list has the guide links. This check-in did not have permission to empty the list, so it still holds them.
+- **Builds finished last night: 0. Builds that passed every check: 0.** Nothing ran.
+- The newest sweep results are still from 12-11, on the old pre-1.0 version: 5 builds finished, 0 passed every check. All 5 failed for being slow (31 to 55 minutes). None hung.
+- **Why it is stuck:** the queue waits until nothing else is open on the server. Two leftover workers are still open: one named "phaphcur", and the guide builder "prov10d", which is paused. The queue has been waiting since 12-19 04:00 UTC, and last night's sweep was skipped because of it.
+- No new Breaker leads.
+
+## Looks like a bug
+PoB 0.27.0 failed 4 checks (332 passed):
+1. No useful spirit buff was found for a level 90 Monk.
+2. Skeleton builds count only one skeleton, and spirit shows as overspent (-30).
+3. A boss skill (Rolling Slam) shows 0 damage.
+4. Flameblast's timing is off by 0.6 seconds. That is the same size as the release time we add ourselves, so PoB may now count it too. This is a guess, not checked.
+
+The first two may share a cause in how the new version handles spirit (also a guess). The same 4 failed on the last test version before the release.
+
+## Messages held overnight
+- 2 new: the test version and 0.27.0 both stopped at the checks (covered above).
+- 4 old ones, already in the 12-17 report: Galvanic Rounds guides, the gear tie-order fix, Plasma Blast guides, and the /Phaph/ + Flameblast rebuilds.
 
 ## Waiting for you
-- Should Whetstone guides try several gear-slot orders? Claude's advice: not by default. Nothing is waiting on this.
-- After the class-weapon test lands, should Whetstone keep the class-weapon rule?
+Nothing is blocked. Two old questions are still open:
+- Should Whetstone guides try several gear orders? Claude's advice: not by default.
+- Should Whetstone keep its class-weapon rule? This one waits on a test first.
 
-## Open issues
-- Factory builds made before today's fix (8 ascendancies) only tried one tie order, so some may be rated too low. They have not been redone.
-- Flameblast's release time (about 0.6 s) isn't counted, so Flameblast may be rated about 19% too high. This is an estimate and is not fixed yet.
-- The Breaker queue looks stuck since 12-12. Its "running scan" may not exist anymore. This was not checked.
-
-## 3 most useful next steps
-1. Redo the 8 older factory ascendancies on the new engine so their numbers are fair.
-2. Find out why the Breaker queue has been waiting since 12-12, and clear it if the scan is gone.
-3. Count Flameblast's release time so the top theory builds aren't overrated.
+## 3 most useful next steps (when you want to un-pause)
+1. Fix the 4 failed checks so the site can move to PoB 0.27.0.
+2. Close the two leftover workers if they are no longer needed, so the sweep can run. Check first whether prov10d still has guides to build.
+3. Redo the older builds in the big run. 8 ascendancies were built before the 12-17 gear fix, so some may be rated too low.
