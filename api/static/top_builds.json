@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 08:00 UTC",
+ "updated": "2026-12-22 08:10 UTC",
  "min_ehp": 15000,
  "classes": {
   "Witch": [
@@ -1373,6 +1373,24 @@
     "tested": "PoB through our engine; not tested in game",
     "old": false,
     "lodestone": false,
+    "off_class": true
+   },
+   {
+    "kind": "guide",
+    "link": "/?b=46e5ce2558f64c6b813320d00532504c",
+    "class": "Mercenary",
+    "ascendancy": "Gemling Legionnaire",
+    "skill": "Cyclone",
+    "weapon": "Two Hand Sword",
+    "boss_dps": 265648,
+    "clear_dps": 223288,
+    "ehp": 39637,
+    "boss_skill": null,
+    "engine": "2026-12-17.1+own-items",
+    "data": "1.0",
+    "tested": "PoB through our engine; not tested in game",
+    "old": false,
+    "lodestone": true,
     "off_class": true
    },
    {
