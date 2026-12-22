@@ -210,7 +210,13 @@ def _build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None)
         # What the build is made around (anchors.py): the unique is always worn, the keystone always taken, the
         # support always on the main skill. Popular uniques score lower when the player chose off-meta.
         anchors = {"main": skill}
-        if spec.get("anchor_unique"):
+        if spec.get("anchor_item"):
+            # The player's own item ({"name", "raw", "slot", "level", "base"}; Kyle 2026-12-22, his Rapture Needle):
+            # worn like an anchor unique from its level on, every other slot crafted around it.
+            anchors["unique"] = dict(spec["anchor_item"])
+        if spec.get("anchor_items"):   # several own items (two-handed swords dual wielded with Treefingers)
+            anchors["items"] = [dict(x) for x in spec["anchor_items"]]
+        if spec.get("anchor_unique") and not spec.get("anchor_item"):
             anchors["unique"] = find_unique(pob.list_uniques(), spec["anchor_unique"])
         for key in ("keystone", "support"):
             if spec.get(f"anchor_{key}"):
@@ -636,6 +642,9 @@ def _build_stage(spec: dict, stage_key: str, log=lambda *a: None, progress=None)
             if spec.get(f"anchor_{k}"):
                 why = "picked at random" if spec.get("random") and k == "unique" else "you asked for it"
                 guide.notes.append(f"Built around {spec[f'anchor_{k}'].split(',')[0]} ({why}).")
+        for it in ([spec["anchor_item"]] if spec.get("anchor_item") else []) + list(spec.get("anchor_items") or []):
+            if stage.level >= (it.get("level") or 0):
+                guide.notes.append(f"Built around your own {it['name'].split(',')[0]} ({it['slot']}): every other slot is crafted around it.")
         guide.notes += stage_notes(pob.anchor_notes)
         for name, gem in (spec.get("totems") or {}).items():
             guide.notes.append(f"{name} is placed by {gem}: socket {name} in {gem}, and the totems use it.")

@@ -1,0 +1,25 @@
+{
+ "name": "Fire Cyclone Gemling Legionnaire",
+ "class": "Mercenary",
+ "ascendancy": "Gemling Legionnaire",
+ "skill": "Cyclone",
+ "weapon_type": "Two Hand Sword",
+ "damage": [
+  "fire"
+ ],
+ "kinds": [
+  "melee"
+ ],
+ "goals": [
+  "movement"
+ ],
+ "support_slots": 5,
+ "anchor_item": {
+  "name": "Oro's Sacrifice",
+  "base": "Twilight Longsword",
+  "raw": "Rarity: UNIQUE\nOro's Sacrifice\nTwilight Longsword\nQuality: 20\nImplicits: 1\nBejewelled\nGrants Skill: Level 13 Infernal Step\nNo Physical Damage\nAdds 268 to 410 Fire Damage\n22% increased Attack Speed\nHits with this Weapon always Ignite targets that are on Full Life\nGain 12% of Damage as Extra Fire Damage per Sacrificial Flame\nGain 1 Frenzy Charge every 1 second while at maximum Sacrificial Flame\n",
+  "slot": "Weapon 1",
+  "level": 54,
+  "type": "Two Hand Sword"
+ }
+}

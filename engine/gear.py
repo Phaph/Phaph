@@ -700,7 +700,7 @@ def _consider_uniques(pob: PoB, works: list["_Work"], stage: Stage, score: "Scor
             pob.send("equip", slot=w.slot, raw=w.raw(), fields=SCORE_FIELDS)
 
 
-def _revisit_uniques(pob: PoB, works: list["_Work"], stage: Stage, score: "Scorer", skip: "_Work | None" = None,
+def _revisit_uniques(pob: PoB, works: list["_Work"], stage: Stage, score: "Scorer", skip: "list[_Work] | None" = None,
                      min_gain: float = 0.01, rounds: int = 2, log=print) -> int:
     """Uniques are chosen one slot at a time, each against a build whose later slots were still rares. Once every slot
     is set, check each unique again: if its rare (with resistances re-balanced) now scores better, the slot goes back.
@@ -710,7 +710,7 @@ def _revisit_uniques(pob: PoB, works: list["_Work"], stage: Stage, score: "Score
     for _ in range(rounds):
         changed = False
         for w in works:
-            if not w.unique or w is skip:
+            if not w.unique or any(w is x for x in skip or ()):
                 continue
             current = pob.calc(SCORE_FIELDS)
             short0 = sum(own_deficit(pob.calc(SCORE_FIELDS + _req_fields(x.slot)), x.slot) for x in works) if score.attr_weight else 0
@@ -793,20 +793,22 @@ def _top_bases(bases: list[dict], item_type: str, sub_type: str | None = None, p
     return out
 
 
-def _anchor_work(pob: PoB, stage: Stage, score: "Scorer") -> "_Work | None":
-    """The anchor unique as an equipped, finished item (None: no anchor, or the stage is below its level)."""
-    u = (getattr(pob, "anchors", None) or {}).get("unique")
-    if not u:
-        return None
-    if (u.get("level") or 0) > stage.level:
-        notes = getattr(pob, "anchor_notes", None)
-        if notes is not None and f"unique_level:{u['name']}" not in notes:
-            notes.append(f"unique_level:{u['name']}")
-        return None
-    raw = best_variants(pob, u["raw"], u["slot"], score)
-    w = _Work(u["slot"], u.get("base") or u["name"], u["name"], {}, unique=u["name"], unique_raw=raw)
-    pob.send("equip", slot=w.slot, raw=raw, fields=SCORE_FIELDS)
-    return w
+def _anchor_work(pob: PoB, stage: Stage, score: "Scorer") -> "list[_Work]":
+    """The anchor unique, and the player's own items (anchors "items", spec anchor_items: e.g. two two-handed swords
+    and Treefingers, Kyle 2026-12-22), as equipped, finished items. Empty: no anchor, or the stage is below their level."""
+    a = getattr(pob, "anchors", None) or {}
+    out = []
+    for u in ([a["unique"]] if a.get("unique") else []) + list(a.get("items") or []):
+        if (u.get("level") or 0) > stage.level:
+            notes = getattr(pob, "anchor_notes", None)
+            if notes is not None and f"unique_level:{u['name']}" not in notes:
+                notes.append(f"unique_level:{u['name']}")
+            continue
+        raw = best_variants(pob, u["raw"], u["slot"], score)
+        w = _Work(u["slot"], u.get("base") or u["name"], u["name"], {}, unique=u["name"], unique_raw=raw)
+        pob.send("equip", slot=w.slot, raw=raw, fields=SCORE_FIELDS)
+        out.append(w)
+    return out
 
 
 # The off-hand a build holds when nothing else asks for one. Until 2026-11-24 it stayed empty: every bow build had no
@@ -853,7 +855,9 @@ def craft_gear(
     elif weapon_type in DEFAULT_OFFHAND:
         weapon_slots.append(("Weapon 2", DEFAULT_OFFHAND[weapon_type], None))
     # The anchor unique (the build is made around it) is equipped first, so every other slot is crafted around it.
-    anchor = _anchor_work(pob, stage, score)
+    anchored = _anchor_work(pob, stage, score)
+    aslots = {w.slot for w in anchored}
+    is_anchor = lambda w: any(w is x for x in anchored)
 
     def hand_bases(wtype, wsub):
         pool = sorted((b for b in bases if b["type"] == wtype and _sub_ok(b.get("subType"), wsub)
@@ -872,7 +876,7 @@ def craft_gear(
                      base_tags=frozenset(res.get("item_tags") or ()))
 
     for slot, wtype, wsub in weapon_slots:
-        if anchor and anchor.slot == slot:
+        if slot in aslots:
             continue
         cands = hand_bases(wtype, wsub)
         if not cands:
@@ -881,14 +885,14 @@ def craft_gear(
             raise ValueError(f"No {wtype} bases up to item level {stage.item_level}")
         slot_bases.append((slot, cands))
     for slot, item_type in {**ARMOUR_SLOTS, **JEWELLERY_SLOTS}.items():
-        if anchor and anchor.slot == slot:
+        if slot in aslots:
             continue
         per = 1 if item_type in ARMOUR_SLOTS.values() else 40   # every ring, amulet and belt base competes
         cands = _top_bases(bases, item_type, per_subtype=per, attrs=attrs)
         if cands:
             slot_bases.append((slot, cands))
 
-    works: list[_Work] = [anchor] if anchor else []
+    works: list[_Work] = list(anchored)
     for slot, cands in slot_bases:
         works.append(new_work(slot, cands))
 
@@ -897,7 +901,7 @@ def craft_gear(
         reserve = 0 if w.slot.startswith("Weapon") else 2
         _fill(pob, w, stage, no_res, stage.max_affixes - reserve, allow=lambda g: not _is_res_group(g))
     # One-handed martial weapon with nothing asked for: try a second weapon and a shield, keep the better.
-    if not (dual_wield or offhand_type or (anchor and anchor.slot == "Weapon 2")):
+    if not (dual_wield or offhand_type or "Weapon 2" in aslots):
         kinds = ([(weapon_type, weapon_subtype)] if weapon_type in DUAL_WIELDABLE else []) + (
             [("Shield", None)] if weapon_type in DUAL_WIELDABLE | SHIELD_ONLY else [])
         ref, tried = pob.calc(SCORE_FIELDS), []
@@ -921,7 +925,7 @@ def craft_gear(
         _fill(pob, w, stage, score, stage.max_affixes, allow=lambda g: True)
 
     if uniques and UNIQUE_ACCESS.get(stage.uniques, 0) > 0:
-        wt = {slot: (t, sub) for slot, t, sub in weapon_slots if not (anchor and anchor.slot == slot)}
+        wt = {slot: (t, sub) for slot, t, sub in weapon_slots if slot not in aslots}
         _consider_uniques(pob, works, stage, score, wt)
         if any(w.unique for w in works):
             # A unique replaced a rare: its resistances and stats may be gone, so re-balance the rares.
@@ -932,7 +936,7 @@ def craft_gear(
             if score.attr_weight:
                 undo = False
                 for w in works:
-                    if w.unique and w is not anchor:
+                    if w.unique and not is_anchor(w):
                         out = pob.calc(SCORE_FIELDS + _req_fields(w.slot))
                         if own_deficit(out, w.slot) > 0:
                             log(f"  {w.slot:<12} {w.unique} needs more attributes than the build has: back to a rare")
@@ -947,7 +951,7 @@ def craft_gear(
             # (the acts keep their few uniques as chosen: gear there is light and quick. Final pass only: the tree is grown
             # around the first pass's gear, so changing that sends the whole build elsewhere, task 42)
             if stage.max_uniques is None and score.attr_weight:
-                _revisit_uniques(pob, works, stage, score, skip=anchor, log=log)
+                _revisit_uniques(pob, works, stage, score, skip=anchored, log=log)
 
     # Hard check, final pass only (task 58): the attribute cost above is soft, so a base picked in an earlier pass can stay
     # when no single affix fixes it (sweep 2026-11-28: Gilded Vestments at Str 37 of 46). Such a slot gets a new base the
@@ -957,7 +961,7 @@ def craft_gear(
         for _ in range(2):
             redone = False
             for i, w in enumerate(works):
-                if w is anchor or own_deficit(pob.calc(SCORE_FIELDS + _req_fields(w.slot)), w.slot) <= 0:
+                if is_anchor(w) or own_deficit(pob.calc(SCORE_FIELDS + _req_fields(w.slot)), w.slot) <= 0:
                     continue
                 pob.send("unequip", slot=w.slot)
                 have = pob.calc(["Str", "Dex", "Int"])

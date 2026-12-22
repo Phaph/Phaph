@@ -1,0 +1,25 @@
+{
+ "name": "Cold Cyclone Gemling Legionnaire (Agnar)",
+ "class": "Mercenary",
+ "ascendancy": "Gemling Legionnaire",
+ "skill": "Cyclone",
+ "weapon_type": "Two Hand Sword",
+ "damage": [
+  "cold"
+ ],
+ "kinds": [
+  "melee"
+ ],
+ "goals": [
+  "movement"
+ ],
+ "support_slots": 5,
+ "anchor_item": {
+  "name": "Agnar",
+  "base": "Vampiric Longsword",
+  "raw": "Rarity: UNIQUE\nAgnar\nVampiric Longsword\nQuality: 20\nHits with this Weapon have 3 to 6 Added Cold Damage per Player Level\n+7% to Critical Hit Chance\n+15% to Critical Damage Bonus\nHits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies\n75% increased Immobilisation Buildup\nLife Leech recovers based on your Cold damage as well as Physical damage\n",
+  "slot": "Weapon 1",
+  "level": 9,
+  "type": "Two Hand Sword"
+ }
+}
