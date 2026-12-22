@@ -1,28 +1,29 @@
-# Morning report: Monday 2026-12-21
+# Morning report: Tuesday 2026-12-22
 
-Written 15:00 UTC (08:00 Mazatlan). This check-in only reads logs. It was not allowed to run `git pull` or look at running processes, so it used the server's own copy and could not see what is actually running.
+## Headline
+**No nightly sweep has finished since 12-11.** Last night (12-22) the sweep was skipped again because the queue was busy. The Breaker queue has been stuck behind one running scan since **12-19 04:00 UTC**, about 3.5 days. It checks every 2 minutes and was still waiting at 15:00 UTC today.
 
-## The short version
-- **Nothing new since yesterday.** The project is still paused (your 12-19 call). No new commits since yesterday's report except the report itself.
-- **The nightly sweep is still stuck.** It has now waited about 59 hours (since 12-19 04:00 UTC) and skipped both last night and the night before.
-- No held messages overnight. No new Breaker leads.
+## Builds last night
+- **0 builds finished.** The A-to-Z sweep did not run on 12-20, 12-21 or 12-22 ("queue busy"). It started on 12-19, but the sweep's results file is still the one from 12-11, so the 12-19 run never got as far as writing results.
+- Last finished sweep (12-11, old PoB 0.23.1): 5 builds, 0 passed every check. The only problem was speed: every build took 30 to 55 minutes. No builds hung.
+- **Timeouts:** none recorded. The queue itself is the thing that's stuck.
 
-## What got finished
-- Nothing new overnight. The last real work on record is your /phaph-current/ page (12-20).
-- The server's task notes were last updated on 12-18, so anything the server session did later is not written down there.
+## Server session (from NIGHT_TASKS.md)
+- The newest note in the handoff is from **12-18 07:05 UTC**, so it hasn't been updated in 4 days. Your memory notes say the /phaph-current/ page (12-20) and the cold Cyclone build (12-22) were done after that, but the handoff doesn't mention them.
+- As of 12-18: the build factory was working through 21 ascendancies, the 1.0 builder was rebuilding about 12 older guides, and Shadow/Duelist was still on hold until PoB reads their ascendancies.
+- **Waiting for Kyle:** nothing blocking. Two old questions are still open: whether guides should try several slot orders, and whether the class-weapon rule should change for Whetstone.
+- Held-back messages (pending.txt): none.
+- Job status file: "breaker-queue: waiting for the running Breaker scan to finish" (written at 16:00).
 
-## Nightly sweep and Breaker queue
-- **Builds finished last night: 0. Builds that passed every check: 0.** Nothing ran.
-- Newest sweep results are still from 12-11, on the old pre-1.0 version: 5 builds finished, 0 passed every check, all 5 failed only for being slow (31 to 55 minutes). None hung (no timeouts).
-- **Why it is stuck:** the queue waits until no other build job is open. Yesterday's report found two leftover workers ("phaphcur" and the paused guide builder "prov10d"). I could not check today whether they are still open, but the queue is still waiting, so very likely yes.
+## Bugs or leads
+- **Likely bug (my guess, not checked):** the queue sees something as a "running scan" and has blocked every scheduled job for 3.5 days. On 12-12 the same thing happened when the 1.0 builders counted as a running scan. A builder or factory container may be doing it again.
+- No new Breaker leads.
 
-## Looks like a bug (unchanged from yesterday)
-PoB 0.27.0 failed 4 of our checks, so the site stays on 0.26.0: no useful spirit buff for a level 90 Monk; skeleton builds count one skeleton and show spirit overspent; Rolling Slam shows 0 damage; Flameblast timing is off by 0.6 seconds (maybe PoB now counts the release time we add ourselves: a guess, not checked).
+## 3 most useful next steps
+1. Have the server session find out what the queue is waiting on. Then stop it if it's a leftover, or exclude it from the "running scan" check if it's a builder.
+2. Bring the handoff notes up to date (last entry 12-18), so the next session knows what's running.
+3. Once the queue is free, run one sweep on the 1.0 PoB. The last good sweep used the old 0.23.1, so it says nothing about the live builds.
 
-## Waiting for you
-Nothing is blocked. Two old questions are still open: several gear orders in guides (Claude's advice: not by default), and whether Whetstone keeps its class-weapon rule (waits on a test).
-
-## 3 most useful next steps (when you want to un-pause)
-1. Fix the 4 failed checks so the site can move to PoB 0.27.0.
-2. Close the leftover workers if they are no longer needed, so the sweep can run again (check first whether prov10d still has guides to build).
-3. Redo the 8 ascendancies in the big run that were built before the 12-17 gear fix; some may be rated too low.
+## Not checked
+- I couldn't pull the latest code this morning (the pull needed an approval nobody was there to give), so the notes above may be missing the newest commits.
+- I didn't look at which containers are running right now.
