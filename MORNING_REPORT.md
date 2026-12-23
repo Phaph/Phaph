@@ -1,29 +1,35 @@
-# Morning report: Tuesday 2026-12-22
+# Morning report: Wednesday 2026-12-23 (written 15:00 UTC, 08:00 Mazatlan)
 
-## Headline
-**No nightly sweep has finished since 12-11.** Last night (12-22) the sweep was skipped again because the queue was busy. The Breaker queue has been stuck behind one running scan since **12-19 04:00 UTC**, about 3.5 days. It checks every 2 minutes and was still waiting at 15:00 UTC today.
+## Short version
+Nothing new got tested overnight. The nightly build check has been skipped for 4 nights in a row, and the
+Lodestone queue has been stuck waiting for 4.5 days. The test suite for the newest PoB update failed twice
+overnight (5 tests each time), so the live site is still on the older PoB. That part is working as designed.
 
-## Builds last night
-- **0 builds finished.** The A-to-Z sweep did not run on 12-20, 12-21 or 12-22 ("queue busy"). It started on 12-19, but the sweep's results file is still the one from 12-11, so the 12-19 run never got as far as writing results.
-- Last finished sweep (12-11, old PoB 0.23.1): 5 builds, 0 passed every check. The only problem was speed: every build took 30 to 55 minutes. No builds hung.
-- **Timeouts:** none recorded. The queue itself is the thing that's stuck.
+## Builds tested overnight
+- **0 builds** finished. The nightly check skipped Dec 20, 21, 22 and 23 ("queue busy"). The last one started
+  was Dec 19, and its results are not in the sweep file.
+- The newest results in the sweep file are from **Dec 11** (old PoB 0.23.1): 5 builds, **0 of 5 passed every
+  check**. Every one failed only because it was slow (31 to 55 minutes each). None hung.
+- Timeouts (hung builds): none recorded.
 
-## Server session (from NIGHT_TASKS.md)
-- The newest note in the handoff is from **12-18 07:05 UTC**, so it hasn't been updated in 4 days. Your memory notes say the /phaph-current/ page (12-20) and the cold Cyclone build (12-22) were done after that, but the handoff doesn't mention them.
-- As of 12-18: the build factory was working through 21 ascendancies, the 1.0 builder was rebuilding about 12 older guides, and Shadow/Duelist was still on hold until PoB reads their ascendancies.
-- **Waiting for Kyle:** nothing blocking. Two old questions are still open: whether guides should try several slot orders, and whether the class-weapon rule should change for Whetstone.
-- Held-back messages (pending.txt): none.
-- Job status file: "breaker-queue: waiting for the running Breaker scan to finish" (written at 16:00).
+## Held messages from quiet hours
+- 06:10 UTC: the new PoB update (dev_e18d730c) stopped at the test suite: 5 failed, 331 passed, 4 skipped.
+  The live site stays on the old PoB.
+- 09:11 UTC: a newer update (dev_253ac8a8) stopped the same way: again 5 failed, 331 passed, 4 skipped.
+- The same 5 failures on two different PoB versions suggests something in our engine or tests needs updating,
+  not a one-off. That's a guess: I didn't check which tests failed.
 
-## Bugs or leads
-- **Likely bug (my guess, not checked):** the queue sees something as a "running scan" and has blocked every scheduled job for 3.5 days. On 12-12 the same thing happened when the 1.0 builders counted as a running scan. A builder or factory container may be doing it again.
-- No new Breaker leads.
+## Things that look wrong
+1. **Lodestone queue stuck since Dec 19 04:00 UTC.** Its status still says "waiting for the running Breaker scan
+   to finish" (last entry 14:59 UTC today). Either a very long scan is running or an old lock file was left
+   behind. I didn't check which.
+2. **The handoff notes are 5 days old.** The night session last wrote to NIGHT_TASKS.md on Dec 18. So I can't
+   tell you what it finished or what it's working on now. Under "Waiting for Kyle" there is nothing blocking.
+   There are 2 old optional questions: several slot orders for guides, and whether Whetstone keeps the
+   class-weapon rule.
+3. This check-in wasn't allowed to run "git pull", so the report is based on the copy already on the server.
 
 ## 3 most useful next steps
-1. Have the server session find out what the queue is waiting on. Then stop it if it's a leftover, or exclude it from the "running scan" check if it's a builder.
-2. Bring the handoff notes up to date (last entry 12-18), so the next session knows what's running.
-3. Once the queue is free, run one sweep on the 1.0 PoB. The last good sweep used the old 0.23.1, so it says nothing about the live builds.
-
-## Not checked
-- I couldn't pull the latest code this morning (the pull needed an approval nobody was there to give), so the notes above may be missing the newest commits.
-- I didn't look at which containers are running right now.
+1. Find out what has held the Lodestone queue since Dec 19. Finish or clear it so the nightly checks run again.
+2. Look at the 5 failing tests from this morning's PoB update so the live site can move to the new PoB.
+3. Ask the server session to update NIGHT_TASKS.md, so tomorrow's report can say what got done.
