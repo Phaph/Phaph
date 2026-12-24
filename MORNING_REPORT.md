@@ -1,35 +1,28 @@
-# Morning report: Wednesday 2026-12-23 (written 15:00 UTC, 08:00 Mazatlan)
+# Morning report, 2026-12-24
 
-## Short version
-Nothing new got tested overnight. The nightly build check has been skipped for 4 nights in a row, and the
-Lodestone queue has been stuck waiting for 4.5 days. The test suite for the newest PoB update failed twice
-overnight (5 tests each time), so the live site is still on the older PoB. That part is working as designed.
+## Builds overnight
+- **No nightly test run happened.** The nightly A-to-Z check was skipped on 12-22, 12-23 and 12-24 because the
+  build queue was busy. The last full run was 12-11 (old PoB 0.23.1), so there are no new pass/fail counts.
+- **Lodestone (Breaker) queue: nothing finished.** Its log has said only "waiting for the running scan to finish"
+  every 2 minutes since at least 12-19 04:00 UTC, and still did at 15:59 today. No results per ascendancy, and no
+  timeouts were written down.
+  - **Possible bug (not checked):** a scan that has blocked the queue for 5+ days may be hung, or the queue may be
+    waiting on a lock left behind by a scan that died. I did not look at running processes.
 
-## Builds tested overnight
-- **0 builds** finished. The nightly check skipped Dec 20, 21, 22 and 23 ("queue busy"). The last one started
-  was Dec 19, and its results are not in the sweep file.
-- The newest results in the sweep file are from **Dec 11** (old PoB 0.23.1): 5 builds, **0 of 5 passed every
-  check**. Every one failed only because it was slow (31 to 55 minutes each). None hung.
-- Timeouts (hung builds): none recorded.
+## 1.0 auto-switch (messages held overnight)
+The live site is still on the old PoB. Four tries today stopped before going live:
+- 06:45 UTC, PoB dev 3e66e132: test suite had 6 failures (330 passed, 4 skipped).
+- 08:37 UTC (PoB release v0.28.0), 09:07 UTC (dev b949cfcb), 13:37 UTC (dev 4db025ba): all stopped at the first
+  check (preflight, 10 lines in preflight.txt). Not read.
+- So **PoB v0.28.0 is out** and has not been tested past preflight yet.
 
-## Held messages from quiet hours
-- 06:10 UTC: the new PoB update (dev_e18d730c) stopped at the test suite: 5 failed, 331 passed, 4 skipped.
-  The live site stays on the old PoB.
-- 09:11 UTC: a newer update (dev_253ac8a8) stopped the same way: again 5 failed, 331 passed, 4 skipped.
-- The same 5 failures on two different PoB versions suggests something in our engine or tests needs updating,
-  not a one-off. That's a guess: I didn't check which tests failed.
-
-## Things that look wrong
-1. **Lodestone queue stuck since Dec 19 04:00 UTC.** Its status still says "waiting for the running Breaker scan
-   to finish" (last entry 14:59 UTC today). Either a very long scan is running or an old lock file was left
-   behind. I didn't check which.
-2. **The handoff notes are 5 days old.** The night session last wrote to NIGHT_TASKS.md on Dec 18. So I can't
-   tell you what it finished or what it's working on now. Under "Waiting for Kyle" there is nothing blocking.
-   There are 2 old optional questions: several slot orders for guides, and whether Whetstone keeps the
-   class-weapon rule.
-3. This check-in wasn't allowed to run "git pull", so the report is based on the copy already on the server.
+## Server session
+NIGHT_TASKS.md's handoff notes stop at 12-18, so they don't show what the server session has been doing since then.
+**Waiting for Kyle** (old, nothing blocked): several slot orders in guides (Claude's advice: not by default), and
+whether Whetstone should keep its class-weapon rule.
 
 ## 3 most useful next steps
-1. Find out what has held the Lodestone queue since Dec 19. Finish or clear it so the nightly checks run again.
-2. Look at the 5 failing tests from this morning's PoB update so the live site can move to the new PoB.
-3. Ask the server session to update NIGHT_TASKS.md, so tomorrow's report can say what got done.
+1. Find out why the Breaker scan has blocked the queue since 12-19 (still running, or dead and holding the queue)
+   and clear it. It also blocks the nightly check.
+2. Read preflight.txt and fix whatever stops PoB v0.28.0, then rerun the 1.0 auto-switch.
+3. Look at the 6 test failures on PoB dev 3e66e132; they will likely show up on v0.28.0 too (a guess).
