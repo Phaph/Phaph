@@ -34,6 +34,18 @@ saved and how to start again.
 6. PoB moves on: check `LAUNCH_1.0.md` / `PATCH_1_0_PRECHECK.md` for the PoB-update gates, then rebuild the stored
    builds on the new PoB before trusting old numbers.
 
+## On Kyle's PC (C:\AI\Phaph of Building)
+1. Server tunnel must be off first (never two tunnels). `git pull`.
+2. `tar -xf C:\AI\phaph_archive_2026-12-27.tar -C C:\AI`, then copy `secrets\phaph.env` to `.env` (keep the old one as
+   `.env.pc-old`). On a 20-core PC raise `APP_CPUS` / `GENERATE_WORKERS` if wanted.
+3. `docker compose up -d --build` (if compose complains about HOME: `$env:HOME=$env:USERPROFILE` first).
+4. Database: `docker compose cp <archive>\db\phaph_jobs.sqlite3.gz app:/tmp/j.gz`, then
+   `docker compose exec app sh -c "gunzip -c /tmp/j.gz > /data/jobs.sqlite3 && rm -f /data/jobs.sqlite3-wal /data/jobs.sqlite3-shm"`,
+   then `docker compose restart app`. Same for `prompt_log.jsonl.gz` -> `/data/prompt_log.jsonl`.
+5. Claude memory: copy `.claude/projects/-home-ubuntu-phaph/memory/*` from `home.tar.gz` into the PC project's memory
+   folder (`%USERPROFILE%\.claude\projects\C--AI-Phaph-of-Building\memory`), merging with what is there.
+6. Cron routines are Linux-only and do not run on Windows; the PC must not sleep while the site runs on it.
+
 ## State at shutdown
 - Last work: Kyle's Cyclone build (2026-12-22, engine own-item anchors, commit 70a05afe) and `/phaph-current/`
   (2026-12-20).
