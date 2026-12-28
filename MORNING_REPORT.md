@@ -1,35 +1,20 @@
-# Morning report: Sunday 2026-12-27
+# Morning report (2026-12-28)
 
-## Short version
-Same as yesterday: nothing new finished overnight. The nightly test sweep has now skipped 8 nights in a row, and the
-Lodestone queue has been stuck waiting since Dec 19 (about 8.5 days).
+**Short version: nothing ran overnight. The project was archived on 12-27, but this server is still on and its morning routines are still firing.**
 
-## Builds overnight
-- **0 builds tested overnight.** The nightly sweep skipped every night from Dec 20 to Dec 27 with the note "queue busy".
-- The newest sweep results are still from **Dec 11** (old pre-release PoB): 5 builds finished, **0 of 5 passed every
-  check**. The only problem was speed: each took 30 to 55 minutes.
-- No builds timed out (hung) in those results.
+## What happened
+- **Builds finished last night: 0.** The nightly test run skipped again ("queue busy"). It has skipped every night since at least 12-25.
+- **Lodestone (Breaker) queue:** it has said "waiting for the running scan to finish" every 2 minutes since **12-19, 04:00 UTC** (6,803 times). Nine days of waiting looks like a scan that hung, not one that's still working. I couldn't check whether that scan is still running (this check-in can't see processes).
+- **Most common failures / timeouts:** none to report, because no builds ran.
+- **Bugs or Lodestone leads:** none new. The only odd thing is the stuck queue above.
+- **Night handoff file:** no new entries. Under "Waiting for Kyle" there are 2 old, non-blocking questions (from November): whether to try several gear-slot orders in guides, and the class-weapon rule.
+- **Held-back messages:** none (the list was empty).
 
-## Lodestone (Breaker) queue
-- **Still stuck.** All 6,084 lines in its log, from Dec 19 04:00 UTC to 15:00 UTC today (one every 2 minutes), say
-  "waiting for the running Breaker scan to finish". Its status file says the same.
-- I could not check which scan it is waiting on or whether that scan is still doing work: this check-in can't look at
-  running processes. A hung scan is my guess, not checked.
-- No new results per ascendancy, no new leads, no timeouts logged.
+## What I couldn't check
+- `git pull` needed permission I don't have in this run, so this report is based on the local copy.
+- I couldn't see the last lines of the nightly test result file (access blocked), only that it has no entries dated 12-25 to 12-28.
 
-## Server session (handoff notes)
-- The handoff notes were last changed **Dec 18**. Nothing newer is written down, and the only commits since Dec 25
-  are the automatic guide syncs and these morning reports, so I can't say what the server session is doing.
-- **Waiting for Kyle:** nothing blocking. Two old optional questions: (1) try several gear orders per guide (0-39% more
-  boss damage at about 3x the time), (2) whether Whetstone keeps its class-weapon rule.
-- Held-back messages: none (the list was empty).
-
-## Also
-- I couldn't download the latest repo changes this morning (permission was blocked again), so this uses the files
-  already on the server.
-
-## 3 most useful next steps
-1. Find the Lodestone scan that has blocked the queue since Dec 19: let it finish, or stop it if it's hung. That also
-   unblocks the nightly sweep. (Third morning in a row this is the top item.)
-2. Bring the handoff notes up to date: nothing written since Dec 18.
-3. Allow this morning check-in to run `git pull` and look at running processes, so it can tell a hung scan from a slow one.
+## 3 next steps
+1. **If you meant to shut this server down (archived 12-27):** the server is still running and still costing money. Copy the archive file to your PC first if you haven't already, then turn it off.
+2. **If you're keeping it on:** stop the stuck Lodestone scan from 12-19 so the nightly runs can start again.
+3. **If the project stays paused:** turn off this morning check-in and the other scheduled routines so they stop sending reports.
